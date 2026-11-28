@@ -1,35 +1,10 @@
 {
   "schema_version": 2,
   "generated_at": "2026-11-28T15:50:39Z",
-  "pending_count": 18,
-  "actionable_count": 1,
+  "pending_count": 17,
+  "actionable_count": 0,
   "blocked_count": 17,
-  "items": [
-    {
-      "id": "d3b2fe0d5e30cd1df1db",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmV1dwSTlSSzM3U0xhZ0RxSWJ6dFJPQUNHZDR3NkkyQUZhS1NMV0dXS2hPWmxaaG1OakJxUHJSOXNBVmd1VlBjQVA0T241VHh6LWRacUMyOFF2NmE2cVprak04blg?oc=5",
-      "published_at": "2026-11-24T01:34:03Z",
-      "title_original": "塔塔钢铁3226.6亿卢比控股APL Apollo",
-      "first_seen": "2026-11-28T15:50:39Z",
-      "last_seen": "2026-11-28T15:50:39Z",
-      "source": {
-        "id": "rss",
-        "name": "中国煤炭资源网",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-11-24",
-      "source_excerpt": "塔塔钢铁3226.6亿卢比控股APL Apollo 中国煤炭资源网",
-      "needs_translation": false,
-      "title_zh": "塔塔钢铁3226.6亿卢比控股APL Apollo",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "d24336a2bfff3963",
-      "related_reviews": []
-    }
-  ],
+  "items": [],
   "blocked_items": [
     {
       "id": "584c03d408412da769b3",
@@ -198,18 +173,18 @@
       "importance": "中",
       "translation_state": "pending",
       "review_disposition": "blocked",
-      "review_note_zh": "Petromindo 2026-11-20标题可在其矿业新闻目录核实，但Google News转引仅有标题，未取得报道正文或广新披露文件；无法核对具体投资金额、项目、持股关系与产能。保留市场产能线索，不将标题视为已核验事实。后续需合法获取Petromindo全文或企业公告。",
-      "review_evidence_url": "https://www.petromindo.com/news/category/minerals",
-      "review_coverage": "title_only",
+      "review_note_zh": "已定位Petromindo 11月20日原页，公开可读部分为标题、日期和导语，正文要求登录。广新集团10月10日公告确认其与青山在纬达贝合作建设年产8万吨镍金属当量的镍钴中间品湿法项目，9月2日公告记录了广新与青山体系的项目交流。两份公司公告均为较早披露，尚无法核对11月报道所依据的原始文件、新增不锈钢投资、持股比例或投产变化。保留线索，有可核对的原始披露时复查。",
+      "review_evidence_url": "https://www.petromindo.com/news/article/guangxin-discloses-extensive-indonesia-nickel-steel-investments-and-tsingshan-links",
+      "review_coverage": "公开原页已定位，正文需要登录；交叉核对广新集团9月2日及10月10日公告（https://www.gdghg.com/xwzx/gxyw/content/post_116703.html）和上海清算所发行文件索引，未取得可对应11月20日报道的原始披露全文。",
       "published_date": "2026-11-20",
       "source_excerpt": "Guangxin discloses extensive Indonesia nickel, steel investments and Tsingshan links Petromindo",
       "needs_translation": false,
-      "title_zh": "广新披露在印尼镍、钢铁领域的大规模投资及与青山集团的关联",
-      "review_attempted_at": "2026-11-21T19:33:09Z",
+      "title_zh": "广新集团披露在印尼的多项镍及钢铁投资和与青山集团的合作关系",
+      "review_attempted_at": "2026-11-28T20:33:15Z",
       "evidence_fingerprint": "ee29d78d305bf9eb",
       "related_reviews": [],
-      "retry_after": "2026-11-28T19:33:09Z",
-      "retry_policy": "scheduled"
+      "retry_after": "2026-12-05T20:33:15.000Z",
+      "retry_policy": "manual"
     },
     {
       "id": "22f061cf816a006d8ed3",
@@ -550,6 +525,6 @@
   ],
   "retry_items": [],
   "retry_due_count": 0,
-  "next_retry_at": "2026-11-28T19:33:09Z",
-  "work_fingerprint": "eae65ff661aef0cad91d"
+  "next_retry_at": "2026-11-30T15:17:33Z",
+  "work_fingerprint": "4f53cda18c2baa0c0354"
 }

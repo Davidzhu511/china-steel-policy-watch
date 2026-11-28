@@ -200,6 +200,12 @@
       "coverage": "核对11月27日NSE披露、塔塔钢铁11月23日一手发布和可读的CNBC TV18采访报道。监管延期是程序节点，产能目标归于企业公告。",
       "review_method": "source_checked",
       "reviewed_at": "2026-11-27T20:32:03Z",
+      "related_sources": [
+        {
+          "name": "中国煤炭资源网",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmV1dwSTlSSzM3U0xhZ0RxSWJ6dFJPQUNHZDR3NkkyQUZhS1NMV0dXS2hPWmxaaG1OakJxUHJSOXNBVmd1VlBjQVA0T241VHh6LWRacUMyOFF2NmE2cVprak04blg?oc=5"
+        }
+      ],
       "source_translation": {
         "title_zh": "印度证监会主席称正审视塔塔钢铁与APL Apollo交易，以保护中小股东权益",
         "translated_at": "2026-11-27T20:32:03Z",
@@ -1532,41 +1538,6 @@
       }
     },
     {
-      "id": "d3b2fe0d5e30cd1df1db",
-      "title_zh": "塔塔钢铁3226.6亿卢比控股APL Apollo",
-      "title_en": "塔塔钢铁3226.6亿卢比控股APL Apollo",
-      "title_original": "塔塔钢铁3226.6亿卢比控股APL Apollo",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmV1dwSTlSSzM3U0xhZ0RxSWJ6dFJPQUNHZDR3NkkyQUZhS1NMV0dXS2hPWmxaaG1OakJxUHJSOXNBVmd1VlBjQVA0T241VHh6LWRacUMyOFF2NmE2cVprak04blg?oc=5",
-      "published_at": "2026-11-24T01:34:03Z",
-      "source_published_date": "2026-11-24",
-      "source": {
-        "id": "rss",
-        "name": "中国煤炭资源网",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "市场与产能",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "zh",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-11-28T15:50:39Z",
-      "last_seen": "2026-11-28T15:50:39Z",
-      "source_excerpt": "塔塔钢铁3226.6亿卢比控股APL Apollo 中国煤炭资源网"
-    },
-    {
       "id": "f9f20740d791b5c56af9",
       "title_zh": "美国初裁认定越南使用中国热轧钢制车轮构成规避，保证金追溯起点为2026年3月19日",
       "title_en": "US preliminarily finds Vietnam-finished steel wheels using Chinese hot-rolled steel circumvent China orders",
@@ -2660,6 +2631,52 @@
       "source_translation": {
         "title_zh": "欧盟公布特定耐腐蚀钢和金属硅反倾销措施到期预告",
         "translated_at": "2026-11-25T20:34:30Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
+      "id": "2903ad7bb361edebf948",
+      "title_zh": "SMM评估中国热卷11月17日FOB天津480美元/吨，样本总订单下滑来自长材",
+      "title_en": "SMM marks China HRC at USD 480/t FOB Tianjin; long products drive surveyed export-order decline",
+      "title_original": "Why China's Hot-Rolled Coil Export Price Fell to $480, Its Lowest Since March: Export Orders Dropped 9% as Buyers Wait",
+      "summary_zh": "SMM于11月20日发布周度调查，11月17日中国热卷评估FOB天津480美元/吨，为其系列3月以来低位。样本钢材出口新订单环比降9.06%至约95.4万吨，长材订单下降拖累总量，板材订单则升至约48万吨。中东、南美和非洲市场存在询盘后观望现象。价格与订单为SMM评估和样本调查口径。",
+      "summary_en": "SMM assessed Chinese HRC at USD 480/t FOB Tianjin on 17 November. Its weekly exporter sample fell 9.06% to about 954,000 tonnes, driven by longs; flat-product orders rose to about 480,000 tonnes. Both figures are SMM assessment or survey numbers.",
+      "impact_zh": "中东、南美与非洲热卷订单按牌号、装期和目的港校验成交。用480美元/吨作询价对比，结合实际海运、规制与客户接受度测算。样本总体订单变动不能用于推定热卷订单同比或环比下降幅度。",
+      "impact_en": "Use the quote as a price reference for HRC in the Middle East, Latin America and Africa, then reprice by grade, shipment, freight and market. Do not transfer the total survey change to coil volumes.",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMm1JeldRS3c5bFI2VFd4VEpsSm5BTDJvVkttQng2SEQ4ay1DN2FSOUZhaVF4YnNlTWlzMUtkZTBUR21VV1lkalBORHkwbTdxYlpVa3hiRWhUbnNwY3dVZGZiZ1lsSDdvNUh6RUNtdDFjN0E4OVdyU3dMR0tWZ3RSd0ZkMVp0akItdjYtSU5mbTF6YVA1WlNBZncwd0lpdFVRZ0VKRTNDcTMtTGRnX2RQTXY1UUhqNmxqazF3VXgyOEhaT2ZCSEVfVjRBRjBjS21FelFyT2hPc0pPNTAxalNEbm1LX3FHaDlR?oc=5",
+      "published_at": "2026-11-20T06:20:00Z",
+      "source_published_date": "2026-11-20",
+      "source": {
+        "id": "rss",
+        "name": "kalkine.co.uk",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "市场与产能",
+      "status": "新闻",
+      "importance": "中",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-11-24T18:21:51Z",
+      "last_seen": "2026-11-24T22:48:15Z",
+      "source_excerpt": "Why China's Hot-Rolled Coil Export Price Fell to $480, Its Lowest Since March: Export Orders Dropped 9% as Buyers Wait kalkine.co.uk",
+      "follow_up": "近期开价以钢厂可执行报价及样本下一期变化为准。",
+      "coverage": "Kalkine原链接返回404。取得原始数据提供方SMM的周度报告全文，核对评估时点、总体样本与长材/板材拆分。",
+      "evidence_url": "https://news.metal.com/newscontent/EN7KB3MPA344LHQO463CBZOQDUSIX2TYWOY37AY-brazilian-steel-slab-hits-record-high-as-china-hrc-export-price-slides",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-11-24T20:36:46Z",
+      "source_translation": {
+        "title_zh": "中国热卷出口评估价降至480美元/吨，报道指钢材样本出口订单下降约9%",
+        "translated_at": "2026-11-24T20:36:46Z",
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
       }
