@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T15:50:39Z",
+  "generated_at": "2026-11-28T20:36:46Z",
   "run_ok": true,
   "model": "gpt-4.1-mini",
   "translation_available": false,
@@ -23,10 +23,10 @@
     "warnings": []
   },
   "machine_translated_items": 5,
-  "collected_items": 101,
-  "processed_items": 1,
+  "collected_items": 95,
+  "processed_items": 0,
   "deferred_items": 0,
-  "new_items": 1,
+  "new_items": 0,
   "total_items": 603,
   "source_success": 6,
   "source_total": 6,
@@ -37,22 +37,22 @@
       "ok": true,
       "count": 17,
       "error": "",
-      "duration_ms": 7736,
+      "duration_ms": 7372,
       "warnings": [],
-      "last_success_at": "2026-11-28T15:50:39Z",
-      "last_observed_at": "2026-11-28T15:50:39Z",
+      "last_success_at": "2026-11-28T20:36:46Z",
+      "last_observed_at": "2026-11-28T20:36:46Z",
       "consecutive_failures": 0
     },
     {
       "id": "ec_watch_pages",
       "name": "重点官方页面直采",
       "ok": true,
-      "count": 18,
+      "count": 17,
       "error": "",
-      "duration_ms": 22072,
+      "duration_ms": 12698,
       "warnings": [],
-      "last_success_at": "2026-11-28T15:50:39Z",
-      "last_observed_at": "2026-11-28T15:50:39Z",
+      "last_success_at": "2026-11-28T20:36:46Z",
+      "last_observed_at": "2026-11-28T20:36:46Z",
       "consecutive_failures": 0
     },
     {
@@ -61,9 +61,9 @@
       "ok": true,
       "count": 0,
       "error": "",
-      "duration_ms": 398,
+      "duration_ms": 521,
       "warnings": [],
-      "last_success_at": "2026-11-28T15:50:39Z",
+      "last_success_at": "2026-11-28T20:36:46Z",
       "last_observed_at": "2026-11-24T22:48:15Z",
       "consecutive_failures": 0
     },
@@ -73,10 +73,10 @@
       "ok": true,
       "count": 15,
       "error": "",
-      "duration_ms": 383,
+      "duration_ms": 587,
       "warnings": [],
-      "last_success_at": "2026-11-28T15:50:39Z",
-      "last_observed_at": "2026-11-28T15:50:39Z",
+      "last_success_at": "2026-11-28T20:36:46Z",
+      "last_observed_at": "2026-11-28T20:36:46Z",
       "consecutive_failures": 0
     },
     {
@@ -85,25 +85,26 @@
       "ok": true,
       "count": 15,
       "error": "",
-      "duration_ms": 4244,
+      "duration_ms": 4897,
       "warnings": [],
-      "last_success_at": "2026-11-28T15:50:39Z",
-      "last_observed_at": "2026-11-28T15:50:39Z",
+      "last_success_at": "2026-11-28T20:36:46Z",
+      "last_observed_at": "2026-11-28T20:36:46Z",
       "consecutive_failures": 0
     },
     {
       "id": "rss",
       "name": "RSS / Google News 新闻发现",
       "ok": true,
-      "count": 39,
+      "count": 34,
       "error": "",
-      "duration_ms": 2152,
+      "duration_ms": 2009,
       "warnings": [],
-      "last_success_at": "2026-11-28T15:50:39Z",
-      "last_observed_at": "2026-11-28T15:50:39Z",
+      "last_success_at": "2026-11-28T20:36:46Z",
+      "last_observed_at": "2026-11-28T20:36:46Z",
       "consecutive_failures": 0
     }
   ],
-  "warnings": [],
-  "editorial_updated_at": "2026-11-28T20:34:21Z"
+  "warnings": [
+    "官方版本检查 哥伦比亚官方法规汇总 · L/U型钢铁型材反倾销: ValueError: Refusing a non-public URL"
+  ]
 }
