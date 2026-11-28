@@ -1,10 +1,35 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-28T01:41:35Z",
-  "pending_count": 17,
-  "actionable_count": 0,
+  "generated_at": "2026-11-28T15:50:39Z",
+  "pending_count": 18,
+  "actionable_count": 1,
   "blocked_count": 17,
-  "items": [],
+  "items": [
+    {
+      "id": "d3b2fe0d5e30cd1df1db",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmV1dwSTlSSzM3U0xhZ0RxSWJ6dFJPQUNHZDR3NkkyQUZhS1NMV0dXS2hPWmxaaG1OakJxUHJSOXNBVmd1VlBjQVA0T241VHh6LWRacUMyOFF2NmE2cVprak04blg?oc=5",
+      "published_at": "2026-11-24T01:34:03Z",
+      "title_original": "塔塔钢铁3226.6亿卢比控股APL Apollo",
+      "first_seen": "2026-11-28T15:50:39Z",
+      "last_seen": "2026-11-28T15:50:39Z",
+      "source": {
+        "id": "rss",
+        "name": "中国煤炭资源网",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-11-24",
+      "source_excerpt": "塔塔钢铁3226.6亿卢比控股APL Apollo 中国煤炭资源网",
+      "needs_translation": false,
+      "title_zh": "塔塔钢铁3226.6亿卢比控股APL Apollo",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "d24336a2bfff3963",
+      "related_reviews": []
+    }
+  ],
   "blocked_items": [
     {
       "id": "584c03d408412da769b3",
@@ -12,7 +37,7 @@
       "published_at": "2026-11-27T16:01:15Z",
       "title_original": "Mexico Seeks US Steel Tariff Relief as Asia Gains Market Share",
       "first_seen": "2026-11-28T01:41:35Z",
-      "last_seen": "2026-11-28T01:41:35Z",
+      "last_seen": "2026-11-28T15:50:39Z",
       "source": {
         "id": "rss",
         "name": "Mexico Business News",
@@ -42,7 +67,7 @@
       "published_at": "2026-11-27T08:18:55Z",
       "title_original": "一周钢铁业要闻回顾（2026.11.27）",
       "first_seen": "2026-11-27T21:40:21Z",
-      "last_seen": "2026-11-28T01:41:35Z",
+      "last_seen": "2026-11-28T15:50:39Z",
       "source": {
         "id": "rss",
         "name": "中国煤炭资源网",
@@ -72,7 +97,7 @@
       "published_at": "2026-11-26T11:22:04Z",
       "title_original": "Trump tariff plan hits steel and wind",
       "first_seen": "2026-11-26T17:20:43Z",
-      "last_seen": "2026-11-28T01:41:35Z",
+      "last_seen": "2026-11-28T15:50:39Z",
       "source": {
         "id": "rss",
         "name": "Heavy Lift & Project Forwarding International",
@@ -132,7 +157,7 @@
       "published_at": "2026-11-25T16:24:27Z",
       "title_original": "特朗普威胁加拿大汽车钢铁加税关税或成谈判筹码",
       "first_seen": "2026-11-25T17:38:41Z",
-      "last_seen": "2026-11-28T01:41:35Z",
+      "last_seen": "2026-11-28T15:50:39Z",
       "source": {
         "id": "rss",
         "name": "VanPeople",
@@ -526,5 +551,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-11-28T19:33:09Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "work_fingerprint": "eae65ff661aef0cad91d"
 }
