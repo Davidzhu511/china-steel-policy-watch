@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-11-28T20:33:15Z",
+  "translations": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmV1dwSTlSSzM3U0xhZ0RxSWJ6dFJPQUNHZDR3NkkyQUZhS1NMV0dXS2hPWmxaaG1OakJxUHJSOXNBVmd1VlBjQVA0T241VHh6LWRacUMyOFF2NmE2cVprak04blg?oc=5",
+      "published_date": "2026-11-24",
+      "title_original": "塔塔钢铁3226.6亿卢比控股APL Apollo",
+      "title_zh": "塔塔钢铁拟以至多3226.6亿卢比取得APL Apollo控制权",
+      "translated_at": "2026-11-28T20:33:15Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZldMTGJZZU4teExlZDVtbTFYN1JELV9abEdqc3lacmpPUDJIbHd0NDRIa3U3S1E2ZXg3ZFVEcWx5dURWY0RoU1hLZ01XbkhKbzkxVEk4TVd0YlZ2djRhNVZSMlFvc1VSa3hkU1dOQk82ckk0Nmxfdm5vVG1CMEVyUXJ6ZldwZUZsVkRXbElhbnl5ekg1WmdYRXFTXzBZeVk1aW9ueUkyY0ZGT2RJWU5TWk9LY1Y1RE9XdGtZNkVzdTI?oc=5",
+      "published_date": "2026-11-20",
+      "title_original": "Guangxin discloses extensive Indonesia nickel, steel investments and Tsingshan links",
+      "title_zh": "广新集团披露在印尼的多项镍及钢铁投资和与青山集团的合作关系",
+      "translated_at": "2026-11-28T20:33:15Z"
+    }
+  ],
+  "triage": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmV1dwSTlSSzM3U0xhZ0RxSWJ6dFJPQUNHZDR3NkkyQUZhS1NMV0dXS2hPWmxaaG1OakJxUHJSOXNBVmd1VlBjQVA0T241VHh6LWRacUMyOFF2NmE2cVprak04blg?oc=5",
+      "published_date": "2026-11-24",
+      "decision": "duplicate",
+      "title_zh": "塔塔钢铁拟以至多3226.6亿卢比取得APL Apollo控制权",
+      "attempted_at": "2026-11-28T20:33:15Z",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUGZOd1pJMTFxOXFYRGRLUHlKanJjZjJyWGFnaUtnUWFQbVhtX1huWUNMQkplLUhWUmxvdUk2Q0hKZUxoR3J5Ul9xZlp2WUNnMjl3RmhSa3BCQ1NtU1lyXzdHdlN0WjdhMTFxTmFWRENqTTNsalhCWnNpbWxMVzFQSUhiOGRHNEZXZHRwRmthR0k5MXk1N29TUlpobFJMQ202RzEzSTJLRU9PYTlmR2l3Vzd1MDg?oc=5",
+      "reason_zh": "同一塔塔钢铁与APL Apollo下游业务整合及股权交易。约3226.6亿卢比为发起人股权协议与全额接受公开要约时的对价合计。11月23日披露已完成首批约9.91%扩大后投票股本，后续交割和要约仍须履行程序。",
+      "reason_en": "Same Tata Steel–APL Apollo transaction. INR 322.66 billion combines the promoter stake transaction and the maximum open-offer consideration. Tata Steel reported completing only the initial 9.91% of expanded voting share capital on 23 November; further steps remain pending.",
+      "evidence_url": "https://www.tatasteel.com/newsroom/press-releases/india/2026/tata-steel-and-promoters-of-apl-apollo-enter-into-a-comprehensive-agreement-to-build-an-indian-steel-tubes-and-colour-coated-products-powerhouse-targeting-155-million-tonnes-of-capacity",
+      "coverage": "对照塔塔钢铁11月23日公告与当日首批大宗交易披露，已核验主条记载11月27日监管程序更新。原线索仅取得队列标题。"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZldMTGJZZU4teExlZDVtbTFYN1JELV9abEdqc3lacmpPUDJIbHd0NDRIa3U3S1E2ZXg3ZFVEcWx5dURWY0RoU1hLZ01XbkhKbzkxVEk4TVd0YlZ2djRhNVZSMlFvc1VSa3hkU1dOQk82ckk0Nmxfdm5vVG1CMEVyUXJ6ZldwZUZsVkRXbElhbnl5ekg1WmdYRXFTXzBZeVk1aW9ueUkyY0ZGT2RJWU5TWk9LY1Y1RE9XdGtZNkVzdTI?oc=5",
+      "published_date": "2026-11-20",
+      "decision": "blocked",
+      "title_zh": "广新集团披露在印尼的多项镍及钢铁投资和与青山集团的合作关系",
+      "attempted_at": "2026-11-28T20:33:15Z",
+      "retry_policy": "manual",
+      "reason_zh": "已定位Petromindo 11月20日原页，公开可读部分为标题、日期和导语，正文要求登录。广新集团10月10日公告确认其与青山在纬达贝合作建设年产8万吨镍金属当量的镍钴中间品湿法项目，9月2日公告记录了广新与青山体系的项目交流。两份公司公告均为较早披露，尚无法核对11月报道所依据的原始文件、新增不锈钢投资、持股比例或投产变化。保留线索，有可核对的原始披露时复查。",
+      "reason_en": "The 20 November Petromindo article is visible up to its headline, date and lead, and requires login for the body. Earlier Guangxin releases confirm a Tsingshan-linked 80,000 t/y nickel-equivalent HPAL project, but do not establish the November source, new stainless capacity, shareholding details or a change in commissioning.",
+      "evidence_url": "https://www.petromindo.com/news/article/guangxin-discloses-extensive-indonesia-nickel-steel-investments-and-tsingshan-links",
+      "coverage": "公开原页已定位，正文需要登录；交叉核对广新集团9月2日及10月10日公告（https://www.gdghg.com/xwzx/gxyw/content/post_116703.html）和上海清算所发行文件索引，未取得可对应11月20日报道的原始披露全文。",
+      "retry_after": "2026-12-05T20:33:15.000Z"
+    }
+  ]
+}
