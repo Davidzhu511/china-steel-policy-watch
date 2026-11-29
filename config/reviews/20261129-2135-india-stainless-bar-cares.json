@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-11-29T20:35:48Z",
+  "translations": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR1VuT25MQXpPTmd5akVBa1FhTEhHc3dXWE5wVzNMTHhPNDZhUF8tU1RXVHFUWWwzSEJBbUxfWE9sSDdjUkE2UXZ5QXc2Mm45aktCTVJLQzZTUGJMTmFSVURsdDlYRHUyRVFsTENOVjFxVDdTVUM3NWRjdlJwY084SE9HRkFocGhzVU9waFNlN2poM3IzM2FQdjZB?oc=5",
+      "published_date": "2026-11-29",
+      "title_original": "Commerce Department Publishes Amended Antidumping Review on Stainless Steel Bar From India",
+      "title_zh": "美国商务部发布印度不锈钢棒反倾销行政复审更正公告",
+      "translated_at": "2026-11-29T20:35:48Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTDBjWGlWODZDZ2s1endBaUZCZklKLWgwT2FtWWMwcHNDS25nczhtYUx1TGtORUFDdjRnVEJPT3NhTFpUSFhkS0R2LW92ck02MUltd3dtaFdPSUljaXNFU2lRN0JjOFIzZDF5LWR2VkI4RlVCM2FkRmxiNUNqUVNxTg?oc=5",
+      "published_date": "2026-11-27",
+      "title_original": "CARES secures accreditation for EU CBAM verification",
+      "title_zh": "CARES获得欧盟CBAM核查认可",
+      "translated_at": "2026-11-29T20:35:48Z"
+    }
+  ],
+  "editorial": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR1VuT25MQXpPTmd5akVBa1FhTEhHc3dXWE5wVzNMTHhPNDZhUF8tU1RXVHFUWWwzSEJBbUxfWE9sSDdjUkE2UXZ5QXc2Mm45aktCTVJLQzZTUGJMTmFSVURsdDlYRHUyRVFsTENOVjFxVDdTVUM3NWRjdlJwY084SE9HRkFocGhzVU9waFNlN2poM3IzM2FQdjZB?oc=5",
+      "published_date": "2026-11-29",
+      "reviewed_at": "2026-11-29T20:35:48Z",
+      "category": "贸易救济",
+      "importance": "中",
+      "title_zh": "美国更正印度不锈钢棒反倾销复审初裁公告，将Meltroll列入终止复审名单",
+      "title_en": "U.S. corrects preliminary Indian stainless steel bar review notice to add Meltroll to the rescission list",
+      "summary_zh": "美国商务部在A-533-810案第2026-24181号公告中更正2024年2月1日至2025年1月31日行政复审的5月13日初裁公告。更正件11月23日签署、11月27日提交，定于11月30日刊登。因申请方在90日内撤回且无其他方申请，Meltroll Engineering与Ambica Steel一并退出该期复审。商务部撤回Meltroll与Laxcon存在关联的表述。11月13日复审终裁列Venus集团30.92%、Laxcon及所列关联企业0%、Aamor Inox等5家未单独审查企业15.46%。更正件未修改终裁税率，也未给Meltroll设新保证金率。此前一轮2月18日终裁及保证金指令将Meltroll列为15.46%（A-533-810-016）。原令覆盖规定的直条不锈钢棒，参考HTSUS 7222.11.00、7222.19.00、7222.20.00及7222.30.00，排除符合条件的半成品、定尺平轧材、盘卷钢丝及角型材等，适用以文字范围为准。",
+      "summary_en": "In case A-533-810, Commerce signed correction 2026-24181 on 23 November, filed it on 27 November and scheduled publication for 30 November. It corrects the 13 May preliminary notice for February 2024–January 2025, adding Meltroll Engineering to the rescissions alongside Ambica Steel and removing the erroneous statement of affiliation with Laxcon. The 13 November final margins remain 30.92% for Venus Group, 0% for Laxcon and listed affiliates, and 15.46% for five others. The 18 February review and associated CBP instructions had set a 15.46% deposit for Meltroll under A-533-810-016. Scope covers specified straight-length stainless steel bar under indicative HTSUS subheadings 7222.11.00, 7222.19.00, 7222.20.00 and 7222.30.00.",
+      "impact_zh": "比较印度不锈钢棒输美报价时，请进口商按实际生产商、出口商和入境日核对ACE保证金及旧票清算指令。Meltroll按其适用的企业指令核对，Laxcon的零税率仅适用于终裁列名范围。中国原产同类棒材、印度板卷及钢丝订单仍按各自适用的现行措施执行。",
+      "impact_en": "For U.S. price comparisons on Indian stainless steel bar, verify the producer, exporter, entry date, ACE deposit and liquidation instructions for past entries. Use Meltroll’s applicable company instructions and confine Laxcon’s zero margin to the named group. Check each origin and product under its own existing measures.",
+      "evidence_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24180.pdf",
+      "coverage": "核对美国政府出版局《联邦公报》PDF中相邻的FR Doc 2026-24181正文（合刊PDF从第2026-24180号公告开始），对照2026-23083终裁（https://public-inspection.federalregister.gov/2026-23083.pdf）、2026-03103前期终裁和CBP指令6054404、6322411，以及2024-05172续行公告的产品范围。队列日期为CASRAI 11月29日报道日期。"
+    }
+  ],
+  "triage": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTDBjWGlWODZDZ2s1endBaUZCZklKLWgwT2FtWWMwcHNDS25nczhtYUx1TGtORUFDdjRnVEJPT3NhTFpUSFhkS0R2LW92ck02MUltd3dtaFdPSUljaXNFU2lRN0JjOFIzZDF5LWR2VkI4RlVCM2FkRmxiNUNqUVNxTg?oc=5",
+      "published_date": "2026-11-27",
+      "decision": "duplicate",
+      "title_zh": "CARES获得欧盟CBAM核查认可",
+      "attempted_at": "2026-11-29T20:35:48Z",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZDI0N2VCOUw0eEZEQS05bUZWTTJ5NUpIQW1lRDQxOWZYRXBYMFdhdlhiTTJTYUxGdkU3c0otS0Q2U0ozcVNVa1N5bE5DUWJvdkd1MWdOQWttNjB2ZFpOdWViTVZsZjVTNU9IRWFBSjRHby1kTFlUWWxIeV9iNVR1ZmVJZ1NnSTA4Z2R6VGxPNjJZRExaa2FaY0pnZE9Ld2p5V0duVlBVcWlqLVpLM0pLMdIBwgFBVV95cUxQNlNEWlVIV2ZlY194dkl0TDhRUlV3U0c0U0haNDNkelA0Tm00WUpXalpiTHN6WFBqWElFZ0dBVy1PLVpOdWFHdF9oZk9vckJQY0FYVU5tVVpZeXFHQjNkc2lxd2xZYUpyZDVWZ0hLZmtJaF9kaFoxWWZ6Ymt3a3NrMk05cndhQnlMZ1VqVFdUeENzd0NkVTFmV0dpdTNabEs5N2lEUVpxb2FfRU5NRFR1cHJGVEVKYTl0VGVuYVR5VUtoZw?oc=5",
+      "reason_zh": "同一荷兰认可委员会RvA V120授予CARES Sustainability的CBAM核查认可。既有主条已核对钢铁活动组、临时认可条件及公告所述日期。",
+      "reason_en": "Same RvA V120 CBAM verification accreditation for CARES Sustainability. The existing primary entry covers steel activity groups, temporary accreditation and dates.",
+      "coverage": "比对EUROMETAL转载的迪拜会议报道与荷兰RvA公开登记及现有主条。",
+      "evidence_url": "https://www.rva.nl/alle-geaccrediteerden/v120/"
+    }
+  ]
+}
