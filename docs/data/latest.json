@@ -3,13 +3,13 @@
   "items": [
     {
       "id": "2ee984a21c85ea499785",
-      "title_zh": "Commerce Department Publishes Amended Antidumping Review on Stainless Steel Bar From India",
-      "title_en": "Commerce Department Publishes Amended Antidumping Review on Stainless Steel Bar From India",
+      "title_zh": "美国更正印度不锈钢棒反倾销复审初裁公告，将Meltroll列入终止复审名单",
+      "title_en": "U.S. corrects preliminary Indian stainless steel bar review notice to add Meltroll to the rescission list",
       "title_original": "Commerce Department Publishes Amended Antidumping Review on Stainless Steel Bar From India",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "美国商务部在A-533-810案第2026-24181号公告中更正2024年2月1日至2025年1月31日行政复审的5月13日初裁公告。更正件11月23日签署、11月27日提交，定于11月30日刊登。因申请方在90日内撤回且无其他方申请，Meltroll Engineering与Ambica Steel一并退出该期复审。商务部撤回Meltroll与Laxcon存在关联的表述。11月13日复审终裁列Venus集团30.92%、Laxcon及所列关联企业0%、Aamor Inox等5家未单独审查企业15.46%。更正件未修改终裁税率，也未给Meltroll设新保证金率。此前一轮2月18日终裁及保证金指令将Meltroll列为15.46%（A-533-810-016）。原令覆盖规定的直条不锈钢棒，参考HTSUS 7222.11.00、7222.19.00、7222.20.00及7222.30.00，排除符合条件的半成品、定尺平轧材、盘卷钢丝及角型材等，适用以文字范围为准。",
+      "summary_en": "In case A-533-810, Commerce signed correction 2026-24181 on 23 November, filed it on 27 November and scheduled publication for 30 November. It corrects the 13 May preliminary notice for February 2024–January 2025, adding Meltroll Engineering to the rescissions alongside Ambica Steel and removing the erroneous statement of affiliation with Laxcon. The 13 November final margins remain 30.92% for Venus Group, 0% for Laxcon and listed affiliates, and 15.46% for five others. The 18 February review and associated CBP instructions had set a 15.46% deposit for Meltroll under A-533-810-016. Scope covers specified straight-length stainless steel bar under indicative HTSUS subheadings 7222.11.00, 7222.19.00, 7222.20.00 and 7222.30.00.",
+      "impact_zh": "比较印度不锈钢棒输美报价时，请进口商按实际生产商、出口商和入境日核对ACE保证金及旧票清算指令。Meltroll按其适用的企业指令核对，Laxcon的零税率仅适用于终裁列名范围。中国原产同类棒材、印度板卷及钢丝订单仍按各自适用的现行措施执行。",
+      "impact_en": "For U.S. price comparisons on Indian stainless steel bar, verify the producer, exporter, entry date, ACE deposit and liquidation instructions for past entries. Use Meltroll’s applicable company instructions and confine Laxcon’s zero margin to the named group. Check each origin and product under its own existing measures.",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR1VuT25MQXpPTmd5akVBa1FhTEhHc3dXWE5wVzNMTHhPNDZhUF8tU1RXVHFUWWwzSEJBbUxfWE9sSDdjUkE2UXZ5QXc2Mm45aktCTVJLQzZTUGJMTmFSVURsdDlYRHUyRVFsTENOVjFxVDdTVUM3NWRjdlJwY084SE9HRkFocGhzVU9waFNlN2poM3IzM2FQdjZB?oc=5",
       "published_at": "2026-11-29T02:43:02Z",
       "source_published_date": "2026-11-29",
@@ -31,7 +31,7 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-11-29T15:53:02Z",
       "last_seen": "2026-11-29T15:53:02Z",
       "source_excerpt": "Commerce Department Publishes Amended Antidumping Review on Stainless Steel Bar From India CASRAI",
@@ -42,6 +42,16 @@
         "model": "Helsinki-NLP/opus-mt-en-zh",
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-11-29T15:54:25Z"
+      },
+      "evidence_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24180.pdf",
+      "coverage": "核对美国政府出版局《联邦公报》PDF中相邻的FR Doc 2026-24181正文（合刊PDF从第2026-24180号公告开始），对照2026-23083终裁（https://public-inspection.federalregister.gov/2026-23083.pdf）、2026-03103前期终裁和CBP指令6054404、6322411，以及2024-05172续行公告的产品范围。队列日期为CASRAI 11月29日报道日期。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-11-29T20:35:48Z",
+      "source_translation": {
+        "title_zh": "美国商务部发布印度不锈钢棒反倾销行政复审更正公告",
+        "translated_at": "2026-11-29T20:35:48Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
@@ -253,47 +263,18 @@
       "evidence_url": "https://www.rva.nl/alle-geaccrediteerden/v120/",
       "review_method": "source_checked",
       "reviewed_at": "2026-11-29T08:06:14Z",
+      "related_sources": [
+        {
+          "name": "EUROMETAL",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTDBjWGlWODZDZ2s1endBaUZCZklKLWgwT2FtWWMwcHNDS25nczhtYUx1TGtORUFDdjRnVEJPT3NhTFpUSFhkS0R2LW92ck02MUltd3dtaFdPSUljaXNFU2lRN0JjOFIzZDF5LWR2VkI4RlVCM2FkRmxiNUNqUVNxTg?oc=5"
+        }
+      ],
       "source_translation": {
         "title_zh": "CARES获认可，可按欧盟CBAM规则核查钢铁产品排放",
         "translated_at": "2026-11-29T08:06:14Z",
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
       }
-    },
-    {
-      "id": "c91b40885b96b63bf8f6",
-      "title_zh": "CARES secures accreditation for EU CBAM verification",
-      "title_en": "CARES secures accreditation for EU CBAM verification",
-      "title_original": "CARES secures accreditation for EU CBAM verification",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTDBjWGlWODZDZ2s1endBaUZCZklKLWgwT2FtWWMwcHNDS25nczhtYUx1TGtORUFDdjRnVEJPT3NhTFpUSFhkS0R2LW92ck02MUltd3dtaFdPSUljaXNFU2lRN0JjOFIzZDF5LWR2VkI4RlVCM2FkRmxiNUNqUVNxTg?oc=5",
-      "published_at": "2026-11-27T08:22:19Z",
-      "source_published_date": "2026-11-27",
-      "source": {
-        "id": "rss",
-        "name": "EUROMETAL",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "碳与环保",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-11-29T15:53:02Z",
-      "last_seen": "2026-11-29T15:53:02Z",
-      "source_excerpt": "CARES secures accreditation for EU CBAM verification EUROMETAL"
     },
     {
       "id": "9b66f4582ebdec20a360",
@@ -2676,6 +2657,51 @@
       "reviewed_at": "2026-11-23T20:38:06Z",
       "source_translation": {
         "title_zh": "一西非国家铁矿石出口超越南非和加拿大，跃居全球第三，中国为最大买家",
+        "translated_at": "2026-11-23T20:38:06Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
+      "id": "acb52ea3e9fdd2a5c8f1",
+      "title_zh": "行业转引统计局数据：中国1—10月铁矿石原矿产量7.33亿吨，同比降11.7%",
+      "title_en": "Industry reports citing China's statistics bureau put Jan–Oct raw iron ore output at 733 Mt, down 11.7%",
+      "title_original": "China Iron Ore Output Down 11.7% in January-October 2026",
+      "summary_zh": "IndexBox 11月20日报道引述SteelOrbis和中国国家统计局数据，2026年前十个月国内铁矿石产量约7.33亿吨，同比降11.7%。我的钢铁网转引统计局细分数据为73308.4万吨，10月6167.2万吨，同比降25.2%。这里为铁矿石原矿产量口径。",
+      "summary_en": "IndexBox cites SteelOrbis and China's statistics bureau for about 733 Mt of domestic raw iron ore output in January–October 2026, down 11.7%. Mysteel cites 733.084 Mt and October output of 61.672 Mt, down 25.2% year on year.",
+      "impact_zh": "判断热卷、板坯原料成本时，应同时看进口铁矿的到港量、港口库存、品位差价和高炉开工。原矿产量不能直接用于计算进口商品矿缺口。",
+      "impact_en": "Assess HRC and slab feed costs alongside imported ore arrivals, stocks, grade spreads and furnace utilisation. Raw ore tonnage cannot quantify the shortfall in imported usable ore.",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWW03U0kxUmRjeHhCczd3TTRWd19VV2x1bEYyQnBxaFEzakJBODZJVV9QdUxjc3FzNF9ROUtiQ25neFo2emcxR3NoRm5FLXBxMFF6WnNGZGFwbGZCMnZHVEt1eDRlZjNGLWR0WUdJSW40SUpxRU5SOWpKdm54aDRxMTlDbzdNWjRVU2VwaEJRTmZxTTJK?oc=5",
+      "published_at": "2026-11-20T11:20:41Z",
+      "source_published_date": "2026-11-20",
+      "source": {
+        "id": "rss",
+        "name": "IndexBox",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "市场与产能",
+      "status": "新闻",
+      "importance": "中",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-11-23T18:46:07Z",
+      "last_seen": "2026-11-26T21:58:13Z",
+      "source_excerpt": "China Iron Ore Output Down 11.7% in January-October 2026 - News and Statistics IndexBox",
+      "evidence_url": "https://www.indexbox.io/blog/chinas-iron-ore-output-falls-117-in-first-ten-months-of-2026/",
+      "coverage": "核对IndexBox全文及我的钢铁网所载统计明细（https://m.mysteel.com/a/26111812/E37D637177491C00_abc.html）。未从国家统计局取得同口径的可读原表，按行业转引记录。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-11-23T20:38:06Z",
+      "source_translation": {
+        "title_zh": "2026年1—10月中国铁矿石原矿产量同比下降11.7%",
         "translated_at": "2026-11-23T20:38:06Z",
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
