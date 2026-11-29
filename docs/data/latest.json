@@ -34,7 +34,15 @@
       "translation_state": "pending",
       "first_seen": "2026-11-29T00:04:19Z",
       "last_seen": "2026-11-29T00:04:19Z",
-      "source_excerpt": "Brazil approves definitive anti-dumping duty on hot-rolled steel from China SteelRadar"
+      "source_excerpt": "Brazil approves definitive anti-dumping duty on hot-rolled steel from China SteelRadar",
+      "machine_translation": {
+        "title_zh": "巴西批准中国在热轧钢上的确定反倾销税",
+        "excerpt_zh": "巴西批准中国钢铁雷达在 热轧钢 上的确定 反倾销税",
+        "fingerprint": "8c1b4f1b3e9605832ddea479cc25396255726e27e738293b6127710721f7deba",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-11-29T00:05:41Z"
+      }
     },
     {
       "id": "584c03d408412da769b3",
@@ -179,7 +187,15 @@
       "translation_state": "pending",
       "first_seen": "2026-11-29T00:04:19Z",
       "last_seen": "2026-11-29T00:04:19Z",
-      "source_excerpt": "CARES accredited to verify steel emissions under CBAM rules Металлургпром"
+      "source_excerpt": "CARES accredited to verify steel emissions under CBAM rules Металлургпром",
+      "machine_translation": {
+        "title_zh": "根据CBAM规则核查钢排放量的获认可的",
+        "excerpt_zh": "根据CBAM规则核查钢排放量的CAES 获认可的",
+        "fingerprint": "e7466a32a1d21bd116d6cc2c4160a91bd1332025c002743e047c7a5ca0eee630",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-11-29T00:05:42Z"
+      }
     },
     {
       "id": "9b66f4582ebdec20a360",
