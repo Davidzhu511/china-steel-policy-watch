@@ -1,10 +1,59 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-28T20:36:46Z",
-  "pending_count": 17,
-  "actionable_count": 0,
+  "generated_at": "2026-11-29T00:04:19Z",
+  "pending_count": 19,
+  "actionable_count": 2,
   "blocked_count": 17,
-  "items": [],
+  "items": [
+    {
+      "id": "48193b4970a062a14f72",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYndYektVR2xKcmJSSGJZWjJEZVdNWDRQZjNfcEJIbDMxSGJtVENZZmJLVHRSZ0ppZ214TTJBX0tfbnNmbmNWM1Zud2hpYVpxYVNJcjB0Si1MdUdlX3FvUkw5ekpUNXFmeG5EcUJyb2NhMUVRbGNlbEo0aEJFeEMzRjM0MG5uR2tzaDlpY1R2b00tWFJJQTZoUHNtQ2ZOU2p3OE5uNVItY3BjaVdnSXk2V1JB?oc=5",
+      "published_at": "2026-11-28T11:04:01Z",
+      "title_original": "Brazil approves definitive anti-dumping duty on hot-rolled steel from China",
+      "first_seen": "2026-11-29T00:04:19Z",
+      "last_seen": "2026-11-29T00:04:19Z",
+      "source": {
+        "id": "rss",
+        "name": "SteelRadar",
+        "kind": "news",
+        "official": false
+      },
+      "category": "贸易救济",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-11-28",
+      "source_excerpt": "Brazil approves definitive anti-dumping duty on hot-rolled steel from China SteelRadar",
+      "needs_translation": true,
+      "title_zh": "Brazil approves definitive anti-dumping duty on hot-rolled steel from China",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "b28ff687a16f9d3f",
+      "related_reviews": []
+    },
+    {
+      "id": "23226dc0b4e2864dfc26",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZDI0N2VCOUw0eEZEQS05bUZWTTJ5NUpIQW1lRDQxOWZYRXBYMFdhdlhiTTJTYUxGdkU3c0otS0Q2U0ozcVNVa1N5bE5DUWJvdkd1MWdOQWttNjB2ZFpOdWViTVZsZjVTNU9IRWFBSjRHby1kTFlUWWxIeV9iNVR1ZmVJZ1NnSTA4Z2R6VGxPNjJZRExaa2FaY0pnZE9Ld2p5V0duVlBVcWlqLVpLM0pLMdIBwgFBVV95cUxQNlNEWlVIV2ZlY194dkl0TDhRUlV3U0c0U0haNDNkelA0Tm00WUpXalpiTHN6WFBqWElFZ0dBVy1PLVpOdWFHdF9oZk9vckJQY0FYVU5tVVpZeXFHQjNkc2lxd2xZYUpyZDVWZ0hLZmtJaF9kaFoxWWZ6Ymt3a3NrMk05cndhQnlMZ1VqVFdUeENzd0NkVTFmV0dpdTNabEs5N2lEUVpxb2FfRU5NRFR1cHJGVEVKYTl0VGVuYVR5VUtoZw?oc=5",
+      "published_at": "2026-11-27T10:42:05Z",
+      "title_original": "CARES accredited to verify steel emissions under CBAM rules",
+      "first_seen": "2026-11-29T00:04:19Z",
+      "last_seen": "2026-11-29T00:04:19Z",
+      "source": {
+        "id": "rss",
+        "name": "Металлургпром",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-11-27",
+      "source_excerpt": "CARES accredited to verify steel emissions under CBAM rules Металлургпром",
+      "needs_translation": true,
+      "title_zh": "CARES accredited to verify steel emissions under CBAM rules",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "f8217e00aa6a9bf2",
+      "related_reviews": []
+    }
+  ],
   "blocked_items": [
     {
       "id": "584c03d408412da769b3",
@@ -12,7 +61,7 @@
       "published_at": "2026-11-27T16:01:15Z",
       "title_original": "Mexico Seeks US Steel Tariff Relief as Asia Gains Market Share",
       "first_seen": "2026-11-28T01:41:35Z",
-      "last_seen": "2026-11-28T20:36:46Z",
+      "last_seen": "2026-11-29T00:04:19Z",
       "source": {
         "id": "rss",
         "name": "Mexico Business News",
@@ -72,7 +121,7 @@
       "published_at": "2026-11-26T11:22:04Z",
       "title_original": "Trump tariff plan hits steel and wind",
       "first_seen": "2026-11-26T17:20:43Z",
-      "last_seen": "2026-11-28T20:36:46Z",
+      "last_seen": "2026-11-29T00:04:19Z",
       "source": {
         "id": "rss",
         "name": "Heavy Lift & Project Forwarding International",
@@ -132,7 +181,7 @@
       "published_at": "2026-11-25T16:24:27Z",
       "title_original": "特朗普威胁加拿大汽车钢铁加税关税或成谈判筹码",
       "first_seen": "2026-11-25T17:38:41Z",
-      "last_seen": "2026-11-28T15:50:39Z",
+      "last_seen": "2026-11-29T00:04:19Z",
       "source": {
         "id": "rss",
         "name": "VanPeople",
@@ -526,5 +575,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-11-30T15:17:33Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "work_fingerprint": "1c23a61aedbb1e3427d4"
 }
