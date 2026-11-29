@@ -34,7 +34,15 @@
       "translation_state": "pending",
       "first_seen": "2026-11-29T15:53:02Z",
       "last_seen": "2026-11-29T15:53:02Z",
-      "source_excerpt": "Commerce Department Publishes Amended Antidumping Review on Stainless Steel Bar From India CASRAI"
+      "source_excerpt": "Commerce Department Publishes Amended Antidumping Review on Stainless Steel Bar From India CASRAI",
+      "machine_translation": {
+        "title_zh": "商业部出版印度不锈钢律师协会经修订的反倾销评论",
+        "excerpt_zh": "商业部出版印度CARRAI公司不锈钢 律师协会经修订的反倾销评论",
+        "fingerprint": "45221356dca06e9e8540fc00c573df1a3c94948cba2c9b578b2a0ab843eab720",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-11-29T15:54:25Z"
+      }
     },
     {
       "id": "48193b4970a062a14f72",
