@@ -1,10 +1,83 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-29T15:53:02Z",
-  "pending_count": 17,
-  "actionable_count": 0,
+  "generated_at": "2026-11-29T20:58:22Z",
+  "pending_count": 20,
+  "actionable_count": 3,
   "blocked_count": 17,
-  "items": [],
+  "items": [
+    {
+      "id": "3e73a3448a28abe06a35",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMnlXRnVTVHY4cWltenpkaWszSWM3SnBvam41bi1ET016RWkybmFlNFVfWkNndUJSZE93SzZaSzJEQXBsQWZ2ajBVSUMyOUpsTzRlMTNrc2hrQVBnZDJLUkxvbFhDcnAxUW5iQm1ad21Xc09jV2xrdkNNdVdoYmdUd0RPQXhvTzFLNzRzY2k3blkzMC0wVTY3Zi1pZ3Z2dlRBVzNhMlJnV2ZUUldoaUF3VzRUQzhvZndHeWZYVW02aEF2Z9IBwgFBVV95cUxPMnlXRnVTVHY4cWltenpkaWszSWM3SnBvam41bi1ET016RWkybmFlNFVfWkNndUJSZE93SzZaSzJEQXBsQWZ2ajBVSUMyOUpsTzRlMTNrc2hrQVBnZDJLUkxvbFhDcnAxUW5iQm1ad21Xc09jV2xrdkNNdVdoYmdUd0RPQXhvTzFLNzRzY2k3blkzMC0wVTY3Zi1pZ3Z2dlRBVzNhMlJnV2ZUUldoaUF3VzRUQzhvZndHeWZYVW02aEF2Zw?oc=5",
+      "published_at": "2026-11-29T18:26:39Z",
+      "title_original": "Quota Cuts and CBAM Threaten to Reshape the EU Steel Market",
+      "first_seen": "2026-11-29T20:58:22Z",
+      "last_seen": "2026-11-29T20:58:22Z",
+      "source": {
+        "id": "rss",
+        "name": "Металлургпром",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-11-29",
+      "source_excerpt": "Quota Cuts and CBAM Threaten to Reshape the EU Steel Market Металлургпром",
+      "needs_translation": true,
+      "title_zh": "Quota Cuts and CBAM Threaten to Reshape the EU Steel Market",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "ec1a524d7d3d33dc",
+      "related_reviews": []
+    },
+    {
+      "id": "fc370ca7362635d109d8",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObmo2akhvWEpuUE42cWphVlhOVy15ZEtGazdHY0RwUU9WdVk4R2dDVzVnNnpkUDJMTFVna0xXM3dGMjktX05WY2ZBelFnZXZWUE1odHRyeXJPU3lQVDZ4LXBIbmk2bEdDWmhwc2dkZ09JSEJfQXVwN3UwQU14dVBha0I5bkw2d0JXaGtjRDFqQlZOaVhMZG1DdVcxb0FOTllHTlE?oc=5",
+      "published_at": "2026-11-27T11:20:50Z",
+      "title_original": "Mastering CBAM Compliance: What SAP’s Latest Release Means for Declarants",
+      "first_seen": "2026-11-29T20:58:22Z",
+      "last_seen": "2026-11-29T20:58:22Z",
+      "source": {
+        "id": "rss",
+        "name": "SAP News Center",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-11-27",
+      "source_excerpt": "Mastering CBAM Compliance: What SAP’s Latest Release Means for Declarants SAP News Center",
+      "needs_translation": true,
+      "title_zh": "Mastering CBAM Compliance: What SAP’s Latest Release Means for Declarants",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "853cc988536348d6",
+      "related_reviews": []
+    },
+    {
+      "id": "816a6d46f985f524deb3",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTlRnYTZwaHp6QVRDdTl3R2ZzNkVfRlQtMlpxUHNiYldvTGlnbm5vLW1tdFVPLXl1eXhjNVJvY3NqLUJXUHpFMzVqVzZTNU1XWl81LXpLRGJFNnNCS05tcFl5UEpKVWtmUWQwa1RRakxrZmxnZHNBRV8zZmNiaEo3T05LNEZRdlZCMFVncWtMc1B5OVM2Mkc0VWFTYkFlVm5yUUthaE5lZlJrdWtzNkE?oc=5",
+      "published_at": "2026-11-26T10:10:33Z",
+      "title_original": "Netherlands CBAM Costs Reach 121.3 Million Euros in First Half of 2026",
+      "first_seen": "2026-11-29T20:58:22Z",
+      "last_seen": "2026-11-29T20:58:22Z",
+      "source": {
+        "id": "rss",
+        "name": "IndexBox",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-11-26",
+      "source_excerpt": "Netherlands CBAM Costs Reach 121.3 Million Euros in First Half of 2026 - News and Statistics IndexBox",
+      "needs_translation": true,
+      "title_zh": "Netherlands CBAM Costs Reach 121.3 Million Euros in First Half of 2026",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "1ffd61692993b64a",
+      "related_reviews": []
+    }
+  ],
   "blocked_items": [
     {
       "id": "584c03d408412da769b3",
@@ -12,7 +85,7 @@
       "published_at": "2026-11-27T16:01:15Z",
       "title_original": "Mexico Seeks US Steel Tariff Relief as Asia Gains Market Share",
       "first_seen": "2026-11-28T01:41:35Z",
-      "last_seen": "2026-11-29T15:53:02Z",
+      "last_seen": "2026-11-29T20:58:22Z",
       "source": {
         "id": "rss",
         "name": "Mexico Business News",
@@ -72,7 +145,7 @@
       "published_at": "2026-11-26T11:22:04Z",
       "title_original": "Trump tariff plan hits steel and wind",
       "first_seen": "2026-11-26T17:20:43Z",
-      "last_seen": "2026-11-29T15:53:02Z",
+      "last_seen": "2026-11-29T20:58:22Z",
       "source": {
         "id": "rss",
         "name": "Heavy Lift & Project Forwarding International",
@@ -526,5 +599,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-11-30T15:17:33Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "work_fingerprint": "58b6f127eae1001ecd30"
 }
