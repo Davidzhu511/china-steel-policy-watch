@@ -1,10 +1,59 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-29T00:04:19Z",
-  "pending_count": 17,
-  "actionable_count": 0,
+  "generated_at": "2026-11-29T15:53:02Z",
+  "pending_count": 19,
+  "actionable_count": 2,
   "blocked_count": 17,
-  "items": [],
+  "items": [
+    {
+      "id": "2ee984a21c85ea499785",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR1VuT25MQXpPTmd5akVBa1FhTEhHc3dXWE5wVzNMTHhPNDZhUF8tU1RXVHFUWWwzSEJBbUxfWE9sSDdjUkE2UXZ5QXc2Mm45aktCTVJLQzZTUGJMTmFSVURsdDlYRHUyRVFsTENOVjFxVDdTVUM3NWRjdlJwY084SE9HRkFocGhzVU9waFNlN2poM3IzM2FQdjZB?oc=5",
+      "published_at": "2026-11-29T02:43:02Z",
+      "title_original": "Commerce Department Publishes Amended Antidumping Review on Stainless Steel Bar From India",
+      "first_seen": "2026-11-29T15:53:02Z",
+      "last_seen": "2026-11-29T15:53:02Z",
+      "source": {
+        "id": "rss",
+        "name": "CASRAI",
+        "kind": "news",
+        "official": false
+      },
+      "category": "贸易救济",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-11-29",
+      "source_excerpt": "Commerce Department Publishes Amended Antidumping Review on Stainless Steel Bar From India CASRAI",
+      "needs_translation": true,
+      "title_zh": "Commerce Department Publishes Amended Antidumping Review on Stainless Steel Bar From India",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "6df52ef441dd7ef2",
+      "related_reviews": []
+    },
+    {
+      "id": "c91b40885b96b63bf8f6",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTDBjWGlWODZDZ2s1endBaUZCZklKLWgwT2FtWWMwcHNDS25nczhtYUx1TGtORUFDdjRnVEJPT3NhTFpUSFhkS0R2LW92ck02MUltd3dtaFdPSUljaXNFU2lRN0JjOFIzZDF5LWR2VkI4RlVCM2FkRmxiNUNqUVNxTg?oc=5",
+      "published_at": "2026-11-27T08:22:19Z",
+      "title_original": "CARES secures accreditation for EU CBAM verification",
+      "first_seen": "2026-11-29T15:53:02Z",
+      "last_seen": "2026-11-29T15:53:02Z",
+      "source": {
+        "id": "rss",
+        "name": "EUROMETAL",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-11-27",
+      "source_excerpt": "CARES secures accreditation for EU CBAM verification EUROMETAL",
+      "needs_translation": true,
+      "title_zh": "CARES secures accreditation for EU CBAM verification",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "cbe97a9fa4a491c3",
+      "related_reviews": []
+    }
+  ],
   "blocked_items": [
     {
       "id": "584c03d408412da769b3",
@@ -12,7 +61,7 @@
       "published_at": "2026-11-27T16:01:15Z",
       "title_original": "Mexico Seeks US Steel Tariff Relief as Asia Gains Market Share",
       "first_seen": "2026-11-28T01:41:35Z",
-      "last_seen": "2026-11-29T00:04:19Z",
+      "last_seen": "2026-11-29T15:53:02Z",
       "source": {
         "id": "rss",
         "name": "Mexico Business News",
@@ -72,7 +121,7 @@
       "published_at": "2026-11-26T11:22:04Z",
       "title_original": "Trump tariff plan hits steel and wind",
       "first_seen": "2026-11-26T17:20:43Z",
-      "last_seen": "2026-11-29T00:04:19Z",
+      "last_seen": "2026-11-29T15:53:02Z",
       "source": {
         "id": "rss",
         "name": "Heavy Lift & Project Forwarding International",
@@ -526,5 +575,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-11-30T15:17:33Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "work_fingerprint": "bd39c51718e9b8c8d326"
 }
