@@ -34,7 +34,15 @@
       "translation_state": "pending",
       "first_seen": "2026-11-29T20:58:22Z",
       "last_seen": "2026-11-29T20:58:22Z",
-      "source_excerpt": "Quota Cuts and CBAM Threaten to Reshape the EU Steel Market Металлургпром"
+      "source_excerpt": "Quota Cuts and CBAM Threaten to Reshape the EU Steel Market Металлургпром",
+      "machine_translation": {
+        "title_zh": "配额削减和CBAM威胁重塑欧盟钢市场",
+        "excerpt_zh": "配额削减和CBAM威胁重塑欧盟钢市场",
+        "fingerprint": "ddca42faac648760c90daaf9b20c72bdebd53d582d198aa715d783fa30150646",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-11-29T20:59:45Z"
+      }
     },
     {
       "id": "2ee984a21c85ea499785",
@@ -285,7 +293,15 @@
       "translation_state": "pending",
       "first_seen": "2026-11-29T20:58:22Z",
       "last_seen": "2026-11-29T20:58:22Z",
-      "source_excerpt": "Mastering CBAM Compliance: What SAP’s Latest Release Means for Declarants SAP News Center"
+      "source_excerpt": "Mastering CBAM Compliance: What SAP’s Latest Release Means for Declarants SAP News Center",
+      "machine_translation": {
+        "title_zh": "掌握 CBAM 合规性:SAP 的最新发布方式",
+        "excerpt_zh": "掌握 CBAM 合规性:SAP 为声明者提供的最新发布手段是什么SAP 新闻中心",
+        "fingerprint": "abed828c8200bd6c877f977cdf16f362a37867d4937559a0b37703f3339b5743",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-11-29T20:59:46Z"
+      }
     },
     {
       "id": "23226dc0b4e2864dfc26",
