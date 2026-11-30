@@ -34,7 +34,15 @@
       "translation_state": "pending",
       "first_seen": "2026-11-30T19:45:19Z",
       "last_seen": "2026-11-30T19:45:19Z",
-      "source_excerpt": "Carbon Border Adjustment Mechanism (CBAM) Explained: Costs, Deadlines, and the 2027 Compliance Cycle Environment+Energy Leader"
+      "source_excerpt": "Carbon Border Adjustment Mechanism (CBAM) Explained: Costs, Deadlines, and the 2027 Compliance Cycle Environment+Energy Leader",
+      "machine_translation": {
+        "title_zh": "碳边境调节机制(CBAM) 解释:费用、期限和2027遵约周期",
+        "excerpt_zh": "碳边境调节机制(CBAM) 解释:成本、期限和2027合规周期环境+能源导体",
+        "fingerprint": "7efd7169e2b4cb5a1cdc45582a9df9311c14507b0795ad441c114ab50efde77a",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-11-30T19:46:39Z"
+      }
     },
     {
       "id": "92351af8962802aae746",
@@ -69,7 +77,15 @@
       "translation_state": "pending",
       "first_seen": "2026-11-30T19:45:19Z",
       "last_seen": "2026-11-30T19:45:19Z",
-      "source_excerpt": "UK Steel urges government to reverse early CBAM exemption for EU steel imports SteelOrbis"
+      "source_excerpt": "UK Steel urges government to reverse early CBAM exemption for EU steel imports SteelOrbis",
+      "machine_translation": {
+        "title_zh": "英国钢铁公司敦促政府提前取消对欧盟钢进口的CBAM豁免",
+        "excerpt_zh": "英国钢铁公司敦促政府取消对欧盟钢进口的CBAM豁免",
+        "fingerprint": "9941f2bd6fb8bdceba08d64f8da3e0d3a0844825a37ed1c4d787b5a13c208f79",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-11-30T19:46:40Z"
+      }
     },
     {
       "id": "9fd198c5d1d2167aeef0",
@@ -104,7 +120,15 @@
       "translation_state": "pending",
       "first_seen": "2026-11-30T19:45:19Z",
       "last_seen": "2026-11-30T19:45:19Z",
-      "source_excerpt": "Steel tariffs don’t make a single kilowatt-hour cheaper Steel and Stainless Steel News"
+      "source_excerpt": "Steel tariffs don’t make a single kilowatt-hour cheaper Steel and Stainless Steel News",
+      "machine_translation": {
+        "title_zh": "钢铁价格不会让一个千瓦小时更便宜",
+        "excerpt_zh": "钢铁税不会让每千瓦小时的钢铁和不锈钢新闻更便宜",
+        "fingerprint": "f7c115765cfd28bff8d694127fee47472fff96db4447585d45e0bf33bdc73345",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-11-30T19:46:40Z"
+      }
     },
     {
       "id": "8d1194816f934c7aceaa",
@@ -139,7 +163,15 @@
       "translation_state": "pending",
       "first_seen": "2026-11-30T19:45:19Z",
       "last_seen": "2026-11-30T19:45:19Z",
-      "source_excerpt": "EU Commission sets CBAM certificate purchase and surrender deadlines Yieh Corp."
+      "source_excerpt": "EU Commission sets CBAM certificate purchase and surrender deadlines Yieh Corp.",
+      "machine_translation": {
+        "title_zh": "欧盟委员会设定 CBAM 证书购买和上交截止日期",
+        "excerpt_zh": "欧盟委员会设定CBAM证书购买和上交截止日期为Yieh公司。",
+        "fingerprint": "cd6809a06ea538527ec33441c9e4d9924fcc5f42f6e5b38853d3c8cc5df40e3f",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-11-30T19:46:40Z"
+      }
     },
     {
       "id": "29c6d4759bb718b53fb2",
@@ -174,7 +206,15 @@
       "translation_state": "pending",
       "first_seen": "2026-11-30T19:45:19Z",
       "last_seen": "2026-11-30T19:45:19Z",
-      "source_excerpt": "German Steel Plate Antidumping Final Results 2026 CASRAI"
+      "source_excerpt": "German Steel Plate Antidumping Final Results 2026 CASRAI",
+      "machine_translation": {
+        "title_zh": "德国钢板反倾销最终结果 2026",
+        "excerpt_zh": "德国钢板反倾销最终结果 2026 Casrai",
+        "fingerprint": "b9512fc4a30f4757d88928e7e9b6cf050635555b7e11dea4f44bcf9467caccc3",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-11-30T19:46:41Z"
+      }
     },
     {
       "id": "2991892db9c1144c151c",
@@ -263,6 +303,14 @@
       "source_observation": {
         "govuk:title": "1242e141fdf2598877ad1b43200eb40caae9fbe20e50ba81ff7155360f066102",
         "govuk:excerpt": "85fbcd26251fd511b359a1cc815b943f183113f666975f9bb88d50ee4b55d5e6"
+      },
+      "machine_translation": {
+        "title_zh": "联合王国排放量交易计划(UK ETS):政策概述",
+        "excerpt_zh": "英国排放交易计划在英国去碳化中的作用以及UK ETS管理局正在如何制定该计划。 英国排放交易计划(UK ETS)目前覆盖重工业、电力和航空部门 — — 大约是英国领土排放量的25%。 该计划鼓励按照整个英国的气候目标投资去碳化,设定这些部门排放的上限,并创建碳元...",
+        "fingerprint": "5ad2439c7873e47f2ed5fde17eb3c8d74f0065287de5f24a9dd2ca308d9b6904",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-11-30T19:46:43Z"
       }
     },
     {
@@ -304,7 +352,15 @@
         "govuk:title": "e77203b33e9fd379bb8a5c578c3100676f72dd8eaa58c6fac4706d6f5c00cd96",
         "govuk:excerpt": "d4b0a6cae0c9073c063fd2140908e2a76231b13ee1685610874d5cbb7430173f"
       },
-      "source_revision_checked_at": "2026-11-30T19:45:19Z"
+      "source_revision_checked_at": "2026-11-30T19:45:19Z",
+      "machine_translation": {
+        "title_zh": "UK ETS 扩展范围 - CCS:二氧化碳的非管道运输",
+        "excerpt_zh": "UK ETS管理局正在就一个监管框架进行磋商,该框架的目的是在联合王国排放交易计划中确认和实施非管道运输。",
+        "fingerprint": "a4fd88dbe815beb08e705e7635464d7076131b9d5772bec48dfcf186aee640a4",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-11-30T19:46:43Z"
+      }
     },
     {
       "id": "bfd75790170704afe0e8",
@@ -345,7 +401,15 @@
         "govuk:title": "1e36fe81fd821dd1fc4ff5d1c861f52b8948939222fb2bf5bdb165acdc44e8af",
         "govuk:excerpt": "8c38c19903c86ec49b0146e2f1432436bcdbab537830049940179d79380ff23e"
       },
-      "source_revision_checked_at": "2026-11-30T19:45:19Z"
+      "source_revision_checked_at": "2026-11-30T19:45:19Z",
+      "machine_translation": {
+        "title_zh": "UK ETS范围扩大:国际海上航行的排放量",
+        "excerpt_zh": "UK ETS管理局正在寻求关于扩大联合王国排放交易计划以涵盖国际海运排放的建议。英国排放交易计划(UK ETS)管理局(联合王国政府、苏格兰政府、威尔士政府以及北爱尔兰农业、环境和农村事务部)正在寻求关于将该计划扩大到国际海运部门的若干建议的投入。作为...",
+        "fingerprint": "8458e86465e72cdd1c8cd5f7529fa396e6968dcb4c13fa65347c2c53958a91f9",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-11-30T19:46:44Z"
+      }
     },
     {
       "id": "3e73a3448a28abe06a35",

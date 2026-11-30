@@ -8,21 +8,23 @@
   "archived_items": 214,
   "verified_items": 381,
   "pending_analysis": 25,
-  "pending_translation": 8,
+  "pending_translation": 0,
   "blocked_items": 17,
   "actionable_count": 8,
   "blocked_count": 17,
   "retry_due_count": 0,
   "next_retry_at": "2026-12-02T20:34:30Z",
-  "pending_machine_translation": 8,
-  "chinese_title_coverage": 98.0,
+  "pending_machine_translation": 0,
+  "chinese_title_coverage": 100.0,
   "oldest_actionable_hours": 1503.6,
   "offline_translation": {
-    "status": "queued",
-    "translated": 0,
-    "warnings": []
+    "status": "available",
+    "translated": 8,
+    "warnings": [],
+    "remaining": 0,
+    "attempted_at": "2026-11-30T19:46:44Z"
   },
-  "machine_translated_items": 5,
+  "machine_translated_items": 13,
   "collected_items": 93,
   "processed_items": 8,
   "deferred_items": 0,
@@ -107,5 +109,6 @@
   "warnings": [
     "官方版本检查 哥伦比亚官方法规汇总 · L/U型钢铁型材反倾销: ValueError: Refusing a non-public URL",
     "官方版本检查 DG TAXUD · CBAM News: HTTPError: 429 Client Error: Too Many Requests for url: https://taxation-customs.ec.europa.eu/news/new-guidance"
-  ]
+  ],
+  "translation_updated_at": "2026-11-30T19:46:44Z"
 }
