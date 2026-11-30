@@ -1070,6 +1070,10 @@
         {
           "name": "SteelRadar",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLWVUblJ2TnF5MHJjOGdxU1lubmluOGxxbDBtX1dkVWpnaDVRMUYwTGc0RzNYTGx6YjFuelNrUUVSVU1aSjYwbVkzUkNSYWZoaFlBZXRQejFsc2pXRVpsM2x4MzdxS3E2YzlrNzMyUWU3OUJCb3U3elJyYnRqVjRWSUtHcG4wa3h6YXlON3lWYURtQmZBWWFiNUhwbVpXUlE?oc=5"
+        },
+        {
+          "name": "Yieh Corp.",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaXVTRC1lZ1dsdWFXUkRTZjl0b3M5RlBoXzBtSVJqTkZFdFRrZkswMGxGUXJHYVZTVHRqNFlhVnprZWxIbTA3V3FMYU9fWW1HV1FIQjBRNWFhOGZ2N2NvM1ZmbXk2Yi05ZXdHclJNRzd0cGFMOHBZSVhfOVYtcGtNT2RWSWdQQTQ1X1FmQ09DMnlxYkhxTHhkd1Bra3lKYnNKd1E?oc=5"
         }
       ],
       "source_translation": {
@@ -8230,6 +8234,12 @@
       "evidence_url": "https://public-inspection.federalregister.gov/2026-24179.pdf",
       "review_method": "source_checked",
       "reviewed_at": "2026-11-30T08:05:04Z",
+      "related_sources": [
+        {
+          "name": "CASRAI",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcUJ2ZHpucUtxeVZNOFFKNWtuSFp5bjVfbE9IUTZzNWpFVmlYemtnYmRXRTVBSE95MTMyc1ZOb2s0V2YxZkhTRGRScVhnNkR2bjE2cUtJS252MWRIeDM5bGJsR0NsNEZfZFc0S1AyOUdQcDRjQU9HNWUyeXF4NVQ1cW44amdNSXpTVUlFRXM1SEtHeGZZeGR6emFpSFo5dzZ4bGJoUmNmaFphUQ?oc=5"
+        }
+      ],
       "source_translation": {
         "title_zh": "美国对德国部分碳钢及合金钢定尺中厚板反倾销行政复审终裁（2024—2025年度）",
         "translated_at": "2026-11-30T08:05:04Z",
@@ -8302,13 +8312,13 @@
     },
     {
       "id": "87a11037c54971c803ba",
-      "title_zh": "UK Emissions Trading Scheme (UK ETS): policy overview",
-      "title_en": "UK Emissions Trading Scheme (UK ETS): policy overview",
+      "title_zh": "英国ETS政策总览更新四份公开咨询反馈，跨境碳捕集管道仍待完整答复",
+      "title_en": "UK ETS overview points to four public consultation summaries; cross-border CCS pipeline response remains pending",
       "title_original": "UK Emissions Trading Scheme (UK ETS): policy overview",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "英国ETS政策总览11月30日更新。与11月23日版相比，已公开四份意见摘要，涉及可持续航空燃料、二氧化碳非管道运输、国际海运航次及航空免费配额取消对区域连通性的影响。制氢免费配额为定向咨询，主管机构已向有关运营商发送摘要。跨境碳捕集与封存管道咨询另待完整答复。英政府仍将2028年1月1日列为欧英ETS互联目标。",
+      "summary_en": "The 30 November overview reports four published summaries, on sustainable aviation fuel, non-pipeline CO₂ transport, international maritime voyages and the regional impact of ending aviation free allocation. Hydrogen free-allocation feedback was sent to targeted operators. A full cross-border CCS pipeline response remains pending. The target for UK–EU ETS linking remains 1 January 2028.",
+      "impact_zh": "供应商可把海运与碳捕集成本分别列入2028年长约测算，后续核对实施文本。近期输英、输欧钢材报价及清关依据各市场当期规则。",
+      "impact_en": "Track maritime costs and CCS separately for 2028 long-term contracts and monitor the implementing text. Price and clear near-term orders under the applicable rules for each market.",
       "url": "https://gov.uk/government/publications/uk-emissions-trading-scheme-uk-ets-policy-overview",
       "published_at": "2026-11-30T00:00:00Z",
       "source_published_date": "2026-11-30",
@@ -8321,7 +8331,7 @@
       "country": "英国",
       "region": "欧洲",
       "category": "碳与环保",
-      "status": "待核对",
+      "status": "政策总览更新",
       "importance": "中",
       "products": [],
       "products_en": [],
@@ -8330,7 +8340,7 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-09-29T04:08:19Z",
       "last_seen": "2026-11-30T19:45:19Z",
       "source_excerpt": "The role of the UK Emissions Trading Scheme in UK decarbonisation and how the UK ETS Authority is developing the scheme. The UK Emissions Trading Scheme ( UK ETS ) currently covers the heavy industry, power and aviation sectors – approximately 25% of UK territorial emissions. The scheme incentivises investment in decarbonisation in line with climate targets across the UK, by setting a cap on emissions from these sectors and creating a carbon price. The UK ETS Authority (consisting of the UK, Scottish, and Welsh Governments, and the Northern Ireland Department of Agriculture, Environment and Rural Affairs) is working to expand and develop the scheme to incentivise additional sectors of the economy. This sets out: the policy aims of the UK ETS how it works the work the UK ETS Authority is doing to develop it We will update the content as further policy updates are published. Published an update outlining that expansion of the UK ETS to waste incineration will not take place in 2028 as o…",
@@ -8345,17 +8355,27 @@
         "model": "Helsinki-NLP/opus-mt-en-zh",
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-11-30T19:46:43Z"
+      },
+      "coverage": "对照英国政府总览正文、页面11月30日更新记录及11月23日已核验版次。",
+      "evidence_url": "https://www.gov.uk/government/publications/uk-emissions-trading-scheme-uk-ets-policy-overview/uk-emissions-trading-scheme-uk-ets-a-policy-overview",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-11-30T20:35:22Z",
+      "source_translation": {
+        "title_zh": "英国排放交易体系（UK ETS）政策总览",
+        "translated_at": "2026-11-30T20:35:22Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
       "id": "a1da086cef546f28addf",
-      "title_zh": "UK ETS scope expansion - CCS: non-pipeline transport of carbon dioxide",
-      "title_en": "UK ETS scope expansion - CCS: non-pipeline transport of carbon dioxide",
+      "title_zh": "英国发布CO₂非管道运输咨询反馈，计划2028年将其纳入ETS核算",
+      "title_en": "UK publishes feedback on non-pipeline CO₂ transport, with ETS recognition planned from 2028",
       "title_original": "UK ETS scope expansion - CCS: non-pipeline transport of carbon dioxide",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "英国ETS主管机关11月30日公布咨询反馈。现行英国ETS认可用管道运输至永久地质封存地点的二氧化碳。咨询拟将公路、铁路或船运等非管道方式纳入，允许满足条件的设施从申报排放中扣减永久封存量。关于所提监管框架的28份回复中24份支持。欧英ETS互联协议说明拟从2028年认可符合条件的非管道运输，许可和监测计划将界定交接责任；相关实施法仍待制定。",
+      "summary_en": "The UK ETS Authority published consultation feedback on 30 November. The current scheme recognises pipeline transfer for permanent geological storage. The proposal covers non-pipeline routes and would let installations deduct eligible permanently stored CO₂. Twenty-four of 28 respondents to the framework question supported it. The UK–EU linking explainer plans non-pipeline recognition from 2028, subject to implementation.",
+      "impact_zh": "有英国低碳钢采购或碳捕集合作项目时，可把项目许可、封存凭证和运输链排放纳入2028年情景。输英钢材CBAM报价继续按进口商品原产地、核查排放和有效规则确定。",
+      "impact_en": "For UK low-carbon steel sourcing or CCS projects, include permits, permanent storage evidence and transport-chain emissions in 2028 scenarios. Keep import CBAM estimates based on applicable origin and emissions rules.",
       "url": "https://gov.uk/government/consultations/uk-ets-scope-expansion-ccs-non-pipeline-transport-of-carbon-dioxide",
       "published_at": "2026-11-30T00:00:00Z",
       "source_published_date": "2026-11-30",
@@ -8368,7 +8388,7 @@
       "country": "英国",
       "region": "欧洲",
       "category": "碳与环保",
-      "status": "待核对",
+      "status": "咨询反馈摘要已公布",
       "importance": "中",
       "products": [],
       "products_en": [],
@@ -8377,7 +8397,7 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-11-30T19:45:19Z",
       "last_seen": "2026-11-30T19:45:19Z",
       "source_excerpt": "The UK ETS Authority is consulting on a regulatory framework which will aim to recognise and implement non-pipeline transport in the UK Emissions Trading Scheme.",
@@ -8394,17 +8414,27 @@
         "model": "Helsinki-NLP/opus-mt-en-zh",
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-11-30T19:46:43Z"
+      },
+      "coverage": "核对11月30日反馈摘要及英政府互联说明中CCUS章节 https://www.gov.uk/government/publications/uk-eu-linking-agreement-explainer/uk-eu-linking-agreement-explainer 。咨询反馈比例为受访群体意见。",
+      "evidence_url": "https://www.gov.uk/government/consultations/uk-ets-scope-expansion-ccs-non-pipeline-transport-of-carbon-dioxide/outcome/uk-ets-scope-expansion-ccs-non-pipeline-transport-of-carbon-dioxide-summary-of-responses",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-11-30T20:35:22Z",
+      "source_translation": {
+        "title_zh": "英国ETS拟扩大适用范围：碳捕集与封存的二氧化碳非管道运输",
+        "translated_at": "2026-11-30T20:35:22Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
       "id": "bfd75790170704afe0e8",
-      "title_zh": "UK ETS scope expansion: emissions from international maritime voyages",
-      "title_en": "UK ETS scope expansion: emissions from international maritime voyages",
+      "title_zh": "英国发布海运ETS咨询反馈，互联协议拟于2028年纳入国际航次50%排放",
+      "title_en": "UK publishes maritime ETS consultation feedback; linking deal plans 50% coverage of international voyages from 2028",
       "title_original": "UK ETS scope expansion: emissions from international maritime voyages",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "英国ETS主管机关11月30日发布国际海运咨询反馈摘要。对拟自2028年1月1日起纳入英国与境外港口之间航次50%排放的问题，67名答复者中21名赞成、38名反对、8名未表态。英政府的欧英ETS互联协议说明维持2028年目标，拟对5,000总吨及以上船舶纳入国际航次排放的50%，对400至4,999总吨的普通货船及海工船要求监测、报告和核查；英国国内航次和港内排放现行规则自2026年7月1日起已覆盖相关大型船舶。互联措施仍待实施立法。",
+      "summary_en": "On 30 November the UK ETS Authority published feedback on bringing international voyages within the scheme. Of 67 respondents to the 50% proposal, 21 supported it, 38 opposed it and eight gave no clear position. The UK–EU linking explainer retains 1 January 2028 as the target for covering 50% of emissions on UK international voyages by ships of 5,000 GT and above, with monitoring requirements for smaller general cargo and offshore ships in the specified band. UK domestic and in-port coverage began in July 2026.",
+      "impact_zh": "涉及2028年交付的输英板卷、中厚板等CFR或CIF长约，可向承运人询问散杂货或集装箱的运费及ETS碳附加费计价办法，并明确价格调整触发条件。近期订单继续用承运人现行报价和进口规则。",
+      "impact_en": "For UK-bound flat steel and plate on CFR or CIF contracts running into 2028, ask carriers how ETS costs will be quoted and when freight or carbon surcharges can change. Use current freight and import terms for near-term orders.",
       "url": "https://gov.uk/government/consultations/uk-ets-scope-expansion-emissions-from-international-maritime-voyages",
       "published_at": "2026-11-30T00:00:00Z",
       "source_published_date": "2026-11-30",
@@ -8417,7 +8447,7 @@
       "country": "英国",
       "region": "欧洲",
       "category": "碳与环保",
-      "status": "待核对",
+      "status": "咨询反馈摘要已公布",
       "importance": "中",
       "products": [],
       "products_en": [],
@@ -8426,7 +8456,7 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-11-30T19:45:19Z",
       "last_seen": "2026-11-30T19:45:19Z",
       "source_excerpt": "The UK ETS Authority is seeking input on proposals for expanding the UK Emissions Trading Scheme to emissions from international maritime. The UK Emissions Trading Scheme ( UK ETS ) Authority (UK Government, Scottish Government, Welsh Government and the Department of Agriculture, Environment and Rural Affairs for Northern Ireland) is seeking input on a number of proposals to expand the scheme to the international maritime sector. As part of the November 2024 consultation on UK ETS expansion to the maritime sector , we included a section and questions on the possibility of bringing a share of emissions from international voyages to and from the UK into the UK ETS . Responses were generally supportive of this expansion. The Authority confirmed some of the technical aspects of expanding the UK ETS to cover maritime emissions in an interim Authority Response in July 2025. This included the intention to expand the UK ETS to include emissions from international voyages. This, therefore, is…",
@@ -8443,6 +8473,16 @@
         "model": "Helsinki-NLP/opus-mt-en-zh",
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-11-30T19:46:44Z"
+      },
+      "coverage": "核对11月30日咨询反馈、现行国内海运起始时间及英政府互联协议说明。相关说明 https://www.gov.uk/government/publications/uk-eu-linking-agreement-explainer/uk-eu-linking-agreement-explainer 。",
+      "evidence_url": "https://www.gov.uk/government/consultations/uk-ets-scope-expansion-emissions-from-international-maritime-voyages/outcome/uk-ets-scope-expansion-emissions-from-international-maritime-voyages-summary-of-responses",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-11-30T20:35:22Z",
+      "source_translation": {
+        "title_zh": "英国ETS拟扩大适用范围：国际海运航次排放",
+        "translated_at": "2026-11-30T20:35:22Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
@@ -12187,13 +12227,13 @@
     },
     {
       "id": "8f54d5b2e92981782bd7",
-      "title_zh": "Carbon Border Adjustment Mechanism (CBAM) Explained: Costs, Deadlines, and the 2027 Compliance Cycle",
-      "title_en": "Carbon Border Adjustment Mechanism (CBAM) Explained: Costs, Deadlines, and the 2027 Compliance Cycle",
+      "title_zh": "欧英CBAM合规日历对照：欧盟2027年首次交证，英国2028年首次申报缴税",
+      "title_en": "EU and UK CBAM calendars: first EU certificate surrender in 2027, first UK return and payment in 2028",
       "title_original": "Carbon Border Adjustment Mechanism (CBAM) Explained: Costs, Deadlines, and the 2027 Compliance Cycle",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "11月30日Environment+Energy Leader对照欧盟与英国CBAM。欧盟现行条例规定，2026年进口对应证书从2027年2月1日购买，首次年度申报和交证截止9月30日。自2027年起，通常按当年累计进口排放和免费配额调整计算季度末至少50%的持证要求，以无加成默认值或税号及原产地相同且符合条件的上一个已交证进口年度的数量为基础；首次超过质量门槛的，按第22(2a)条在超过门槛后的下一季度末满足持证要求。英国自2027年1月1日起计征，2027年达到登记条件的进口商最迟于2028年1月31日登记，首个会计期申报和缴税截止2028年5月31日。",
+      "summary_en": "The 30 November explainer compares the EU and UK regimes. EU sales for 2026 imports start 1 February 2027 and the first declaration and surrender are due 30 September. The 2027 quarterly holding requirement uses the statutory 50% basis, taking free allocation into account; Article 22(2a) gives an importer crossing the mass threshold until the end of the following quarter. UK CBAM starts 1 January 2027, with registration by 31 January 2028 for liable first-year importers and the first return and payment by 31 May 2028.",
+      "impact_zh": "输欧板坯、热卷及涂镀钢材按进口年度分别记录排放、证价与证书用途，和进口商核对季度持证节点。输英适用品从2027年首票起留存税号、原产地及排放资料，并由英国进口商按累计金额核对登记义务。",
+      "impact_en": "For EU slabs and flat steel, keep separate import-year records of emissions, certificate prices and allocations and check quarterly holdings with the importer. For UK orders, retain codes, origin and emissions records from the first covered shipment in 2027 and track registration eligibility.",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ1VxUXRCc2JSRmN6bkhNck1rc3V3VkVWdEdhLW5ZMS05ZVRveDdUejQ1elhLQmpjMWFZeU1zNU94LUJudEtMNURxZFl3NjlvR01jeTdxd2hyeXg3RUc2SU9hQ3p1MXBacktNMllaMDBjNlVmS0RtWnh3MmFsb09idFhZZkNzSHFJMVlORThNSkRzaTFMdGtuOHprRElNeE5lNVFDbFM2QQ?oc=5",
       "published_at": "2026-11-30T16:10:32Z",
       "source_published_date": "2026-11-30",
@@ -12215,7 +12255,7 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-11-30T19:45:19Z",
       "last_seen": "2026-11-30T19:45:19Z",
       "source_excerpt": "Carbon Border Adjustment Mechanism (CBAM) Explained: Costs, Deadlines, and the 2027 Compliance Cycle Environment+Energy Leader",
@@ -12226,17 +12266,27 @@
         "model": "Helsinki-NLP/opus-mt-en-zh",
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-11-30T19:46:39Z"
+      },
+      "coverage": "核对报道正文、欧盟条例第20至24条和英国HMRC政策摘要的登记及会计期 https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary 。此条为两套现行合规日历的对照。",
+      "evidence_url": "https://eur-lex.europa.eu/eli/reg/2025/2083/oj/eng",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-11-30T20:35:22Z",
+      "source_translation": {
+        "title_zh": "碳边境调节机制（CBAM）解读：成本、期限与2027年合规周期",
+        "translated_at": "2026-11-30T20:35:22Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
       "id": "92351af8962802aae746",
-      "title_zh": "UK Steel urges government to reverse early CBAM exemption for EU steel imports",
-      "title_en": "UK Steel urges government to reverse early CBAM exemption for EU steel imports",
+      "title_zh": "英国钢铁协会要求撤回欧盟钢材提前豁免安排，政府仍计划提交税法修正案",
+      "title_en": "UK Steel calls for reversal of early EU-origin steel CBAM relief; planned Finance Bill amendment remains pending",
       "title_original": "UK Steel urges government to reverse early CBAM exemption for EU steel imports",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "英国钢铁协会UK Steel于11月27日要求政府撤回提前一年给予欧盟原产钢材CBAM豁免的安排，并向财政部及能源安全与净零部询问依据。协会认为2027年英欧贸易待遇不对称。英国政府11月23日向议会表示，拟于2027年初提出财政法案修正案，获议会批准后对2027年1月1日起进口的合格欧盟、EEA和瑞士原产货物追溯豁免。欧盟侧对英国原产货物的安排仍须完成欧盟立法。",
+      "summary_en": "UK Steel called on the government on 27 November to reverse the planned early CBAM exemption for EU-origin steel and raised the timing asymmetry with ministers. The 23 November parliamentary statement says a Finance Bill amendment is expected in early 2027, subject to Parliament, to apply relief retrospectively from 1 January for eligible EU, EEA and Swiss-origin goods. EU treatment of UK-origin goods requires separate EU legislation.",
+      "impact_zh": "中国原产冷轧、镀锌及其他列名钢材输英，继续按现行进口与CBAM安排签约，核对税号和原产地。与欧盟货比较2027年交付报价时，可单列豁免按期追溯的情景，以后续获批文本为准。",
+      "impact_en": "Keep UK-bound Chinese-origin cold-rolled and coated steel on the applicable customs and CBAM basis. For 2027 comparisons with EU-origin supply, model retroactive relief as a separate scenario pending enactment.",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZHBqM1BzN3ppbkxSa1pUbWZ2S1RMU3Nxa1JvYldLdFc3bFlGaGZVRXRZRE9OVHE4NVZLSnVwVEFKR0lTcHdPWk13cHZXajNlU05oU3EtN1k0RFdtVU94Sm1jUDBzUUl6V2QtVjJHZ1lCd0pwTWRpRktCZ2djUVV0R2dHSVM1MVFUcmRLNG9vVHZMRGk5M3E4VlJwbnNTQkRXV3Y1R0hNVklkSU1GSkJNeGVhMUVPSm1Jc2NrclBmbWNiMV9NZk92aXJiVmtWLXdFMFppMURzaw?oc=5",
       "published_at": "2026-11-30T11:50:47Z",
       "source_published_date": "2026-11-30",
@@ -12258,7 +12308,7 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-11-30T19:45:19Z",
       "last_seen": "2026-11-30T19:45:19Z",
       "source_excerpt": "UK Steel urges government to reverse early CBAM exemption for EU steel imports SteelOrbis",
@@ -12269,6 +12319,16 @@
         "model": "Helsinki-NLP/opus-mt-en-zh",
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-11-30T19:46:40Z"
+      },
+      "coverage": "核对UK Steel 11月27日协会声明、SteelOrbis 11月30日报道、英国政府书面声明HLWS503和11月23日立法草案。议会声明 https://questions-statements.parliament.uk/written-statements/detail/2026-11-23/HLWS503 。",
+      "evidence_url": "https://www.uksteel.org/steel-news-2026/uk-steel-demands-reversal-over-unequal-eu-carbon-border-deal",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-11-30T20:35:22Z",
+      "source_translation": {
+        "title_zh": "英国钢铁协会呼吁撤回对欧盟钢材的提前CBAM豁免安排",
+        "translated_at": "2026-11-30T20:35:22Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
@@ -12312,6 +12372,20 @@
         "model": "Helsinki-NLP/opus-mt-en-zh",
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-11-30T19:46:40Z"
+      },
+      "review_disposition": "blocked",
+      "review_note_zh": "只取得RSS及聚合页索引标题。检索发布站、标题及关键词，未取得可归属于本条的正文或原始数据，保留待核验。",
+      "review_note_en": "Only the RSS and aggregator headlines were accessible. The original article and any supporting data remain unverified.",
+      "review_attempted_at": "2026-11-30T20:35:22Z",
+      "review_title_zh": "钢材关税无法让任何一千瓦时电变便宜",
+      "retry_after": "2026-12-07T20:35:22.000Z",
+      "review_evidence_url": "https://www.geopoliticsalpha.com/trump-tracker",
+      "review_coverage": "核对聚合页索引、发布站入口及同题检索，证据范围为标题。",
+      "source_translation": {
+        "title_zh": "钢材关税无法让任何一千瓦时电变便宜",
+        "translated_at": "2026-11-30T20:35:22Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
@@ -12355,6 +12429,17 @@
         "model": "Helsinki-NLP/opus-mt-en-zh",
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-11-30T19:46:40Z"
+      },
+      "review_disposition": "duplicate",
+      "review_note_zh": "报道重述欧盟CBAM购证、首次申报和交证、季度持证及回购时点。已核验主条记录同一购售周期及授权条例，按修订后的基本条例核对期限。",
+      "review_note_en": "The article reiterates the EU certificate purchase, surrender, holding and repurchase timetable already covered in the verified primary entry.",
+      "review_attempted_at": "2026-11-30T20:35:22Z",
+      "duplicate_of": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14132-Sale-and-repurchase-of-CBAM-certificates_en",
+      "source_translation": {
+        "title_zh": "欧委会明确CBAM证书购买和交证期限",
+        "translated_at": "2026-11-30T20:35:22Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
@@ -12398,6 +12483,17 @@
         "model": "Helsinki-NLP/opus-mt-en-zh",
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-11-30T19:46:41Z"
+      },
+      "review_disposition": "duplicate",
+      "review_note_zh": "同一美国商务部第2026-24179号德国碳钢及合金钢定尺中厚板反倾销复审终裁，已核验主条记录迪林根0.00%。",
+      "review_note_en": "Same U.S. final administrative review under document 2026-24179, with Dillinger at 0.00%.",
+      "review_attempted_at": "2026-11-30T20:35:22Z",
+      "duplicate_of": "https://federalregister.gov/documents/2026/11/30/2026-24179/certain-carbon-and-alloy-steel-cut-to-length-plate-from-the-federal-republic-of-germany-final",
+      "source_translation": {
+        "title_zh": "美国对德国钢板的反倾销复审终裁（2026年）",
+        "translated_at": "2026-11-30T20:35:22Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
