@@ -13,7 +13,7 @@
   "actionable_count": 0,
   "blocked_count": 17,
   "retry_due_count": 0,
-  "next_retry_at": "2026-11-30T15:17:33Z",
+  "next_retry_at": "2026-12-02T20:34:30Z",
   "pending_machine_translation": 0,
   "chinese_title_coverage": 100.0,
   "oldest_actionable_hours": 0,
@@ -115,5 +115,5 @@
     "https://news.google.com/rss/search?q=%28CBAM%20OR%20%22EU%20ETS%22%29%20steel%20when%3A7d&hl=en-GB&gl=GB&ceid=GB%3Aen: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28CBAM%20OR%20%22EU%20ETS%22%29%20ste"
   ],
   "translation_updated_at": "2026-11-30T00:53:31Z",
-  "editorial_updated_at": "2026-11-30T08:07:40Z"
+  "editorial_updated_at": "2026-11-30T15:20:09Z"
 }
