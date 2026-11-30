@@ -43,6 +43,14 @@
       "priority_signal": {
         "zh": "贸易救济程序 · 待核对",
         "en": "Trade-remedy procedure · review needed"
+      },
+      "machine_translation": {
+        "title_zh": "来自印度的不锈钢条:初步结果和撤销反倾销税行政审查,部分;2024-2025;更正",
+        "excerpt_zh": "美国商务部(商务部)公布了初步结果和撤销通知,这是对印度不锈钢酒吧反倾销税命令的行政审查的一部分,涉及审查期为2月1,2024,至1月31,2025,5月在联邦注册局13,2026,其中商业部无意中将Meltroll Engineering Pvt. Ltd从拟从该Administra撤销的公司名单中遗漏。",
+        "fingerprint": "bdaa28b03bce6247f94f9449eea224b95160ed4babe07f9935f1752981c976f2",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-11-30T00:53:29Z"
       }
     },
     {
