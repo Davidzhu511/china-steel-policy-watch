@@ -1,10 +1,179 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T03:15:23Z",
-  "pending_count": 18,
-  "actionable_count": 0,
+  "generated_at": "2026-12-01T08:45:27Z",
+  "pending_count": 25,
+  "actionable_count": 7,
   "blocked_count": 18,
-  "items": [],
+  "items": [
+    {
+      "id": "141900fdc1a738d0181b",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOb3dud1NSd214RzhtUDV4WjFlRk9DeDVZd0lEVnpPWVEyUWYwTjdJOWVSS25QWTBqenU2UnV1OG5oVk50Y3JLZWFUQ1lRSXU1Z09Mckw1MUdkdEowd3pVREhweHVIV2s3dlVvb1JLSEhhUFIycE1Uel9VVGN6dlNKaV9yMVFzX0FfSE1UUG90Mm00d2Z0aGJKa280aFVucXExU1M2ekFMNWJjYXdhanBfbE0tTVBxSUIwWXYwMm5jTkt1R1Q3eG1HTXpidDJjU2R1VUw4aDdpTnYwemtZUjdjVnJEX2c2bE01Z0pJ?oc=5",
+      "published_at": "2026-12-01T05:14:53Z",
+      "title_original": "Carbon border adjustment mechanism: Council and Parliament strike deal on stronger rules",
+      "first_seen": "2026-12-01T08:45:27Z",
+      "last_seen": "2026-12-01T08:45:27Z",
+      "source": {
+        "id": "rss",
+        "name": "Council, European Union",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-01",
+      "source_excerpt": "Carbon border adjustment mechanism: Council and Parliament strike deal on stronger rules Council, European Union",
+      "needs_translation": true,
+      "title_zh": "Carbon border adjustment mechanism: Council and Parliament strike deal on stronger rules",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "b39c93db74956003",
+      "related_reviews": []
+    },
+    {
+      "id": "ba024425e4213b5cfb82",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWGhxMUxya2Jfc01OTVZWcWJHdHFyY1lZZHNXTG5jZ0hZcHZ0LXRnNnpzOU9JWXNic1E2cEsxNDN6T1ZMajVPYkZ3bHlUNzBfcW5oTThyZmd4dE1INXNFWTlhaWhod2FfdmpSTjNFWUxPM0RSOERLQnhidzFZaGU5cHpyQTZPN1prOEtVN2NkcG1HdkVQY29MbVZLNFBCT3ZKdEM2UWtaSDd4TXEyUE93b0lldDhSSHNwSkh6OE9yU3NESXc1VTJYN29VSlNFQXZWYURiNTM2VFRReURVZFlNdFl0cHJKVmdUNVlqSjRn?oc=5",
+      "published_at": "2026-12-01T02:04:00Z",
+      "title_original": "EU opens trilogue talks on expanding CBAM to over 400 steel and aluminium products",
+      "first_seen": "2026-12-01T08:45:27Z",
+      "last_seen": "2026-12-01T08:45:27Z",
+      "source": {
+        "id": "rss",
+        "name": "Shanghai Metals Market",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-01",
+      "source_excerpt": "EU opens trilogue talks on expanding CBAM to over 400 steel and aluminium products Shanghai Metals Market",
+      "needs_translation": true,
+      "title_zh": "EU opens trilogue talks on expanding CBAM to over 400 steel and aluminium products",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "aecb6e45e2e5ed6e",
+      "related_reviews": []
+    },
+    {
+      "id": "a72420070bfb9cf07a0d",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZFNCSWN2Ry1xV3dXRDFOcnZVOTVOMkUtYzBHSHhkdE9UQ0tUWlBwOVZqcEhxc1RKcnZGREZIa1RWUXVkdXhoVmxHSWhMZ1N3SlVEOERSOFA5U01EODJraVBLVS1qTHBuZmFSU3RBRnZiT1F2SC1ZYzU0QXR1OHNYd3l6NHd2TmZ0YjM0SVE0d3dCVHRpSFc2MEpDZUtHNWotamdQUjNQZ043Zlh6cWV0enBqbm1faFo0clNqSUxnSkpBYkJvLVdvZm1QQTVhcFZNTFEySmtoN1Z1Ukk0?oc=5",
+      "published_at": "2026-11-30T11:38:24Z",
+      "title_original": "Japan imposes final anti-dumping duties on hot-dip galvanised steel imports from South Korea, China",
+      "first_seen": "2026-12-01T08:45:27Z",
+      "last_seen": "2026-12-01T08:45:27Z",
+      "source": {
+        "id": "rss",
+        "name": "BigMint",
+        "kind": "news",
+        "official": false
+      },
+      "category": "贸易救济",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-11-30",
+      "source_excerpt": "Japan imposes final anti-dumping duties on hot-dip galvanised steel imports from South Korea, China BigMint",
+      "needs_translation": true,
+      "title_zh": "Japan imposes final anti-dumping duties on hot-dip galvanised steel imports from South Korea, China",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "bcb80723ebc982fc",
+      "related_reviews": []
+    },
+    {
+      "id": "ce8f01bb54db90be7d0c",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOREtyNFFQd0N5ZFVXQm52aFgyakx1V1lZYmpSMUpxVFVxLXlZQlYyT1l2aWZQcXJ2VllxY2lPVXJmdUtteS1nU19PVWtrcXV1WmxYZ3B2RjFLTkkzeHlnbU4zWkJmVllrZzRzbG95MHdXbHlmZmtYRFpJeEpkLTF2WlZWQ1p1WGtuQ3VjNnNGSHFkMC1wTERrUk5zbDhPTmxZM1J6WVFEVm4tdmpGQUVkc2E4WDRIZXpENTZJ?oc=5",
+      "published_at": "2026-11-30T08:02:43Z",
+      "title_original": "Japan to impose anti-dumping duties on galvanized steel from China and South Korea",
+      "first_seen": "2026-12-01T08:45:27Z",
+      "last_seen": "2026-12-01T08:45:27Z",
+      "source": {
+        "id": "rss",
+        "name": "SteelRadar",
+        "kind": "news",
+        "official": false
+      },
+      "category": "贸易救济",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-11-30",
+      "source_excerpt": "Japan to impose anti-dumping duties on galvanized steel from China and South Korea SteelRadar",
+      "needs_translation": true,
+      "title_zh": "Japan to impose anti-dumping duties on galvanized steel from China and South Korea",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "947d27434f3db413",
+      "related_reviews": []
+    },
+    {
+      "id": "d1f92cb98e621524e45d",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZFNNRDhYdnpIcUtGdWNQa0NWUEVrdllDdklqRFVVWHM3dDFPRURLUGNaNWlpczdlOWtXM3BoenhUZ2xvUmJEZzZFYWxBdHR0WmxnTlhMWTRvY3dvRlBpT24wdXBiNWtDRndOZ2RocjdxN3RJR0dRVGxBcV9HRzJ3ckhUZjJ3S0hRclB0VG1mVHlrUQ?oc=5",
+      "published_at": "2026-11-28T10:08:34Z",
+      "title_original": "3 U.S. Steel Stocks With Tariff Support Investors Should Watch",
+      "first_seen": "2026-12-01T08:45:27Z",
+      "last_seen": "2026-12-01T08:45:27Z",
+      "source": {
+        "id": "rss",
+        "name": "Yahoo Finance",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-11-28",
+      "source_excerpt": "3 U.S. Steel Stocks With Tariff Support Investors Should Watch Yahoo Finance",
+      "needs_translation": true,
+      "title_zh": "3 U.S. Steel Stocks With Tariff Support Investors Should Watch",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "bbdeb4c7605ac8e6",
+      "related_reviews": []
+    },
+    {
+      "id": "b246a2402cf69416e28e",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84djhtTFJXcUFrSG1OVGlBaWFZTWpjOHdDVF90NVdZX3lrOGp5WVo0bjZFUjQybG14M1ZBN1lwM1ktWkNLZmdmeWVQT1hUT1JGVlhNTmhIdGlRMklHZzZKX2JucDNFSkZPUko2REpWbGpCdHhINGc?oc=5",
+      "published_at": "2026-11-27T08:05:00Z",
+      "title_original": "Taiwan's China Steel Posts NT$612 Million October Pretax Profit, Up 5% M/M; First 10 Months Swing to NT$4.914 Billion Profit",
+      "first_seen": "2026-12-01T08:45:27Z",
+      "last_seen": "2026-12-01T08:45:27Z",
+      "source": {
+        "id": "rss",
+        "name": "BigGo Finance",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-11-27",
+      "source_excerpt": "Taiwan's China Steel Posts NT$612 Million October Pretax Profit, Up 5% M/M; First 10 Months Swing to NT$4.914 Billion Profit BigGo Finance",
+      "needs_translation": true,
+      "title_zh": "Taiwan's China Steel Posts NT$612 Million October Pretax Profit, Up 5% M/M; First 10 Months Swing to NT$4.914 Billion Profit",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "773a9fee28cf16e5",
+      "related_reviews": []
+    },
+    {
+      "id": "f3a5d5ac9e21854d66ae",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQamU5RDJWcUh2bDZzYzVGZzlGLXJqem16dlBnUXNZR1J5RFhtTDRxYzY5U0YyZmg0MHdfaXNJT1AwY1AtSEpNTklXLWVRQjZ0WHFPeVFsVWxKSWVpZVZTeEpXTXZNTTVMZDVxR3RQX2o5OHUtR3FyV3BhXzByZnNiYVE5ckRlZXZ1Z1c2ay1mamJYYTZlMHpvNzJ2b0ZPemU1Z0dBY01R?oc=5",
+      "published_at": "2026-11-26T13:50:57Z",
+      "title_original": "Greer signals room for Canada in any change to U.S. auto and steel tariffs",
+      "first_seen": "2026-12-01T08:45:27Z",
+      "last_seen": "2026-12-01T08:45:27Z",
+      "source": {
+        "id": "rss",
+        "name": "The Hub | More Signal. Less Noise.",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-11-26",
+      "source_excerpt": "Greer signals room for Canada in any change to U.S. auto and steel tariffs The Hub | More Signal. Less Noise.",
+      "needs_translation": true,
+      "title_zh": "Greer signals room for Canada in any change to U.S. auto and steel tariffs",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "f7faed105eeb0688",
+      "related_reviews": []
+    }
+  ],
   "blocked_items": [
     {
       "id": "9fd198c5d1d2167aeef0",
@@ -102,7 +271,7 @@
       "published_at": "2026-11-26T11:22:04Z",
       "title_original": "Trump tariff plan hits steel and wind",
       "first_seen": "2026-11-26T17:20:43Z",
-      "last_seen": "2026-12-01T03:15:23Z",
+      "last_seen": "2026-12-01T08:45:27Z",
       "source": {
         "id": "rss",
         "name": "Heavy Lift & Project Forwarding International",
@@ -132,7 +301,7 @@
       "published_at": "2026-11-25T21:17:34Z",
       "title_original": "Section 301 tariff decisions disappoint AISI",
       "first_seen": "2026-11-25T21:59:58Z",
-      "last_seen": "2026-11-26T17:20:43Z",
+      "last_seen": "2026-12-01T08:45:27Z",
       "source": {
         "id": "rss",
         "name": "Steel Market Update",
@@ -556,5 +725,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-12-02T20:34:30Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "work_fingerprint": "9d9630eef76863df1412"
 }
