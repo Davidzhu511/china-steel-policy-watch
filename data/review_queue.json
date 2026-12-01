@@ -1,10 +1,114 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-30T19:45:19Z",
-  "pending_count": 18,
-  "actionable_count": 0,
+  "generated_at": "2026-12-01T03:15:23Z",
+  "pending_count": 22,
+  "actionable_count": 4,
   "blocked_count": 18,
-  "items": [],
+  "items": [
+    {
+      "id": "b8e3df4fd57a4cfaa111",
+      "url": "https://eur-lex.europa.eu/./legal-content/AUTO?uri=OJ%3AC_202605750",
+      "published_at": "2026-11-30T23:00:00Z",
+      "title_original": "P10_TA(2026)0170 – Negative trade-related effects of global overcapacity on the Union steel market – European Parliament legislative resolution of 19 May 2026 on the proposal for a regulation of the European Parliament and of the Council addressing the negative trade-related effects of global overcapacity on the Union steel market (COM(2025)0726 – C10-0245/2025 – 2025/0726(COD)) (Ordinary legislative procedure: first reading)",
+      "first_seen": "2026-12-01T03:15:23Z",
+      "last_seen": "2026-12-01T03:15:23Z",
+      "source": {
+        "id": "eurlex",
+        "name": "EUR-Lex / 欧盟官方公报",
+        "kind": "official-law",
+        "official": true
+      },
+      "category": "法规与正式文件",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-11-30",
+      "source_excerpt": "",
+      "needs_translation": true,
+      "title_zh": "P10_TA(2026)0170 – Negative trade-related effects of global overcapacity on the Union steel market – European Parliament legislative resolution of 19 May 2026 on the proposal for a regulation of the European Parliament and of the Council addressing the negative trade-related effects of global overcapacity on the Union steel market (COM(2025)0726 – C10-0245/2025 – 2025/0726(COD)) (Ordinary legislative procedure: first reading)",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "f8e38c10b7b8618b",
+      "related_reviews": [
+        {
+          "url": "https://eur-lex.europa.eu/eli/reg/2026/1384/oj/eng",
+          "published_at": "2026-06-24T00:00:00Z",
+          "title_zh": "欧盟钢铁新规2026/1384：10月起须提供熔炼与浇铸国证明",
+          "evidence_url": "https://eur-lex.europa.eu/eli/reg/2026/1384/oj/eng"
+        }
+      ]
+    },
+    {
+      "id": "7b1befcb3dc33b66be1b",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ0lfYUc4NFlDcTJSeXNhRGtoajgwN09xNklTUGw2blJ3TVRmNDB5aXdXUlRsdnZQbU9UQkpIdDllZTJhemdINGJ5Wk5wM2p6TEJBbmtmUTV3dGFrb2JoMnVLTmRUbzZZWXVEUGlNNjlhSDFhLTM3U2pUYXZLWEdwX0xiT0N5d05YTGRfSHpsZW1SWl81STJYRGFUZVF6SDZNa21GUko3Y004WTNnRHVwWElTNUE?oc=5",
+      "published_at": "2026-11-30T13:33:10Z",
+      "title_original": "UK-EU ETS linking: what are the economic benefits and what comes next?",
+      "first_seen": "2026-12-01T03:15:23Z",
+      "last_seen": "2026-12-01T03:15:23Z",
+      "source": {
+        "id": "rss",
+        "name": "The London School of Economics and Political Science",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-11-30",
+      "source_excerpt": "UK-EU ETS linking: what are the economic benefits and what comes next? The London School of Economics and Political Science",
+      "needs_translation": true,
+      "title_zh": "UK-EU ETS linking: what are the economic benefits and what comes next?",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "d72c82b7da6a08c9",
+      "related_reviews": []
+    },
+    {
+      "id": "7aa2d828ce30773c28b7",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMlpkSkVlQWxLb1o1UjhpMW9XdngtNVN4MmV4NkdVVnVINHRwTDRGQjZkeXVpeVBGV3lRR2RZci11NGJrRER4ZVNjUkxaeTFFZWZmZHlpMDh3YnpoNFRiall0U1RyREloX3loOTNuOXpnWHRkUmNlYjMyYXZYa1RuUXl4ZVB6dlE3RkNvMS1WYlNJbGRHTXc?oc=5",
+      "published_at": "2026-11-27T16:08:50Z",
+      "title_original": "WindEurope warns on extending CBAM to wind products",
+      "first_seen": "2026-12-01T03:15:23Z",
+      "last_seen": "2026-12-01T03:15:23Z",
+      "source": {
+        "id": "rss",
+        "name": "Renewables Now",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-11-27",
+      "source_excerpt": "WindEurope warns on extending CBAM to wind products Renewables Now",
+      "needs_translation": true,
+      "title_zh": "WindEurope warns on extending CBAM to wind products",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "81d40cd7d01044bf",
+      "related_reviews": []
+    },
+    {
+      "id": "5f8a1b2ee60fb6f9cc64",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbU9QNUJsOFNNS0p0cGwzWGVrNHVYWDNuemV3cEdhcWtBbUQwQTNWUVJwblIyM01JT1NjczJoaHNOWVhXZm9Xa3dnLW42Mi1QM0hiTzZ6V1VGZUFySWhWUXBXeGtPNFdSUHh2dkZvaXA1a2RKMHRuTW41SmVQZUJlNmVISTlBdWhZZm9aVFRGZUd0N2I5THk1dWZCdUJCOWZjX0ZudmVITmVvY2M3cTA2b255cU5wQQ?oc=5",
+      "published_at": "2026-11-27T08:01:32Z",
+      "title_original": "China Steel Report NT$612 Million Before-Tax Profit in October",
+      "first_seen": "2026-12-01T03:15:23Z",
+      "last_seen": "2026-12-01T03:15:23Z",
+      "source": {
+        "id": "rss",
+        "name": "www.marketscreener.com",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-11-27",
+      "source_excerpt": "China Steel Report NT$612 Million Before-Tax Profit in October www.marketscreener.com",
+      "needs_translation": true,
+      "title_zh": "China Steel Report NT$612 Million Before-Tax Profit in October",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "fb7a3b6dc41382c9",
+      "related_reviews": []
+    }
+  ],
   "blocked_items": [
     {
       "id": "9fd198c5d1d2167aeef0",
@@ -12,7 +116,7 @@
       "published_at": "2026-11-30T09:31:52Z",
       "title_original": "Steel tariffs don’t make a single kilowatt-hour cheaper",
       "first_seen": "2026-11-30T19:45:19Z",
-      "last_seen": "2026-11-30T19:45:19Z",
+      "last_seen": "2026-12-01T03:15:23Z",
       "source": {
         "id": "rss",
         "name": "Steel and Stainless Steel News",
@@ -102,7 +206,7 @@
       "published_at": "2026-11-26T11:22:04Z",
       "title_original": "Trump tariff plan hits steel and wind",
       "first_seen": "2026-11-26T17:20:43Z",
-      "last_seen": "2026-11-30T19:45:19Z",
+      "last_seen": "2026-12-01T03:15:23Z",
       "source": {
         "id": "rss",
         "name": "Heavy Lift & Project Forwarding International",
@@ -556,5 +660,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-12-02T20:34:30Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "work_fingerprint": "fada818c04b809ace403"
 }
