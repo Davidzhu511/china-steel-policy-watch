@@ -3,13 +3,13 @@
   "items": [
     {
       "id": "141900fdc1a738d0181b",
-      "title_zh": "Carbon border adjustment mechanism: Council and Parliament strike deal on stronger rules",
-      "title_en": "Carbon border adjustment mechanism: Council and Parliament strike deal on stronger rules",
+      "title_zh": "欧盟就CBAM扩围达成临时政治协议，拟于2028年1月1日纳入417项下游商品",
+      "title_en": "EU reaches provisional CBAM deal to add 417 downstream goods from 1 January 2028",
       "title_original": "Carbon border adjustment mechanism: Council and Parliament strike deal on stronger rules",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "欧盟理事会12月1日宣布，理事会与欧洲议会就修订CBAM达成临时政治协议，拟自2028年1月1日起纳入417项下游商品，重点涉及含较多钢铁或铝、仅经轻度加工或组装的制品。较此前的三方谈判阶段，官方已确认协议范围总数及拟适用日期。协议还加强对规避行为以及通过重新分配高、低排放产品来规避碳成本的监管，拟在特定市场异常情形及部分欧盟最外围地区设置受限豁免安排。拟从2028年7月1日起，CBAM范围内的远程销售不论金额均须交证，由卖方负责。协议仍需两机构正式通过，技术定稿后将公布全文和商品清单。",
+      "summary_en": "On 1 December, the Council announced a provisional political agreement with Parliament on adding 417 downstream goods to CBAM from 1 January 2028. It targets goods with substantial iron, steel or aluminium content that undergo only minor processing or assembly. The deal strengthens anti-circumvention controls and provides for narrowly framed exemptions. From 1 July 2028 it would make sellers responsible for surrendering certificates for in-scope distance sales regardless of value. The product list and full legal text will follow technical finalisation. Formal adoption by both institutions is pending.",
+      "impact_zh": "对预计2028年起入欧的钢制部件及轻加工制品，先让进口商清点成品CN税号、用钢用铝物料和供应商排放资料，并在跨期合同中约定数据交付和新增成本分担。待正式附件核对具体货品，再将扩围计入报价。板坯、板卷等已纳入CBAM的订单继续按现行规则核算。",
+      "impact_en": "For steel components and lightly processed products expected to enter the EU from 2028, map finished-product CN codes and collect steel and aluminium input and emissions data with importers. Agree on data delivery and incremental cost allocation for contracts spanning the change. Update pricing once the legal annex confirms product coverage. Continue using existing CBAM rules for covered slabs and flat steel.",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOb3dud1NSd214RzhtUDV4WjFlRk9DeDVZd0lEVnpPWVEyUWYwTjdJOWVSS25QWTBqenU2UnV1OG5oVk50Y3JLZWFUQ1lRSXU1Z09Mckw1MUdkdEowd3pVREhweHVIV2s3dlVvb1JLSEhhUFIycE1Uel9VVGN6dlNKaV9yMVFzX0FfSE1UUG90Mm00d2Z0aGJKa280aFVucXExU1M2ekFMNWJjYXdhanBfbE0tTVBxSUIwWXYwMm5jTkt1R1Q3eG1HTXpidDJjU2R1VUw4aDdpTnYwemtZUjdjVnJEX2c2bE01Z0pJ?oc=5",
       "published_at": "2026-12-01T05:14:53Z",
       "source_published_date": "2026-12-01",
@@ -22,16 +22,28 @@
       "country": "全球",
       "region": "全球",
       "category": "碳与环保",
-      "status": "新闻",
-      "importance": "中",
+      "status": "官方核验／临时政治协议",
+      "importance": "高",
       "products": [],
       "products_en": [],
-      "tags": [],
-      "tags_en": [],
+      "tags": [
+        "欧盟",
+        "CBAM",
+        "钢铝下游",
+        "反规避",
+        "2028年"
+      ],
+      "tags_en": [
+        "EU",
+        "CBAM",
+        "downstream steel and aluminium",
+        "anti-circumvention",
+        "2028"
+      ],
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-01T08:45:27Z",
       "last_seen": "2026-12-01T08:45:27Z",
       "source_excerpt": "Carbon border adjustment mechanism: Council and Parliament strike deal on stronger rules Council, European Union",
@@ -42,49 +54,23 @@
         "model": "Helsinki-NLP/opus-mt-en-zh",
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-12-01T08:47:04Z"
-      }
-    },
-    {
-      "id": "ba024425e4213b5cfb82",
-      "title_zh": "EU opens trilogue talks on expanding CBAM to over 400 steel and aluminium products",
-      "title_en": "EU opens trilogue talks on expanding CBAM to over 400 steel and aluminium products",
-      "title_original": "EU opens trilogue talks on expanding CBAM to over 400 steel and aluminium products",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWGhxMUxya2Jfc01OTVZWcWJHdHFyY1lZZHNXTG5jZ0hZcHZ0LXRnNnpzOU9JWXNic1E2cEsxNDN6T1ZMajVPYkZ3bHlUNzBfcW5oTThyZmd4dE1INXNFWTlhaWhod2FfdmpSTjNFWUxPM0RSOERLQnhidzFZaGU5cHpyQTZPN1prOEtVN2NkcG1HdkVQY29MbVZLNFBCT3ZKdEM2UWtaSDd4TXEyUE93b0lldDhSSHNwSkh6OE9yU3NESXc1VTJYN29VSlNFQXZWYURiNTM2VFRReURVZFlNdFl0cHJKVmdUNVlqSjRn?oc=5",
-      "published_at": "2026-12-01T02:04:00Z",
-      "source_published_date": "2026-12-01",
-      "source": {
-        "id": "rss",
-        "name": "Shanghai Metals Market",
-        "kind": "news",
-        "official": false
       },
-      "country": "全球",
-      "region": "全球",
-      "category": "碳与环保",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-01T08:45:27Z",
-      "last_seen": "2026-12-01T08:45:27Z",
-      "source_excerpt": "EU opens trilogue talks on expanding CBAM to over 400 steel and aluminium products Shanghai Metals Market",
-      "machine_translation": {
-        "title_zh": "欧盟开启关于将CBAM扩大到400钢和铝制品的三轮会谈",
-        "excerpt_zh": "欧盟开启关于将CBAM扩大到400钢和铝制品的三轮会谈",
-        "fingerprint": "773cccbac81191c81e0bfe7269ec1ba7d6ef60763f4e19f1a71bb82ae8b69d0b",
-        "model": "Helsinki-NLP/opus-mt-en-zh",
-        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
-        "translated_at": "2026-12-01T08:47:05Z"
+      "coverage": "核对欧盟理事会12月1日公告、欧洲议会程序2025/0419(COD)（https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025%2F0419%28COD%29）及SMM谈判报道（https://news.metal.com/newscontent/C5YHBQ7XOJCAYO5XDLKPLGZDVGWXWK5QM6AJICI-eu-opens-trilogue-talks-on-expanding-cbam-to-over-400-steel-and-aluminium-products）。SMM的422项来自谈判提案汇总，理事会公告列出的协议数字为417项。公告明确完整产品表将在技术定稿后公开，现阶段未逐项确认新增CN税号。",
+      "follow_up": "跟踪协议定稿、正式通过和产品附件，按成品CN税号复核钢铁下游订单。",
+      "evidence_url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules/",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-01T15:20:37Z",
+      "related_sources": [
+        {
+          "name": "Shanghai Metals Market",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWGhxMUxya2Jfc01OTVZWcWJHdHFyY1lZZHNXTG5jZ0hZcHZ0LXRnNnpzOU9JWXNic1E2cEsxNDN6T1ZMajVPYkZ3bHlUNzBfcW5oTThyZmd4dE1INXNFWTlhaWhod2FfdmpSTjNFWUxPM0RSOERLQnhidzFZaGU5cHpyQTZPN1prOEtVN2NkcG1HdkVQY29MbVZLNFBCT3ZKdEM2UWtaSDd4TXEyUE93b0lldDhSSHNwSkh6OE9yU3NESXc1VTJYN29VSlNFQXZWYURiNTM2VFRReURVZFlNdFl0cHJKVmdUNVlqSjRn?oc=5"
+        }
+      ],
+      "source_translation": {
+        "title_zh": "欧盟理事会与欧洲议会就强化碳边境调节机制达成协议",
+        "translated_at": "2026-12-01T15:20:37Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
@@ -297,13 +283,13 @@
     },
     {
       "id": "a72420070bfb9cf07a0d",
-      "title_zh": "Japan imposes final anti-dumping duties on hot-dip galvanised steel imports from South Korea, China",
-      "title_en": "Japan imposes final anti-dumping duties on hot-dip galvanised steel imports from South Korea, China",
+      "title_zh": "日本对中韩热镀锌钢板带作出终裁，12月3日起延续29.2%至55.3%反倾销税",
+      "title_en": "Japan sets definitive anti-dumping duties of 29.2%–55.3% on Chinese and Korean hot-dip galvanised steel from 3 December",
       "title_original": "Japan imposes final anti-dumping duties on hot-dip galvanised steel imports from South Korea, China",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "日本财务省11月27日公告，内阁决定对原产于中国（不含香港、澳门）及韩国的涉案热镀锌钢卷、板及带延续反倾销税。拟12月2日公布政令，终裁期为2026年12月3日至2031年12月2日，税率与8月8日起的临时措施一致。11月20日财务省附件列中国一般税率55.3%，鞍钢、武钢、冠县创盛、天津轧一、宝钢股份、宝钢湛江、本钢浦项冷轧、本钢板材和包钢稀土钢板九家列名生产商50.1%。韩国浦项29.2%，SeAH Coated Metal及Dongkuk Coated Metal各30.6%，其余38.0%。调查参考税号7210.49、7212.30、7225.92及7226.99。日本海关调查说明列明，波纹板、符合条件的合金化热镀锌板（镀层铁含量至少7%）、达到所列镁铝或铝基合金镀层条件的产品排除。特定合金钢另有排除项，最终排除条款及报关细分代码须以12月2日政令及海关文件复核。",
+      "summary_en": "On 27 November Japan’s Ministry of Finance announced a Cabinet decision on in-scope hot-dip galvanised coil, sheet and strip from China excluding Hong Kong and Macao, and from South Korea. The order is scheduled for publication on 2 December. The definitive period runs from 3 December 2026 to 2 December 2031, at the same rates as the provisional measures in place since 8 August. The 20 November official annex lists China at 55.3%, with nine named producers at 50.1%. For Korea it lists POSCO at 29.2%, SeAH Coated Metal and Dongkuk Coated Metal at 30.6%, and other suppliers at 38.0%. The investigated subheadings are 7210.49, 7212.30, 7225.92 and 7226.99. Japan Customs’ investigation scope excludes corrugated steel, qualifying galvannealed products and specified alloy coatings, with further exclusions for certain alloy steels. Check the definitive order for legal scope and codes.",
+      "impact_zh": "日本在途卷板优先核对预计进口申报日、实际生产厂、镀层成分及日本海关税号。对首钢京唐、迁安生产的涉案货物，公开附件未列单独税率，报价暂按中国一般税率55.3%核算，并请日本进口商确认最终规则与具体货物适用性。含硼热镀锌钢可能落入合金钢调查税号，应按成分及镀层规格判断。对8月8日以来缴纳临时税的货物，核查最终结算方式，勿在合同中将临时税和最终税作为两项费用重复计提。",
+      "impact_en": "For Japan-bound flat steel, have the importer confirm expected entry dates, the producer, coating chemistry and the Japanese tariff line. Shougang Jingtang and Qian’an do not appear in the named-producer annex. Budget at the 55.3% residual rate for their in-scope shipments pending the importer’s confirmation. Check boron-bearing products against alloy-steel and coating criteria. Reconcile provisional duties paid since 8 August with the definitive assessment.",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZFNCSWN2Ry1xV3dXRDFOcnZVOTVOMkUtYzBHSHhkdE9UQ0tUWlBwOVZqcEhxc1RKcnZGREZIa1RWUXVkdXhoVmxHSWhMZ1N3SlVEOERSOFA5U01EODJraVBLVS1qTHBuZmFSU3RBRnZiT1F2SC1ZYzU0QXR1OHNYd3l6NHd2TmZ0YjM0SVE0d3dCVHRpSFc2MEpDZUtHNWotamdQUjNQZ043Zlh6cWV0enBqbm1faFo0clNqSUxnSkpBYkJvLVdvZm1QQTVhcFZNTFEySmtoN1Z1Ukk0?oc=5",
       "published_at": "2026-11-30T11:38:24Z",
       "source_published_date": "2026-11-30",
@@ -316,19 +302,48 @@
       "country": "全球",
       "region": "全球",
       "category": "贸易救济",
-      "status": "新闻",
-      "importance": "中",
+      "status": "官方核验／内阁决定",
+      "importance": "高",
       "products": [],
       "products_en": [],
-      "tags": [],
-      "tags_en": [],
+      "tags": [
+        "日本",
+        "中国",
+        "韩国",
+        "热镀锌板卷",
+        "反倾销"
+      ],
+      "tags_en": [
+        "Japan",
+        "China",
+        "South Korea",
+        "hot-dip galvanised flat steel",
+        "anti-dumping"
+      ],
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-01T08:45:27Z",
       "last_seen": "2026-12-01T08:45:27Z",
-      "source_excerpt": "Japan imposes final anti-dumping duties on hot-dip galvanised steel imports from South Korea, China BigMint"
+      "source_excerpt": "Japan imposes final anti-dumping duties on hot-dip galvanised steel imports from South Korea, China BigMint",
+      "coverage": "核对日本财务省11月27日终裁公告（日文和英文，https://www.mof.go.jp/english/policy/customs_tariff/traderemedy/20261127-1_e.html）、11月20日企业税率附件（https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_tokusyu/material/20261120/kanb20261120siryo1-1.pdf）、财务省调查摘要（https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_tokusyu/material/20261120/kanb20261120siryo2-2.pdf）及日本海关调查范围和产品排除（https://www.customs.go.jp/english/traderemedy/youyuuaen_e.html）。BigMint可确认报道标题和日期（https://www.bigmint.co/insights/detail/japan-imposes-final-anti-dumping-duties-on-hot-dip-galvanised-steel-imports-from-south-korea-china-813380）。暂行报关细分代码为7210.49-030、7212.30-020、7225.92-930、7226.99-912（https://bbs.naccscenter.com/docs/2026080700041/）。具体最终政令和报关实施文件待按公布版本核对。",
+      "follow_up": "核查日本12月2日政令、12月3日生效的进口申报及企业识别规则。",
+      "evidence_url": "https://www.mof.go.jp/policy/customs_tariff/trade/plan/futou/ka20261127-1.html",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-01T15:20:37Z",
+      "related_sources": [
+        {
+          "name": "SteelRadar",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOREtyNFFQd0N5ZFVXQm52aFgyakx1V1lZYmpSMUpxVFVxLXlZQlYyT1l2aWZQcXJ2VllxY2lPVXJmdUtteS1nU19PVWtrcXV1WmxYZ3B2RjFLTkkzeHlnbU4zWkJmVllrZzRzbG95MHdXbHlmZmtYRFpJeEpkLTF2WlZWQ1p1WGtuQ3VjNnNGSHFkMC1wTERrUk5zbDhPTmxZM1J6WVFEVm4tdmpGQUVkc2E4WDRIZXpENTZJ?oc=5"
+        }
+      ],
+      "source_translation": {
+        "title_zh": "日本决定对韩国和中国进口热镀锌钢材征收最终反倾销税",
+        "translated_at": "2026-12-01T15:20:37Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "9fd198c5d1d2167aeef0",
@@ -385,49 +400,6 @@
         "translated_at": "2026-11-30T20:35:22Z",
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
-      }
-    },
-    {
-      "id": "ce8f01bb54db90be7d0c",
-      "title_zh": "Japan to impose anti-dumping duties on galvanized steel from China and South Korea",
-      "title_en": "Japan to impose anti-dumping duties on galvanized steel from China and South Korea",
-      "title_original": "Japan to impose anti-dumping duties on galvanized steel from China and South Korea",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOREtyNFFQd0N5ZFVXQm52aFgyakx1V1lZYmpSMUpxVFVxLXlZQlYyT1l2aWZQcXJ2VllxY2lPVXJmdUtteS1nU19PVWtrcXV1WmxYZ3B2RjFLTkkzeHlnbU4zWkJmVllrZzRzbG95MHdXbHlmZmtYRFpJeEpkLTF2WlZWQ1p1WGtuQ3VjNnNGSHFkMC1wTERrUk5zbDhPTmxZM1J6WVFEVm4tdmpGQUVkc2E4WDRIZXpENTZJ?oc=5",
-      "published_at": "2026-11-30T08:02:43Z",
-      "source_published_date": "2026-11-30",
-      "source": {
-        "id": "rss",
-        "name": "SteelRadar",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "贸易救济",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-01T08:45:27Z",
-      "last_seen": "2026-12-01T08:45:27Z",
-      "source_excerpt": "Japan to impose anti-dumping duties on galvanized steel from China and South Korea SteelRadar",
-      "machine_translation": {
-        "title_zh": "日本对中国和韩国的镀锌钢征收反倾销税",
-        "excerpt_zh": "日本对中国和韩国钢拉达尔的镀锌钢征收反倾销税",
-        "fingerprint": "3fc39e538ba53a9bdfd7f51566ac69b4562ed6fcf3ff1f2aedc2086819855904",
-        "model": "Helsinki-NLP/opus-mt-en-zh",
-        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
-        "translated_at": "2026-12-01T08:47:07Z"
       }
     },
     {
@@ -829,49 +801,6 @@
       }
     },
     {
-      "id": "d1f92cb98e621524e45d",
-      "title_zh": "3 U.S. Steel Stocks With Tariff Support Investors Should Watch",
-      "title_en": "3 U.S. Steel Stocks With Tariff Support Investors Should Watch",
-      "title_original": "3 U.S. Steel Stocks With Tariff Support Investors Should Watch",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZFNNRDhYdnpIcUtGdWNQa0NWUEVrdllDdklqRFVVWHM3dDFPRURLUGNaNWlpczdlOWtXM3BoenhUZ2xvUmJEZzZFYWxBdHR0WmxnTlhMWTRvY3dvRlBpT24wdXBiNWtDRndOZ2RocjdxN3RJR0dRVGxBcV9HRzJ3ckhUZjJ3S0hRclB0VG1mVHlrUQ?oc=5",
-      "published_at": "2026-11-28T10:08:34Z",
-      "source_published_date": "2026-11-28",
-      "source": {
-        "id": "rss",
-        "name": "Yahoo Finance",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "配额与关税",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-01T08:45:27Z",
-      "last_seen": "2026-12-01T08:45:27Z",
-      "source_excerpt": "3 U.S. Steel Stocks With Tariff Support Investors Should Watch Yahoo Finance",
-      "machine_translation": {
-        "title_zh": "3 美国钢铁股票 与关税支持投资者 应该观察",
-        "excerpt_zh": "3 美国钢铁股票 与关税支持投资者 应该观察雅虎金融",
-        "fingerprint": "ad8a1ce452ae729f3984aa6090651160f48ce7ae2e7d75f83bca8c6794c49cfe",
-        "model": "Helsinki-NLP/opus-mt-en-zh",
-        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
-        "translated_at": "2026-12-01T08:47:07Z"
-      }
-    },
-    {
       "id": "7aa2d828ce30773c28b7",
       "title_zh": "WindEurope呼吁先完成影响评估，再分阶段将复杂风电产品纳入CBAM",
       "title_en": "WindEurope urges impact assessment and phased CBAM treatment for complex wind products",
@@ -1190,41 +1119,6 @@
       "review_coverage": "核对中国煤炭资源网11月27日首页周报栏目及许昌资源新闻转载，保留巴西项目规模和两地投产时间的待核状态。"
     },
     {
-      "id": "b246a2402cf69416e28e",
-      "title_zh": "Taiwan's China Steel Posts NT$612 Million October Pretax Profit, Up 5% M/M; First 10 Months Swing to NT$4.914 Billion Profit",
-      "title_en": "Taiwan's China Steel Posts NT$612 Million October Pretax Profit, Up 5% M/M; First 10 Months Swing to NT$4.914 Billion Profit",
-      "title_original": "Taiwan's China Steel Posts NT$612 Million October Pretax Profit, Up 5% M/M; First 10 Months Swing to NT$4.914 Billion Profit",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84djhtTFJXcUFrSG1OVGlBaWFZTWpjOHdDVF90NVdZX3lrOGp5WVo0bjZFUjQybG14M1ZBN1lwM1ktWkNLZmdmeWVQT1hUT1JGVlhNTmhIdGlRMklHZzZKX2JucDNFSkZPUko2REpWbGpCdHhINGc?oc=5",
-      "published_at": "2026-11-27T08:05:00Z",
-      "source_published_date": "2026-11-27",
-      "source": {
-        "id": "rss",
-        "name": "BigGo Finance",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "市场与产能",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-01T08:45:27Z",
-      "last_seen": "2026-12-01T08:45:27Z",
-      "source_excerpt": "Taiwan's China Steel Posts NT$612 Million October Pretax Profit, Up 5% M/M; First 10 Months Swing to NT$4.914 Billion Profit BigGo Finance"
-    },
-    {
       "id": "5f8a1b2ee60fb6f9cc64",
       "title_zh": "台湾中钢10月自结合并税前利润6.118亿新台币，钢品销量68.48万吨",
       "title_en": "Taiwan’s China Steel reports October preliminary pretax profit of NT$611.8 million and steel sales of 684,826 tonnes",
@@ -1270,6 +1164,12 @@
       "evidence_url": "https://www.csc.com.tw/csc/ss/fin/fin.html",
       "review_method": "source_checked",
       "reviewed_at": "2026-12-01T08:03:58Z",
+      "related_sources": [
+        {
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84djhtTFJXcUFrSG1OVGlBaWFZTWpjOHdDVF90NVdZX3lrOGp5WVo0bjZFUjQybG14M1ZBN1lwM1ktWkNLZmdmeWVQT1hUT1JGVlhNTmhIdGlRMklHZzZKX2JucDNFSkZPUko2REpWbGpCdHhINGc?oc=5"
+        }
+      ],
       "source_translation": {
         "title_zh": "台湾中钢公布10月税前利润约6.12亿新台币",
         "translated_at": "2026-12-01T08:03:58Z",
@@ -1428,13 +1328,13 @@
     },
     {
       "id": "f3a5d5ac9e21854d66ae",
-      "title_zh": "Greer signals room for Canada in any change to U.S. auto and steel tariffs",
-      "title_en": "Greer signals room for Canada in any change to U.S. auto and steel tariffs",
+      "title_zh": "美国贸易代表称关税调整会考虑加拿大，美加钢铝与汽车谈判仍无具体方案",
+      "title_en": "Greer signals room for Canada in any tariff revisions; no steel terms announced",
       "title_original": "Greer signals room for Canada in any change to U.S. auto and steel tariffs",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "The Hub于11月26日报道，美国贸易代表格里尔11月25日在CNBC访谈表示，若调整北美汽车、钢铁和铝关税，新安排需要符合美国利益并顾及加拿大。双方仍讨论这些行业，报道未给出获批安排、拟豁免范围、税率或执行日期。",
+      "summary_en": "The Hub reported on 26 November that USTR Jamieson Greer said in a 25 November CNBC interview that any changes to North American auto, steel and aluminium tariffs would have to serve US interests while accommodating Canada. The comments specified no approved terms, product exclusions, rates or effective dates.",
+      "impact_zh": "涉及北美的钢材报价继续按订单适用的美国税号、原产地及现行第232条规则核算。若后续出现加拿大原产货物的区别待遇，再按正式文件评估对北美采购及竞争报价的影响。",
+      "impact_en": "For North American steel quotes, use the order-specific US tariff line, origin and tariff rules in force. Reassess procurement and competitive pricing if a formal measure changes treatment for Canadian-origin goods.",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQamU5RDJWcUh2bDZzYzVGZzlGLXJqem16dlBnUXNZR1J5RFhtTDRxYzY5U0YyZmg0MHdfaXNJT1AwY1AtSEpNTklXLWVRQjZ0WHFPeVFsVWxKSWVpZVZTeEpXTXZNTTVMZDVxR3RQX2o5OHUtR3FyV3BhXzByZnNiYVE5ckRlZXZ1Z1c2ay1mamJYYTZlMHpvNzJ2b0ZPemU1Z0dBY01R?oc=5",
       "published_at": "2026-11-26T13:50:57Z",
       "source_published_date": "2026-11-26",
@@ -1447,16 +1347,26 @@
       "country": "全球",
       "region": "全球",
       "category": "配额与关税",
-      "status": "新闻",
+      "status": "报道核验／谈判表态",
       "importance": "中",
       "products": [],
       "products_en": [],
-      "tags": [],
-      "tags_en": [],
+      "tags": [
+        "美国",
+        "加拿大",
+        "钢铁关税",
+        "232条款"
+      ],
+      "tags_en": [
+        "United States",
+        "Canada",
+        "steel tariffs",
+        "Section 232"
+      ],
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-01T08:45:27Z",
       "last_seen": "2026-12-01T08:45:27Z",
       "source_excerpt": "Greer signals room for Canada in any change to U.S. auto and steel tariffs The Hub | More Signal. Less Noise.",
@@ -1467,6 +1377,16 @@
         "model": "Helsinki-NLP/opus-mt-en-zh",
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-12-01T08:47:11Z"
+      },
+      "coverage": "核对The Hub全文、Global News对同一访谈的报道（https://globalnews.ca/news/12165941/us-accommodate-canada-sectoral-tariffs-trump/）及CNBC公开视频发布信息（https://www.youtube.com/watch?v=mt9EV4BTBuE）。访谈原视频未能全文核读。美国现行钢铁关税制度另见CBP说明（https://www.help.cbp.gov/s/article/Article-1134）。",
+      "evidence_url": "https://thehub.ca/2026/11/26/greer-signals-room-for-canada-in-any-change-to-u-s-auto-and-steel-tariffs/",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-01T15:20:37Z",
+      "source_translation": {
+        "title_zh": "美国贸易代表格里尔称，调整汽车和钢铁关税时有望兼顾加拿大",
+        "translated_at": "2026-12-01T15:20:37Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
@@ -2602,6 +2522,235 @@
       "source_translation": {
         "title_zh": "本周关注美国针对中国和欧盟的关税调查",
         "translated_at": "2026-11-25T20:34:30Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
+      "id": "88165e132c38f23b54ae",
+      "title_zh": "希腊两家CBAM核查机构报告询盘增加，部分业务已排至2027年一季度",
+      "title_en": "Two Greek CBAM verifiers report rising enquiries, with some work being scheduled for Q1 2027",
+      "title_original": "CBAM verification demand builds, raising capacity concerns ahead of first annual declaration",
+      "summary_zh": "Fastmarkets采访的EmiCert和TÜV AUSTRIA Hellas表示，已收到欧盟进口商及境外生产商的核查询盘。EmiCert称来自中国、印度等市场的询盘较多，并正在安排2027年一季度核查。核查资源可能趋紧是受访机构判断，报道没有提供全欧容量统计。欧委会确认2026年度首次申报及交证截止为2027年9月30日，采用实际排放值时须由适当认可的独立核查机构核查。",
+      "summary_en": "Fastmarkets reports that EmiCert and TÜV AUSTRIA Hellas have received enquiries from EU importers and overseas producers. EmiCert reported strong interest from China and India among other markets and said it was scheduling reviews for Q1 2027. The risk of a capacity squeeze is the verifiers’ assessment. The first declaration and certificate surrender for 2026 imports are due on 30 September 2027, and actual emissions require verification by an appropriately accredited independent verifier.",
+      "impact_zh": "对需要提交实测排放的热卷、冷轧和涂镀板，尽早锁定设施、钢材前体和数据年度，与进口商确认核查机构的资质范围、现场安排和报告日期，按默认值另做报价敏感性测算。",
+      "impact_en": "For hot-rolled, cold-rolled and coated coil relying on actual emissions, agree on the installation, precursors and reporting year. Confirm accreditation scope, site-visit arrangements and reporting dates with the importer and verifier, and model the default-value exposure separately.",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVkx5dU1LMHgxaC04d3Rmcl9xSkVMdXVpNWVjMjdCZ0xMRmpFSXVWQUEzTVEtZjk3QkV4eGRhaElDYlZXc0lkb3JkNm4zdTFKbjg0MVR4c3dFcm9hQWdoNmkwM0otT3M0YnNuR0hkUS1XU0M0WlMzdlBjSGZiNUZfV2ZCRUxqTk1RbzhjUmtWVHA3NGtMVC1QNzZwR184SkdnMjRkMHVTdHNfU3IwRzFNQ0pUb2NXdU0xV1JJLXBIMlI3VGZzSzkyaA?oc=5",
+      "published_at": "2026-11-24T11:38:37Z",
+      "source_published_date": "2026-11-24",
+      "source": {
+        "id": "rss",
+        "name": "Fastmarkets",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "碳与环保",
+      "status": "新闻",
+      "importance": "中",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-11-27T21:40:21Z",
+      "last_seen": "2026-11-28T01:41:35Z",
+      "source_excerpt": "CBAM verification demand builds, raising capacity concerns ahead of first annual declaration Fastmarkets",
+      "machine_translation": {
+        "title_zh": "CBAM 核查需求增加,在第一次年度宣布之前提出了能力问题",
+        "excerpt_zh": "CBAM 核查需求增加,在第一次年度申报之前提出能力问题",
+        "fingerprint": "7f41773fdfb3a2b1e339ac26490aa74739c831da14cb1c39dd69d622557796e0",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-11-27T21:41:56Z"
+      },
+      "coverage": "核对Fastmarkets访谈全文，机构陈述和业务排期按其自述归因。法律时点及核查要求与欧委会核查页（https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-verification_en）及交流资料页核对。",
+      "evidence_url": "https://www.fastmarkets.com/insights/cbam-verification-demand-builds-raising-capacity-concerns-ahead-of-first-annual-declaration/",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-11-28T08:01:23Z",
+      "source_translation": {
+        "title_zh": "欧盟CBAM首份年度申报前核查需求升温，业界关注核查产能",
+        "translated_at": "2026-11-28T08:01:23Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
+      "id": "f7ef4b20e1c8e1b7569b",
+      "title_zh": "欧洲高耗能行业回应议会ITRE委员会表决，要求维持2030年后碳泄漏防护",
+      "title_en": "European energy-intensive industries press for post-2030 carbon leakage protection after ITRE vote",
+      "title_original": "European energy-intensive industries seek stronger carbon leakage protection under EU ETS",
+      "summary_zh": "11月19日EUROFER等行业协会发表联合声明，称欧洲议会工业、研究与能源委员会未能通过其ETS意见。行业建议保留有效的免费配额、避免触发跨行业修正系数，继续完善CBAM和出口防护并促进ETS收入再投入。11月24日SteelOrbis报道该声明；该动态发生于2030年后ETS改革的意见阶段。",
+      "summary_en": "An industry statement published by EUROFER on 19 November responded to ITRE's failure to adopt its ETS opinion. Signatories sought protection through free allocation, effective CBAM and support for exports and industrial investment. SteelOrbis reported the statement on 24 November.",
+      "impact_zh": "跟踪后续立法对欧盟钢企成本及低排放钢材采购的影响。近期欧盟清关及报价沿用适用的证书价格、核算方法与免费配额调整。",
+      "impact_en": "Track the reform for producer costs and low-emissions purchasing. Continue pricing current imports under the applicable CBAM methodology and allowance adjustment.",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQ3piWUUtMXRUQWFrdVludWlaMHN0dkZGZnl1ZmYyRldGNmI3X3BNQnpybmRWR0t3aWU3eVBvZHBLU1VVV1Q5U1h3Z2ZvaWllZ2dlRWsxakkwOTZwdHJ2cnZfeTlKVzRpVndsTGUxVjFOSXdOdTllcWZ0cVpHNkdTb2hfSV9NX3ZiS19JVGNMc2NvT1JSZ1NWd2NDRzM2SDIxbUwxOW1hdmVkbTlnWlcydU9WWEFqVEo1eFJhQkFVRVdiNUVrT2N0bU1kcDZ3N2c2UzRrbkZsTkxhZ1dVR05ZNXNfSjlYQQ?oc=5",
+      "published_at": "2026-11-24T08:20:43Z",
+      "source_published_date": "2026-11-24",
+      "source": {
+        "id": "rss",
+        "name": "SteelOrbis",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "碳与环保",
+      "status": "新闻",
+      "importance": "中",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-11-24T18:21:51Z",
+      "last_seen": "2026-11-27T01:57:29Z",
+      "source_excerpt": "European energy-intensive industries seek stronger carbon leakage protection under EU ETS SteelOrbis",
+      "machine_translation": {
+        "title_zh": "欧洲能源密集型工业在EU ETS下寻求更强有力的碳渗漏保护",
+        "excerpt_zh": "欧洲能源密集型工业在EU ETS钢铁Orbis下寻求更强有力的碳泄漏保护",
+        "fingerprint": "c001c91d98c95f8f2c4b41aaefca7aa2153ac6ded6f252978942b2ddb313044e",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-11-24T18:23:15Z"
+      },
+      "follow_up": "跟踪议会后续意见及正式文案。",
+      "coverage": "核对SteelOrbis报道与EUROFER联合声明，区分11月19日表决、行业诉求和11月24日报道日期。",
+      "evidence_url": "https://www.eurofer.eu/press-releases/europes-energy-intensive-industries-regret-ep-industry-committees-failure-to-tackle-critical-barriers-to-investment-in-the-post-2030-eu-ets-review",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-11-24T20:36:46Z",
+      "source_translation": {
+        "title_zh": "欧洲能源密集型行业呼吁加强欧盟ETS碳泄漏防护",
+        "translated_at": "2026-11-24T20:36:46Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
+      "id": "f9f20740d791b5c56af9",
+      "title_zh": "美国初裁认定越南使用中国热轧钢制车轮构成规避，保证金追溯起点为2026年3月19日",
+      "title_en": "US preliminarily finds Vietnam-finished steel wheels using Chinese hot-rolled steel circumvent China orders",
+      "title_original": "Certain Steel Wheels from the People's Republic of China: Preliminary Affirmative Determination of Circumvention of the Antidumping Duty and Countervailing Duty Orders",
+      "summary_zh": "美国商务部11月24日公布A-570-082、C-570-083全国性肯定初裁，涉及用中国原产热轧钢在越南组装或制成并输美的涉案钢制车轮。拟指示美国海关对2026年3月19日起报关进口或从保税仓提取进入消费、且尚未清算的涉案报关单暂停清算并收取反倾销及反补贴预估保证金。原令主要涵盖名义直径22.5和24.5英寸的商用车无内胎道路钢轮、轮辋和轮辐，参考税号包括8708.70.4530、8708.70.4560、8708.70.6030、8708.70.6060、8716.90.5045及8716.90.5059，铝轮、钢材重量占比不足50%的车轮及部分有内胎车轮排除。非中国热轧基料生产的越南车轮在本次调查范围外，但报关仍需核查认证，NCC Vietnam等企业须证明具备认证资格。本次初裁没有独立新税率表，保证金适用既有令和海关执行指令。书面意见于公布后14日内提交，反驳为其后7日，听证请求为公布后30日内。",
+      "summary_en": "On 24 November Commerce issued a country-wide affirmative preliminary finding under A-570-082 and C-570-083. It will instruct CBP to suspend liquidation and collect estimated AD/CVD deposits for covered unliquidated entries from 19 March 2026. The written order covers specified on-road steel wheels, rims and discs, primarily 22.5 and 24.5 inches. Non-Chinese hot-rolled inputs fall outside this inquiry, subject to evidence and certification requirements. Initial briefs are due 14 days after publication.",
+      "impact_zh": "如供应车轮用热轧料，按越南客户的成品用途及输美订单排查风险。请越南车轮厂与美国进口商核对3月19日起未清算单据、卷号和原产地证明、认证资格及保证金率，确认后方可锁定含税价格和清关安排。",
+      "impact_en": "For hot-rolled steel supplied to Vietnamese wheel manufacturers, identify US-bound covered wheels. Ask the manufacturer and US importer to check entries still unliquidated since 19 March, coil-level origin evidence, certification eligibility and applicable deposits before committing to duty-paid pricing.",
+      "url": "https://federalregister.gov/documents/2026/11/24/2026-23943/certain-steel-wheels-from-the-peoples-republic-of-china-preliminary-affirmative-determination-of",
+      "published_at": "2026-11-24T00:00:00Z",
+      "source_published_date": "2026-11-24",
+      "source": {
+        "id": "federal_register",
+        "name": "U.S. Federal Register / 美国联邦公报",
+        "kind": "official-notice",
+        "official": true
+      },
+      "country": "美国",
+      "region": "北美",
+      "category": "贸易救济",
+      "status": "待核对",
+      "importance": "高",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-11-24T18:21:51Z",
+      "last_seen": "2026-12-01T08:45:27Z",
+      "source_excerpt": "The U.S. Department of Commerce (Commerce) preliminarily determines that imports of certain steel wheels (steel wheels), completed in the Socialist Republic of Vietnam (Vietnam) using hot- rolled steel (HRS) produced in the People's Republic of China (China), are circumventing the antidumping duty (AD) and countervailing duty (CVD) orders on steel wheels from China. Interested parties are invited to comment on this preliminary determination.",
+      "source_observation": {
+        "federal_register:title": "09245a4cc8754ecad62413f941a5c13cbe1b2da302b7bfb3fbe345c5eb22dc69",
+        "federal_register:excerpt": "bbfcde446988dbf45d078c1779c9de6e16771746bb158793ba20d36e49200fc5"
+      },
+      "source_revision_checked_at": "2026-12-01T08:45:27Z",
+      "machine_translation": {
+        "title_zh": "中华人民共和国的某些钢轮:对反倾销税和反补贴税命令的规避的初步肯定性确定",
+        "excerpt_zh": "美国商务部(商务部)初步确定,在越南社会主义共和国(越南)用中华人民共和国(中国)生产的热滚钢完成的某些钢轮(钢轮)的进口,绕过中国的反倾销税(AD)和反补贴税(CVD)对钢轮的订单,请有关各方对这一初步决定发表意见。",
+        "fingerprint": "1d3eeb334bb80bf49509a7e46fb71ff185ef56ee6bb3d075e9e2caf41cb43a83",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-11-24T18:23:18Z"
+      },
+      "follow_up": "核对客户、产品、入境日期和未清算状态。关注新CBP指令及终裁，涉及当事方时按12月8日书面意见时间安排。",
+      "coverage": "核对联邦公报2026-23943正文、追溯和认证条款，以及84 FR 24098原令附件（https://www.govinfo.gov/content/pkg/FR-2019-05-24/html/2019-11015.htm）。原令列明中国统一反倾销保证金率231.08%和反补贴其他企业率457.10%，两项系2019年原令历史口径，2026年具体报关按CBP指令逐票核实。",
+      "evidence_url": "https://www.federalregister.gov/d/2026-23943",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-11-24T20:36:46Z",
+      "related_sources": [
+        {
+          "name": "CASRAI",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZW9NUWtzeWJqdXpMWEhqNTRBZ3k1Q3RQcDdOVE1LVGUyaHlBT2JyZXZTSEc4b2pQamlxOS1QZzB6bm1yVlNMOVpveXFqelJONFRiV1VURVR5UHR1RkhBU0VWc2tCQVQyOHhtZ1NZRWpickNwUlJxTUx6dDVyNk9la3FFTTlxakpPVThGdlBDX0VpekRsZUhocURESE9NZw?oc=5"
+        }
+      ],
+      "source_translation": {
+        "title_zh": "美国初裁认定越南使用中国热轧钢生产特定钢制车轮构成双反规避",
+        "translated_at": "2026-11-24T20:36:46Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
+      "id": "035c6ccdac48cb6a22f0",
+      "title_zh": "美国初裁认定印尼使用中国热轧或冷轧基料加工的特定耐腐蚀钢板未规避中国双反令",
+      "title_en": "US issues preliminary no-circumvention finding for Indonesian CORE made from Chinese HRS or CRS",
+      "title_original": "Certain Corrosion-Resistant Steel Products From the People's Republic of China: Preliminary Negative Determination of Circumvention of the Antidumping Duty and Countervailing Duty Orders",
+      "summary_zh": "美国商务部11月24日公布A-570-026、C-570-027的全国性否定初裁。3月25日立案后，本次认定限于印尼用中国热轧或冷轧基料制成并从印尼输美的特定耐腐蚀钢板（CORE），调查期2021年1月1日至2025年12月31日。产品包括符合书面范围的镀锌、镀铝或其他耐腐蚀金属镀层钢板，原令参考税号有7210.49.0030及7210.61.0000，镀锡板、无锡钢等有明确排除。本公告未指示基于本次初裁新增保证金。商务部将开展核查，书面意见日期另行通知，反驳期为案情陈述截止后7日，听证请求为公告后30日内。",
+      "summary_en": "Commerce issued a country-wide negative preliminary finding on 24 November under A-570-026 and C-570-027. It covers specified CORE completed in Indonesia using Chinese hot- or cold-rolled steel for US export, with a 2021–2025 inquiry period. The notice does not instruct new deposits on the basis of this finding. Verification and further comments precede the final determination.",
+      "impact_zh": "印尼镀层钢加工使用中国基料的输美报价有望减少一项反规避风险。请进口商逐票核对基料、印尼实际工序、产品范围及其他适用税费，并在合同中约定终裁变化后的成本分担。",
+      "impact_en": "The ruling reduces one preliminary risk for Indonesian coated output from Chinese substrate. Verify substrate, Indonesian processing, scope and other US duties with the importer; allocate final-ruling risk in contracts.",
+      "url": "https://federalregister.gov/documents/2026/11/24/2026-23942/certain-corrosion-resistant-steel-products-from-the-peoples-republic-of-china-preliminary-negative",
+      "published_at": "2026-11-24T00:00:00Z",
+      "source_published_date": "2026-11-24",
+      "source": {
+        "id": "federal_register",
+        "name": "U.S. Federal Register / 美国联邦公报",
+        "kind": "official-notice",
+        "official": true
+      },
+      "country": "美国",
+      "region": "北美",
+      "category": "贸易救济",
+      "status": "待核对",
+      "importance": "高",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-11-24T18:21:51Z",
+      "last_seen": "2026-12-01T08:45:27Z",
+      "source_excerpt": "The U.S. Department of Commerce (Commerce) preliminarily determines on a country-wide basis that imports of certain corrosion- resistant steel products (CORE) completed in Indonesia using hot-rolled steel (HRS) or cold-rolled steel (CRS) manufactured in the People's Republic of China (China) are not circumventing the antidumping duty (AD) and countervailing duty (CVD) orders on CORE from China. The period of inquiry is January 1, 2021, through December 31, 2025. Interested parties are invited to comment on this preliminary determination.",
+      "source_observation": {
+        "federal_register:title": "a2a3bfec0d793d32d9e59c4ef0c7a9d87c148e094c3fa275b088b4169f2ccf85",
+        "federal_register:excerpt": "278320af1fa64fe35fc6f29baf0bbd558568be9c89bc86719cd9aac4b7880c0d"
+      },
+      "source_revision_checked_at": "2026-11-30T00:52:02Z",
+      "follow_up": "跟踪核查、ACCESS意见截止、最终裁定和海关指令。",
+      "coverage": "核对联邦公报2026-23942预公开全文、程序阶段及意见期限，并对照81 FR 48390原令的书面范围、参考税号和排除项。未取得个别进口的CBP执行资料。",
+      "evidence_url": "https://public-inspection.federalregister.gov/2026-23942.pdf",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-11-24T20:36:46Z",
+      "related_sources": [
+        {
+          "name": "CASRAI",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZnB6eVl1bVpYdEFtUlVuQndmQ2tTRWlUME5Cd0kwXzI5TVpKRno3ZU1fb1JJR2t6cXpZRkhvZm4tUWVFY0puNkd2N1Y4T3VtNWRlWEplQ1o2TDZQeUY5Wjh4cjgzb012LUJEcGZsUTV5OHFEd1NNck5XajVBcU1UZnhHRVlpaGkyZzN3V1huR2t2T1Q2V1lEay1ZNzhUdw?oc=5"
+        }
+      ],
+      "source_translation": {
+        "title_zh": "美国初裁未认定印尼使用中国热轧或冷轧基料生产的特定耐腐蚀钢板构成双反规避",
+        "translated_at": "2026-11-24T20:36:46Z",
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
       }
