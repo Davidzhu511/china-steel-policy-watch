@@ -34,7 +34,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-01T08:45:27Z",
       "last_seen": "2026-12-01T08:45:27Z",
-      "source_excerpt": "Carbon border adjustment mechanism: Council and Parliament strike deal on stronger rules Council, European Union"
+      "source_excerpt": "Carbon border adjustment mechanism: Council and Parliament strike deal on stronger rules Council, European Union",
+      "machine_translation": {
+        "title_zh": "碳边境调节机制: 议会和议会关于更强有力的规则的罢工协议",
+        "excerpt_zh": "碳边境调节机制:欧盟理事会和议会关于更强有力的规则的罢工协议",
+        "fingerprint": "11e62d97d2ce0b6a1b79d0483e8f01b075de2015777a3c1faf26026aff752a8e",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-01T08:47:04Z"
+      }
     },
     {
       "id": "ba024425e4213b5cfb82",
@@ -69,7 +77,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-01T08:45:27Z",
       "last_seen": "2026-12-01T08:45:27Z",
-      "source_excerpt": "EU opens trilogue talks on expanding CBAM to over 400 steel and aluminium products Shanghai Metals Market"
+      "source_excerpt": "EU opens trilogue talks on expanding CBAM to over 400 steel and aluminium products Shanghai Metals Market",
+      "machine_translation": {
+        "title_zh": "欧盟开启关于将CBAM扩大到400钢和铝制品的三轮会谈",
+        "excerpt_zh": "欧盟开启关于将CBAM扩大到400钢和铝制品的三轮会谈",
+        "fingerprint": "773cccbac81191c81e0bfe7269ec1ba7d6ef60763f4e19f1a71bb82ae8b69d0b",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-01T08:47:05Z"
+      }
     },
     {
       "id": "b8e3df4fd57a4cfaa111",
@@ -404,7 +420,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-01T08:45:27Z",
       "last_seen": "2026-12-01T08:45:27Z",
-      "source_excerpt": "Japan to impose anti-dumping duties on galvanized steel from China and South Korea SteelRadar"
+      "source_excerpt": "Japan to impose anti-dumping duties on galvanized steel from China and South Korea SteelRadar",
+      "machine_translation": {
+        "title_zh": "日本对中国和韩国的镀锌钢征收反倾销税",
+        "excerpt_zh": "日本对中国和韩国钢拉达尔的镀锌钢征收反倾销税",
+        "fingerprint": "3fc39e538ba53a9bdfd7f51566ac69b4562ed6fcf3ff1f2aedc2086819855904",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-01T08:47:07Z"
+      }
     },
     {
       "id": "2991892db9c1144c151c",
@@ -837,7 +861,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-01T08:45:27Z",
       "last_seen": "2026-12-01T08:45:27Z",
-      "source_excerpt": "3 U.S. Steel Stocks With Tariff Support Investors Should Watch Yahoo Finance"
+      "source_excerpt": "3 U.S. Steel Stocks With Tariff Support Investors Should Watch Yahoo Finance",
+      "machine_translation": {
+        "title_zh": "3 美国钢铁股票 与关税支持投资者 应该观察",
+        "excerpt_zh": "3 美国钢铁股票 与关税支持投资者 应该观察雅虎金融",
+        "fingerprint": "ad8a1ce452ae729f3984aa6090651160f48ce7ae2e7d75f83bca8c6794c49cfe",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-01T08:47:07Z"
+      }
     },
     {
       "id": "7aa2d828ce30773c28b7",
@@ -1427,7 +1459,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-01T08:45:27Z",
       "last_seen": "2026-12-01T08:45:27Z",
-      "source_excerpt": "Greer signals room for Canada in any change to U.S. auto and steel tariffs The Hub | More Signal. Less Noise."
+      "source_excerpt": "Greer signals room for Canada in any change to U.S. auto and steel tariffs The Hub | More Signal. Less Noise.",
+      "machine_translation": {
+        "title_zh": "改变美国汽车和钢铁价格的Greer信号空间",
+        "excerpt_zh": "在美国汽车和钢铁税的任何变化中,Greer给加拿大发出信号空间",
+        "fingerprint": "cb7ad73460cbd5aeeef6eff941d06037386d195c5d9d1a3a29cf85da97aec708",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-01T08:47:11Z"
+      }
     },
     {
       "id": "1277c42e36ec14cd056b",
