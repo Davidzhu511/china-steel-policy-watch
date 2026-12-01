@@ -126,7 +126,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-01T03:15:23Z",
       "last_seen": "2026-12-01T03:15:23Z",
-      "source_excerpt": "UK-EU ETS linking: what are the economic benefits and what comes next? The London School of Economics and Political Science"
+      "source_excerpt": "UK-EU ETS linking: what are the economic benefits and what comes next? The London School of Economics and Political Science",
+      "machine_translation": {
+        "title_zh": "UK-EU ETS联系:经济效益如何?",
+        "excerpt_zh": "UK-EU ETS连结:经济效益如何,下一步如何?伦敦经济和政治学学院",
+        "fingerprint": "002da5fcc80ef119a8cef055e4b550178fddf3d73464305e1d3ccc3896bcbffe",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-01T03:16:56Z"
+      }
     },
     {
       "id": "92351af8962802aae746",
@@ -669,7 +677,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-01T03:15:23Z",
       "last_seen": "2026-12-01T03:15:23Z",
-      "source_excerpt": "WindEurope warns on extending CBAM to wind products Renewables Now"
+      "source_excerpt": "WindEurope warns on extending CBAM to wind products Renewables Now",
+      "machine_translation": {
+        "title_zh": "风欧洲警告将 CBAM 扩展至风产品",
+        "excerpt_zh": "风欧洲警告将 CBAM 扩展至风产品",
+        "fingerprint": "035b0bf750bd7af1bdb68d01d33999936d979ad09d60a37d815c63e1c15e9309",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-01T03:16:57Z"
+      }
     },
     {
       "id": "584c03d408412da769b3",
@@ -969,7 +985,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-01T03:15:23Z",
       "last_seen": "2026-12-01T03:15:23Z",
-      "source_excerpt": "China Steel Report NT$612 Million Before-Tax Profit in October www.marketscreener.com"
+      "source_excerpt": "China Steel Report NT$612 Million Before-Tax Profit in October www.marketscreener.com",
+      "machine_translation": {
+        "title_zh": "中国钢报告10月在塔克斯利润前的NT$612百万",
+        "excerpt_zh": "《中国钢铁报告》,10月,塔克斯利润前NT$612百万",
+        "fingerprint": "db4b3f7fa7bbe6d13f6a3dcd06c8347936c96696ac64539f83d3158d81bfc120",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-01T03:16:58Z"
+      }
     },
     {
       "id": "666aef392ff171b14bd2",
