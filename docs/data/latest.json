@@ -34,7 +34,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-02T15:20:08Z",
       "last_seen": "2026-12-02T15:20:08Z",
-      "source_excerpt": "EU agrees to extend CBAM scope to downstream goods edie"
+      "source_excerpt": "EU agrees to extend CBAM scope to downstream goods edie",
+      "machine_translation": {
+        "title_zh": "欧盟同意将CBAM范围扩大到下游货物",
+        "excerpt_zh": "欧盟同意将CBAM范围扩大到下游货物Edie",
+        "fingerprint": "cd51d9e6a6631c610a5baa82b4678b9125a1024441f8c629f4fc5ae1572392bf",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-02T15:21:28Z"
+      }
     },
     {
       "id": "59fbaf41ce77338dcf68",
@@ -132,7 +140,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-02T15:20:08Z",
       "last_seen": "2026-12-02T15:20:08Z",
-      "source_excerpt": "[SMM Steel] China Steel Billet Export Daily Review – 20261202 Shanghai Metals Market"
+      "source_excerpt": "[SMM Steel] China Steel Billet Export Daily Review – 20261202 Shanghai Metals Market",
+      "machine_translation": {
+        "title_zh": "[SMM钢 中国钢块出口日报 - 20261202",
+        "excerpt_zh": "[SMM钢 中国钢块出口日报 - 20261202 上海金属市场",
+        "fingerprint": "cfcac2cb7af7ca38f356997780aa933ce1b881ce41cb46965786eeec06731cc2",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-02T15:21:29Z"
+      }
     },
     {
       "id": "d829ba192a5f7d4822f4",
@@ -167,7 +183,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-02T15:20:08Z",
       "last_seen": "2026-12-02T15:20:08Z",
-      "source_excerpt": "EUROFER calls for further extension of CBAM to additional products GMK Center"
+      "source_excerpt": "EUROFER calls for further extension of CBAM to additional products GMK Center",
+      "machine_translation": {
+        "title_zh": "EURORFER要求进一步将CBAM扩大到其他产品",
+        "excerpt_zh": "EURORFER要求进一步将CBAM扩大到其他产品GMK中心",
+        "fingerprint": "200262f0e80b783d0efdf47d043d299ba8bfaab054d54e06f5c94b392965df4e",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-02T15:21:29Z"
+      }
     },
     {
       "id": "dc091cc4c52d1636462a",
@@ -670,7 +694,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-02T15:20:08Z",
       "last_seen": "2026-12-02T15:20:08Z",
-      "source_excerpt": "EU steel quotas draw compensation demand from Brazil DatamarNews"
+      "source_excerpt": "EU steel quotas draw compensation demand from Brazil DatamarNews",
+      "machine_translation": {
+        "title_zh": "欧盟钢配额从巴西提取补偿要求",
+        "excerpt_zh": "欧盟钢配额从巴西数据新闻中提取补偿要求",
+        "fingerprint": "94c92f7a84d8fda0a44b4e91005a5fff882543b1df26cbee99a54ca695525dc7",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-02T15:21:30Z"
+      }
     },
     {
       "id": "59ed04f53276fceae807",
