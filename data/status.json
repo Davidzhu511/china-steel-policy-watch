@@ -1,38 +1,33 @@
 {
-  "generated_at": "2026-12-02T11:21:49Z",
+  "generated_at": "2026-12-02T15:20:08Z",
   "run_ok": true,
   "model": "gpt-4.1-mini",
   "translation_available": false,
   "analysis_status": "unconfigured",
-  "active_items": 421,
+  "active_items": 427,
   "archived_items": 227,
   "verified_items": 402,
-  "pending_analysis": 19,
-  "pending_translation": 0,
+  "pending_analysis": 25,
+  "pending_translation": 5,
   "blocked_items": 19,
-  "actionable_count": 0,
+  "actionable_count": 6,
   "blocked_count": 19,
   "retry_due_count": 0,
   "next_retry_at": "2026-12-02T20:34:30Z",
-  "pending_machine_translation": 0,
-  "chinese_title_coverage": 100.0,
-  "oldest_actionable_hours": 0,
+  "pending_machine_translation": 5,
+  "chinese_title_coverage": 98.8,
+  "oldest_actionable_hours": 0.0,
   "offline_translation": {
-    "status": "partial",
-    "translated": 6,
-    "warnings": [
-      "2 条译文未通过完整性检查，保留原文待重试。"
-    ],
-    "remaining": 2,
-    "attempted_at": "2026-12-02T11:23:26Z",
-    "retry_after": "2026-12-02T17:23:26.714097+00:00"
+    "status": "queued",
+    "translated": 0,
+    "warnings": []
   },
   "machine_translated_items": 6,
-  "collected_items": 95,
-  "processed_items": 9,
+  "collected_items": 94,
+  "processed_items": 6,
   "deferred_items": 0,
-  "new_items": 9,
-  "total_items": 648,
+  "new_items": 6,
+  "total_items": 654,
   "source_success": 6,
   "source_total": 6,
   "sources": [
@@ -42,10 +37,10 @@
       "ok": true,
       "count": 17,
       "error": "",
-      "duration_ms": 8190,
+      "duration_ms": 12336,
       "warnings": [],
-      "last_success_at": "2026-12-02T11:21:49Z",
-      "last_observed_at": "2026-12-02T11:21:49Z",
+      "last_success_at": "2026-12-02T15:20:08Z",
+      "last_observed_at": "2026-12-02T15:20:08Z",
       "consecutive_failures": 0
     },
     {
@@ -54,10 +49,10 @@
       "ok": true,
       "count": 16,
       "error": "",
-      "duration_ms": 19373,
+      "duration_ms": 12749,
       "warnings": [],
-      "last_success_at": "2026-12-02T11:21:49Z",
-      "last_observed_at": "2026-12-02T11:21:49Z",
+      "last_success_at": "2026-12-02T15:20:08Z",
+      "last_observed_at": "2026-12-02T15:20:08Z",
       "consecutive_failures": 0
     },
     {
@@ -66,10 +61,10 @@
       "ok": true,
       "count": 1,
       "error": "",
-      "duration_ms": 469,
+      "duration_ms": 680,
       "warnings": [],
-      "last_success_at": "2026-12-02T11:21:49Z",
-      "last_observed_at": "2026-12-02T11:21:49Z",
+      "last_success_at": "2026-12-02T15:20:08Z",
+      "last_observed_at": "2026-12-02T15:20:08Z",
       "consecutive_failures": 0
     },
     {
@@ -78,22 +73,22 @@
       "ok": true,
       "count": 17,
       "error": "",
-      "duration_ms": 645,
+      "duration_ms": 721,
       "warnings": [],
-      "last_success_at": "2026-12-02T11:21:49Z",
-      "last_observed_at": "2026-12-02T11:21:49Z",
+      "last_success_at": "2026-12-02T15:20:08Z",
+      "last_observed_at": "2026-12-02T15:20:08Z",
       "consecutive_failures": 0
     },
     {
       "id": "govuk",
       "name": "GOV.UK / 英国政府",
       "ok": true,
-      "count": 14,
+      "count": 13,
       "error": "",
-      "duration_ms": 6150,
+      "duration_ms": 4379,
       "warnings": [],
-      "last_success_at": "2026-12-02T11:21:49Z",
-      "last_observed_at": "2026-12-02T11:21:49Z",
+      "last_success_at": "2026-12-02T15:20:08Z",
+      "last_observed_at": "2026-12-02T15:20:08Z",
       "consecutive_failures": 0
     },
     {
@@ -102,14 +97,14 @@
       "ok": true,
       "count": 31,
       "error": "",
-      "duration_ms": 2522,
+      "duration_ms": 2489,
       "warnings": [],
-      "last_success_at": "2026-12-02T11:21:49Z",
-      "last_observed_at": "2026-12-02T11:21:49Z",
+      "last_success_at": "2026-12-02T15:20:08Z",
+      "last_observed_at": "2026-12-02T15:20:08Z",
       "consecutive_failures": 0
     }
   ],
-  "warnings": [],
-  "translation_updated_at": "2026-12-02T11:23:26Z",
-  "editorial_updated_at": "2026-12-02T15:19:46Z"
+  "warnings": [
+    "官方版本检查 哥伦比亚官方法规汇总 · L/U型钢铁型材反倾销: ValueError: Refusing a non-public URL"
+  ]
 }

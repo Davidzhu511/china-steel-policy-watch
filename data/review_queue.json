@@ -1,10 +1,155 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T11:21:49Z",
-  "pending_count": 19,
-  "actionable_count": 0,
+  "generated_at": "2026-12-02T15:20:08Z",
+  "pending_count": 25,
+  "actionable_count": 6,
   "blocked_count": 19,
-  "items": [],
+  "items": [
+    {
+      "id": "fc7c12889b087ac4a21c",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdVZ0ZFpHdjQ4M3lYNHNpYlctM1N1Zkd2YXl1X3FMLXU5X3NxNUJzbzVLS2t0SENMNUhTVk9aWk1lUVloYjRXM3ZZektiNzVKX3VjN2JWWGVlV25XX0xNc2EwQUtIbWZiMm5zUm95Y1g1WmZRbFU3ZnBJR1BqSWd6dWo0eGpHdmZZ0gGIAUFVX3lxTE51VnRkWkd2NDgzeVg0c2liVy0zU3VmR3ZheXVfcUwtdTlfc3E1QnNvNUtLa3RIQ0w1SFNWT1paTWVRWWhiNFczdll6S2I3NUpfdWM3YlZYZWVXbldfTE1zYTBBS0htZmIybnNSb3ljWDVaZlFsVTdmcElHUGpJZ3p1ajR4akd2Zlk?oc=5",
+      "published_at": "2026-12-02T11:43:31Z",
+      "title_original": "EU agrees to extend CBAM scope to downstream goods",
+      "first_seen": "2026-12-02T15:20:08Z",
+      "last_seen": "2026-12-02T15:20:08Z",
+      "source": {
+        "id": "rss",
+        "name": "edie",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-02",
+      "source_excerpt": "EU agrees to extend CBAM scope to downstream goods edie",
+      "needs_translation": true,
+      "title_zh": "EU agrees to extend CBAM scope to downstream goods",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "7e655e037920225d",
+      "related_reviews": []
+    },
+    {
+      "id": "57ec075d8143fce1215d",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUENHSG5DdENYMzBuMWRVLW5YMDBmbGVKZUJ5VVhjQjNvZWRaM3I5NzFzdml4UFQ3ZzhRMGF4cFZZYkVlbFhSQUtITGVocklQemlsdDNVTV83N0JMaGR4cDhiUERCUkJTQ25YWjZFUVZqUy1rd0dmTUF0eHZMdGZudmhZanJZUUdfOGc2WUptdnRFZHlsQW9nTE81S1pfeW5kZkFsZ1gwNURqRVNfckFQNFRoMmRpcG5McmFhYVRUMlkxWV9wcFQwckpoWmllS2FmMXBnMy0wN056UQ?oc=5",
+      "published_at": "2026-12-02T08:46:00Z",
+      "title_original": "[SMM Steel] China Steel Billet Export Daily Review – 20261202",
+      "first_seen": "2026-12-02T15:20:08Z",
+      "last_seen": "2026-12-02T15:20:08Z",
+      "source": {
+        "id": "rss",
+        "name": "Shanghai Metals Market",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-02",
+      "source_excerpt": "[SMM Steel] China Steel Billet Export Daily Review – 20261202 Shanghai Metals Market",
+      "needs_translation": true,
+      "title_zh": "[SMM Steel] China Steel Billet Export Daily Review – 20261202",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "20343273bfccc79d",
+      "related_reviews": []
+    },
+    {
+      "id": "d829ba192a5f7d4822f4",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbU5NLTd0OEgyWFo1LTV6MjlEU2RyU1VJWmNLTDE5V3pqbWNLbXY3UDlBYUc5RHlsNVR2MmdTY0VJTGFiamtfcEg4T1ZtU3ZyVDR5ZVZKRTJGdFlFTDJNVG1mc0pyR19icHQ2dEpVTWcyQkdkT1VhVUJickxKdU5Wd2RlTVJCck9JT2U5VkRoSm84NzJNd0xtODA0Vk9FTWfSAZ8BQVVfeXFMT21OTS03dDhIMlhaNS01ejI5RFNkclNVSVpjS0wxOVd6am1jS212N1A5QWFHOUR5bDVUdjJnU2NFSUxhYmprX3BIOE9WbVN2clQ0eWVWSkUyRnRZRUwyTVRtZnNKckdfYnB0NnRKVU1nMkJHZE9VYVVCYnJMSnVOVndkZU1SQnJPSU9lOVZEaEpvODcyTXdMbTgwNFZPRU1n?oc=5",
+      "published_at": "2026-12-02T07:06:27Z",
+      "title_original": "EUROFER calls for further extension of CBAM to additional products",
+      "first_seen": "2026-12-02T15:20:08Z",
+      "last_seen": "2026-12-02T15:20:08Z",
+      "source": {
+        "id": "rss",
+        "name": "GMK Center",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-02",
+      "source_excerpt": "EUROFER calls for further extension of CBAM to additional products GMK Center",
+      "needs_translation": true,
+      "title_zh": "EUROFER calls for further extension of CBAM to additional products",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "309485b9344081b5",
+      "related_reviews": []
+    },
+    {
+      "id": "d27ce1849e180a36d913",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zX1lfQU1WaGtkY2FLSFF0S1ZjY0g2S0ZPY0JKTE1IVENHMlZ0T2xDVEhDWjZjZVN0NVpwaTMyZmI0b2hLOEw1Z0YtT05vdFM4T2l0S05sMTliOWRlZGxfRThzcGUxcUZv?oc=5",
+      "published_at": "2026-12-02T02:00:00Z",
+      "title_original": "Mysteel：1-11月国外对华钢铁产品反倾销情况",
+      "first_seen": "2026-12-02T15:20:08Z",
+      "last_seen": "2026-12-02T15:20:08Z",
+      "source": {
+        "id": "rss",
+        "name": "我的钢铁",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-02",
+      "source_excerpt": "Mysteel：1-11月国外对华钢铁产品反倾销情况 我的钢铁",
+      "needs_translation": false,
+      "title_zh": "Mysteel：1-11月国外对华钢铁产品反倾销情况",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "5bb7ea93006978f4",
+      "related_reviews": []
+    },
+    {
+      "id": "c685788c4f1ab68ac14c",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNFR0aHp5cjVCU2c0R09yQ1BLWFFjRFl5a0xSUGpuekNHSkRZcURpNUVQeUJxWXJYV3dJSUZTdnV5cXdaaTltUnVrY0drNndOcGVYaXFLem5DLUJlOWNudjZnOEwxYUJ5QW16TTJTejk2dDB1LVRCTkZERjBzcGh6QkhkWlNYVHlMaGQya1hLbw?oc=5",
+      "published_at": "2026-12-01T20:37:12Z",
+      "title_original": "EU steel quotas draw compensation demand from Brazil",
+      "first_seen": "2026-12-02T15:20:08Z",
+      "last_seen": "2026-12-02T15:20:08Z",
+      "source": {
+        "id": "rss",
+        "name": "DatamarNews",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-01",
+      "source_excerpt": "EU steel quotas draw compensation demand from Brazil DatamarNews",
+      "needs_translation": true,
+      "title_zh": "EU steel quotas draw compensation demand from Brazil",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "ed30f68d3cce5478",
+      "related_reviews": []
+    },
+    {
+      "id": "9892b94ce8418da756d4",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWHh0UjlNT3lQN2I2OGV6LW9DQ1FGV3JDUW5YQUk0LWlhYmZNSkFGNGYzV256dHJYdDZUZTlUY3FqOVNMaExuVE5DbXRjTUMyUzdpbkNlR3E4WnJ0SElJSUZDMTM2S2dCSHJONFgxblppQ3lCSzgwQzB6X2FZTTY2cS1MbGgxRTFKdS1xMzRZTnhpVXhuc0JlZjI1NXdXdzYwdENnZ1R2cUp5d1hONk5iaQ?oc=5",
+      "published_at": "2026-12-01T10:47:26Z",
+      "title_original": "EU Reaches Deal to More Than Double CBAM Carbon Tax Scope to €265 Billion in Imports",
+      "first_seen": "2026-12-02T15:20:08Z",
+      "last_seen": "2026-12-02T15:20:08Z",
+      "source": {
+        "id": "rss",
+        "name": "ESG Today",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-01",
+      "source_excerpt": "EU Reaches Deal to More Than Double CBAM Carbon Tax Scope to €265 Billion in Imports ESG Today",
+      "needs_translation": true,
+      "title_zh": "EU Reaches Deal to More Than Double CBAM Carbon Tax Scope to €265 Billion in Imports",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "3afb9d75fc5113d9",
+      "related_reviews": []
+    }
+  ],
   "blocked_items": [
     {
       "id": "4488c33e62aac40ec4bb",
@@ -12,7 +157,7 @@
       "published_at": "2026-12-02T00:30:48Z",
       "title_original": "10月我国对东盟、非盟钢材出口环比走弱",
       "first_seen": "2026-12-02T03:38:47Z",
-      "last_seen": "2026-12-02T11:21:49Z",
+      "last_seen": "2026-12-02T15:20:08Z",
       "source": {
         "id": "rss",
         "name": "中国煤炭资源网",
@@ -42,7 +187,7 @@
       "published_at": "2026-11-30T09:31:52Z",
       "title_original": "Steel tariffs don’t make a single kilowatt-hour cheaper",
       "first_seen": "2026-11-30T19:45:19Z",
-      "last_seen": "2026-12-02T11:21:49Z",
+      "last_seen": "2026-12-02T15:20:08Z",
       "source": {
         "id": "rss",
         "name": "Steel and Stainless Steel News",
@@ -586,5 +731,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-12-02T20:34:30Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "work_fingerprint": "8c44f569e891d893059a"
 }
