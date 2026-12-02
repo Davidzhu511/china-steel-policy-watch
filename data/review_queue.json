@@ -1,10 +1,203 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T08:45:27Z",
-  "pending_count": 18,
-  "actionable_count": 0,
+  "generated_at": "2026-12-02T03:38:47Z",
+  "pending_count": 26,
+  "actionable_count": 8,
   "blocked_count": 18,
-  "items": [],
+  "items": [
+    {
+      "id": "eba9a7ba94ed8966f085",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOdkhqSUxSLXEwM3V3alNmWnpHSi0wS0pZYjYxZWE3Wmp5dHlROUh3dzFnMFV3T2pOVHVQdUxWS1dWQldEcXFEWmdNaVV6S1FmeEw2Zkh0UFdoZ2I2bzlKTjRKalota0ttLWktMFdoNDBiSE40UXF1Wkk0OUJCZjJqWDd4TVdERVpNdGh4TnBjTURUVWpFeFdOYm5SaXQtRnF4clctRmowN0N6OUNIaWxxdnFIU1pJNURsaVJwRFpCd1VMN3FfYk44Ym9qcnlWWXVPYjBjeUJYQWNnejBPTEJ1QzJHOXNuV0JXZEpWXzBYdEZOY0lORUxad3dCR2NyQjJwTl9Rb1BidFRXQnh3aHoxX2Y3bVNZNVU?oc=5",
+      "published_at": "2026-12-02T01:42:00Z",
+      "title_original": "Brazil's anti-dumping duties on tinplate and other metal sheets from Germany, Japan, and the Netherlands take effect",
+      "first_seen": "2026-12-02T03:38:47Z",
+      "last_seen": "2026-12-02T03:38:47Z",
+      "source": {
+        "id": "rss",
+        "name": "Shanghai Metals Market",
+        "kind": "news",
+        "official": false
+      },
+      "category": "贸易救济",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-02",
+      "source_excerpt": "Brazil's anti-dumping duties on tinplate and other metal sheets from Germany, Japan, and the Netherlands take effect Shanghai Metals Market",
+      "needs_translation": true,
+      "title_zh": "Brazil's anti-dumping duties on tinplate and other metal sheets from Germany, Japan, and the Netherlands take effect",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "cc6011024d98ccf6",
+      "related_reviews": []
+    },
+    {
+      "id": "8504e1ab1f0e7e6ad81c",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CWk82eVZiTEVYZUdhVjgxa2ZQd1U3LS1YNXh4WDdaaGdSbUR0ejc3UmRvaDd4bjA4YWJPa3pYaW9zMXY5THJYdWRKcldOSlBKanBUaWEwR1F4QWQxXzkwN3I4ZGo?oc=5",
+      "published_at": "2026-12-02T01:25:19Z",
+      "title_original": "商务部就欧盟CBAM扩围对华影响公开征求意见",
+      "first_seen": "2026-12-02T03:38:47Z",
+      "last_seen": "2026-12-02T03:38:47Z",
+      "source": {
+        "id": "rss",
+        "name": "中国煤炭资源网",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-02",
+      "source_excerpt": "商务部就欧盟CBAM扩围对华影响公开征求意见 中国煤炭资源网",
+      "needs_translation": false,
+      "title_zh": "商务部就欧盟CBAM扩围对华影响公开征求意见",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "0a242ff7c027a820",
+      "related_reviews": []
+    },
+    {
+      "id": "4488c33e62aac40ec4bb",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13Vkd1Yk5ZeGZSNzlyYVdINTBCM1BvRGR3aGQ5Y29HblNNeXVzZmFhZndJOEszU2tJUWFSSjF4aW5UbGd4YnVOTGRpWmgzcXF2dVZCTEgyR1J2a0VSc05wTFVfc1c?oc=5",
+      "published_at": "2026-12-02T00:30:48Z",
+      "title_original": "10月我国对东盟、非盟钢材出口环比走弱",
+      "first_seen": "2026-12-02T03:38:47Z",
+      "last_seen": "2026-12-02T03:38:47Z",
+      "source": {
+        "id": "rss",
+        "name": "中国煤炭资源网",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-02",
+      "source_excerpt": "10月我国对东盟、非盟钢材出口环比走弱 中国煤炭资源网",
+      "needs_translation": false,
+      "title_zh": "10月我国对东盟、非盟钢材出口环比走弱",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "12b0047f71909ed8",
+      "related_reviews": []
+    },
+    {
+      "id": "59ed04f53276fceae807",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYzM1UVJVU3BYVUo2eFZrMU1fUFAzUU1rVWprTlJnSTVFQVBzRlBXQjNOYWRYVzRuS3cwLWQyRHp2S0JCcmUwd3Z0cUluVjJOU1owZkdsYU5tc2IwVkpGWGRiTEMzNnI4Mlh2SFpDd3pNbUJYSVg5cUxoREFzci03ZVloZWFfVHk0VDRIODZLX3ktbDhXNnFLZkROLWbSAaIBQVVfeXFMTnF5M2NJWGpjMjN5MV9EVDlZZVFINEYwc2Y3azhKbFJPbzN2cFlXcTJMbkpLNnphd3RNdmpxLUk4aHEzNmI0NjR0V1h3T3hHN1BJVGxrZFJUUEtqWDk5YU9UdFRYUm9CMkZnaUhNZktLYTY3cFBWWmxLMFZVM09IRVlHdXFNQ2tZTmt2SWttWmltaXBlVWwzZzJVOXBEVm41bkF3?oc=5",
+      "published_at": "2026-12-01T11:40:06Z",
+      "title_original": "Asian and North African countries seek larger EU steel tariff quotas",
+      "first_seen": "2026-12-02T03:38:47Z",
+      "last_seen": "2026-12-02T03:38:47Z",
+      "source": {
+        "id": "rss",
+        "name": "GMK Center",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-01",
+      "source_excerpt": "Asian and North African countries seek larger EU steel tariff quotas GMK Center",
+      "needs_translation": true,
+      "title_zh": "Asian and North African countries seek larger EU steel tariff quotas",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "6c69aa9ba18c9940",
+      "related_reviews": []
+    },
+    {
+      "id": "00f0f70713f22fc2c4f8",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSHN6OVZMNThuc1lfUC1OVk8ydGc5RTdTcVkzckpNOGxjOG8tVXJlU3FlTTRUWUw4VmczS28xMnhndWJjakJMUW1XQVJEQXFLWFN4QjRpajl5cVB4ZFBNUlhmX1FhTnhwblM0U2Y2cVZFTU5FLWlORUtTM2hLdG9aTE1FZkx3Z0R6?oc=5",
+      "published_at": "2026-12-01T11:34:48Z",
+      "title_original": "EU extends CBAM to downstream steel and aluminium goods",
+      "first_seen": "2026-12-02T03:38:47Z",
+      "last_seen": "2026-12-02T03:38:47Z",
+      "source": {
+        "id": "rss",
+        "name": "energynews.pro",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-01",
+      "source_excerpt": "EU extends CBAM to downstream steel and aluminium goods energynews.pro",
+      "needs_translation": true,
+      "title_zh": "EU extends CBAM to downstream steel and aluminium goods",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "c8cef32edf2af430",
+      "related_reviews": []
+    },
+    {
+      "id": "e8f0e67a03e1e90d0481",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa25fd0JtdEdYcEpjNFFDMEl2ZXIzOGZMRlZtSW5waFNWbTRIejFFVDVfVFRfVEZPeGd3LWdzTEdzNmtHR2R3aF9LNHUyWm0yM29KQWMwdWpfYzVWZzV4SkhMMU4yV0EzQ2tDZGRjcXh6Rzl3WFZ6VlhJcGlHZV9JbmRVLTFTQdIBiwFBVV95cUxNeVdHcHRPeWRSeUd6X1dIeHFPenNpcnZYSkM2SFpvZnIxUTFtRmF3b3F3T0phR2NGa3FsYVdrNXh2b2RVSEExQXhRMXZYSlhTcGV2LUZCYmtmMFlOaHVWWGhEQUhJMHdYdWdMdm12RVAydDRHVEpKaUdWSzNIQlVUTzB3V0JHOWtwc2FB?oc=5",
+      "published_at": "2026-12-01T08:47:22Z",
+      "title_original": "EU reaches provisional agreement to strengthen CBAM",
+      "first_seen": "2026-12-02T03:38:47Z",
+      "last_seen": "2026-12-02T03:38:47Z",
+      "source": {
+        "id": "rss",
+        "name": "GMK Center",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-01",
+      "source_excerpt": "EU reaches provisional agreement to strengthen CBAM GMK Center",
+      "needs_translation": true,
+      "title_zh": "EU reaches provisional agreement to strengthen CBAM",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "30d48781a67d1aad",
+      "related_reviews": []
+    },
+    {
+      "id": "b13e697bb595ca26b691",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTk1jNm0xQjQ0TVRrY19vMlZnMVRVaDJrbWNjOUpydGRSVmRfZVQ0ck1PMGpYNXgwUlRZTUJWclJFcFVLQjh6Wnh1N2dXVnBBREN6eERIaWxnNmluZXJhVFd5NURrUlkwejhWNGx1LTBSVzRqRWZMeUNJUHc3dnJjcHZ5NUhWVFBOTzgxY0dzYmMyVXZMaXBHTHlfQWZTUHVTMDFHQVVHWXhIYnVsTmNESU9CdEJqNHJrZWhXOXAtV3FONGdMYzF4Rko1RG1iYjhqTnc1dGU0d2pyRXVJNU0zVklsMHpjMFFzam9Na2psOVlPQzk2QS1UOTJn?oc=5",
+      "published_at": "2026-11-30T07:26:00Z",
+      "title_original": "Why China's steel HRC export price slid to US$475 a tonne, its lowest since March: overseas buyers are waiting for cheaper cargoes",
+      "first_seen": "2026-12-02T03:38:47Z",
+      "last_seen": "2026-12-02T03:38:47Z",
+      "source": {
+        "id": "rss",
+        "name": "kalkine.co.uk",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-11-30",
+      "source_excerpt": "Why China's steel HRC export price slid to US$475 a tonne, its lowest since March: overseas buyers are waiting for cheaper cargoes kalkine.co.uk",
+      "needs_translation": true,
+      "title_zh": "Why China's steel HRC export price slid to US$475 a tonne, its lowest since March: overseas buyers are waiting for cheaper cargoes",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "c03a28f38335d34c",
+      "related_reviews": []
+    },
+    {
+      "id": "da06f5d93015e8fbd38d",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPekYzczgwZk94YnBHM09USHpjT0F6aGphNzY0VjZGcUtMRDAxS3FoelNwMWpMQlBuTU5UX0o1d002QURIWXpTdHY4a3R5SzRZMmFjZ0ZQS1ktbkNsMWx4MEhhaUdUcktKdVcxZzFheHYtT2xxamhtMjJHRWx3dktDdFNXQXJkdm8zQlc2cGJEOHc1TGk1NUxoQlpsWUNqcnZ5cV9Rc19R?oc=5",
+      "published_at": "2026-11-26T20:38:09Z",
+      "title_original": "Strike while the iron is (still) hot: Australia, China and the transition to greener steel",
+      "first_seen": "2026-12-02T03:38:47Z",
+      "last_seen": "2026-12-02T03:38:47Z",
+      "source": {
+        "id": "rss",
+        "name": "UQ News",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-11-26",
+      "source_excerpt": "Strike while the iron is (still) hot: Australia, China and the transition to greener steel UQ News",
+      "needs_translation": true,
+      "title_zh": "Strike while the iron is (still) hot: Australia, China and the transition to greener steel",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "9c31f18f19ae940e",
+      "related_reviews": []
+    }
+  ],
   "blocked_items": [
     {
       "id": "9fd198c5d1d2167aeef0",
@@ -12,7 +205,7 @@
       "published_at": "2026-11-30T09:31:52Z",
       "title_original": "Steel tariffs don’t make a single kilowatt-hour cheaper",
       "first_seen": "2026-11-30T19:45:19Z",
-      "last_seen": "2026-12-01T03:15:23Z",
+      "last_seen": "2026-12-02T03:38:47Z",
       "source": {
         "id": "rss",
         "name": "Steel and Stainless Steel News",
@@ -42,7 +235,7 @@
       "published_at": "2026-11-27T16:01:15Z",
       "title_original": "Mexico Seeks US Steel Tariff Relief as Asia Gains Market Share",
       "first_seen": "2026-11-28T01:41:35Z",
-      "last_seen": "2026-11-30T00:52:02Z",
+      "last_seen": "2026-12-02T03:38:47Z",
       "source": {
         "id": "rss",
         "name": "Mexico Business News",
@@ -556,5 +749,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-12-02T20:34:30Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "work_fingerprint": "ef8563725755a94d18a3"
 }
