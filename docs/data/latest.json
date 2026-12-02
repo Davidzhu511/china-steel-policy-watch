@@ -34,7 +34,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-02T11:21:49Z",
       "last_seen": "2026-12-02T11:21:49Z",
-      "source_excerpt": "Nickel ore quota 2027: Indonesia announces another cut Steel and Stainless Steel News"
+      "source_excerpt": "Nickel ore quota 2027: Indonesia announces another cut Steel and Stainless Steel News",
+      "machine_translation": {
+        "title_zh": "镍矿石配额 2027: 印度尼西亚宣布再次削减",
+        "excerpt_zh": "镍矿配额 2027: 印度尼西亚宣布再次削减钢铁和不锈钢 新闻",
+        "fingerprint": "3d489e9a9227cb5ff1feaba352868cc9156842b2ce6d5ca7a66d80e24279ffde",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-02T11:23:16Z"
+      }
     },
     {
       "id": "34a3d81b3ab40bcbee02",
@@ -69,7 +77,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-02T11:21:49Z",
       "last_seen": "2026-12-02T11:21:49Z",
-      "source_excerpt": "EU CBAM expands to 417 aluminium and steel downstream products: Carbon costs to be levied from 2028 AL Circle"
+      "source_excerpt": "EU CBAM expands to 417 aluminium and steel downstream products: Carbon costs to be levied from 2028 AL Circle",
+      "machine_translation": {
+        "title_zh": "欧盟CBAM扩大到417铝和下游钢制品:从2028征收的碳成本",
+        "excerpt_zh": "欧盟CBAM扩展至417铝和下游钢制品:从2028 AL圆环中征收的碳成本",
+        "fingerprint": "6643237bec858a181ae3fa3392b94e49f807a6402f7044f37411206623a4b2ff",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-02T11:23:17Z"
+      }
     },
     {
       "id": "dc091cc4c52d1636462a",
@@ -139,7 +155,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-02T11:21:49Z",
       "last_seen": "2026-12-02T11:21:49Z",
-      "source_excerpt": "US DOC finds no circumvention in Indonesian steel using Vietnamese inputs Vietnam Economic Times"
+      "source_excerpt": "US DOC finds no circumvention in Indonesian steel using Vietnamese inputs Vietnam Economic Times",
+      "machine_translation": {
+        "title_zh": "美国国防部发现印度尼西亚钢铁没有使用越南投入的绕过",
+        "excerpt_zh": "美国国防部发现印尼钢铁没有绕过越南投入的越南经济时报",
+        "fingerprint": "dc8bc631e8c956e60bf0cd5ea6a74cf536f31804ab6f8e97f837a8fe1040b463",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-02T11:23:19Z"
+      }
     },
     {
       "id": "eba9a7ba94ed8966f085",
@@ -244,7 +268,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-02T11:21:49Z",
       "last_seen": "2026-12-02T11:21:49Z",
-      "source_excerpt": "[US Final Ruling on Anti-Dumping and Countervailing Duties on Tinplate from China] Shanghai Metals Market"
+      "source_excerpt": "[US Final Ruling on Anti-Dumping and Countervailing Duties on Tinplate from China] Shanghai Metals Market",
+      "machine_translation": {
+        "title_zh": "[美国关于中国锡板反倾销和反补贴税的最后裁定]",
+        "excerpt_zh": "[美国关于中国锡板反倾销和反补贴税的最后裁定]",
+        "fingerprint": "5ff9f0d8b476af46dfe65c4bcdcc6ce51c5326911fa3da3f2a80875fa997748f",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-02T11:23:20Z"
+      }
     },
     {
       "id": "8504e1ab1f0e7e6ad81c",
@@ -395,6 +427,14 @@
       "priority_signal": {
         "zh": "贸易救济程序 · 待核对",
         "en": "Trade-remedy procedure · review needed"
+      },
+      "machine_translation": {
+        "title_zh": "中华人民共和国的某些钢轮:对反倾销税和反补贴税命令的规避的初步肯定性确定",
+        "excerpt_zh": "美国商务部(商务部)初步确定,在泰国使用中华人民共和国(中国)生产的热轧钢(HRS)完成的某些钢轮(钢轮)的进口,绕过中国的反倾销税(AD)和反补贴税(CVD)的钢轮订单,请有关各方对这一初步决定发表意见。",
+        "fingerprint": "f5b959fff626d91adba5eb5320335a774c5b20230b35e95c951a41b9df4284cc",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-02T11:23:23Z"
       }
     },
     {
@@ -474,7 +514,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-02T11:21:49Z",
       "last_seen": "2026-12-02T11:21:49Z",
-      "source_excerpt": "EU Parliament, govts. provisionally agree to CBAM expansion Quantum Commodity Intelligence"
+      "source_excerpt": "EU Parliament, govts. provisionally agree to CBAM expansion Quantum Commodity Intelligence",
+      "machine_translation": {
+        "title_zh": "欧盟议会,政府暂时同意扩大CBAM",
+        "excerpt_zh": "欧盟议会,政府暂时同意CBAM扩大商品情报",
+        "fingerprint": "97a0d27b691924843f4b5e7b660af71de5366a2b448d623ec02dec98457d5e25",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-02T11:23:26Z"
+      }
     },
     {
       "id": "59ed04f53276fceae807",
