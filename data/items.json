@@ -8656,6 +8656,10 @@
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-11-30T00:53:29Z"
       },
+      "priority_signal": {
+        "zh": "贸易救济程序 · 待核对",
+        "en": "Trade-remedy procedure · review needed"
+      },
       "review_disposition": "duplicate",
       "review_note_zh": "同为美国A-533-810案第2026-24181号更正。将Meltroll列入终止复审名单并删除与Laxcon关联的误述，已核验主条逐项覆盖。",
       "review_note_en": "",
@@ -8666,10 +8670,6 @@
         "translated_at": "2026-11-30T08:05:04Z",
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
-      },
-      "priority_signal": {
-        "zh": "贸易救济程序 · 待核对",
-        "en": "Trade-remedy procedure · review needed"
       }
     },
     {
@@ -10611,14 +10611,14 @@
       "first_seen": "2026-11-06T14:38:14Z",
       "last_seen": "2026-11-16T16:28:58Z",
       "source_excerpt": "News article 6 November 2026 Commission initiates safeguard investigation into imports of PET resin chemicals Today, the Commission initiated a safeguard investigation to assess whether safeguard measures are needed to protect EU industry from a significant increase in imports of polyethylene terephthalate (PET) resin chemicals. 1 min read",
-      "review_disposition": "excluded",
-      "review_note_zh": "欧委会11月6日正式启动对PET、PTA、MEG等树脂及上游化工原料的保障措施调查；并未对钢铁、钢板或钢管启动新措施。钢铁政策看板排除该化工专案，避免把“保障措施”关键词错误归类为钢铁配额。",
-      "review_note_en": "Outside the steel trade-policy editorial scope; not a new steel regulation.",
-      "review_attempted_at": "2026-11-07",
       "priority_signal": {
         "zh": "贸易救济程序 · 待核对",
         "en": "Trade-remedy procedure · review needed"
-      }
+      },
+      "review_disposition": "excluded",
+      "review_note_zh": "欧委会11月6日正式启动对PET、PTA、MEG等树脂及上游化工原料的保障措施调查；并未对钢铁、钢板或钢管启动新措施。钢铁政策看板排除该化工专案，避免把“保障措施”关键词错误归类为钢铁配额。",
+      "review_note_en": "Outside the steel trade-policy editorial scope; not a new steel regulation.",
+      "review_attempted_at": "2026-11-07"
     },
     {
       "id": "102690e3f2b920c6fae2",
@@ -12445,7 +12445,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-02T03:38:47Z",
       "last_seen": "2026-12-02T03:38:47Z",
-      "source_excerpt": "Brazil's anti-dumping duties on tinplate and other metal sheets from Germany, Japan, and the Netherlands take effect Shanghai Metals Market"
+      "source_excerpt": "Brazil's anti-dumping duties on tinplate and other metal sheets from Germany, Japan, and the Netherlands take effect Shanghai Metals Market",
+      "machine_translation": {
+        "title_zh": "巴西对来自德国、日本和荷兰的金属板和其他金属板的反倾销税生效",
+        "excerpt_zh": "巴西对来自德国、日本和荷兰的金属板和其他金属板的反倾销税生效",
+        "fingerprint": "b8f54457cf406b0a6d523d315f81bed0bc87f6ad961aafbcb841e9de6238c73e",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-02T03:39:54Z"
+      }
     },
     {
       "id": "8504e1ab1f0e7e6ad81c",
@@ -12550,7 +12558,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-02T03:38:47Z",
       "last_seen": "2026-12-02T03:38:47Z",
-      "source_excerpt": "Asian and North African countries seek larger EU steel tariff quotas GMK Center"
+      "source_excerpt": "Asian and North African countries seek larger EU steel tariff quotas GMK Center",
+      "machine_translation": {
+        "title_zh": "亚洲和北非国家寻求更大的欧盟钢关税配额",
+        "excerpt_zh": "亚洲和北非国家寻求更大的欧盟钢关税配额",
+        "fingerprint": "34f0c92030cc337152adbd974e3336b80e9fd709286894fbae985e2fb3d91a7b",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-02T03:39:55Z"
+      }
     },
     {
       "id": "00f0f70713f22fc2c4f8",
@@ -12585,7 +12601,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-02T03:38:47Z",
       "last_seen": "2026-12-02T03:38:47Z",
-      "source_excerpt": "EU extends CBAM to downstream steel and aluminium goods energynews.pro"
+      "source_excerpt": "EU extends CBAM to downstream steel and aluminium goods energynews.pro",
+      "machine_translation": {
+        "title_zh": "欧盟将CBAM扩展至下游钢和铝产品",
+        "excerpt_zh": "欧盟将CBAM扩展至下游钢和铝产品能源新产品。",
+        "fingerprint": "e5112e1eba75c9483e5c5ac1884c53d78451003de000fda0c830148fb9d80c86",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-02T03:39:55Z"
+      }
     },
     {
       "id": "e8f0e67a03e1e90d0481",
@@ -12620,7 +12644,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-02T03:38:47Z",
       "last_seen": "2026-12-02T03:38:47Z",
-      "source_excerpt": "EU reaches provisional agreement to strengthen CBAM GMK Center"
+      "source_excerpt": "EU reaches provisional agreement to strengthen CBAM GMK Center",
+      "machine_translation": {
+        "title_zh": "欧盟达成临时协议,加强CBAM",
+        "excerpt_zh": "欧盟达成临时协议,加强CBAM GMK中心",
+        "fingerprint": "4601a434d847536e7811bf2d45860e3702a42b98a7f7322016ab8b3c87c15333",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-02T03:39:56Z"
+      }
     },
     {
       "id": "ba024425e4213b5cfb82",
@@ -12979,7 +13011,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-02T03:38:47Z",
       "last_seen": "2026-12-02T03:38:47Z",
-      "source_excerpt": "Why China's steel HRC export price slid to US$475 a tonne, its lowest since March: overseas buyers are waiting for cheaper cargoes kalkine.co.uk"
+      "source_excerpt": "Why China's steel HRC export price slid to US$475 a tonne, its lowest since March: overseas buyers are waiting for cheaper cargoes kalkine.co.uk",
+      "machine_translation": {
+        "title_zh": "为何中国钢铁出口价格滑落到每吨475美元,这是3月份以来的最低价格:海外买家正在等待更便宜的货物",
+        "excerpt_zh": "中国钢铁公司出口价格滑落到1吨475,这是3月份以来的最低价格:海外买家正在等待价格更便宜的货物Kalkine.co.uk。",
+        "fingerprint": "1f488762dd8390369c822502f7704864afdb34b2254415353970ed6ab5618627",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-02T03:39:57Z"
+      }
     },
     {
       "id": "8d1194816f934c7aceaa",
@@ -13961,7 +14001,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-02T03:38:47Z",
       "last_seen": "2026-12-02T03:38:47Z",
-      "source_excerpt": "Strike while the iron is (still) hot: Australia, China and the transition to greener steel UQ News"
+      "source_excerpt": "Strike while the iron is (still) hot: Australia, China and the transition to greener steel UQ News",
+      "machine_translation": {
+        "title_zh": "在铁(仍然)热时罢工:澳大利亚、中国和向更绿色钢的过渡",
+        "excerpt_zh": "在铁(仍然)热时罢工:澳大利亚、中国和向绿色钢UQ新闻的过渡",
+        "fingerprint": "1513d643918c2790490044d9cbf132092da873663488161d17d41531fa44ea76",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-02T03:39:58Z"
+      }
     },
     {
       "id": "f3a5d5ac9e21854d66ae",
