@@ -5831,6 +5831,134 @@
       }
     },
     {
+      "id": "eba9a7ba94ed8966f085",
+      "title_zh": "巴西对德、日、荷镀锡及镀铬钢板征收最终反倾销税，12月1日生效",
+      "title_en": "Brazil imposes final duties on German, Japanese and Dutch tinplate and chromium-coated steel from 1 December",
+      "title_original": "Brazil's anti-dumping duties on tinplate and other metal sheets from Germany, Japan, and the Netherlands take effect",
+      "summary_zh": "巴西GECEX第989号决议将11月26日的批准决定落实为最终征税，自12月1日公布之日起实施，最长五年。适用于德、日、荷原产、厚度小于0.5毫米、不限宽度、双面电镀锡或电镀金属铬及氧化铬的碳钢卷、窄卷和平板。NCM 7210.12.00、7210.50.00、7212.10.00、7212.50.90为参考税号，厚度达到0.5毫米及以上超出所列规格。税额均为美元/吨。德国Thyssenkrupp Rasselstein、C.D. Wälzholz、ElringKlinger和H.D. Lenzen为287.71，其他为939.13。日本栏列Nippon Steel及Baoshan Iron & Steel为436.77，其他为871.35。荷兰全部为876.38。巴西对中国原产同类货物另有第765号措施，宝钢在该项措施下的税额为284.34美元/吨。",
+      "summary_en": "Brazil's GECEX Resolution 989 implements the 26 November approval. It took effect on publication on 1 December for up to five years. It covers carbon steel below 0.5 mm thick, of any width, electrolytically coated on both faces with tin or with metallic chromium and chromium oxide, in coils, narrow coils or sheets from Germany, Japan or the Netherlands. The indicative NCM codes are 7210.12.00, 7210.50.00, 7212.10.00 and 7212.50.90. Duties in US$/t are 287.71 for German exporters Thyssenkrupp Rasselstein, C.D. Wälzholz, ElringKlinger and H.D. Lenzen and 939.13 for others. The Japan row lists Nippon Steel and Baoshan Iron & Steel at 436.77 and other exporters at 871.35. All Dutch exporters face 876.38. The separate Resolution 765 on Chinese-origin goods lists Baoshan at 284.34.",
+      "impact_zh": "巴西罐材采购可能询价替代。涉及巴西的在途货和未锁价订单，按实际原产地、生产商与出口商、厚度及双面镀层请进口商逐票确认税额，复核合同税费承担并重算到岸成本。对中国原产宝钢货按既有中国案核算。若供应链文件同时出现日本原产与宝钢名称，请进口商申报前向巴方核实适用税率。",
+      "impact_en": "Brazilian packaging buyers may seek alternative supply. For shipments in transit and open-price orders, ask the importer to confirm the duty shipment by shipment using origin, producer, exporter, thickness and coating. Review contractual duty allocation and recalculate landed cost. Price Chinese-origin Baoshan goods under the China measure and seek Brazilian confirmation before declaring a shipment if its documentation lists both Japan as origin and Baoshan as supplier.",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOdkhqSUxSLXEwM3V3alNmWnpHSi0wS0pZYjYxZWE3Wmp5dHlROUh3dzFnMFV3T2pOVHVQdUxWS1dWQldEcXFEWmdNaVV6S1FmeEw2Zkh0UFdoZ2I2bzlKTjRKalota0ttLWktMFdoNDBiSE40UXF1Wkk0OUJCZjJqWDd4TVdERVpNdGh4TnBjTURUVWpFeFdOYm5SaXQtRnF4clctRmowN0N6OUNIaWxxdnFIU1pJNURsaVJwRFpCd1VMN3FfYk44Ym9qcnlWWXVPYjBjeUJYQWNnejBPTEJ1QzJHOXNuV0JXZEpWXzBYdEZOY0lORUxad3dCR2NyQjJwTl9Rb1BidFRXQnh3aHoxX2Y3bVNZNVU?oc=5",
+      "published_at": "2026-12-02T01:42:00Z",
+      "source_published_date": "2026-12-02",
+      "source": {
+        "id": "rss",
+        "name": "Shanghai Metals Market",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "贸易救济",
+      "status": "法规正文及附件核验／最终措施生效",
+      "importance": "高",
+      "products": [],
+      "products_en": [],
+      "tags": [
+        "巴西",
+        "反倾销",
+        "镀锡板",
+        "镀铬板",
+        "德国",
+        "日本",
+        "荷兰"
+      ],
+      "tags_en": [
+        "Brazil",
+        "anti-dumping",
+        "tinplate",
+        "tin-free steel",
+        "Germany",
+        "Japan",
+        "Netherlands"
+      ],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-12-02T03:38:47Z",
+      "last_seen": "2026-12-02T03:38:47Z",
+      "source_excerpt": "Brazil's anti-dumping duties on tinplate and other metal sheets from Germany, Japan, and the Netherlands take effect Shanghai Metals Market",
+      "machine_translation": {
+        "title_zh": "巴西对来自德国、日本和荷兰的金属板和其他金属板的反倾销税生效",
+        "excerpt_zh": "巴西对来自德国、日本和荷兰的金属板和其他金属板的反倾销税生效",
+        "fingerprint": "b8f54457cf406b0a6d523d315f81bed0bc87f6ad961aafbcb841e9de6238c73e",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-02T03:39:54Z"
+      },
+      "coverage": "核读巴西官方公报第989号决议正文第1至3条及唯一附件第2.1、9、10节公开转录，并与IOB刊载的正文及GECEX第243次会议决议交叉核对。官方公报入口（https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01%2F12%2F2026&jornal=515&pagina=35）在本轮无法直接打开。宝钢列在日本栏为原文所载，未找到更正或该列名的单独适用说明。中国案现行措施由MDIC公布（https://www.gov.br/mdic/pt-br/assuntos/comercio-exterior/defesa-comercial-e-interesse-publico/medidas-em-vigor/medidas-em-vigor/folhas-metalicas-md），会议决议见https://www.gov.br/mdic/pt-br/assuntos/camex/outros-documentos/deliberacoes/deliberacoes-da-243a-reuniao-ordinaria-do-comite-executivo-de-gestao-gecex。",
+      "evidence_url": "https://atlaspublico.com.br/regulacao/dou/resolucao-gecex-n-989-de-27-de-novembro-de-2026-955254",
+      "follow_up": "跟踪公报更正和主管机关更新。进口申报涉及日本原产与宝钢列名时，先取得巴方确认。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-02T08:02:19Z",
+      "source_translation": {
+        "title_zh": "巴西对德国、日本和荷兰的镀锡及镀铬钢板反倾销税生效",
+        "translated_at": "2026-12-02T08:02:19Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
+      "id": "8504e1ab1f0e7e6ad81c",
+      "title_zh": "中国商务部就欧盟CBAM及扩围提案征求意见，12月31日截止",
+      "title_en": "China opens consultation on the EU CBAM and proposed expansion until 31 December",
+      "title_original": "商务部就欧盟CBAM扩围对华影响公开征求意见",
+      "summary_zh": "中国商务部贸易救济局12月1日发布2026年第66号公告，就欧盟现行碳边境调节机制及下游扩围提案对华贸易影响公开征求意见。范围包括市场准入、竞争力、企业成本和销售、直接或间接出口、差别影响、合规难点及补救建议。公众可于12月1日至31日通过调查信息化平台、邮件、传真或信函提交。单位提交须加盖公章。申请保密获准后，须在征询期内送达书面材料、电子版光盘及非保密概要。",
+      "summary_en": "China's Ministry of Commerce issued Announcement No. 66 on 1 December. It seeks public comments through 31 December on the trade effects of the existing EU CBAM and the proposed extension to downstream products. It requests evidence on market access, competitiveness, costs, sales, direct and indirect exports, differential treatment, compliance barriers and possible remedies. Submissions may be made via the trade remedy portal, email, fax or post. Organisations must use their official seal. Once confidentiality is approved, printed materials, an electronic disc and a non-confidential summary are due within the consultation period.",
+      "impact_zh": "有欧盟订单的钢材和下游制品供应商可与进口商准备成品CN税号、用钢来源、实测与默认排放值的成本差异、实际报价或订单变化，在12月31日前提交。现有清关继续按欧盟适用规则执行，扩围产品按最终法规及附件复核。",
+      "impact_en": "Steel and downstream suppliers with EU orders can work with importers to document finished-product CN codes, input steel sources, the cost difference between verified and default emissions, and effects on quotes or orders. Submit by 31 December. Use the applicable EU rules for current clearances and check the final legal annex for downstream goods.",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CWk82eVZiTEVYZUdhVjgxa2ZQd1U3LS1YNXh4WDdaaGdSbUR0ejc3UmRvaDd4bjA4YWJPa3pYaW9zMXY5THJYdWRKcldOSlBKanBUaWEwR1F4QWQxXzkwN3I4ZGo?oc=5",
+      "published_at": "2026-12-02T01:25:19Z",
+      "source_published_date": "2026-12-02",
+      "source": {
+        "id": "rss",
+        "name": "中国煤炭资源网",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "碳与环保",
+      "status": "官方核验／公开征求意见",
+      "importance": "高",
+      "products": [],
+      "products_en": [],
+      "tags": [
+        "中国商务部",
+        "欧盟",
+        "CBAM",
+        "钢铁下游",
+        "征求意见"
+      ],
+      "tags_en": [
+        "China MOFCOM",
+        "EU",
+        "CBAM",
+        "downstream steel",
+        "consultation"
+      ],
+      "language": "zh",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-12-02T03:38:47Z",
+      "last_seen": "2026-12-02T03:38:47Z",
+      "source_excerpt": "商务部就欧盟CBAM扩围对华影响公开征求意见 中国煤炭资源网",
+      "coverage": "核读商务部第66号中文公告全文，核对意见范围、渠道、时间和保密提交要求。公告未列每日截止时刻或附件。RSS为12月2日转述，原公告日期为12月1日。",
+      "evidence_url": "https://www.mofcom.gov.cn/zcfb/gpmy/art/2026/art_40efe8bb9754445094a38201af6ced78.html",
+      "follow_up": "拟提交的企业在12月31日前备齐产品和订单例证。涉及保密材料时提前安排申请及送达。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-02T08:02:19Z",
+      "source_translation": {
+        "title_zh": "商务部就欧盟碳边境调节机制及其扩围提案对华影响公开征求意见",
+        "translated_at": "2026-12-02T08:02:19Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
       "id": "141900fdc1a738d0181b",
       "title_zh": "欧盟就CBAM扩围达成临时政治协议，拟于2028年1月1日纳入417项下游商品",
       "title_en": "EU reaches provisional CBAM deal to add 417 downstream goods from 1 January 2028",
@@ -5893,6 +6021,14 @@
         {
           "name": "Shanghai Metals Market",
           "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWGhxMUxya2Jfc01OTVZWcWJHdHFyY1lZZHNXTG5jZ0hZcHZ0LXRnNnpzOU9JWXNic1E2cEsxNDN6T1ZMajVPYkZ3bHlUNzBfcW5oTThyZmd4dE1INXNFWTlhaWhod2FfdmpSTjNFWUxPM0RSOERLQnhidzFZaGU5cHpyQTZPN1prOEtVN2NkcG1HdkVQY29MbVZLNFBCT3ZKdEM2UWtaSDd4TXEyUE93b0lldDhSSHNwSkh6OE9yU3NESXc1VTJYN29VSlNFQXZWYURiNTM2VFRReURVZFlNdFl0cHJKVmdUNVlqSjRn?oc=5"
+        },
+        {
+          "name": "energynews.pro",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSHN6OVZMNThuc1lfUC1OVk8ydGc5RTdTcVkzckpNOGxjOG8tVXJlU3FlTTRUWUw4VmczS28xMnhndWJjakJMUW1XQVJEQXFLWFN4QjRpajl5cVB4ZFBNUlhmX1FhTnhwblM0U2Y2cVZFTU5FLWlORUtTM2hLdG9aTE1FZkx3Z0R6?oc=5"
+        },
+        {
+          "name": "GMK Center",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa25fd0JtdEdYcEpjNFFDMEl2ZXIzOGZMRlZtSW5waFNWbTRIejFFVDVfVFRfVEZPeGd3LWdzTEdzNmtHR2R3aF9LNHUyWm0yM29KQWMwdWpfYzVWZzV4SkhMMU4yV0EzQ2tDZGRjcXh6Rzl3WFZ6VlhJcGlHZV9JbmRVLTFTQdIBiwFBVV95cUxNeVdHcHRPeWRSeUd6X1dIeHFPenNpcnZYSkM2SFpvZnIxUTFtRmF3b3F3T0phR2NGa3FsYVdrNXh2b2RVSEExQXhRMXZYSlhTcGV2LUZCYmtmMFlOaHVWWGhEQUhJMHdYdWdMdm12RVAydDRHVEpKaUdWSzNIQlVUTzB3V0JHOWtwc2FB?oc=5"
         }
       ],
       "source_translation": {
@@ -12413,84 +12549,6 @@
       }
     },
     {
-      "id": "eba9a7ba94ed8966f085",
-      "title_zh": "Brazil's anti-dumping duties on tinplate and other metal sheets from Germany, Japan, and the Netherlands take effect",
-      "title_en": "Brazil's anti-dumping duties on tinplate and other metal sheets from Germany, Japan, and the Netherlands take effect",
-      "title_original": "Brazil's anti-dumping duties on tinplate and other metal sheets from Germany, Japan, and the Netherlands take effect",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOdkhqSUxSLXEwM3V3alNmWnpHSi0wS0pZYjYxZWE3Wmp5dHlROUh3dzFnMFV3T2pOVHVQdUxWS1dWQldEcXFEWmdNaVV6S1FmeEw2Zkh0UFdoZ2I2bzlKTjRKalota0ttLWktMFdoNDBiSE40UXF1Wkk0OUJCZjJqWDd4TVdERVpNdGh4TnBjTURUVWpFeFdOYm5SaXQtRnF4clctRmowN0N6OUNIaWxxdnFIU1pJNURsaVJwRFpCd1VMN3FfYk44Ym9qcnlWWXVPYjBjeUJYQWNnejBPTEJ1QzJHOXNuV0JXZEpWXzBYdEZOY0lORUxad3dCR2NyQjJwTl9Rb1BidFRXQnh3aHoxX2Y3bVNZNVU?oc=5",
-      "published_at": "2026-12-02T01:42:00Z",
-      "source_published_date": "2026-12-02",
-      "source": {
-        "id": "rss",
-        "name": "Shanghai Metals Market",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "贸易救济",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-02T03:38:47Z",
-      "last_seen": "2026-12-02T03:38:47Z",
-      "source_excerpt": "Brazil's anti-dumping duties on tinplate and other metal sheets from Germany, Japan, and the Netherlands take effect Shanghai Metals Market",
-      "machine_translation": {
-        "title_zh": "巴西对来自德国、日本和荷兰的金属板和其他金属板的反倾销税生效",
-        "excerpt_zh": "巴西对来自德国、日本和荷兰的金属板和其他金属板的反倾销税生效",
-        "fingerprint": "b8f54457cf406b0a6d523d315f81bed0bc87f6ad961aafbcb841e9de6238c73e",
-        "model": "Helsinki-NLP/opus-mt-en-zh",
-        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
-        "translated_at": "2026-12-02T03:39:54Z"
-      }
-    },
-    {
-      "id": "8504e1ab1f0e7e6ad81c",
-      "title_zh": "商务部就欧盟CBAM扩围对华影响公开征求意见",
-      "title_en": "商务部就欧盟CBAM扩围对华影响公开征求意见",
-      "title_original": "商务部就欧盟CBAM扩围对华影响公开征求意见",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CWk82eVZiTEVYZUdhVjgxa2ZQd1U3LS1YNXh4WDdaaGdSbUR0ejc3UmRvaDd4bjA4YWJPa3pYaW9zMXY5THJYdWRKcldOSlBKanBUaWEwR1F4QWQxXzkwN3I4ZGo?oc=5",
-      "published_at": "2026-12-02T01:25:19Z",
-      "source_published_date": "2026-12-02",
-      "source": {
-        "id": "rss",
-        "name": "中国煤炭资源网",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "碳与环保",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "zh",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-02T03:38:47Z",
-      "last_seen": "2026-12-02T03:38:47Z",
-      "source_excerpt": "商务部就欧盟CBAM扩围对华影响公开征求意见 中国煤炭资源网"
-    },
-    {
       "id": "4488c33e62aac40ec4bb",
       "title_zh": "10月我国对东盟、非盟钢材出口环比走弱",
       "title_en": "10月我国对东盟、非盟钢材出口环比走弱",
@@ -12523,17 +12581,31 @@
       "translation_state": "pending",
       "first_seen": "2026-12-02T03:38:47Z",
       "last_seen": "2026-12-02T03:38:47Z",
-      "source_excerpt": "10月我国对东盟、非盟钢材出口环比走弱 中国煤炭资源网"
+      "source_excerpt": "10月我国对东盟、非盟钢材出口环比走弱 中国煤炭资源网",
+      "review_disposition": "blocked",
+      "review_note_zh": "中国煤炭资源网公开摘录将东盟238.9万吨、环比降7.4%及非盟环比降16.6%归于中钢协，汇总媒体同样转述这些数字。中钢协月报转载页的可读部分确认全国总量，尚缺区域表原文供逐项核对。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-02T08:02:19Z",
+      "retry_after": "2026-12-09T08:02:19.000Z",
+      "retry_policy": "scheduled",
+      "review_evidence_url": "https://news.mysteel.com/a/26120208/43E10078407C9D1B.html",
+      "review_coverage": "核对中国煤炭资源网首页索引、中国能源产业发展网简讯和Mysteel转载中钢协月报的公开开头。区域数据仍待协会原表核验。",
+      "source_translation": {
+        "title_zh": "10月中国对东盟、非盟的钢材出口环比下降",
+        "translated_at": "2026-12-02T08:02:19Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "59ed04f53276fceae807",
-      "title_zh": "Asian and North African countries seek larger EU steel tariff quotas",
-      "title_en": "Asian and North African countries seek larger EU steel tariff quotas",
+      "title_zh": "日、韩据报寻求扩大欧盟板材配额，阿尔及利亚、突尼斯争取改善准入",
+      "title_en": "Japan and South Korea reportedly seek larger EU flat steel quotas as Algeria and Tunisia seek better access",
       "title_original": "Asian and North African countries seek larger EU steel tariff quotas",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "McCloskey在EUROMETAL行业活动上向市场人士了解，日本、韩国正争取更多欧盟板材关税配额，调整方式和数量尚无确认。市场报道同时称阿尔及利亚及突尼斯寻求改善准入。欧盟委员会公布的现行框架自7月1日起适用，覆盖30类钢材，超配额税率为50%。《实施条例》(EU) 2026/1457列明2026年下半年配额分配。媒体所述接触尚无对应的欧盟修订法案或新配额可据以申报。",
+      "summary_en": "McCloskey reported from the EUROMETAL Steel Trade Day that Japan and South Korea are seeking larger EU flat steel tariff-rate quotas. The volume and method of any adjustment have yet to be confirmed. Market reports also say Algeria and Tunisia are seeking better access. The European Commission's framework has applied since 1 July, covering 30 steel categories with a 50% out-of-quota duty. Implementing Regulation (EU) 2026/1457 distributes quotas for the second half of 2026. No operative EU amendment or new quota was identified for the requests reported.",
+      "impact_zh": "对欧热轧卷及其他板材维持已适用的配额和到岸成本假设。跨年订单由欧盟进口商按产品类别、原产地和预计报关日核对届时有效的配额号和余额，并在合同中明确配额用尽后的税费承担。若欧盟日后从共享配额中重新分配额度，再测算中国及其他共用配额供应来源的报价空间。",
+      "impact_en": "For EU-bound hot-rolled coil and other flat steel, use the applicable quotas for landed-cost estimates. Have EU importers check quota numbers and balances by product category, origin and expected clearance date for year-end orders. Allocate excess-quota costs in the contract. Reassess bids from China and other suppliers using shared quotas if the EU later reallocates those volumes.",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYzM1UVJVU3BYVUo2eFZrMU1fUFAzUU1rVWprTlJnSTVFQVBzRlBXQjNOYWRYVzRuS3cwLWQyRHp2S0JCcmUwd3Z0cUluVjJOU1owZkdsYU5tc2IwVkpGWGRiTEMzNnI4Mlh2SFpDd3pNbUJYSVg5cUxoREFzci03ZVloZWFfVHk0VDRIODZLX3ktbDhXNnFLZkROLWbSAaIBQVVfeXFMTnF5M2NJWGpjMjN5MV9EVDlZZVFINEYwc2Y3azhKbFJPbzN2cFlXcTJMbkpLNnphd3RNdmpxLUk4aHEzNmI0NjR0V1h3T3hHN1BJVGxrZFJUUEtqWDk5YU9UdFRYUm9CMkZnaUhNZktLYTY3cFBWWmxLMFZVM09IRVlHdXFNQ2tZTmt2SWttWmltaXBlVWwzZzJVOXBEVm41bkF3?oc=5",
       "published_at": "2026-12-01T11:40:06Z",
       "source_published_date": "2026-12-01",
@@ -12546,16 +12618,32 @@
       "country": "全球",
       "region": "全球",
       "category": "配额与关税",
-      "status": "新闻",
+      "status": "行业报道／现行配额规则核验",
       "importance": "中",
       "products": [],
       "products_en": [],
-      "tags": [],
-      "tags_en": [],
+      "tags": [
+        "欧盟",
+        "钢铁配额",
+        "板材",
+        "日本",
+        "韩国",
+        "阿尔及利亚",
+        "突尼斯"
+      ],
+      "tags_en": [
+        "EU",
+        "steel quotas",
+        "flat steel",
+        "Japan",
+        "South Korea",
+        "Algeria",
+        "Tunisia"
+      ],
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-02T03:38:47Z",
       "last_seen": "2026-12-02T03:38:47Z",
       "source_excerpt": "Asian and North African countries seek larger EU steel tariff quotas GMK Center",
@@ -12566,6 +12654,17 @@
         "model": "Helsinki-NLP/opus-mt-en-zh",
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-12-02T03:39:55Z"
+      },
+      "coverage": "核读GMK（https://gmk.center/en/news/asian-and-north-african-countries-seek-larger-eu-steel-tariff-quotas/?category=state）和EUROMETAL刊载的McCloskey（https://eurometal.net/asian-north-african-exporters-seek-eu-trq-adjustments/），并核对委员会Access2Markets与实施条例(EU) 2026/1457（https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1457）。各国诉求为媒体归因，现行框架和超额税率有官方依据。",
+      "evidence_url": "https://trade.ec.europa.eu/access-to-markets/en/news/new-eu-safeguards-steel-imports-third-countries",
+      "follow_up": "关注欧盟后续配额分配文件和具体国别、品类变动。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-02T08:02:19Z",
+      "source_translation": {
+        "title_zh": "亚洲和北非部分国家寻求扩大欧盟钢材关税配额",
+        "translated_at": "2026-12-02T08:02:19Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
@@ -12609,6 +12708,17 @@
         "model": "Helsinki-NLP/opus-mt-en-zh",
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-12-02T03:39:55Z"
+      },
+      "review_disposition": "duplicate",
+      "review_note_zh": "与欧盟理事会12月1日公告为同一临时政治协议。媒体标题使用现在时，正文仍明确正式通过待完成。主条已记录协议阶段、拟适用日期及完整清单待公布。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-02T08:02:19Z",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOb3dud1NSd214RzhtUDV4WjFlRk9DeDVZd0lEVnpPWVEyUWYwTjdJOWVSS25QWTBqenU2UnV1OG5oVk50Y3JLZWFUQ1lRSXU1Z09Mckw1MUdkdEowd3pVREhweHVIV2s3dlVvb1JLSEhhUFIycE1Uel9VVGN6dlNKaV9yMVFzX0FfSE1UUG90Mm00d2Z0aGJKa280aFVucXExU1M2ekFMNWJjYXdhanBfbE0tTVBxSUIwWXYwMm5jTkt1R1Q3eG1HTXpidDJjU2R1VUw4aDdpTnYwemtZUjdjVnJEX2c2bE01Z0pJ?oc=5",
+      "source_translation": {
+        "title_zh": "欧盟就CBAM扩展至下游钢铝制品达成临时协议",
+        "translated_at": "2026-12-02T08:02:19Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
@@ -12652,6 +12762,17 @@
         "model": "Helsinki-NLP/opus-mt-en-zh",
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-12-02T03:39:56Z"
+      },
+      "review_disposition": "duplicate",
+      "review_note_zh": "报道直接援引欧盟理事会12月1日公告，对应同一政治协议及2028年1月1日起拟纳入417项下游商品的进展。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-02T08:02:19Z",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOb3dud1NSd214RzhtUDV4WjFlRk9DeDVZd0lEVnpPWVEyUWYwTjdJOWVSS25QWTBqenU2UnV1OG5oVk50Y3JLZWFUQ1lRSXU1Z09Mckw1MUdkdEowd3pVREhweHVIV2s3dlVvb1JLSEhhUFIycE1Uel9VVGN6dlNKaV9yMVFzX0FfSE1UUG90Mm00d2Z0aGJKa280aFVucXExU1M2ekFMNWJjYXdhanBfbE0tTVBxSUIwWXYwMm5jTkt1R1Q3eG1HTXpidDJjU2R1VUw4aDdpTnYwemtZUjdjVnJEX2c2bE01Z0pJ?oc=5",
+      "source_translation": {
+        "title_zh": "欧盟就强化碳边境调节机制达成临时协议",
+        "translated_at": "2026-12-02T08:02:19Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
@@ -12980,13 +13101,13 @@
     },
     {
       "id": "b13e697bb595ca26b691",
-      "title_zh": "Why China's steel HRC export price slid to US$475 a tonne, its lowest since March: overseas buyers are waiting for cheaper cargoes",
-      "title_en": "Why China's steel HRC export price slid to US$475 a tonne, its lowest since March: overseas buyers are waiting for cheaper cargoes",
+      "title_zh": "Mysteel中国热卷出口评估价11月25日降至475美元/吨FOB",
+      "title_en": "Mysteel's China HRC export assessment fell to US$475/t FOB on 25 November",
       "title_original": "Why China's steel HRC export price slid to US$475 a tonne, its lowest since March: overseas buyers are waiting for cheaper cargoes",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "Mysteel 11月25日全球板材日报显示，中国热卷FOB评估价较前一观察日下跌2美元至475美元/吨。Kalkine在11月30日援引该水平，规格为SS400、3毫米。同日SMM调研的热卷出口成交价集中在475至482美元/吨，海外买家观望情绪增强。两家机构分别记录评估价和市场成交区间，时间点均为11月25日。",
+      "summary_en": "Mysteel's 25 November market report put its Chinese export HRC assessment at US$475/t FOB, down US$2/t from the previous observation. Kalkine cited the same level for 3 mm SS400 on 30 November. On 25 November SMM reported HRC export deals concentrated at US$475–482/t and more cautious buyers. The figures are respectively a price assessment and an observed transaction range for the same date.",
+      "impact_zh": "对有询盘的中东及其他目的地，按钢级、厚度、装港、装期和美元运费更新短有效期报价。把475美元/吨作为11月25日的FOB参考，向钢厂确认可成交价后再给进口商报CFR，按目的地核算适用关税与贸易救济费用。",
+      "impact_en": "For active enquiries in the Middle East and other destinations, update short-validity offers using the grade, gauge, port, shipment window and freight. Use US$475/t only as the 25 November FOB reference and confirm a firm mill price before quoting CFR. Check destination duties and trade remedy costs separately.",
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTk1jNm0xQjQ0TVRrY19vMlZnMVRVaDJrbWNjOUpydGRSVmRfZVQ0ck1PMGpYNXgwUlRZTUJWclJFcFVLQjh6Wnh1N2dXVnBBREN6eERIaWxnNmluZXJhVFd5NURrUlkwejhWNGx1LTBSVzRqRWZMeUNJUHc3dnJjcHZ5NUhWVFBOTzgxY0dzYmMyVXZMaXBHTHlfQWZTUHVTMDFHQVVHWXhIYnVsTmNESU9CdEJqNHJrZWhXOXAtV3FONGdMYzF4Rko1RG1iYjhqTnc1dGU0d2pyRXVJNU0zVklsMHpjMFFzam9Na2psOVlPQzk2QS1UOTJn?oc=5",
       "published_at": "2026-11-30T07:26:00Z",
       "source_published_date": "2026-11-30",
@@ -12999,16 +13120,28 @@
       "country": "全球",
       "region": "全球",
       "category": "市场与产能",
-      "status": "新闻",
+      "status": "市场报价核验／历史低点待核",
       "importance": "中",
       "products": [],
       "products_en": [],
-      "tags": [],
-      "tags_en": [],
+      "tags": [
+        "中国",
+        "热轧卷",
+        "SS400",
+        "FOB",
+        "中东"
+      ],
+      "tags_en": [
+        "China",
+        "HRC",
+        "SS400",
+        "FOB",
+        "Middle East"
+      ],
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-02T03:38:47Z",
       "last_seen": "2026-12-02T03:38:47Z",
       "source_excerpt": "Why China's steel HRC export price slid to US$475 a tonne, its lowest since March: overseas buyers are waiting for cheaper cargoes kalkine.co.uk",
@@ -13019,6 +13152,17 @@
         "model": "Helsinki-NLP/opus-mt-en-zh",
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-12-02T03:39:57Z"
+      },
+      "coverage": "核对Mysteel日报可读报价、Kalkine索引正文及SMM 11月25日市场更新（https://news.metal.com/newscontent/6E7ZPOY3SVBMBH3BNYGEZACLDHJ3VG6LBRUAB2I-smm-steel）。仅核实该日报报价和同日市场区间。因未取得同一规格连续日度序列，暂未确认标题所称3月以来最低。",
+      "evidence_url": "https://export.mysteel.com/a/26112517/90E5E553D10BA122.html",
+      "follow_up": "向钢厂确认同规格、同交货期可成交价，跟踪近期报价及真实订单。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-02T08:02:19Z",
+      "source_translation": {
+        "title_zh": "中国热轧卷出口评估价跌至每吨475美元，报道指为3月以来最低，海外买家观望更低报价",
+        "translated_at": "2026-12-02T08:02:19Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
@@ -14009,6 +14153,16 @@
         "model": "Helsinki-NLP/opus-mt-en-zh",
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-12-02T03:39:58Z"
+      },
+      "review_disposition": "excluded",
+      "review_note_zh": "昆士兰大学主办的澳中钢铁脱碳对话介绍项目融资、排放核算标准和承购机制建议，并报道参观氢冶金、电炉钢厂。活动报道未公布新增产能、投资决定、承购合同或规则生效时间。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-02T08:02:19Z",
+      "source_translation": {
+        "title_zh": "趁热打铁：澳大利亚、中国与低碳钢转型",
+        "translated_at": "2026-12-02T08:02:19Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
