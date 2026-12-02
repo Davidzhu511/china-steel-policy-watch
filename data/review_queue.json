@@ -1,10 +1,261 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T03:38:47Z",
-  "pending_count": 19,
-  "actionable_count": 0,
+  "generated_at": "2026-12-02T11:21:49Z",
+  "pending_count": 28,
+  "actionable_count": 9,
   "blocked_count": 19,
-  "items": [],
+  "items": [
+    {
+      "id": "c6fc751be644975b59e5",
+      "url": "https://federalregister.gov/documents/2026/12/02/2026-24377/certain-steel-wheels-from-the-peoples-republic-of-china-preliminary-affirmative-determination-of",
+      "published_at": "2026-12-02T00:00:00Z",
+      "title_original": "Certain Steel Wheels From the People's Republic of China: Preliminary Affirmative Determination of Circumvention of the Antidumping Duty and Countervailing Duty Orders",
+      "first_seen": "2026-12-02T11:21:49Z",
+      "last_seen": "2026-12-02T11:21:49Z",
+      "source": {
+        "id": "federal_register",
+        "name": "U.S. Federal Register / 美国联邦公报",
+        "kind": "official-notice",
+        "official": true
+      },
+      "category": "贸易救济",
+      "importance": "中",
+      "priority_signal": {
+        "zh": "贸易救济程序 · 待核对",
+        "en": "Trade-remedy procedure · review needed"
+      },
+      "translation_state": "pending",
+      "published_date": "2026-12-02",
+      "source_excerpt": "The U.S. Department of Commerce (Commerce) preliminarily determines that imports of certain steel wheels (steel wheels), completed in Thailand using hot-rolled steel (HRS) produced in the People's Republic of China (China), are circumventing the antidumping duty (AD) and countervailing duty (CVD) orders on steel wheels from China. Interested parties are invited to comment on this preliminary determination.",
+      "needs_translation": true,
+      "title_zh": "Certain Steel Wheels From the People's Republic of China: Preliminary Affirmative Determination of Circumvention of the Antidumping Duty and Countervailing Duty Orders",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "4dd6de28ba781bd2",
+      "related_reviews": [
+        {
+          "url": "https://federalregister.gov/documents/2026/11/24/2026-23943/certain-steel-wheels-from-the-peoples-republic-of-china-preliminary-affirmative-determination-of",
+          "published_at": "2026-11-24T00:00:00Z",
+          "title_zh": "美国初裁认定越南使用中国热轧钢制车轮构成规避，保证金追溯起点为2026年3月19日",
+          "evidence_url": "https://www.federalregister.gov/d/2026-23943"
+        },
+        {
+          "url": "https://federalregister.gov/documents/2026/09/22/2026-19372/certain-brake-drums-from-the-peoples-republic-of-china-preliminary-affirmative-determination-of",
+          "published_at": "2026-09-22T00:00:00Z",
+          "title_zh": "美国初裁中国球墨铸铁制动鼓规避双反令，追溯至2026年1月27日",
+          "evidence_url": null
+        }
+      ]
+    },
+    {
+      "id": "f9423e18976502ab4d13",
+      "url": "https://federalregister.gov/documents/2026/12/02/2026-24376/certain-stainless-steel-plate-in-coils-from-taiwan-final-results-of-antidumping-duty-administrative",
+      "published_at": "2026-12-02T00:00:00Z",
+      "title_original": "Certain Stainless Steel Plate in Coils From Taiwan: Final Results of Antidumping Duty Administrative Review; 2024-2025",
+      "first_seen": "2026-12-02T11:21:49Z",
+      "last_seen": "2026-12-02T11:21:49Z",
+      "source": {
+        "id": "federal_register",
+        "name": "U.S. Federal Register / 美国联邦公报",
+        "kind": "official-notice",
+        "official": true
+      },
+      "category": "贸易救济",
+      "importance": "中",
+      "priority_signal": {
+        "zh": "贸易救济程序 · 待核对",
+        "en": "Trade-remedy procedure · review needed"
+      },
+      "translation_state": "pending",
+      "published_date": "2026-12-02",
+      "source_excerpt": "The U.S. Department of Commerce (Commerce) determines that Yuan Long Stainless Steel Corporation (Yuan Long) sold certain stainless steel plate in coils (SSPC) from Taiwan at less than normal value (NV) during the period of review (POR) May 1, 2024, through April 30, 2025.",
+      "needs_translation": true,
+      "title_zh": "Certain Stainless Steel Plate in Coils From Taiwan: Final Results of Antidumping Duty Administrative Review; 2024-2025",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "b7a2bb611283e134",
+      "related_reviews": [
+        {
+          "url": "https://federalregister.gov/documents/2026/11/13/2026-23083/stainless-steel-bar-from-india-final-results-of-antidumping-duty-administrative-review-2024-2025",
+          "published_at": "2026-11-13T00:00:00Z",
+          "title_zh": "美国对印度不锈钢棒材反倾销行政复审终裁（2024—2025年度）",
+          "evidence_url": "https://federalregister.gov/documents/2026/11/13/2026-23083/stainless-steel-bar-from-india-final-results-of-antidumping-duty-administrative-review-2024-2025"
+        },
+        {
+          "url": "https://federalregister.gov/documents/2026/11/20/2026-23623/certain-carbon-and-alloy-steel-cut-to-length-plate-from-france-final-results-of-antidumping-duty",
+          "published_at": "2026-11-20T00:00:00Z",
+          "title_zh": "美国对法国碳钢及合金钢定尺中厚板反倾销行政复审（2024—2025年）终裁结果",
+          "evidence_url": "https://federalregister.gov/documents/2026/11/20/2026-23623/certain-carbon-and-alloy-steel-cut-to-length-plate-from-france-final-results-of-antidumping-duty"
+        }
+      ]
+    },
+    {
+      "id": "59fbaf41ce77338dcf68",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13SWhpZVczWmxqVlVDb291N2RTQWZDSTBqXzZOd1J3M3QyZTB1V1JELVExRUlCSUVoRVdERGM4ejRyLV9BOE9NaS1RVDlBYkhmbXNrVlU1bmxSRjFvUTVwak9CQzQ0MWtodC1vazBaU1BXcmdmVWRj?oc=5",
+      "published_at": "2026-12-02T09:24:27Z",
+      "title_original": "Nickel ore quota 2027: Indonesia announces another cut",
+      "first_seen": "2026-12-02T11:21:49Z",
+      "last_seen": "2026-12-02T11:21:49Z",
+      "source": {
+        "id": "rss",
+        "name": "Steel and Stainless Steel News",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-02",
+      "source_excerpt": "Nickel ore quota 2027: Indonesia announces another cut Steel and Stainless Steel News",
+      "needs_translation": true,
+      "title_zh": "Nickel ore quota 2027: Indonesia announces another cut",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "8e8332dddce05ed7",
+      "related_reviews": []
+    },
+    {
+      "id": "34a3d81b3ab40bcbee02",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQc18yX2RvYUN2dzVpeVNSX3FhWEtqOEF1OWUzLUg4bkxzNmp6dV9qdzRLWUxBUWltU0x3bGlyakx6VG56UnI4dDFOSVp3eVBMSGFEZTBHV3lZaFY2TDdWZ1RRRVRMSmFOR21OR0FtWFZBdm9iQzZSU2ZwWklJb1ZHU2NJWE9QMGx2VUpuc3pkN0pBNnhBYk05MEtQM215RDhVaU16YkI4eVRZZFpPU0R6UDMzVUplWTNnNkdHOEZWajA1eW04UWdweVBETHYwN1E?oc=5",
+      "published_at": "2026-12-02T08:55:00Z",
+      "title_original": "EU CBAM expands to 417 aluminium and steel downstream products: Carbon costs to be levied from 2028",
+      "first_seen": "2026-12-02T11:21:49Z",
+      "last_seen": "2026-12-02T11:21:49Z",
+      "source": {
+        "id": "rss",
+        "name": "AL Circle",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-02",
+      "source_excerpt": "EU CBAM expands to 417 aluminium and steel downstream products: Carbon costs to be levied from 2028 AL Circle",
+      "needs_translation": true,
+      "title_zh": "EU CBAM expands to 417 aluminium and steel downstream products: Carbon costs to be levied from 2028",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "3deb10896ced3fc9",
+      "related_reviews": []
+    },
+    {
+      "id": "dc091cc4c52d1636462a",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQTVpLVFXR0EyMzM5RDg0d2tyVFBsRzI1QXRSaFRyRFpaQ0JBS1V1a2x4U2NfbEFDZER5VEpwcDZSLUlTTXpMZlBSanYzbWNyeGdLTjZrbkVqZHFIWlRCSTJfYkY0N3RZRDRoNVgzbDVkSk92aWlDYUc3ZUhGR2M3am1xNTJURXBVaDYzb3plQW1TWWxzSzFhYTlJOEVxcTJHVW1jaXFYeTlHZVRxY2RsZ2UtNjUxRzVDVnI4QjFRc2QtUFZqMFhpcWxfX2pfSUFDcHhHT1gxR0xKTk42eVE?oc=5",
+      "published_at": "2026-12-02T04:25:00Z",
+      "title_original": "Why European hot-rolled coil climbed to €790/t: import quotas are exhausted and buyers are restocking for Q1",
+      "first_seen": "2026-12-02T11:21:49Z",
+      "last_seen": "2026-12-02T11:21:49Z",
+      "source": {
+        "id": "rss",
+        "name": "kalkine.co.uk",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-02",
+      "source_excerpt": "Why European hot-rolled coil climbed to €790/t: import quotas are exhausted and buyers are restocking for Q1 kalkine.co.uk",
+      "needs_translation": true,
+      "title_zh": "Why European hot-rolled coil climbed to €790/t: import quotas are exhausted and buyers are restocking for Q1",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "99b8f926ed69ee46",
+      "related_reviews": []
+    },
+    {
+      "id": "9479609205c277288b3d",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQloydmxVU1I3S3RKUVdFa0R4RGx5OGl0RUQ5ZXZwS1N4MVFtSlk3TDk5ZEFoR2hqUzY2LU1ScXdYRXlKY1JVX1ZlQ0ttSUxwdVowUzFVZGppYWs5a0Fid1p5Uy11bWFXaHhOVVZBZmpTMm1oSWRTXzFrRUllemZ4VjlLdG4zaDVrc2JIcEc3M0xzZHRjTDlRVDhkMVRFVjVUbERj?oc=5",
+      "published_at": "2026-12-02T03:00:00Z",
+      "title_original": "US DOC finds no circumvention in Indonesian steel using Vietnamese inputs",
+      "first_seen": "2026-12-02T11:21:49Z",
+      "last_seen": "2026-12-02T11:21:49Z",
+      "source": {
+        "id": "rss",
+        "name": "Vietnam Economic Times",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-02",
+      "source_excerpt": "US DOC finds no circumvention in Indonesian steel using Vietnamese inputs Vietnam Economic Times",
+      "needs_translation": true,
+      "title_zh": "US DOC finds no circumvention in Indonesian steel using Vietnamese inputs",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "acfdf70c3f09e7b7",
+      "related_reviews": []
+    },
+    {
+      "id": "14357ea7d5930371dd2c",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOX0J2cko5MEw4MlQ5SGxlWDhFRWhmOUxtdGNKSmNHblgxVlZNTDN4dHZxakgwR2hsTlJ0NUxiSUU4T1lSSnN5UmdOYTdCam9sUVlFR2twNHJlUmFKckg0cFRpWU0xRkE5UUE5ZTA3RExudHZfR2o3YkppNWZ2b256YVZjS2FNWTgzQVJaVWlPYkcyQURrdldGUzZNWm43angxN0thWF9HNU1aWUg3TXp4RTZGZ3FjaWhWeXBaR014dTNVN2drOHJ3RTNSS0d4RmV6YW96LVlRbUtmMlVDOExSY0NBbGtnRXhqMnow?oc=5",
+      "published_at": "2026-12-02T01:38:00Z",
+      "title_original": "[US Final Ruling on Anti-Dumping and Countervailing Duties on Tinplate from China]",
+      "first_seen": "2026-12-02T11:21:49Z",
+      "last_seen": "2026-12-02T11:21:49Z",
+      "source": {
+        "id": "rss",
+        "name": "Shanghai Metals Market",
+        "kind": "news",
+        "official": false
+      },
+      "category": "贸易救济",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-02",
+      "source_excerpt": "[US Final Ruling on Anti-Dumping and Countervailing Duties on Tinplate from China] Shanghai Metals Market",
+      "needs_translation": true,
+      "title_zh": "[US Final Ruling on Anti-Dumping and Countervailing Duties on Tinplate from China]",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "e24a95641ac6ae3d",
+      "related_reviews": []
+    },
+    {
+      "id": "76537068aac0f4d4f11e",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYmoxSEI1UGQtakhmc2o1X2RrX1VyQ1hpNnFXZXV6VnhoRlJKdjMwcnZsakRoLUhQd1NvcVJVSjlsNnJTRXk0MW9PYkxwUk9jNDVPTnQtUHRraTJ0a2xIMGlBUlNfRXlDMUhsQVd6T2IwMGtUWTcyMERweW9tNEh0c2dZYkt4SkM1UXVVNXVCQXB1LU5lYnltbHhpRjdpMlJlR09XVnBQMzJOZGc?oc=5",
+      "published_at": "2026-12-01T12:18:11Z",
+      "title_original": "EU Parliament, govts. provisionally agree to CBAM expansion",
+      "first_seen": "2026-12-02T11:21:49Z",
+      "last_seen": "2026-12-02T11:21:49Z",
+      "source": {
+        "id": "rss",
+        "name": "Quantum Commodity Intelligence",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-01",
+      "source_excerpt": "EU Parliament, govts. provisionally agree to CBAM expansion Quantum Commodity Intelligence",
+      "needs_translation": true,
+      "title_zh": "EU Parliament, govts. provisionally agree to CBAM expansion",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "15f64df73919b6c7",
+      "related_reviews": []
+    },
+    {
+      "id": "bdd5de3353f4f16a8fae",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVGhuQlktZnA0OUpzTEMydFA2dXROY1hEY3NadFdsTWtOVXdxeXN0blVmVFh2bTRkdTJDaTRiaS05bE04UXBhR3BhYTA2MzhCRUlzRlh3ZkRsSEZnZE56YUt2TlE3VVQtVjltRkNFUWVBVVlfaXNONTExa0h0OTJCbWZqODF3WE5zMTZyY09yZEV4Q3BNU2FuSXl6dFBxMHNKdXFWSmZzZmVzYkJPU0JkUFJJeUU?oc=5",
+      "published_at": "2026-12-01T10:32:38Z",
+      "title_original": "欧盟CBAM改革：自2028年1月1日起新增417种下游商品 - 新闻和统计",
+      "first_seen": "2026-12-02T11:21:49Z",
+      "last_seen": "2026-12-02T11:21:49Z",
+      "source": {
+        "id": "rss",
+        "name": "IndexBox",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-01",
+      "source_excerpt": "欧盟CBAM改革：自2028年1月1日起新增417种下游商品 - 新闻和统计 IndexBox",
+      "needs_translation": false,
+      "title_zh": "欧盟CBAM改革：自2028年1月1日起新增417种下游商品 - 新闻和统计",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "a7c76788b168679b",
+      "related_reviews": []
+    }
+  ],
   "blocked_items": [
     {
       "id": "4488c33e62aac40ec4bb",
@@ -12,7 +263,7 @@
       "published_at": "2026-12-02T00:30:48Z",
       "title_original": "10月我国对东盟、非盟钢材出口环比走弱",
       "first_seen": "2026-12-02T03:38:47Z",
-      "last_seen": "2026-12-02T03:38:47Z",
+      "last_seen": "2026-12-02T11:21:49Z",
       "source": {
         "id": "rss",
         "name": "中国煤炭资源网",
@@ -42,7 +293,7 @@
       "published_at": "2026-11-30T09:31:52Z",
       "title_original": "Steel tariffs don’t make a single kilowatt-hour cheaper",
       "first_seen": "2026-11-30T19:45:19Z",
-      "last_seen": "2026-12-02T03:38:47Z",
+      "last_seen": "2026-12-02T11:21:49Z",
       "source": {
         "id": "rss",
         "name": "Steel and Stainless Steel News",
@@ -586,5 +837,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-12-02T20:34:30Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "work_fingerprint": "74da204fdddadb91fe37"
 }
