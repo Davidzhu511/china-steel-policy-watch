@@ -1182,6 +1182,88 @@
       }
     },
     {
+      "id": "239a1f369c51ddcf84db",
+      "title_zh": "英国AD0098：12月4日起登记印度、中国台湾地区、土耳其和越南涉案涂镀钢材进口，存在追溯征税风险",
+      "title_en": "UK AD0098: coated steel imports from India, Taiwan, Türkiye and Vietnam subject to registration from 4 December",
+      "title_original": "TRA to investigate imported coated steel products",
+      "summary_zh": "英国12月3日公布贸易救济公告2026/34，继TRA 12月2日应Tata Steel UK申请立案后，要求HMRC自12月4日起登记四地原产涉案进口货物，至调查结束。根据公告援引的2019年贸易救济法规第91、92条，如果最终实施反倾销措施，符合条件的登记货物可能需要追缴临时措施实施前最多90天的税费，税额取决于终裁。覆盖符合产品定义的非合金及合金锌/铝镀层扁平钢材和有关彩涂、有机涂层产品，公告列出49项海关商品编码，涉及7210、7212、7225、7226（如721041、721049、721061、721069、7210708011、721230、722592、7226993010）。有机涂层排除建筑夹芯板、最终涂层为锌粉漆且锌质量分数至少70%的产品及镀铬或镀锡基板；金属镀层排除电镀锌，合金类别另有不锈钢、电工硅钢、仅热轧或冷轧等排除项目，窄幅合金类别还排除高速钢。当前尚无临时或最终税率。队列TRA新闻稿摘录给出的利益相关方登记日期为12月17日，立案及时间表完整附件尚未取得。",
+      "summary_en": "UK notice 2026/34, published on 3 December, directs HMRC to register covered goods from the four origins from 4 December until the investigation concludes, following the 2 December initiation at Tata Steel UK's request. Under regulations 91 and 92 cited in the notice, if a definitive remedy follows, duties may become payable on eligible registered entries up to 90 days before a provisional remedy, at the rate set by the final measure. It covers specified metallic-coated non-alloy and alloy flat steel and certain pre-painted/organic-coated products. The notice lists 49 customs code entries under headings 7210, 7212, 7225 and 7226, including 721041, 721049, 721061, 721069, 7210708011, 721230, 722592 and 7226993010. Organic-coated exclusions include building sandwich panels, final zinc-rich paint containing at least 70% zinc by weight and chromium/tin-coated substrates; metallic categories exclude electrogalvanised products, and alloy categories have additional exclusions including stainless and silicon electrical steel, products only hot/cold rolled, and high-speed steel for narrow alloy products. No provisional or definitive rates have been set. The collected TRA news excerpt gives 17 December as the interested-party registration deadline; complete initiation and timeline documents remain unavailable.",
+      "impact_zh": "对越南、印度、土耳其和中国台湾地区生产的GI、GL、PPGI/PPGL赴英订单，立即与英国进口商核对实际原产地、产品定义、海关编码和申报日期；12月4日起登记货物预留可能追溯税费，DDP及其他合同重点核对最终追补差额归属、报价有效期及证明材料。涉及上述供应链的企业按12月17日准备应诉登记，并向TRA确认详细时点和调查期。中国原产货不在本案列明的四地范围内，仍须核查既有英国贸易救济及配额措施；可观察客户替代采购意向，避免仅凭立案假定新增税率或替代订单必然形成。",
+      "impact_en": "For UK-bound GI, GL, PPGI and PPGL from the four named origins, immediately verify origin, specifications, commodity codes and entry dates with UK importers. For registered entries from 4 December, allow for potential retrospective duties and review DDP and other contracts for liability, quote validity and documentation. Companies in these supply chains should prepare participation registration by 17 December and confirm exact cut-off and investigation periods with TRA. Chinese-origin goods are outside the four named origins of AD0098 but remain subject to applicable UK remedies and quotas. Monitor sourcing shifts before repricing.",
+      "url": "https://gov.uk/government/news/tra-to-investigate-imported-coated-steel-products",
+      "published_at": "2026-12-03T00:00:00Z",
+      "source_published_date": "2026-12-03",
+      "source": {
+        "id": "govuk",
+        "name": "GOV.UK / 英国政府",
+        "kind": "official-notice",
+        "official": true
+      },
+      "country": "英国",
+      "region": "欧洲",
+      "category": "贸易救济",
+      "status": "正式进口登记公告已核验；调查时间表附件待核",
+      "importance": "高",
+      "products": [],
+      "products_en": [],
+      "tags": [
+        "英国",
+        "印度",
+        "中国台湾",
+        "土耳其",
+        "越南",
+        "反倾销",
+        "进口登记",
+        "镀锌",
+        "镀铝锌",
+        "彩涂"
+      ],
+      "tags_en": [
+        "UK",
+        "India",
+        "Taiwan",
+        "Türkiye",
+        "Vietnam",
+        "anti-dumping",
+        "import registration",
+        "galvanized steel",
+        "aluminium-zinc coated",
+        "pre-painted steel"
+      ],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-12-03T20:00:09Z",
+      "last_seen": "2026-12-03T20:00:09Z",
+      "source_excerpt": "The Trade Remedies Authority has initiated a dumping investigation into coated steel products from India, Taiwan, Turkey and Vietnam. The Trade Remedies Authority (TRA) has launched a new anti-dumping investigation into coated steel products from India, Taiwan, Turkey, and Vietnam. The TRA encourages any business that may be affected by this investigation to participate by registering by 17 December 2026 through the Trade Remedies Service, our online case management platform . The investigation will cover certain flat-rolled products of non-alloy and alloy steel plated or coated with zinc and/ or aluminium. These products are used heavily in such industries as vehicle production and housebuilding. The TRA has launched this investigation following an application by Tata Steel UK, which alleges that coated steel products from India, Taiwan, Turkey and Vietnam have been imported into the UK, that their export price is less than their normal value and that the alleged dumping has caused i…",
+      "source_observation": {
+        "document": "ea7aca211453dd887f4270c98f59eac95f1c84fa1464c25cee21f982aa2e27a4",
+        "govuk:title": "32a9ad9b446ec7366da4e0008b64d664e0853a997a7eea61a80f62d9b7c3ad67",
+        "govuk:excerpt": "21091bb34d24dfe6033729eb5e4be945d8511be282bdc2d5c1aacc472fa615aa"
+      },
+      "source_revision_checked_at": "2026-12-03T20:00:09Z",
+      "machine_translation": {
+        "title_zh": "调查进口涂层钢制品的TRA",
+        "excerpt_zh": "贸易补救局对印度、台湾、土耳其和越南的涂层钢制品进行了倾销调查。 贸易补救局(TRA)对印度、台湾、土耳其和越南的涂层钢制品进行了新的反倾销调查。 贸易补救局鼓励任何可能受到这一调查影响的企业参加,由17 12月 2026通过贸易补救局(我们的...)进行注册。",
+        "fingerprint": "226a0537a2edaafb07ec64a8f2d895ee18f9f9c3c55f137bdcfbf4362e0c7872",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-03T20:01:48Z"
+      },
+      "follow_up": "12月4日起核查英方进口登记及合同追补税承担；相关利益方以12月17日为准备期限，向TRA确认具体截止时间。",
+      "coverage": "核对公告2026/34正文的适用产地、产品范围、税号、登记起止日及追溯条款，并核对TRA案卷 https://public-file.trade-remedies.service.gov.uk/case/ad0098 与上一轮主条（2026-12-03，https://gov.uk/government/publications/trade-remedies-notices-coated-steel-products-from-india-taiwan-turkey-and-vietnam-anti-dumping）。本次新增公告列明海关登记与可能追缴的法律条件。原TRA新闻正文及立案、时间表两个PDF下载未成功。12月17日仅由队列官方新闻摘录载明，SteelData同日转述相符；具体截止时分及调查期尚待附件确认。官方参与登记入口 https://public-file.trade-remedies.service.gov.uk/case/ad0098/registration-of-interest 。",
+      "evidence_url": "https://www.gov.uk/government/publications/trade-remedies-notices-coated-steel-products-from-india-taiwan-turkey-and-vietnam-anti-dumping/trade-remedies-notice-202634-registration-of-imports-of-coated-steel-products-from-india-taiwan-turkey-and-vietnam",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-03T20:37:20Z",
+      "source_translation": {
+        "title_zh": "英国贸易救济局对进口涂镀钢材启动反倾销调查",
+        "translated_at": "2026-12-03T20:37:20Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
       "id": "c6fc751be644975b59e5",
       "title_zh": "美国初裁认定泰国使用中国热轧钢生产的涉案车轮构成规避，保证金追溯至3月19日",
       "title_en": "US preliminarily finds Thai steel wheels using Chinese hot-rolled input circumvent orders; deposits reach back to 19 March",
@@ -9179,55 +9261,6 @@
       }
     },
     {
-      "id": "239a1f369c51ddcf84db",
-      "title_zh": "TRA to investigate imported coated steel products",
-      "title_en": "TRA to investigate imported coated steel products",
-      "title_original": "TRA to investigate imported coated steel products",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://gov.uk/government/news/tra-to-investigate-imported-coated-steel-products",
-      "published_at": "2026-12-03T00:00:00Z",
-      "source_published_date": "2026-12-03",
-      "source": {
-        "id": "govuk",
-        "name": "GOV.UK / 英国政府",
-        "kind": "official-notice",
-        "official": true
-      },
-      "country": "英国",
-      "region": "欧洲",
-      "category": "贸易救济",
-      "status": "待核对",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-03T20:00:09Z",
-      "last_seen": "2026-12-03T20:00:09Z",
-      "source_excerpt": "The Trade Remedies Authority has initiated a dumping investigation into coated steel products from India, Taiwan, Turkey and Vietnam. The Trade Remedies Authority (TRA) has launched a new anti-dumping investigation into coated steel products from India, Taiwan, Turkey, and Vietnam. The TRA encourages any business that may be affected by this investigation to participate by registering by 17 December 2026 through the Trade Remedies Service, our online case management platform . The investigation will cover certain flat-rolled products of non-alloy and alloy steel plated or coated with zinc and/ or aluminium. These products are used heavily in such industries as vehicle production and housebuilding. The TRA has launched this investigation following an application by Tata Steel UK, which alleges that coated steel products from India, Taiwan, Turkey and Vietnam have been imported into the UK, that their export price is less than their normal value and that the alleged dumping has caused i…",
-      "source_observation": {
-        "document": "ea7aca211453dd887f4270c98f59eac95f1c84fa1464c25cee21f982aa2e27a4",
-        "govuk:title": "32a9ad9b446ec7366da4e0008b64d664e0853a997a7eea61a80f62d9b7c3ad67",
-        "govuk:excerpt": "21091bb34d24dfe6033729eb5e4be945d8511be282bdc2d5c1aacc472fa615aa"
-      },
-      "source_revision_checked_at": "2026-12-03T20:00:09Z",
-      "machine_translation": {
-        "title_zh": "调查进口涂层钢制品的TRA",
-        "excerpt_zh": "贸易补救局对印度、台湾、土耳其和越南的涂层钢制品进行了倾销调查。 贸易补救局(TRA)对印度、台湾、土耳其和越南的涂层钢制品进行了新的反倾销调查。 贸易补救局鼓励任何可能受到这一调查影响的企业参加,由17 12月 2026通过贸易补救局(我们的...)进行注册。",
-        "fingerprint": "226a0537a2edaafb07ec64a8f2d895ee18f9f9c3c55f137bdcfbf4362e0c7872",
-        "model": "Helsinki-NLP/opus-mt-en-zh",
-        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
-        "translated_at": "2026-12-03T20:01:48Z"
-      }
-    },
-    {
       "id": "f9423e18976502ab4d13",
       "title_zh": "美国复审终裁维持台湾地区远龙不锈钢卷板倾销幅度25.01%",
       "title_en": "US final review maintains Yuan Long’s 25.01% dumping margin on Taiwanese stainless steel plate in coils",
@@ -13896,6 +13929,17 @@
         "model": "Helsinki-NLP/opus-mt-en-zh",
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-12-03T20:01:49Z"
+      },
+      "review_disposition": "duplicate",
+      "review_note_zh": "SteelOrbis转述EUROFER对12月1日临时政治协议的评论，同昨日已核验主条一致，内容涉及生产过程废钢、反规避、熔炼浇铸地追溯及继续扩围主张。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-03T20:37:20Z",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbU5NLTd0OEgyWFo1LTV6MjlEU2RyU1VJWmNLTDE5V3pqbWNLbXY3UDlBYUc5RHlsNVR2MmdTY0VJTGFiamtfcEg4T1ZtU3ZyVDR5ZVZKRTJGdFlFTDJNVG1mc0pyR19icHQ2dEpVTWcyQkdkT1VhVUJickxKdU5Wd2RlTVJCck9JT2U5VkRoSm84NzJNd0xtODA0Vk9FTWfSAZ8BQVVfeXFMT21OTS03dDhIMlhaNS01ejI5RFNkclNVSVpjS0wxOVd6am1jS212N1A5QWFHOUR5bDVUdjJnU2NFSUxhYmprX3BIOE9WbVN2clQ0eWVWSkUyRnRZRUwyTVRtZnNKckdfYnB0NnRKVU1nMkJHZE9VYVVCYnJMSnVOVndkZU1SQnJPSU9lOVZEaEpvODcyTXdMbTgwNFZPRU1n?oc=5",
+      "source_translation": {
+        "title_zh": "欧洲钢铁协会支持强化CBAM规则，并警告下游产品覆盖范围不足",
+        "translated_at": "2026-12-03T20:37:20Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
@@ -14051,6 +14095,12 @@
       "coverage": "核对EUROFER 12月1日声明和欧盟理事会临时协议公告。行业协会关于现有保护缺口的判断及扩围诉求按其观点记录。",
       "review_method": "source_checked",
       "reviewed_at": "2026-12-02T20:35:41Z",
+      "related_sources": [
+        {
+          "name": "SteelOrbis",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQnBndnFEYVFjbHB2MEVFMW1MT0RfcjB1V1EtMmFSNlhLUTlWeWJ5YW1SemtBZGUzaWJiOHdaaWdRczdfMC1tbG52VFRQWTFTMy14SFhUU2UwcWZWdGVfTW0xT1BHdmNiT1hET1NsdjdycnBfeExFY0pJVTYzSW9JdklXcWg2eWNsVTF2RXVoYndJeTg4YWY5TmUtVUFnZEloUnFoa1hKdTd5MWVyX1dHbDZzM2MwNkctVEZMYzVxcUttLUlyY0dFWHJ3VXpPb0k5Q1duWUFZRVdkZk5D?oc=5"
+        }
+      ],
       "source_translation": {
         "title_zh": "欧洲钢铁协会呼吁将更多产品纳入欧盟CBAM",
         "translated_at": "2026-12-02T20:35:41Z",
@@ -16339,13 +16389,12 @@
         "translated_at": "2026-11-26T17:22:07Z"
       },
       "review_disposition": "blocked",
-      "review_note_zh": "公开目录仅可读标题和通用订阅提示，无法确认该报道涉及的风电设备、有效日期或独立措施。已核验的美国301产能过剩提案继续以主条为准。",
+      "review_note_zh": "本轮从SeaSearch目录取得原媒体链接，原文仍无法打开，无法确认标题具体关联11月25日美国301关税提案、10月22日风电设备232总统公告或另有后续措施。已核验官方提案与既有措施分别按其原文为准。",
       "review_note_en": "",
-      "review_attempted_at": "2026-11-26T20:37:03Z",
-      "review_title_zh": "特朗普关税计划波及钢铁和风电",
-      "retry_after": "2026-12-03T20:37:03Z",
-      "review_evidence_url": "https://www.shipshipship.uk/publications/1982/hlpfi",
-      "review_coverage": "尝试Google索引、同题检索和SeaSearch公开目录，未取得报道正文。",
+      "review_attempted_at": "2026-12-03T20:38:00Z",
+      "retry_after": "2026-12-10T20:38:00Z",
+      "review_evidence_url": "https://www.heavyliftpfi.com/news/2026/11/26/new-us-tariff-proposals-set-to-hit-industrial-supply-chains/",
+      "review_coverage": "复查原媒体链接、SeaSearch目录、USTR 11月25日公告及白宫10月22日风电设备232公告。原报道链接标题路径指向新关税提案与工业供应链，但具体产品、实施措施和日期仍待正文核验。",
       "source_translation": {
         "title_zh": "特朗普关税计划波及钢铁和风电",
         "translated_at": "2026-11-26T20:37:03Z",

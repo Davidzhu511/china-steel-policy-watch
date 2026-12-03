@@ -444,6 +444,88 @@
       }
     },
     {
+      "id": "239a1f369c51ddcf84db",
+      "title_zh": "英国AD0098：12月4日起登记印度、中国台湾地区、土耳其和越南涉案涂镀钢材进口，存在追溯征税风险",
+      "title_en": "UK AD0098: coated steel imports from India, Taiwan, Türkiye and Vietnam subject to registration from 4 December",
+      "title_original": "TRA to investigate imported coated steel products",
+      "summary_zh": "英国12月3日公布贸易救济公告2026/34，继TRA 12月2日应Tata Steel UK申请立案后，要求HMRC自12月4日起登记四地原产涉案进口货物，至调查结束。根据公告援引的2019年贸易救济法规第91、92条，如果最终实施反倾销措施，符合条件的登记货物可能需要追缴临时措施实施前最多90天的税费，税额取决于终裁。覆盖符合产品定义的非合金及合金锌/铝镀层扁平钢材和有关彩涂、有机涂层产品，公告列出49项海关商品编码，涉及7210、7212、7225、7226（如721041、721049、721061、721069、7210708011、721230、722592、7226993010）。有机涂层排除建筑夹芯板、最终涂层为锌粉漆且锌质量分数至少70%的产品及镀铬或镀锡基板；金属镀层排除电镀锌，合金类别另有不锈钢、电工硅钢、仅热轧或冷轧等排除项目，窄幅合金类别还排除高速钢。当前尚无临时或最终税率。队列TRA新闻稿摘录给出的利益相关方登记日期为12月17日，立案及时间表完整附件尚未取得。",
+      "summary_en": "UK notice 2026/34, published on 3 December, directs HMRC to register covered goods from the four origins from 4 December until the investigation concludes, following the 2 December initiation at Tata Steel UK's request. Under regulations 91 and 92 cited in the notice, if a definitive remedy follows, duties may become payable on eligible registered entries up to 90 days before a provisional remedy, at the rate set by the final measure. It covers specified metallic-coated non-alloy and alloy flat steel and certain pre-painted/organic-coated products. The notice lists 49 customs code entries under headings 7210, 7212, 7225 and 7226, including 721041, 721049, 721061, 721069, 7210708011, 721230, 722592 and 7226993010. Organic-coated exclusions include building sandwich panels, final zinc-rich paint containing at least 70% zinc by weight and chromium/tin-coated substrates; metallic categories exclude electrogalvanised products, and alloy categories have additional exclusions including stainless and silicon electrical steel, products only hot/cold rolled, and high-speed steel for narrow alloy products. No provisional or definitive rates have been set. The collected TRA news excerpt gives 17 December as the interested-party registration deadline; complete initiation and timeline documents remain unavailable.",
+      "impact_zh": "对越南、印度、土耳其和中国台湾地区生产的GI、GL、PPGI/PPGL赴英订单，立即与英国进口商核对实际原产地、产品定义、海关编码和申报日期；12月4日起登记货物预留可能追溯税费，DDP及其他合同重点核对最终追补差额归属、报价有效期及证明材料。涉及上述供应链的企业按12月17日准备应诉登记，并向TRA确认详细时点和调查期。中国原产货不在本案列明的四地范围内，仍须核查既有英国贸易救济及配额措施；可观察客户替代采购意向，避免仅凭立案假定新增税率或替代订单必然形成。",
+      "impact_en": "For UK-bound GI, GL, PPGI and PPGL from the four named origins, immediately verify origin, specifications, commodity codes and entry dates with UK importers. For registered entries from 4 December, allow for potential retrospective duties and review DDP and other contracts for liability, quote validity and documentation. Companies in these supply chains should prepare participation registration by 17 December and confirm exact cut-off and investigation periods with TRA. Chinese-origin goods are outside the four named origins of AD0098 but remain subject to applicable UK remedies and quotas. Monitor sourcing shifts before repricing.",
+      "url": "https://gov.uk/government/news/tra-to-investigate-imported-coated-steel-products",
+      "published_at": "2026-12-03T00:00:00Z",
+      "source_published_date": "2026-12-03",
+      "source": {
+        "id": "govuk",
+        "name": "GOV.UK / 英国政府",
+        "kind": "official-notice",
+        "official": true
+      },
+      "country": "英国",
+      "region": "欧洲",
+      "category": "贸易救济",
+      "status": "正式进口登记公告已核验；调查时间表附件待核",
+      "importance": "高",
+      "products": [],
+      "products_en": [],
+      "tags": [
+        "英国",
+        "印度",
+        "中国台湾",
+        "土耳其",
+        "越南",
+        "反倾销",
+        "进口登记",
+        "镀锌",
+        "镀铝锌",
+        "彩涂"
+      ],
+      "tags_en": [
+        "UK",
+        "India",
+        "Taiwan",
+        "Türkiye",
+        "Vietnam",
+        "anti-dumping",
+        "import registration",
+        "galvanized steel",
+        "aluminium-zinc coated",
+        "pre-painted steel"
+      ],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-12-03T20:00:09Z",
+      "last_seen": "2026-12-03T20:00:09Z",
+      "source_excerpt": "The Trade Remedies Authority has initiated a dumping investigation into coated steel products from India, Taiwan, Turkey and Vietnam. The Trade Remedies Authority (TRA) has launched a new anti-dumping investigation into coated steel products from India, Taiwan, Turkey, and Vietnam. The TRA encourages any business that may be affected by this investigation to participate by registering by 17 December 2026 through the Trade Remedies Service, our online case management platform . The investigation will cover certain flat-rolled products of non-alloy and alloy steel plated or coated with zinc and/ or aluminium. These products are used heavily in such industries as vehicle production and housebuilding. The TRA has launched this investigation following an application by Tata Steel UK, which alleges that coated steel products from India, Taiwan, Turkey and Vietnam have been imported into the UK, that their export price is less than their normal value and that the alleged dumping has caused i…",
+      "source_observation": {
+        "document": "ea7aca211453dd887f4270c98f59eac95f1c84fa1464c25cee21f982aa2e27a4",
+        "govuk:title": "32a9ad9b446ec7366da4e0008b64d664e0853a997a7eea61a80f62d9b7c3ad67",
+        "govuk:excerpt": "21091bb34d24dfe6033729eb5e4be945d8511be282bdc2d5c1aacc472fa615aa"
+      },
+      "source_revision_checked_at": "2026-12-03T20:00:09Z",
+      "machine_translation": {
+        "title_zh": "调查进口涂层钢制品的TRA",
+        "excerpt_zh": "贸易补救局对印度、台湾、土耳其和越南的涂层钢制品进行了倾销调查。 贸易补救局(TRA)对印度、台湾、土耳其和越南的涂层钢制品进行了新的反倾销调查。 贸易补救局鼓励任何可能受到这一调查影响的企业参加,由17 12月 2026通过贸易补救局(我们的...)进行注册。",
+        "fingerprint": "226a0537a2edaafb07ec64a8f2d895ee18f9f9c3c55f137bdcfbf4362e0c7872",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-03T20:01:48Z"
+      },
+      "follow_up": "12月4日起核查英方进口登记及合同追补税承担；相关利益方以12月17日为准备期限，向TRA确认具体截止时间。",
+      "coverage": "核对公告2026/34正文的适用产地、产品范围、税号、登记起止日及追溯条款，并核对TRA案卷 https://public-file.trade-remedies.service.gov.uk/case/ad0098 与上一轮主条（2026-12-03，https://gov.uk/government/publications/trade-remedies-notices-coated-steel-products-from-india-taiwan-turkey-and-vietnam-anti-dumping）。本次新增公告列明海关登记与可能追缴的法律条件。原TRA新闻正文及立案、时间表两个PDF下载未成功。12月17日仅由队列官方新闻摘录载明，SteelData同日转述相符；具体截止时分及调查期尚待附件确认。官方参与登记入口 https://public-file.trade-remedies.service.gov.uk/case/ad0098/registration-of-interest 。",
+      "evidence_url": "https://www.gov.uk/government/publications/trade-remedies-notices-coated-steel-products-from-india-taiwan-turkey-and-vietnam-anti-dumping/trade-remedies-notice-202634-registration-of-imports-of-coated-steel-products-from-india-taiwan-turkey-and-vietnam",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-03T20:37:20Z",
+      "source_translation": {
+        "title_zh": "英国贸易救济局对进口涂镀钢材启动反倾销调查",
+        "translated_at": "2026-12-03T20:37:20Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
       "id": "f0e64ceb0a997cd17404",
       "title_zh": "英国钢材新贸易措施12月3日更新：现行超配额50%，关注热轧及金属镀层配额",
       "title_en": "UK steel trade notice updated 3 December: 50% out-of-quota duty and current hot-rolled/coated quotas",
@@ -658,55 +740,6 @@
       }
     },
     {
-      "id": "239a1f369c51ddcf84db",
-      "title_zh": "TRA to investigate imported coated steel products",
-      "title_en": "TRA to investigate imported coated steel products",
-      "title_original": "TRA to investigate imported coated steel products",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://gov.uk/government/news/tra-to-investigate-imported-coated-steel-products",
-      "published_at": "2026-12-03T00:00:00Z",
-      "source_published_date": "2026-12-03",
-      "source": {
-        "id": "govuk",
-        "name": "GOV.UK / 英国政府",
-        "kind": "official-notice",
-        "official": true
-      },
-      "country": "英国",
-      "region": "欧洲",
-      "category": "贸易救济",
-      "status": "待核对",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-03T20:00:09Z",
-      "last_seen": "2026-12-03T20:00:09Z",
-      "source_excerpt": "The Trade Remedies Authority has initiated a dumping investigation into coated steel products from India, Taiwan, Turkey and Vietnam. The Trade Remedies Authority (TRA) has launched a new anti-dumping investigation into coated steel products from India, Taiwan, Turkey, and Vietnam. The TRA encourages any business that may be affected by this investigation to participate by registering by 17 December 2026 through the Trade Remedies Service, our online case management platform . The investigation will cover certain flat-rolled products of non-alloy and alloy steel plated or coated with zinc and/ or aluminium. These products are used heavily in such industries as vehicle production and housebuilding. The TRA has launched this investigation following an application by Tata Steel UK, which alleges that coated steel products from India, Taiwan, Turkey and Vietnam have been imported into the UK, that their export price is less than their normal value and that the alleged dumping has caused i…",
-      "source_observation": {
-        "document": "ea7aca211453dd887f4270c98f59eac95f1c84fa1464c25cee21f982aa2e27a4",
-        "govuk:title": "32a9ad9b446ec7366da4e0008b64d664e0853a997a7eea61a80f62d9b7c3ad67",
-        "govuk:excerpt": "21091bb34d24dfe6033729eb5e4be945d8511be282bdc2d5c1aacc472fa615aa"
-      },
-      "source_revision_checked_at": "2026-12-03T20:00:09Z",
-      "machine_translation": {
-        "title_zh": "调查进口涂层钢制品的TRA",
-        "excerpt_zh": "贸易补救局对印度、台湾、土耳其和越南的涂层钢制品进行了倾销调查。 贸易补救局(TRA)对印度、台湾、土耳其和越南的涂层钢制品进行了新的反倾销调查。 贸易补救局鼓励任何可能受到这一调查影响的企业参加,由17 12月 2026通过贸易补救局(我们的...)进行注册。",
-        "fingerprint": "226a0537a2edaafb07ec64a8f2d895ee18f9f9c3c55f137bdcfbf4362e0c7872",
-        "model": "Helsinki-NLP/opus-mt-en-zh",
-        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
-        "translated_at": "2026-12-03T20:01:48Z"
-      }
-    },
-    {
       "id": "91421fcb7d16fe098c45",
       "title_zh": "Mysteel：11月24—30日中国钢材对全球发运297.72万吨，环比增21.6%",
       "title_en": "Mysteel: China steel shipments rise to 2.9772 Mt on 24–30 November, up 21.6% on week",
@@ -820,49 +853,6 @@
       }
     },
     {
-      "id": "d249b9c0bce087c91390",
-      "title_zh": "EUROFER welcomes stronger CBAM rules but warns of insufficient downstream coverage",
-      "title_en": "EUROFER welcomes stronger CBAM rules but warns of insufficient downstream coverage",
-      "title_original": "EUROFER welcomes stronger CBAM rules but warns of insufficient downstream coverage",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQnBndnFEYVFjbHB2MEVFMW1MT0RfcjB1V1EtMmFSNlhLUTlWeWJ5YW1SemtBZGUzaWJiOHdaaWdRczdfMC1tbG52VFRQWTFTMy14SFhUU2UwcWZWdGVfTW0xT1BHdmNiT1hET1NsdjdycnBfeExFY0pJVTYzSW9JdklXcWg2eWNsVTF2RXVoYndJeTg4YWY5TmUtVUFnZEloUnFoa1hKdTd5MWVyX1dHbDZzM2MwNkctVEZMYzVxcUttLUlyY0dFWHJ3VXpPb0k5Q1duWUFZRVdkZk5D?oc=5",
-      "published_at": "2026-12-02T09:04:39Z",
-      "source_published_date": "2026-12-02",
-      "source": {
-        "id": "rss",
-        "name": "SteelOrbis",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "碳与环保",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-03T20:00:09Z",
-      "last_seen": "2026-12-03T20:00:09Z",
-      "source_excerpt": "EUROFER welcomes stronger CBAM rules but warns of insufficient downstream coverage SteelOrbis",
-      "machine_translation": {
-        "title_zh": "欧洲外汇管制组织欢迎加强CBAM规则,但警告下游覆盖面不足",
-        "excerpt_zh": "欧洲竞争和外汇管制机构欢迎加强CBAM规则,但警告下游覆盖面不足",
-        "fingerprint": "7350bcd6eb09e65a59eff6531e12f3599a5aa5941195f8022ef988685ecab146",
-        "model": "Helsinki-NLP/opus-mt-en-zh",
-        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
-        "translated_at": "2026-12-03T20:01:49Z"
-      }
-    },
-    {
       "id": "57ec075d8143fce1215d",
       "title_zh": "上海有色网：12月2日江阴港方坯出口报价456至460美元/吨FOB",
       "title_en": "SMM puts Jiangyin square billet export offers at $456–460/t FOB on 2 December",
@@ -961,6 +951,12 @@
       "coverage": "核对EUROFER 12月1日声明和欧盟理事会临时协议公告。行业协会关于现有保护缺口的判断及扩围诉求按其观点记录。",
       "review_method": "source_checked",
       "reviewed_at": "2026-12-02T20:35:41Z",
+      "related_sources": [
+        {
+          "name": "SteelOrbis",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQnBndnFEYVFjbHB2MEVFMW1MT0RfcjB1V1EtMmFSNlhLUTlWeWJ5YW1SemtBZGUzaWJiOHdaaWdRczdfMC1tbG52VFRQWTFTMy14SFhUU2UwcWZWdGVfTW0xT1BHdmNiT1hET1NsdjdycnBfeExFY0pJVTYzSW9JdklXcWg2eWNsVTF2RXVoYndJeTg4YWY5TmUtVUFnZEloUnFoa1hKdTd5MWVyX1dHbDZzM2MwNkctVEZMYzVxcUttLUlyY0dFWHJ3VXpPb0k5Q1duWUFZRVdkZk5D?oc=5"
+        }
+      ],
       "source_translation": {
         "title_zh": "欧洲钢铁协会呼吁将更多产品纳入欧盟CBAM",
         "translated_at": "2026-12-02T20:35:41Z",
@@ -2944,6 +2940,45 @@
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
       }
+    },
+    {
+      "id": "9d0f3e794fb954d20df6",
+      "title_zh": "中钢协10月采购成本对标显示炼焦煤涨3.36%，进口粉矿降3.56%",
+      "title_en": "CISA’s October mill benchmark shows coking coal costs up 3.36% and imported fines down 3.56%",
+      "title_original": "10月钢铁原料煤焦采购成本环比继续增长",
+      "summary_zh": "中国钢铁工业协会10月对标企业采购成本数据显示，炼焦煤、喷吹煤和冶金焦加权平均采购成本环比分别上涨3.36%、4.65%和0.05%，国产铁精矿、进口粉矿分别下降3.12%和3.56%，废钢微涨0.07%。数据为对标企业月度采购成本，煤焦相关价格按干基折算。",
+      "summary_en": "CISA’s October mill benchmark shows weighted average purchasing costs rising 3.36% month on month for coking coal, 4.65% for PCI coal and 0.05% for metallurgical coke. Domestic concentrate and imported iron ore fines fell 3.12% and 3.56% respectively, while scrap rose 0.07%. These are benchmark mill procurement costs, with coal and coke expressed on a dry basis.",
+      "impact_zh": "高炉路线热卷和中厚板的当期成本受煤焦上涨和矿石下跌共同影响。出口报价按实际供货钢厂、炉料配比和采购周期复核原料成本，行业对标值可用于询价比较。",
+      "impact_en": "Coal and ore trends moved in opposite directions for blast-furnace hot-rolled coil and plate. Check the supplying mill’s feed mix and purchasing cycle before moving export quotes. Use the industry benchmark to compare offers.",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uQzZTekhSQmdacVFVLWxlRUR6ZXpiZVlIRXNqT0lZa3BEQjVFRHk1aFBNTE5Tc3BBNjRSMmxsRWVpdU0xSzk0enJXWC1WOTVOczcxZHNZM3B6RkFzbnBnNEluenA?oc=5",
+      "published_at": "2026-11-27T05:48:29Z",
+      "source_published_date": "2026-11-27",
+      "source": {
+        "id": "rss",
+        "name": "中国煤炭资源网",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "市场与产能",
+      "status": "新闻",
+      "importance": "中",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "zh",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-11-28T01:41:35Z",
+      "last_seen": "2026-11-29T00:04:19Z",
+      "source_excerpt": "10月钢铁原料煤焦采购成本环比继续增长 中国煤炭资源网",
+      "coverage": "核到中国煤炭资源网标题及要闻摘要，统计值以中国钢铁工业协会11月26日《2026年10月钢铁原料采购成本简析》全文转载为依据。保留队列媒体日期。",
+      "evidence_url": "https://finance.sina.com.cn/money/future/indu/2026-11-26/doc-inkaaawz8892215.shtml",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-11-28T08:01:23Z"
     }
   ]
 }

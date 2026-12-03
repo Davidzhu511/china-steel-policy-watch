@@ -1,59 +1,10 @@
 {
   "schema_version": 2,
   "generated_at": "2026-12-03T20:00:09Z",
-  "pending_count": 22,
-  "actionable_count": 2,
+  "pending_count": 20,
+  "actionable_count": 0,
   "blocked_count": 20,
-  "items": [
-    {
-      "id": "239a1f369c51ddcf84db",
-      "url": "https://gov.uk/government/news/tra-to-investigate-imported-coated-steel-products",
-      "published_at": "2026-12-03T00:00:00Z",
-      "title_original": "TRA to investigate imported coated steel products",
-      "first_seen": "2026-12-03T20:00:09Z",
-      "last_seen": "2026-12-03T20:00:09Z",
-      "source": {
-        "id": "govuk",
-        "name": "GOV.UK / 英国政府",
-        "kind": "official-notice",
-        "official": true
-      },
-      "category": "贸易救济",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-03",
-      "source_excerpt": "The Trade Remedies Authority has initiated a dumping investigation into coated steel products from India, Taiwan, Turkey and Vietnam. The Trade Remedies Authority (TRA) has launched a new anti-dumping investigation into coated steel products from India, Taiwan, Turkey, and Vietnam. The TRA encourages any business that may be affected by this investigation to participate by registering by 17 December 2026 through the Trade Remedies Service, our online case management platform . The investigation will cover certain flat-rolled products of non-alloy and alloy steel plated or coated with zinc and…",
-      "needs_translation": false,
-      "title_zh": "调查进口涂层钢制品的TRA",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "6b461d7eb564a696",
-      "related_reviews": []
-    },
-    {
-      "id": "d249b9c0bce087c91390",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQnBndnFEYVFjbHB2MEVFMW1MT0RfcjB1V1EtMmFSNlhLUTlWeWJ5YW1SemtBZGUzaWJiOHdaaWdRczdfMC1tbG52VFRQWTFTMy14SFhUU2UwcWZWdGVfTW0xT1BHdmNiT1hET1NsdjdycnBfeExFY0pJVTYzSW9JdklXcWg2eWNsVTF2RXVoYndJeTg4YWY5TmUtVUFnZEloUnFoa1hKdTd5MWVyX1dHbDZzM2MwNkctVEZMYzVxcUttLUlyY0dFWHJ3VXpPb0k5Q1duWUFZRVdkZk5D?oc=5",
-      "published_at": "2026-12-02T09:04:39Z",
-      "title_original": "EUROFER welcomes stronger CBAM rules but warns of insufficient downstream coverage",
-      "first_seen": "2026-12-03T20:00:09Z",
-      "last_seen": "2026-12-03T20:00:09Z",
-      "source": {
-        "id": "rss",
-        "name": "SteelOrbis",
-        "kind": "news",
-        "official": false
-      },
-      "category": "碳与环保",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-02",
-      "source_excerpt": "EUROFER welcomes stronger CBAM rules but warns of insufficient downstream coverage SteelOrbis",
-      "needs_translation": false,
-      "title_zh": "欧洲外汇管制组织欢迎加强CBAM规则,但警告下游覆盖面不足",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "1ff554e819f4326d",
-      "related_reviews": []
-    }
-  ],
+  "items": [],
   "blocked_items": [
     {
       "id": "ac95d5ba13c7d09754fe",
@@ -222,17 +173,17 @@
       "importance": "中",
       "translation_state": "pending",
       "review_disposition": "blocked",
-      "review_note_zh": "公开目录仅可读标题和通用订阅提示，无法确认该报道涉及的风电设备、有效日期或独立措施。已核验的美国301产能过剩提案继续以主条为准。",
-      "review_evidence_url": "https://www.shipshipship.uk/publications/1982/hlpfi",
-      "review_coverage": "尝试Google索引、同题检索和SeaSearch公开目录，未取得报道正文。",
+      "review_note_zh": "本轮从SeaSearch目录取得原媒体链接，原文仍无法打开，无法确认标题具体关联11月25日美国301关税提案、10月22日风电设备232总统公告或另有后续措施。已核验官方提案与既有措施分别按其原文为准。",
+      "review_evidence_url": "https://www.heavyliftpfi.com/news/2026/11/26/new-us-tariff-proposals-set-to-hit-industrial-supply-chains/",
+      "review_coverage": "复查原媒体链接、SeaSearch目录、USTR 11月25日公告及白宫10月22日风电设备232公告。原报道链接标题路径指向新关税提案与工业供应链，但具体产品、实施措施和日期仍待正文核验。",
       "published_date": "2026-11-26",
       "source_excerpt": "Trump tariff plan hits steel and wind Heavy Lift & Project Forwarding International",
       "needs_translation": false,
       "title_zh": "特朗普关税计划波及钢铁和风电",
-      "review_attempted_at": "2026-11-26T20:37:03Z",
+      "review_attempted_at": "2026-12-03T20:38:00Z",
       "evidence_fingerprint": "d0566dda82d90d23",
       "related_reviews": [],
-      "retry_after": "2026-12-03T20:37:03Z",
+      "retry_after": "2026-12-10T20:38:00Z",
       "retry_policy": "scheduled"
     },
     {
@@ -664,6 +615,6 @@
   ],
   "retry_items": [],
   "retry_due_count": 0,
-  "next_retry_at": "2026-12-03T20:37:03Z",
-  "work_fingerprint": "88a81bfe4c9180d52754"
+  "next_retry_at": "2026-12-04T08:06:44Z",
+  "work_fingerprint": "4f53cda18c2baa0c0354"
 }
