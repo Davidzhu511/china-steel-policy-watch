@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-03T20:37:20Z",
+  "translations": [
+    {
+      "url": "https://gov.uk/government/news/tra-to-investigate-imported-coated-steel-products",
+      "published_date": "2026-12-03",
+      "title_original": "TRA to investigate imported coated steel products",
+      "title_zh": "英国贸易救济局对进口涂镀钢材启动反倾销调查",
+      "translated_at": "2026-12-03T20:37:20Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQnBndnFEYVFjbHB2MEVFMW1MT0RfcjB1V1EtMmFSNlhLUTlWeWJ5YW1SemtBZGUzaWJiOHdaaWdRczdfMC1tbG52VFRQWTFTMy14SFhUU2UwcWZWdGVfTW0xT1BHdmNiT1hET1NsdjdycnBfeExFY0pJVTYzSW9JdklXcWg2eWNsVTF2RXVoYndJeTg4YWY5TmUtVUFnZEloUnFoa1hKdTd5MWVyX1dHbDZzM2MwNkctVEZMYzVxcUttLUlyY0dFWHJ3VXpPb0k5Q1duWUFZRVdkZk5D?oc=5",
+      "published_date": "2026-12-02",
+      "title_original": "EUROFER welcomes stronger CBAM rules but warns of insufficient downstream coverage",
+      "title_zh": "欧洲钢铁协会支持强化CBAM规则，并警告下游产品覆盖范围不足",
+      "translated_at": "2026-12-03T20:37:20Z"
+    }
+  ],
+  "editorial": [
+    {
+      "url": "https://gov.uk/government/news/tra-to-investigate-imported-coated-steel-products",
+      "published_date": "2026-12-03",
+      "reviewed_at": "2026-12-03T20:37:20Z",
+      "category": "贸易救济",
+      "importance": "高",
+      "title_zh": "英国AD0098：12月4日起登记印度、中国台湾地区、土耳其和越南涉案涂镀钢材进口，存在追溯征税风险",
+      "title_en": "UK AD0098: coated steel imports from India, Taiwan, Türkiye and Vietnam subject to registration from 4 December",
+      "summary_zh": "英国12月3日公布贸易救济公告2026/34，继TRA 12月2日应Tata Steel UK申请立案后，要求HMRC自12月4日起登记四地原产涉案进口货物，至调查结束。根据公告援引的2019年贸易救济法规第91、92条，如果最终实施反倾销措施，符合条件的登记货物可能需要追缴临时措施实施前最多90天的税费，税额取决于终裁。覆盖符合产品定义的非合金及合金锌/铝镀层扁平钢材和有关彩涂、有机涂层产品，公告列出49项海关商品编码，涉及7210、7212、7225、7226（如721041、721049、721061、721069、7210708011、721230、722592、7226993010）。有机涂层排除建筑夹芯板、最终涂层为锌粉漆且锌质量分数至少70%的产品及镀铬或镀锡基板；金属镀层排除电镀锌，合金类别另有不锈钢、电工硅钢、仅热轧或冷轧等排除项目，窄幅合金类别还排除高速钢。当前尚无临时或最终税率。队列TRA新闻稿摘录给出的利益相关方登记日期为12月17日，立案及时间表完整附件尚未取得。",
+      "summary_en": "UK notice 2026/34, published on 3 December, directs HMRC to register covered goods from the four origins from 4 December until the investigation concludes, following the 2 December initiation at Tata Steel UK's request. Under regulations 91 and 92 cited in the notice, if a definitive remedy follows, duties may become payable on eligible registered entries up to 90 days before a provisional remedy, at the rate set by the final measure. It covers specified metallic-coated non-alloy and alloy flat steel and certain pre-painted/organic-coated products. The notice lists 49 customs code entries under headings 7210, 7212, 7225 and 7226, including 721041, 721049, 721061, 721069, 7210708011, 721230, 722592 and 7226993010. Organic-coated exclusions include building sandwich panels, final zinc-rich paint containing at least 70% zinc by weight and chromium/tin-coated substrates; metallic categories exclude electrogalvanised products, and alloy categories have additional exclusions including stainless and silicon electrical steel, products only hot/cold rolled, and high-speed steel for narrow alloy products. No provisional or definitive rates have been set. The collected TRA news excerpt gives 17 December as the interested-party registration deadline; complete initiation and timeline documents remain unavailable.",
+      "impact_zh": "对越南、印度、土耳其和中国台湾地区生产的GI、GL、PPGI/PPGL赴英订单，立即与英国进口商核对实际原产地、产品定义、海关编码和申报日期；12月4日起登记货物预留可能追溯税费，DDP及其他合同重点核对最终追补差额归属、报价有效期及证明材料。涉及上述供应链的企业按12月17日准备应诉登记，并向TRA确认详细时点和调查期。中国原产货不在本案列明的四地范围内，仍须核查既有英国贸易救济及配额措施；可观察客户替代采购意向，避免仅凭立案假定新增税率或替代订单必然形成。",
+      "impact_en": "For UK-bound GI, GL, PPGI and PPGL from the four named origins, immediately verify origin, specifications, commodity codes and entry dates with UK importers. For registered entries from 4 December, allow for potential retrospective duties and review DDP and other contracts for liability, quote validity and documentation. Companies in these supply chains should prepare participation registration by 17 December and confirm exact cut-off and investigation periods with TRA. Chinese-origin goods are outside the four named origins of AD0098 but remain subject to applicable UK remedies and quotas. Monitor sourcing shifts before repricing.",
+      "evidence_url": "https://www.gov.uk/government/publications/trade-remedies-notices-coated-steel-products-from-india-taiwan-turkey-and-vietnam-anti-dumping/trade-remedies-notice-202634-registration-of-imports-of-coated-steel-products-from-india-taiwan-turkey-and-vietnam",
+      "coverage": "核对公告2026/34正文的适用产地、产品范围、税号、登记起止日及追溯条款，并核对TRA案卷 https://public-file.trade-remedies.service.gov.uk/case/ad0098 与上一轮主条（2026-12-03，https://gov.uk/government/publications/trade-remedies-notices-coated-steel-products-from-india-taiwan-turkey-and-vietnam-anti-dumping）。本次新增公告列明海关登记与可能追缴的法律条件。原TRA新闻正文及立案、时间表两个PDF下载未成功。12月17日仅由队列官方新闻摘录载明，SteelData同日转述相符；具体截止时分及调查期尚待附件确认。官方参与登记入口 https://public-file.trade-remedies.service.gov.uk/case/ad0098/registration-of-interest 。",
+      "status": "正式进口登记公告已核验；调查时间表附件待核",
+      "follow_up": "12月4日起核查英方进口登记及合同追补税承担；相关利益方以12月17日为准备期限，向TRA确认具体截止时间。",
+      "tags": [
+        "英国",
+        "印度",
+        "中国台湾",
+        "土耳其",
+        "越南",
+        "反倾销",
+        "进口登记",
+        "镀锌",
+        "镀铝锌",
+        "彩涂"
+      ],
+      "tags_en": [
+        "UK",
+        "India",
+        "Taiwan",
+        "Türkiye",
+        "Vietnam",
+        "anti-dumping",
+        "import registration",
+        "galvanized steel",
+        "aluminium-zinc coated",
+        "pre-painted steel"
+      ]
+    }
+  ],
+  "triage": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQnBndnFEYVFjbHB2MEVFMW1MT0RfcjB1V1EtMmFSNlhLUTlWeWJ5YW1SemtBZGUzaWJiOHdaaWdRczdfMC1tbG52VFRQWTFTMy14SFhUU2UwcWZWdGVfTW0xT1BHdmNiT1hET1NsdjdycnBfeExFY0pJVTYzSW9JdklXcWg2eWNsVTF2RXVoYndJeTg4YWY5TmUtVUFnZEloUnFoa1hKdTd5MWVyX1dHbDZzM2MwNkctVEZMYzVxcUttLUlyY0dFWHJ3VXpPb0k5Q1duWUFZRVdkZk5D?oc=5",
+      "published_date": "2026-12-02",
+      "decision": "duplicate",
+      "reason_zh": "SteelOrbis转述EUROFER对12月1日临时政治协议的评论，同昨日已核验主条一致，内容涉及生产过程废钢、反规避、熔炼浇铸地追溯及继续扩围主张。",
+      "attempted_at": "2026-12-03T20:37:20Z",
+      "coverage": "核对SteelOrbis报道与12月1日EUROFER声明及12月2日已核验主条。",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbU5NLTd0OEgyWFo1LTV6MjlEU2RyU1VJWmNLTDE5V3pqbWNLbXY3UDlBYUc5RHlsNVR2MmdTY0VJTGFiamtfcEg4T1ZtU3ZyVDR5ZVZKRTJGdFlFTDJNVG1mc0pyR19icHQ2dEpVTWcyQkdkT1VhVUJickxKdU5Wd2RlTVJCck9JT2U5VkRoSm84NzJNd0xtODA0Vk9FTWfSAZ8BQVVfeXFMT21OTS03dDhIMlhaNS01ejI5RFNkclNVSVpjS0wxOVd6am1jS212N1A5QWFHOUR5bDVUdjJnU2NFSUxhYmprX3BIOE9WbVN2clQ0eWVWSkUyRnRZRUwyTVRtZnNKckdfYnB0NnRKVU1nMkJHZE9VYVVCYnJMSnVOVndkZU1SQnJPSU9lOVZEaEpvODcyTXdMbTgwNFZPRU1n?oc=5",
+      "evidence_url": "https://ftp.eurofer.eu/press-releases/european-steel-industry-cbam-agreement-closes-some-loopholes-but-falls-short-of-protecting-entire-industrial-value-chain"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc3dKTU5vLTdMc3lNNG5EN29NT1U1bDNjbzFudlZfa0Ywb2xRLTcxcl9ZeGItQUZKUTFHMmxyN2ZoRFRKYUI5bjZpeTNnV3JSYnJNUVhDdFZfakltRHdVYkRFbVdRQnc1el8zQzBuMHRER1VESEFsVV9QVTFfWnladDNta3J1c01nQmJqcG5wOGh5Y0haY2JtZzJLc1J0dWt0MmxXUGFva24?oc=5",
+      "published_date": "2026-11-26",
+      "attempted_at": "2026-12-03T20:38:00Z",
+      "decision": "blocked",
+      "reason_zh": "本轮从SeaSearch目录取得原媒体链接，原文仍无法打开，无法确认标题具体关联11月25日美国301关税提案、10月22日风电设备232总统公告或另有后续措施。已核验官方提案与既有措施分别按其原文为准。",
+      "coverage": "复查原媒体链接、SeaSearch目录、USTR 11月25日公告及白宫10月22日风电设备232公告。原报道链接标题路径指向新关税提案与工业供应链，但具体产品、实施措施和日期仍待正文核验。",
+      "evidence_url": "https://www.heavyliftpfi.com/news/2026/11/26/new-us-tariff-proposals-set-to-hit-industrial-supply-chains/",
+      "retry_after": "2026-12-10T20:38:00Z"
+    }
+  ]
+}
