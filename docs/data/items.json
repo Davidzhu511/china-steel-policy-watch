@@ -8706,6 +8706,14 @@
       "source_observation": {
         "ec_watch_pages:title": "3271c6eee389d94a62c7187de47f8a228e5cee977af2825b3f47c0c48d913add",
         "ec_watch_pages:excerpt": "d60a93aaa95e799dba2df91af441f04fb0031eacfb532b3e4dad5068631e687a"
+      },
+      "machine_translation": {
+        "title_zh": "联合王国的钢贸易措施来自1 7月2026",
+        "excerpt_zh": "英国的钢贸易量度来自 1 7月 2026 - GOV.UK Cookies 。 我们使用一些必需的饼干来使这个网站发挥作用。 我们想要设置更多的饼干来理解你如何使用 GOV. UK, 记住您的设置并改进政府服务。 我们还使用其他网站设置的饼干来帮助我们从它们的服务中传递内容。 您已经接受了额外的饼干。 您可以随时修改您的饼干设置 。 您拒绝了添加它 。",
+        "fingerprint": "f65828156303c0e5e9f2f91c72439043c4c6629612c85c0190697ba3283beed5",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-03T15:21:50Z"
       }
     },
     {
@@ -8750,6 +8758,14 @@
       "priority_signal": {
         "zh": "贸易救济程序 · 待核对",
         "en": "Trade-remedy procedure · review needed"
+      },
+      "machine_translation": {
+        "title_zh": "中华人民共和国的某些钢格板:继续反倾销税命令",
+        "excerpt_zh": "由于美国商务部(商务部)和美国国际贸易委员会(贸委会)认定,撤销中华人民共和国(中国)关于某些钢格板(钢格板)的反倾销税(AD)令,可能会导致继续或重复倾销和对美国某一行业的物质损害,因此,商务正在公布继续这一ADOD的通知。",
+        "fingerprint": "94239c951d2633b62c6fa5c7bb0fb227d79c131864edbaceb0b5c6f8678d0ef3",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-03T15:21:52Z"
       }
     },
     {
@@ -8794,6 +8810,14 @@
       "priority_signal": {
         "zh": "贸易救济程序 · 待核对",
         "en": "Trade-remedy procedure · review needed"
+      },
+      "machine_translation": {
+        "title_zh": "启动反倾销和反补贴税行政审查",
+        "excerpt_zh": "美国商务部(商务部)收到了对各种反倾销税(AD)和反补贴税(CVD)命令进行行政审查的请求,这些审查日期为10月。 根据商务部的条例,我们正在启动这些行政审查。",
+        "fingerprint": "9ecd3d43a7cb235502fbfdfce4b275dea782507f8bf42b04c5d6e26d9e744591",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-03T15:21:54Z"
       }
     },
     {
@@ -8838,6 +8862,14 @@
       "priority_signal": {
         "zh": "贸易救济程序 · 待核对",
         "en": "Trade-remedy procedure · review needed"
+      },
+      "machine_translation": {
+        "title_zh": "来自台湾的铸钢:反倾销税行政审查的初步结果;2024-2025",
+        "excerpt_zh": "美国商务部(商务部)初步认定,在审查期间,两用钢铁装配有限公司(两用)将标的商品的销售低于正常价值(NV),9月,1,2024,至8月,31,2025。 请有关各方就这些初步审查结果发表意见。",
+        "fingerprint": "6bc199e0d223d12f9f86b7b39becd81f80dc8d0a88b1dc588935ce7a7d38440f",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-03T15:21:56Z"
       }
     },
     {
@@ -8883,6 +8915,14 @@
       "priority_signal": {
         "zh": "贸易救济程序 · 待核对",
         "en": "Trade-remedy procedure · review needed"
+      },
+      "machine_translation": {
+        "title_zh": "贸易补救通知:印度、台湾、土耳其和越南的涂层钢制品(反倾销)",
+        "excerpt_zh": "商业、创新、科学和贸易国务秘书发布的贸易补救通知,涉及对源自印度、台湾、土耳其和越南的涂层钢产品的进口进行倾销调查。",
+        "fingerprint": "3542bbece8cff8247db4a24949d72e88605c3f469916c00aefa3c662d3e2e2fc",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-03T15:21:57Z"
       }
     },
     {
@@ -9225,6 +9265,10 @@
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-11-30T00:53:29Z"
       },
+      "priority_signal": {
+        "zh": "贸易救济程序 · 待核对",
+        "en": "Trade-remedy procedure · review needed"
+      },
       "review_disposition": "duplicate",
       "review_note_zh": "同为美国A-533-810案第2026-24181号更正。将Meltroll列入终止复审名单并删除与Laxcon关联的误述，已核验主条逐项覆盖。",
       "review_note_en": "",
@@ -9235,10 +9279,6 @@
         "translated_at": "2026-11-30T08:05:04Z",
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
-      },
-      "priority_signal": {
-        "zh": "贸易救济程序 · 待核对",
-        "en": "Trade-remedy procedure · review needed"
       }
     },
     {
@@ -11186,14 +11226,14 @@
       "first_seen": "2026-11-06T14:38:14Z",
       "last_seen": "2026-11-16T16:28:58Z",
       "source_excerpt": "News article 6 November 2026 Commission initiates safeguard investigation into imports of PET resin chemicals Today, the Commission initiated a safeguard investigation to assess whether safeguard measures are needed to protect EU industry from a significant increase in imports of polyethylene terephthalate (PET) resin chemicals. 1 min read",
-      "review_disposition": "excluded",
-      "review_note_zh": "欧委会11月6日正式启动对PET、PTA、MEG等树脂及上游化工原料的保障措施调查；并未对钢铁、钢板或钢管启动新措施。钢铁政策看板排除该化工专案，避免把“保障措施”关键词错误归类为钢铁配额。",
-      "review_note_en": "Outside the steel trade-policy editorial scope; not a new steel regulation.",
-      "review_attempted_at": "2026-11-07",
       "priority_signal": {
         "zh": "贸易救济程序 · 待核对",
         "en": "Trade-remedy procedure · review needed"
-      }
+      },
+      "review_disposition": "excluded",
+      "review_note_zh": "欧委会11月6日正式启动对PET、PTA、MEG等树脂及上游化工原料的保障措施调查；并未对钢铁、钢板或钢管启动新措施。钢铁政策看板排除该化工专案，避免把“保障措施”关键词错误归类为钢铁配额。",
+      "review_note_en": "Outside the steel trade-policy editorial scope; not a new steel regulation.",
+      "review_attempted_at": "2026-11-07"
     },
     {
       "id": "102690e3f2b920c6fae2",
@@ -13020,7 +13060,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-03T15:20:30Z",
       "last_seen": "2026-12-03T15:20:30Z",
-      "source_excerpt": "UK launches anti-dumping investigation into coated steel from four countries GMK Center"
+      "source_excerpt": "UK launches anti-dumping investigation into coated steel from four countries GMK Center",
+      "machine_translation": {
+        "title_zh": "联合王国 推出 对四国涂层钢的反倾销调查",
+        "excerpt_zh": "联合王国 推出 对四国GMK中心的涂层钢的反倾销调查",
+        "fingerprint": "517e207dc88aa783e0e5dbafce439eec806b3c5b78e4d39b4ff2061e944518f9",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-03T15:21:46Z"
+      }
     },
     {
       "id": "c92f0d2c788bd9f2a675",
@@ -13055,7 +13103,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-03T15:20:30Z",
       "last_seen": "2026-12-03T15:20:30Z",
-      "source_excerpt": "UK initiates anti-dumping probe into coated steel imports from four countries BigMint"
+      "source_excerpt": "UK initiates anti-dumping probe into coated steel imports from four countries BigMint",
+      "machine_translation": {
+        "title_zh": "联合王国对四个国家的涂层钢进口进行反倾销调查",
+        "excerpt_zh": "联合王国对4个国家的涂层钢进口进行反倾销调查",
+        "fingerprint": "edcb72250d3c35ee990edf38fc4293ecc184d675e4e814d27d02694f4db218cd",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-03T15:21:46Z"
+      }
     },
     {
       "id": "35d8d224701bb4bac733",
