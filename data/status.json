@@ -8,21 +8,23 @@
   "archived_items": 228,
   "verified_items": 407,
   "pending_analysis": 28,
-  "pending_translation": 4,
+  "pending_translation": 0,
   "blocked_items": 19,
   "actionable_count": 9,
   "blocked_count": 19,
   "retry_due_count": 0,
   "next_retry_at": "2026-12-03T20:37:03Z",
-  "pending_machine_translation": 4,
-  "chinese_title_coverage": 99.1,
+  "pending_machine_translation": 0,
+  "chinese_title_coverage": 100.0,
   "oldest_actionable_hours": 0.0,
   "offline_translation": {
-    "status": "queued",
-    "translated": 0,
-    "warnings": []
+    "status": "available",
+    "translated": 4,
+    "warnings": [],
+    "remaining": 0,
+    "attempted_at": "2026-12-03T08:20:38Z"
   },
-  "machine_translated_items": 6,
+  "machine_translated_items": 10,
   "collected_items": 100,
   "processed_items": 9,
   "deferred_items": 0,
@@ -104,5 +106,6 @@
       "consecutive_failures": 0
     }
   ],
-  "warnings": []
+  "warnings": [],
+  "translation_updated_at": "2026-12-03T08:20:38Z"
 }

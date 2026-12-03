@@ -69,7 +69,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-03T08:19:24Z",
       "last_seen": "2026-12-03T08:19:24Z",
-      "source_excerpt": "South Korea imposes four-month provisional AD duties on China’s steel bars Yieh Corp."
+      "source_excerpt": "South Korea imposes four-month provisional AD duties on China’s steel bars Yieh Corp.",
+      "machine_translation": {
+        "title_zh": "韩国对中国钢条征收四个月的临时反倾销税",
+        "excerpt_zh": "韩国对中国的钢条Yieh公司征收四个月的临时反倾销税。",
+        "fingerprint": "76be04b11e48d753c1361520871afaec2fb5b9796e4bd4e2e451874faae3577a",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-03T08:20:37Z"
+      }
     },
     {
       "id": "76500fb0a9f95319ad7f",
@@ -174,7 +182,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-03T08:19:24Z",
       "last_seen": "2026-12-03T08:19:24Z",
-      "source_excerpt": "China calls for fair treatment over steel emissions China Daily"
+      "source_excerpt": "China calls for fair treatment over steel emissions China Daily",
+      "machine_translation": {
+        "title_zh": "中国呼吁公平对待钢排放",
+        "excerpt_zh": "中国呼吁公平对待钢排放",
+        "fingerprint": "9466ffb5ddff3fe92cef09367fd87b1f9d37b08c2e2347249e275224c0f9070b",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-03T08:20:37Z"
+      }
     },
     {
       "id": "2d8178b752578ae50a2b",
@@ -1519,7 +1535,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-03T08:19:24Z",
       "last_seen": "2026-12-03T08:19:24Z",
-      "source_excerpt": "Comment: UK-EU ETS Linkage Energy & Climate Intelligence Unit | ECIU"
+      "source_excerpt": "Comment: UK-EU ETS Linkage Energy & Climate Intelligence Unit | ECIU",
+      "machine_translation": {
+        "title_zh": "注释: UK- EU ETS 链接",
+        "excerpt_zh": "评论:UK-EU ETS连结能源和气候情报股",
+        "fingerprint": "524c791f188dd82ef43952f0bd5653fe3023a5be60c10cb9f6d219ba5ddd8ec7",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-03T08:20:38Z"
+      }
     },
     {
       "id": "b13e697bb595ca26b691",
@@ -2493,7 +2517,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-03T08:19:24Z",
       "last_seen": "2026-12-03T08:19:24Z",
-      "source_excerpt": "Revolutionizing Steel Production: China's First National Standard for Hydrogen-Based Ironmaking Hydrogen Fuel News"
+      "source_excerpt": "Revolutionizing Steel Production: China's First National Standard for Hydrogen-Based Ironmaking Hydrogen Fuel News",
+      "machine_translation": {
+        "title_zh": "钢铁生产革命:中国第一个国家氢制铁标准",
+        "excerpt_zh": "钢铁生产革命:中国第一个基于氢的铁制氢燃料新闻国家标准",
+        "fingerprint": "220ded71bdbcb54ffe24b00d381f6d28db48e53bd4890a372467c42a56b8a184",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-03T08:20:38Z"
+      }
     },
     {
       "id": "c9acc3c140b636245b10",
