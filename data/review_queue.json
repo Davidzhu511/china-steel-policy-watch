@@ -1,10 +1,59 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T15:20:30Z",
-  "pending_count": 20,
-  "actionable_count": 0,
+  "generated_at": "2026-12-03T20:00:09Z",
+  "pending_count": 22,
+  "actionable_count": 2,
   "blocked_count": 20,
-  "items": [],
+  "items": [
+    {
+      "id": "239a1f369c51ddcf84db",
+      "url": "https://gov.uk/government/news/tra-to-investigate-imported-coated-steel-products",
+      "published_at": "2026-12-03T00:00:00Z",
+      "title_original": "TRA to investigate imported coated steel products",
+      "first_seen": "2026-12-03T20:00:09Z",
+      "last_seen": "2026-12-03T20:00:09Z",
+      "source": {
+        "id": "govuk",
+        "name": "GOV.UK / 英国政府",
+        "kind": "official-notice",
+        "official": true
+      },
+      "category": "贸易救济",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-03",
+      "source_excerpt": "The Trade Remedies Authority has initiated a dumping investigation into coated steel products from India, Taiwan, Turkey and Vietnam. The Trade Remedies Authority (TRA) has launched a new anti-dumping investigation into coated steel products from India, Taiwan, Turkey, and Vietnam. The TRA encourages any business that may be affected by this investigation to participate by registering by 17 December 2026 through the Trade Remedies Service, our online case management platform . The investigation will cover certain flat-rolled products of non-alloy and alloy steel plated or coated with zinc and…",
+      "needs_translation": true,
+      "title_zh": "TRA to investigate imported coated steel products",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "6b461d7eb564a696",
+      "related_reviews": []
+    },
+    {
+      "id": "d249b9c0bce087c91390",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQnBndnFEYVFjbHB2MEVFMW1MT0RfcjB1V1EtMmFSNlhLUTlWeWJ5YW1SemtBZGUzaWJiOHdaaWdRczdfMC1tbG52VFRQWTFTMy14SFhUU2UwcWZWdGVfTW0xT1BHdmNiT1hET1NsdjdycnBfeExFY0pJVTYzSW9JdklXcWg2eWNsVTF2RXVoYndJeTg4YWY5TmUtVUFnZEloUnFoa1hKdTd5MWVyX1dHbDZzM2MwNkctVEZMYzVxcUttLUlyY0dFWHJ3VXpPb0k5Q1duWUFZRVdkZk5D?oc=5",
+      "published_at": "2026-12-02T09:04:39Z",
+      "title_original": "EUROFER welcomes stronger CBAM rules but warns of insufficient downstream coverage",
+      "first_seen": "2026-12-03T20:00:09Z",
+      "last_seen": "2026-12-03T20:00:09Z",
+      "source": {
+        "id": "rss",
+        "name": "SteelOrbis",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-02",
+      "source_excerpt": "EUROFER welcomes stronger CBAM rules but warns of insufficient downstream coverage SteelOrbis",
+      "needs_translation": true,
+      "title_zh": "EUROFER welcomes stronger CBAM rules but warns of insufficient downstream coverage",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "1ff554e819f4326d",
+      "related_reviews": []
+    }
+  ],
   "blocked_items": [
     {
       "id": "ac95d5ba13c7d09754fe",
@@ -12,7 +61,7 @@
       "published_at": "2026-12-03T07:28:29Z",
       "title_original": "从钢铁到制造业：欧盟碳关税规则正在改变中国企业的出口竞争逻辑",
       "first_seen": "2026-12-03T08:19:24Z",
-      "last_seen": "2026-12-03T15:20:30Z",
+      "last_seen": "2026-12-03T20:00:09Z",
       "source": {
         "id": "rss",
         "name": "风闻",
@@ -42,7 +91,7 @@
       "published_at": "2026-12-02T00:30:48Z",
       "title_original": "10月我国对东盟、非盟钢材出口环比走弱",
       "first_seen": "2026-12-02T03:38:47Z",
-      "last_seen": "2026-12-03T15:20:30Z",
+      "last_seen": "2026-12-03T20:00:09Z",
       "source": {
         "id": "rss",
         "name": "中国煤炭资源网",
@@ -72,7 +121,7 @@
       "published_at": "2026-11-30T09:31:52Z",
       "title_original": "Steel tariffs don’t make a single kilowatt-hour cheaper",
       "first_seen": "2026-11-30T19:45:19Z",
-      "last_seen": "2026-12-03T15:20:30Z",
+      "last_seen": "2026-12-03T20:00:09Z",
       "source": {
         "id": "rss",
         "name": "Steel and Stainless Steel News",
@@ -102,7 +151,7 @@
       "published_at": "2026-11-27T16:01:15Z",
       "title_original": "Mexico Seeks US Steel Tariff Relief as Asia Gains Market Share",
       "first_seen": "2026-11-28T01:41:35Z",
-      "last_seen": "2026-12-03T15:20:30Z",
+      "last_seen": "2026-12-03T20:00:09Z",
       "source": {
         "id": "rss",
         "name": "Mexico Business News",
@@ -616,5 +665,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-12-03T20:37:03Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "work_fingerprint": "88a81bfe4c9180d52754"
 }
