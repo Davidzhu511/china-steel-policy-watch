@@ -1019,6 +1019,177 @@
       "reviewed_at": "2026-10-10"
     },
     {
+      "id": "12911580e0e1747d3263",
+      "title_zh": "美国启动10月周年复审：涉及中国无螺栓钢货架及日、韩、土热轧板材",
+      "title_en": "US initiates October anniversary reviews covering Chinese boltless steel shelving and hot-rolled steel from Japan, Korea and Türkiye",
+      "title_original": "Initiation of Antidumping and Countervailing Duty Administrative Reviews",
+      "summary_zh": "商务部12月3日批量启动行政复审。AD：中国产零售预包装无螺栓钢货架A-570-018，日A-588-874、韩A-580-883、土A-489-826热轧平板，墨西哥碳钢及部分合金钢盘条A-201-830，印度不锈钢法兰A-533-877（上述复审期2025-10-01至2026-09-30）；加拿大大口径焊管A-122-863补列Interpro（2025-05-01至2026-04-30）；印度高铬铸铁研磨球A-533-930更正复审期为2024-12-06至2026-05-31。CVD：印度不锈钢法兰C-533-878、韩热轧平板C-580-884（2025全年）。列名企业中，中国货架案18家，包括南京华德、苏州金塔、苏州远大等；韩热轧案含POSCO、Hyundai Steel等。中方有资格申请/认证独立税率的列名企业须在公告刊发后14个日历日内提交，即12月17日；符合条件的无销售声明30日内、撤回复审请求90日内。计划最迟2027-10-31公布复审终裁。",
+      "summary_en": "Commerce initiates October anniversary reviews on 3 December. AD: Chinese boltless steel shelving prepackaged for sale (A-570-018); hot-rolled flat products from Japan (A-588-874), Korea (A-580-883) and Türkiye (A-489-826); Mexican carbon and certain alloy wire rod (A-201-830); Indian stainless steel flanges (A-533-877), all for October 2025–September 2026. It adds omitted Canadian large diameter welded pipe exporter Interpro (A-122-863; May 2025–April 2026) and corrects the Indian high chrome cast iron grinding media review period (A-533-930; 6 December 2024–31 May 2026). CVD reviews cover Indian flanges and Korean hot-rolled flat steel for calendar 2025. The Chinese shelving list names 18 entities; Korean hot-rolled lists include POSCO and Hyundai Steel. Where applicable, Chinese named firms' separate-rate applications/certifications are due 14 calendar days after publication (17 December); no-sales notices within 30 days and withdrawal requests within 90 days. Final results targeted by 31 October 2027.",
+      "impact_zh": "目前仅启动或更正个别复审，并非普遍调高钢卷关税。列名中国货架供应商应立刻与美国进口商及代理确认是否申请或认证独立税率、数量金额问卷及ACCESS提交安排；核对采购商所用企业编码。竞争来源热轧、盘条、法兰采购继续按现行企业税率报价，跟踪复审结果。",
+      "impact_en": "Initiation and corrections do not broadly increase steel duties. Named Chinese shelving suppliers should promptly agree separate-rate and quantity/value questionnaire arrangements with US importers and counsel, checking supplier case numbers. Continue pricing competing hot-rolled steel, wire rod and flanges at applicable existing rates pending outcomes.",
+      "url": "https://federalregister.gov/documents/2026/12/03/2026-24453/initiation-of-antidumping-and-countervailing-duty-administrative-reviews",
+      "published_at": "2026-12-03T00:00:00Z",
+      "source_published_date": "2026-12-03",
+      "source": {
+        "id": "federal_register",
+        "name": "U.S. Federal Register / 美国联邦公报",
+        "kind": "official-notice",
+        "official": true
+      },
+      "country": "美国",
+      "region": "北美",
+      "category": "贸易救济",
+      "status": "官方公告核验／启动与更正",
+      "importance": "高",
+      "products": [],
+      "products_en": [],
+      "tags": [
+        "美国",
+        "无螺栓货架",
+        "热轧板材",
+        "盘条",
+        "独立税率",
+        "行政复审"
+      ],
+      "tags_en": [
+        "US",
+        "boltless steel shelving",
+        "hot-rolled flat steel",
+        "wire rod",
+        "separate rate",
+        "administrative review"
+      ],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-12-03T15:20:30Z",
+      "last_seen": "2026-12-03T15:20:30Z",
+      "source_excerpt": "The U.S. Department of Commerce (Commerce) has received requests to conduct administrative reviews of various antidumping duty (AD) and countervailing duty (CVD) orders with October anniversary dates. In accordance with Commerce's regulations, we are initiating those administrative reviews.",
+      "source_observation": {
+        "federal_register:title": "3b4f6cf498192e851a519a9b232306c3d22c505542965585c8bf19dc36c3d450",
+        "federal_register:excerpt": "aa8826fdf7e09f5ebbdd0cd0e72e4f18ac767d11db6ef59bdf6e3d8b5f93269e"
+      },
+      "source_revision_checked_at": "2026-12-03T15:20:30Z",
+      "priority_signal": {
+        "zh": "贸易救济程序 · 待核对",
+        "en": "Trade-remedy procedure · review needed"
+      },
+      "machine_translation": {
+        "title_zh": "启动反倾销和反补贴税行政审查",
+        "excerpt_zh": "美国商务部(商务部)收到了对各种反倾销税(AD)和反补贴税(CVD)命令进行行政审查的请求,这些审查日期为10月。 根据商务部的条例,我们正在启动这些行政审查。",
+        "fingerprint": "9ecd3d43a7cb235502fbfdfce4b275dea782507f8bf42b04c5d6e26d9e744591",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-03T15:21:54Z"
+      },
+      "follow_up": "中国列名企业应在12月17日前确认独立税率申请或认证，持续监测ACCESS问卷和名单。",
+      "evidence_url": "https://public-inspection.federalregister.gov/2026-24453.pdf",
+      "coverage": "核读商务部公示稿14页，含程序要求、附表完整列名、两个更正脚注与复审期。14日由12月3日计划刊发日计算；其他相对期限须按ACCESS实际送达及美国假日规则核对。公告未重列原令产品排除和税号或给出新税率。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-03T15:29:44Z",
+      "source_translation": {
+        "title_zh": "美国启动10月周年反倾销及反补贴税行政复审",
+        "translated_at": "2026-12-03T15:29:44Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
+      "id": "6f7136297035d4d540a6",
+      "title_zh": "英国AD0098：对印度、中国台湾地区、土耳其及越南涂镀钢板立案",
+      "title_en": "UK opens AD0098 investigation into coated steel from India, Taiwan, Türkiye and Vietnam",
+      "title_original": "Trade remedies notices: coated steel products from India, Taiwan, Turkey and Vietnam (anti-dumping)",
+      "summary_zh": "英国TRA公开案卷确认，依Tata Steel UK申请于12月2日启动AD0098。对象为有关锌/铝镀层非合金及合金扁平钢材（包括相关预涂漆、上清漆或塑料涂层产品），涵盖热镀锌、镀铝锌和彩涂板等相符产品，涉及7210、7212、7225、7226税目，案卷列43项8位/10位商品编码（例如72104100、72104900、72106100、72106900、7210708011、72123000、72259200、7226993010）。有机涂层范围排除建筑夹芯板、最终锌粉涂层锌含量≥70%的产品和镀铬/镀锡基板；金属镀层相关类别排除电镀锌，合金类别另排除不锈钢、硅电钢及仅热轧/冷轧的产品，窄幅合金类别还排除高速钢。本次仅立案，未确定临时或最终税率。TRA已公布立案书和进度表目录及登记入口；附件下载未成功，登记截止及调查期尚待核。",
+      "summary_en": "TRA case AD0098 confirms initiation on 2 December following Tata Steel UK's application, covering specified zinc/aluminium-coated non-alloy and alloy flat steel, including pre-painted, varnished and plastic-coated goods. It lists 43 indicative commodity codes under headings 7210, 7212, 7225 and 7226, including 72104100, 72104900, 72106100, 72106900, 7210708011, 72123000, 72259200 and 7226993010. Organic-coated exclusions include building sandwich panels, final zinc-dust coatings containing at least 70% zinc, and chromium/tin-coated substrates. Relevant metallic categories exclude electrogalvanised goods; alloy categories also exclude stainless, silicon electrical steel and products only hot/cold rolled; narrow alloy categories also exclude high-speed steel. This is initiation, not an imposition of duties. Notice, timeline and registration links exist; downloadable documents were inaccessible, so registration and investigation periods remain unconfirmed.",
+      "impact_zh": "英国GI/GL及彩涂供应链立即核对四地原产及既有中国钢材AD/CVD和关税配额；若使用越南、印度等竞争来源，联系贸易伙伴和英国进口商在TRA登记并确认期限、预留潜在税费条款，不按未经裁定的税率重报价。市场可能出现采购转移，中国货仍须符合原产地、现有中国案和50%超配额规则。",
+      "impact_en": "UK GI/GL and pre-painted supply chains should check origin and existing China AD/CVD and TRQ requirements. For the named origins, contact suppliers and UK importers to register with TRA, confirm deadlines and allocate potential additional duties contractually. Do not price an unannounced duty. Diversion is possible but Chinese-origin goods remain subject to applicable China orders, origin rules and 50% out-of-quota duties.",
+      "url": "https://gov.uk/government/publications/trade-remedies-notices-coated-steel-products-from-india-taiwan-turkey-and-vietnam-anti-dumping",
+      "published_at": "2026-12-03T00:00:00Z",
+      "source_published_date": "2026-12-03",
+      "source": {
+        "id": "govuk",
+        "name": "GOV.UK / 英国政府",
+        "kind": "official-notice",
+        "official": true
+      },
+      "country": "英国",
+      "region": "欧洲",
+      "category": "贸易救济",
+      "status": "官方案卷核验／立案，附件期限待核",
+      "importance": "高",
+      "products": [],
+      "products_en": [],
+      "tags": [
+        "英国",
+        "印度",
+        "中国台湾",
+        "土耳其",
+        "越南",
+        "镀锌",
+        "镀铝锌",
+        "彩涂",
+        "反倾销"
+      ],
+      "tags_en": [
+        "UK",
+        "India",
+        "Taiwan",
+        "Türkiye",
+        "Vietnam",
+        "galvanized steel",
+        "aluminium-zinc coated",
+        "pre-painted steel",
+        "anti-dumping"
+      ],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-12-03T15:20:30Z",
+      "last_seen": "2026-12-03T15:20:30Z",
+      "source_excerpt": "Trade remedies notices published by the Secretary of State for Business, Innovation, Science and Trade (BIST) relating to the dumping investigation on imports of coated steel products originating from India, Taiwan, Turkey and Vietnam.",
+      "source_observation": {
+        "document": "7c1a59fe640a783370724088cac7e09cc8ce6b96ec5cba62a8cb80a7be39f0c1",
+        "govuk:title": "3b57c67390bbd73dff204848deaf986bacb911531523a4111a986aef4b65bba1",
+        "govuk:excerpt": "1efe676c8497cb3e3fdf537188110e84ebc8ca7807d204c2c34340835832c80a"
+      },
+      "source_revision_checked_at": "2026-12-03T15:20:30Z",
+      "priority_signal": {
+        "zh": "贸易救济程序 · 待核对",
+        "en": "Trade-remedy procedure · review needed"
+      },
+      "machine_translation": {
+        "title_zh": "贸易补救通知:印度、台湾、土耳其和越南的涂层钢制品(反倾销)",
+        "excerpt_zh": "商业、创新、科学和贸易国务秘书发布的贸易补救通知,涉及对源自印度、台湾、土耳其和越南的涂层钢产品的进口进行倾销调查。",
+        "fingerprint": "3542bbece8cff8247db4a24949d72e88605c3f469916c00aefa3c662d3e2e2fc",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-03T15:21:57Z"
+      },
+      "follow_up": "立即登记并联系TRA确认期限；复查立案及时间表附件。",
+      "evidence_url": "https://public-file.trade-remedies.service.gov.uk/case/ad0098",
+      "coverage": "核对TRA官方案卷产品范围、列明税号、申请方、立案日期和文件目录；立案书 https://public-file.trade-remedies.service.gov.uk/case/ad0098/submission/1306 与时间表 https://public-file.trade-remedies.service.gov.uk/case/ad0098/submission/1307 的PDF下载入口均打不开，实际应诉截止及调查期仍待核。登记 https://public-file.trade-remedies.service.gov.uk//case/ad0098/registration-of-interest 。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-03T15:29:44Z",
+      "related_sources": [
+        {
+          "name": "GMK Center",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT2hZSW5sRU5lclphR0dWRE8ydmdoRWY3UXk3Mjc3Wk94T0xFS09tV01TY1BMZVR1Y21VQnVRUkQ3dmVOeEo1OHhwZjVGbTFpSGw3SG1DanViS2htTWFoZng3MUlwdHU5UVM2M0dKUThOX2RPNmx1czl4c0FBVnFWM1BFa1Q4N2gzdlh2dzRyVFhSaHZQT0ZRb01ZNjVhZmN3YWFDRU5pc9IBrAFBVV95cUxQNURxUTJpenpPUDZYSFpGZDB0UGlyNk5oSDBISFp4OEZGYkVYandyMHVhd2NzMmFLUkUxTGoxOWM0d08xRWhJVzJzMmJGME5CV29zOV9VQWQ5MmZ4ZF9vN09Ebkc5enFJcWFsWVRrMUNNdmVBLTY0Uk1JREh1NlUxTjZVZlZpM0w4cjJ3UTllWk92QVZfVjM1NWtQSGxCeE1XSnFCQ2JoTzV2SUIy?oc=5"
+        },
+        {
+          "name": "BigMint",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaXRJa0FZMVV5N0NhWkI5enZqUU1pZWVxZ2NMak1SRGRRZFJyRDRwaVJvQldtdnBrekUzUVdtUlF4LUN1YU5MRk1ZeVZvZ2xTVkVocWM3Mk9uTW4yZTcxektJWlNQSXFxRF84Vm1tMjlIWGhndktmRXlsRURsczVSTk01UmhXa0poZmg3TmtFbzdvTUc1Z3pBdXlFazZGTnR4Vi1jdl9lRWVTVWhkaUxmZXNvZU5EN2gtMnl2WlpVMTI?oc=5"
+        }
+      ],
+      "source_translation": {
+        "title_zh": "英国对印度、中国台湾地区、土耳其和越南涂镀钢板产品反倾销调查公告",
+        "translated_at": "2026-12-03T15:29:44Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
       "id": "c6fc751be644975b59e5",
       "title_zh": "美国初裁认定泰国使用中国热轧钢生产的涉案车轮构成规避，保证金追溯至3月19日",
       "title_en": "US preliminarily finds Thai steel wheels using Chinese hot-rolled input circumvent orders; deposits reach back to 19 March",
@@ -5904,6 +6075,132 @@
       }
     },
     {
+      "id": "35d8d224701bb4bac733",
+      "title_zh": "泰国对越南和埃及热轧板卷启动日落复审，原有税率继续适用待公报细项复核",
+      "title_en": "Thailand begins sunset review of Vietnamese and Egyptian hot-rolled flat steel, with existing duties reported to continue",
+      "title_original": "[SMM Steel] Thailand reviews anti-dumping duty on hot-rolled steel from Vietnam and Egypt",
+      "summary_zh": "泰国DFT案AD1046记录11月30日公报公布日落复审启动公告，委员会程序自12月1日起。原措施2021-12-01至2026-11-30，产品为成卷及非成卷热轧扁平钢材，涉及7208、7211、7225、7226税目。DFT案卷列越南Formosa Ha Tinh 24.38%、其他42.34%，埃及Al Ezz Dekheila Steel-Alexandria 4.74%、其他6.20%，均以CIF计。Yieh报道原税在复审期间续征最长一年；尺寸为厚0.9—100mm、宽100—3200mm。官方已挂出两份泰文公告，文字提取乱码，未完全核对延长条款、规格及应诉期限。",
+      "summary_en": "DFT case AD1046 records publication of sunset-review notices in the Royal Gazette on 30 November and committee proceedings from 1 December. The prior measure ran from 1 December 2021 to 30 November 2026 and concerned coiled and non-coiled hot-rolled flat steel under HS 7208, 7211, 7225 and 7226. The case page lists CIF duties of 24.38% for Vietnam's Formosa Ha Tinh, 42.34% for others; 4.74% for Egypt's Al Ezz Dekheila Steel-Alexandria, 6.20% for others. Yieh reports that the existing rates continue for up to one year during review and that dimensions are 0.9–100 mm thick and 100–3,200 mm wide. The official Thai notices are posted but their extracted text was garbled; extension provisions, dimensions and response deadlines have yet to be fully verified.",
+      "impact_zh": "针对泰国热轧板材现货和订单，越南、埃及供应商暂不应按原措施到期后零税报价；请泰国进口商按新公报和原产、厂名、规格确认继续收取与应诉安排。越南税率明显高于埃及，可能改变竞争报价；中国热轧仍须独立核对自己的反倾销及其他税费。",
+      "impact_en": "For spot or contracted hot-rolled flat steel destined for Thailand, do not assume Vietnamese or Egyptian suppliers are duty-free after the old expiry. Ask importers to confirm collection under the new notice, origin, mill, dimensions and response arrangements. Vietnam's higher duties may affect relative bids; check China's separate measures independently.",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQckpjV1o3cmR1YWdxNlhDTVp5Z0Q1aGUteTBCcXlHOW82NGdNY2Y5Z2lRd2VjeUZjOC1pZHlmRFFXZkJ3MTc2c0x4U245YVptSWFxVVdQOEdNMDdZT0F2X3FyZzVWLV80ZV96V2tZWG04emRNa08zQ255YW1ITzJXdHZCWHpvX0RRZjkxV3NjMjc3ZURSS3ktbFpLci1GejBQMjhkNHl4UWJudEdnWldyRWFCQ0xYSzd4LUNpdnlLSEVwMHdGRUl2WVRZeDJRcXREWEtJVVdlWkxfODl0NEdvRzRWem1mdEFUV1RiR3BtY016QlRn?oc=5",
+      "published_at": "2026-12-03T10:42:00Z",
+      "source_published_date": "2026-12-03",
+      "source": {
+        "id": "rss",
+        "name": "Shanghai Metals Market",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "贸易救济",
+      "status": "官方案卷核验／日落复审，续征细项待核",
+      "importance": "高",
+      "products": [],
+      "products_en": [],
+      "tags": [
+        "泰国",
+        "越南",
+        "埃及",
+        "热轧板卷",
+        "日落复审"
+      ],
+      "tags_en": [
+        "Thailand",
+        "Vietnam",
+        "Egypt",
+        "hot-rolled flat steel",
+        "sunset review"
+      ],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-12-03T15:20:30Z",
+      "last_seen": "2026-12-03T15:20:30Z",
+      "source_excerpt": "[SMM Steel] Thailand reviews anti-dumping duty on hot-rolled steel from Vietnam and Egypt Shanghai Metals Market",
+      "follow_up": "复查公报全文和应诉日期；在泰国有直接相关业务者联系DFT/进口商核对。",
+      "evidence_url": "https://thaitr.dft.go.th/en/search/AD1046",
+      "coverage": "DFT官方案卷核验案号、原税表、代码表及两份2026年11月30日公报目录；公报附件 https://thaitr.dft.go.th/storage/announcements/Uc8oogRuuyquasPh1CJBjRqQHVTcaseTTXIUrW9V.pdf 和 https://thaitr.dft.go.th/storage/announcements/Et9Qqs6W1l2cAHcldtoHQyhtWxcv0df9m4IRyHeN.pdf 文字提取乱码，Yieh全文 https://www.yieh.com/en/News/thailand-extends-ad-duties-on-hot-rolled-flat-steel-from-vietnam-and-egypt/163693 交叉核对续征报道及 https://yieh.com/en/News/thailand-initiates-ad-sunset-review-on-hot-rolled-steel-from-vietnam-and-egypt/163686 尺寸。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-03T15:29:44Z",
+      "source_translation": {
+        "title_zh": "泰国对越南和埃及热轧板卷反倾销税启动复审",
+        "translated_at": "2026-12-03T15:29:44Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
+      "id": "0a9e953f19d0359ee47f",
+      "title_zh": "韩国对华碳钢及合金钢棒材临时反倾销税已生效：25.08%—27.96%",
+      "title_en": "South Korea applies provisional antidumping duties of 25.08–27.96% on Chinese steel bars",
+      "title_original": "South Korea imposes four-month provisional AD duties on China’s steel bars",
+      "summary_zh": "韩国财政经济部2026-118号公告12月1日生效，计划征收至2027-03-31（4个月）。5月7日立案，10月6日贸易委员会提交预调查结论，11月13日行政预告征询意见（11月23日截止），此次由拟议转为实施。范围为轧制或锻造铁、碳钢及非不锈合金钢棒材，不论钢种、截面、尺寸、热处理、表面或冷热加工；排除肋纹/凹槽等轧后扭转品、钢筋、型钢、中空钻杆。HSK：7214.10.0000、7214.30.0000、7214.91.0000、7214.99.1000、7214.99.9000、7215.10.0000、7215.50.0000、7215.90.0000、7228.10.0000、7228.20.0000、7228.30.1000、7228.30.9000、7228.40.1000、7228.40.9000、7228.50.0000、7228.60.9000。最终公告原文税率表为图片、搜索文本未展开；政府预告及最终公告公开转录列江苏永钢集团及关联企业25.08%、大冶特钢及关联企业27.96%、其他27.33%，韩国行业媒体确认最终税率区间25.08%—27.96%。",
+      "summary_en": "Ministry of Finance and Economy Notice 2026-118 took effect 1 December for a planned four months through 31 March 2027. The investigation began 7 May, KTC submitted its preliminary findings 6 October and November's consultation closed 23 November; the proposed provisional measure is now in force. Scope covers rolled or forged iron, carbon and non-stainless alloy steel bars regardless of grade, cross-section, size, heat/surface treatment or hot/cold working. Exclusions include ribbed/grooved products twisted after rolling, rebar, structural sections and hollow drill rods. Sixteen HSK subheadings are listed under 7214, 7215 and 7228 (see Korean notice). The official final notice's rate table is not exposed as text; the official proposal and a published transcription of the final notice list Jiangsu Yonggang and affiliates 25.08%, Daye Special Steel and affiliates 27.96%, other suppliers 27.33%. Korean industry reporting confirms the final range 25.08–27.96%.",
+      "impact_zh": "12月1日起韩国客户即需按适用临时税核算到岸成本。查验在途及新订单实际进口日期、HSK、产品工艺、合同税费责任和生产/出口商；如为江苏永钢、大冶或关联贸易商请进口商依据公告原表及海关指令确认适用率。不要把螺纹钢、型钢及不锈钢自动列入本案，也不要仅凭税号作范围判断。已关单前后分别核对。",
+      "impact_en": "Korean buyers must account for applicable provisional duties on affected entries from 1 December. Check entry date, HSK, fabrication, contractual duty liability and producer/exporter for shipments and new offers. For Yonggang, Daye or affiliated traders, ask importers to verify rates against the official table and customs instructions. Do not automatically include rebar, structural sections or stainless steel; description controls alongside codes.",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWll3MWdUN2xzakJ6dEdacFhjUXllZldaZjRwRjF4SXIzcjV3bUlnU0ZKRXBwNWdnTmo0bk9rQlp4S0tjR2xzRFZfQl9jV0VDWWIxNXVnRHJTQWV5dmhiRzFkRS00dG9TTG9nM0FpYTROd0hMRXRJWXRJb3VySU52QjY5TGtUSHpGTmhsRktUdHE2N2hPZ2NEQjMwMk9iSDRtLUxhNjNyMnI?oc=5",
+      "published_at": "2026-12-03T03:53:52Z",
+      "source_published_date": "2026-12-03",
+      "source": {
+        "id": "rss",
+        "name": "Yieh Corp.",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "贸易救济",
+      "status": "官方生效公告核验／企业税率表待核",
+      "importance": "高",
+      "products": [],
+      "products_en": [],
+      "tags": [
+        "韩国",
+        "中国",
+        "棒材",
+        "合金钢",
+        "反倾销",
+        "临时措施"
+      ],
+      "tags_en": [
+        "South Korea",
+        "China",
+        "steel bars",
+        "alloy steel",
+        "anti-dumping",
+        "provisional duties"
+      ],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-12-03T08:19:24Z",
+      "last_seen": "2026-12-03T15:20:30Z",
+      "source_excerpt": "South Korea imposes four-month provisional AD duties on China’s steel bars Yieh Corp.",
+      "machine_translation": {
+        "title_zh": "韩国对中国钢条征收四个月的临时反倾销税",
+        "excerpt_zh": "韩国对中国的钢条Yieh公司征收四个月的临时反倾销税。",
+        "fingerprint": "76be04b11e48d753c1361520871afaec2fb5b9796e4bd4e2e451874faae3577a",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-03T08:20:37Z"
+      },
+      "follow_up": "韩国在途及未锁价订单优先确认生产出口商税率，复查官方原表及附件。",
+      "evidence_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000288738&listShowYn=Y&lsCoDbY=N&menuId=5&subMenuId=45&tabMenuId=203&tabMenuIdx=1",
+      "coverage": "韩国国家法令信息中心第2026-118号公告检索原文确认范围、排除、16个税号和生效期间；财政经济部公示列表 https://mofe.go.kr/lw/denm/TbDenmList.do?bbsId=MOSFBBS_000000000120 确认发布。官方预告 https://www.mofe.go.kr/lw/lap/detailTbPrvntcView.do?bbsId=MOSFBBS_000000000056&menuNo=7050300&searchNttId1=MOSF_000000000079905 及正式公告转录 https://www.bidpro.co.kr/n3_doc/rulenew/proboard_view.asp?ggubun=00&keyfield=&keyword=&num=848870&pageno=1 支持企业税率；正式法律页面税率图片和预调查报告附件未能直接读出，逐企业及关联方适用仍待官方原表核对。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-03T15:29:44Z",
+      "source_translation": {
+        "title_zh": "韩国对中国棒材征收四个月临时反倾销税",
+        "translated_at": "2026-12-03T15:29:44Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
       "id": "eba9a7ba94ed8966f085",
       "title_zh": "巴西对德、日、荷镀锡及镀铬钢板征收最终反倾销税，12月1日生效",
       "title_en": "Brazil imposes final duties on German, Japanese and Dutch tinplate and chromium-coated steel from 1 December",
@@ -6092,6 +6389,12 @@
       "follow_up": "拟提交的企业在12月31日前备齐产品和订单例证。涉及保密材料时提前安排申请及送达。",
       "review_method": "source_checked",
       "reviewed_at": "2026-12-02T08:02:19Z",
+      "related_sources": [
+        {
+          "name": "QQ News",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yWk1iU2c2Ym5obE5uMThwQXRoYVoySGp0MXRDWThCTlprYV9SNmdfMjJ4MWlqcUNkRnQ2Mmtob2ZsRUZCcVM5TUUwbVZTTmJHdnMwZnNB?oc=5"
+        }
+      ],
       "source_translation": {
         "title_zh": "商务部就欧盟碳边境调节机制及其扩围提案对华影响公开征求意见",
         "translated_at": "2026-12-02T08:02:19Z",
@@ -8671,13 +8974,13 @@
     },
     {
       "id": "f0e64ceb0a997cd17404",
-      "title_zh": "UK's steel trade measure from 1 July 2026",
-      "title_en": "UK's steel trade measure from 1 July 2026",
+      "title_zh": "英国钢材新贸易措施12月3日更新：现行超配额50%，关注热轧及金属镀层配额",
+      "title_en": "UK steel trade notice updated 3 December: 50% out-of-quota duty and current hot-rolled/coated quotas",
       "title_original": "UK's steel trade measure from 1 July 2026",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "官方HTML附件标注12月3日更新；汇总页最后更新仍显示11月3日，未说明此次修改之处。现行7月1日起的机制总体免税配额较旧措施减少51%，超配额按货值50%计税，上一季度未用额度可滚入下一季度但不跨配额年度。表3显示第1类热轧非合金及其他合金板带共享余额分配基数Q2及Q3均为12,440吨（年度49,763吨）；第4类金属镀层板共享额度分配Q2及Q3各25,029吨（年度100,116吨），越南国别Q2、Q3各43,591吨、印度各31,449吨。以上系法定分配量，不是实时可用余额。第1类指定用途额外额度仍按HMRC授权用途程序管理。",
+      "summary_en": "The official HTML attachment is marked updated 3 December; the parent page still shows 3 November and does not identify today's change. The regime in force since 1 July cuts overall duty-free quotas by 51% relative to the old measure; excess imports face 50% by value, unused volume rolls to the next quarter but not across quota years. Table 3 allocates category 1 residual hot-rolled flat steel 12,440 tonnes in each of Q2 and Q3 (49,763 annually); category 4 metallic coated residual 25,029 tonnes each quarter (100,116 annually), Vietnam 43,591 each and India 31,449 each. These are statutory allocations, not live balances. Category 1 authorised-use volumes remain subject to HMRC authorisation procedures.",
+      "impact_zh": "英国交货的中国热轧、GI/GL等订单，不以年度或季度分配额替代可用余额。请进口商按产品税号、原产地、实际报关日核对HMRC配额号、余额及结转情况、是否符合授权用途；跨年报价预留超额税成本并确认合同承担。尚无证据判定12月3日改变了上述配额。",
+      "impact_en": "For UK-bound Chinese hot-rolled and GI/GL shipments, do not treat allocations as live balances. Have importers confirm codes, origin, entry date, quota order number, rollover, actual balance and authorised-use eligibility. Reserve out-of-quota costs on cross-year quotations and allocate duties contractually. No evidence yet identifies a 3 December quota change.",
       "url": "https://gov.uk/government/publications/uks-steel-trade-measure-from-1-july-2026/uks-steel-trade-measure-from-1-july-2026",
       "published_at": "2026-12-03T00:00:00Z",
       "source_published_date": "2026-12-03",
@@ -8689,17 +8992,29 @@
       },
       "country": "英国",
       "region": "欧洲",
-      "category": "法规与正式文件",
-      "status": "待核对",
+      "category": "配额与关税",
+      "status": "官方规则核验／本次修改点待核",
       "importance": "中",
       "products": [],
       "products_en": [],
-      "tags": [],
-      "tags_en": [],
+      "tags": [
+        "英国",
+        "钢铁配额",
+        "热轧",
+        "金属镀层",
+        "50%超配额"
+      ],
+      "tags_en": [
+        "UK",
+        "steel quota",
+        "hot-rolled steel",
+        "metallic coated steel",
+        "50% out-of-quota duty"
+      ],
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-07-21T21:54:23Z",
       "last_seen": "2026-12-03T15:20:30Z",
       "source_excerpt": "UK's steel trade measure from 1 July 2026 - GOV.UK Cookies on GOV.UK We use some essential cookies to make this website work. We’d like to set additional cookies to understand how you use GOV.UK, remember your settings and improve government services. We also use cookies set by other sites to help us deliver content from their services. You have accepted additional cookies. You can change your cookie settings at any time. You have rejected additional cookies. You can change your cookie settings at any time. Accept additional cookies Reject additional cookies View cookies Hide cookie message Skip to main content GOV.UK Navigation menu Menu Menu Services and information Benefits Births, death, marriages and care Business and self-employed Childcare and parenting Citizenship and living in the UK Crime, justice and the law Disabled people Driving and transport Education and learning Employing people Environment and countryside Housing and local services Money and tax Passports, travel and…",
@@ -8714,17 +9029,28 @@
         "model": "Helsinki-NLP/opus-mt-en-zh",
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-12-03T15:21:50Z"
+      },
+      "follow_up": "检查后续官网更新日志及HMRC实际余额。",
+      "evidence_url": "https://www.gov.uk/government/publications/uks-steel-trade-measure-from-1-july-2026/uks-steel-trade-measure-from-1-july-2026",
+      "coverage": "核读12月3日版附件的规则、表3及指定用途章节，与相关11月3日已核验条目和汇总页 https://www.gov.uk/government/publications/uks-steel-trade-measure-from-1-july-2026 比对，汇总页更新记录仍至11月3日。未获取旧版全文作逐项差分，不能宣称配额变更。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-03T15:29:44Z",
+      "source_translation": {
+        "title_zh": "英国自2026年7月1日起实施的钢材贸易措施",
+        "translated_at": "2026-12-03T15:29:44Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
       "id": "43dabc8b87ef4b808dcb",
-      "title_zh": "Certain Steel Grating From the People's Republic of China: Continuation of Antidumping Duty Order",
-      "title_en": "Certain Steel Grating From the People's Republic of China: Continuation of Antidumping Duty Order",
+      "title_zh": "美国续行对华钢格板反倾销税令，自11月18日起继续有效",
+      "title_en": "US continues antidumping order on steel grating from China, effective 18 November",
       "title_original": "Certain Steel Grating From the People's Republic of China: Continuation of Antidumping Duty Order",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "美国商务部A-570-947第三次日落复审后的续令公告12月3日刊发，生效日为11月18日。9月1日商务部已认定撤销将可能导致倾销延续或再发（最高145.18%为日落复审预测幅度）；11月18日ITC公布产业损害肯定裁定，本次正式续令。范围为两件以上钢材（包括承重件和横件）组装的钢格板，碳钢、合金钢、不锈钢及镀锌、涂层等均可涵盖；单片薄钢板切缝拉伸形成的扩张金属格栅、单片冲孔冷成型的安全踏板型格栅除外。HTSUS 7308.90.7000仅供归类参考，书面范围为准。CBP按进口时有效的反倾销保证金率继续收取。",
+      "summary_en": "Commerce's third sunset review continuation notice A-570-947, scheduled for publication on 3 December, is effective 18 November. Commerce found likely recurrence of dumping on 1 September (up to 145.18% is the sunset-review likely margin, not a new deposit rate); ITC published its affirmative injury determination on 18 November. The order covers assembled steel grating made from two or more steel pieces, across carbon, alloy and stainless steel and coatings. It excludes single-piece slit-and-expanded metal grating and single-piece punched/cold-formed plank safety grating. HTSUS 7308.90.7000 is indicative; the written scope controls. CBP continues collecting existing entry-date AD cash deposits.",
+      "impact_zh": "向美国出口工业平台、楼梯踏步及走道格板时，按实际组装工艺和生产商/出口商核对现行保证金率；不要把145.18%直接当作新税率，也不要把续令理解为11月18日新开征。单片冲孔或扩张格栅应保留图纸、加工及材质证明；反补贴令另案核验。",
+      "impact_en": "For US industrial platforms, stair treads and walkways, verify fabrication and the producer/exporter-specific current deposit rate. Do not treat the sunset margin as a new duty or continuation as a new levy. Retain drawings and process records for single-piece excluded grating; check the separate CVD order independently.",
       "url": "https://federalregister.gov/documents/2026/12/03/2026-24454/certain-steel-grating-from-the-peoples-republic-of-china-continuation-of-antidumping-duty-order",
       "published_at": "2026-12-03T00:00:00Z",
       "source_published_date": "2026-12-03",
@@ -8737,16 +9063,28 @@
       "country": "美国",
       "region": "北美",
       "category": "贸易救济",
-      "status": "待核对",
+      "status": "官方公告核验／反倾销令续行",
       "importance": "中",
       "products": [],
       "products_en": [],
-      "tags": [],
-      "tags_en": [],
+      "tags": [
+        "美国",
+        "中国",
+        "钢格板",
+        "反倾销",
+        "日落复审"
+      ],
+      "tags_en": [
+        "US",
+        "China",
+        "steel grating",
+        "anti-dumping",
+        "sunset review"
+      ],
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-03T15:20:30Z",
       "last_seen": "2026-12-03T15:20:30Z",
       "source_excerpt": "As a result of the determinations by the U.S. Department of Commerce (Commerce) and the U.S. International Trade Commission (ITC) that revocation of the antidumping duty (AD) order on certain steel grating (steel grating) from the People's Republic of China (China) would likely lead to the continuation or recurrence of dumping, and material injury to an industry in the United States, Commerce is publishing a notice of continuation of this AD order.",
@@ -8766,69 +9104,28 @@
         "model": "Helsinki-NLP/opus-mt-en-zh",
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-12-03T15:21:52Z"
-      }
-    },
-    {
-      "id": "12911580e0e1747d3263",
-      "title_zh": "Initiation of Antidumping and Countervailing Duty Administrative Reviews",
-      "title_en": "Initiation of Antidumping and Countervailing Duty Administrative Reviews",
-      "title_original": "Initiation of Antidumping and Countervailing Duty Administrative Reviews",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://federalregister.gov/documents/2026/12/03/2026-24453/initiation-of-antidumping-and-countervailing-duty-administrative-reviews",
-      "published_at": "2026-12-03T00:00:00Z",
-      "source_published_date": "2026-12-03",
-      "source": {
-        "id": "federal_register",
-        "name": "U.S. Federal Register / 美国联邦公报",
-        "kind": "official-notice",
-        "official": true
       },
-      "country": "美国",
-      "region": "北美",
-      "category": "贸易救济",
-      "status": "待核对",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-03T15:20:30Z",
-      "last_seen": "2026-12-03T15:20:30Z",
-      "source_excerpt": "The U.S. Department of Commerce (Commerce) has received requests to conduct administrative reviews of various antidumping duty (AD) and countervailing duty (CVD) orders with October anniversary dates. In accordance with Commerce's regulations, we are initiating those administrative reviews.",
-      "source_observation": {
-        "federal_register:title": "3b4f6cf498192e851a519a9b232306c3d22c505542965585c8bf19dc36c3d450",
-        "federal_register:excerpt": "aa8826fdf7e09f5ebbdd0cd0e72e4f18ac767d11db6ef59bdf6e3d8b5f93269e"
-      },
-      "source_revision_checked_at": "2026-12-03T15:20:30Z",
-      "priority_signal": {
-        "zh": "贸易救济程序 · 待核对",
-        "en": "Trade-remedy procedure · review needed"
-      },
-      "machine_translation": {
-        "title_zh": "启动反倾销和反补贴税行政审查",
-        "excerpt_zh": "美国商务部(商务部)收到了对各种反倾销税(AD)和反补贴税(CVD)命令进行行政审查的请求,这些审查日期为10月。 根据商务部的条例,我们正在启动这些行政审查。",
-        "fingerprint": "9ecd3d43a7cb235502fbfdfce4b275dea782507f8bf42b04c5d6e26d9e744591",
-        "model": "Helsinki-NLP/opus-mt-en-zh",
-        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
-        "translated_at": "2026-12-03T15:21:54Z"
+      "follow_up": "按进口日、生产商和出口商查询CBP现行指令；关注CVD单独公告。",
+      "evidence_url": "https://public-inspection.federalregister.gov/2026-24454.pdf",
+      "coverage": "核读商务部公示稿4页（FR Doc 2026-24454）含生效、范围、排除、税号和继续收取保证金规定；对照9月1日终裁 https://www.govinfo.gov/content/pkg/FR-2026-09-01/html/2026-17885.htm 。联邦公报HTML本轮不可读，公示稿注明12月3日刊发。此公告只续行AD，未核对逐家现行保证金及CVD续令。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-03T15:29:44Z",
+      "source_translation": {
+        "title_zh": "美国对中国部分钢格板继续实施反倾销税令",
+        "translated_at": "2026-12-03T15:29:44Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
       "id": "6098095122091d54bf70",
-      "title_zh": "Forged Steel Fittings From Taiwan: Preliminary Results of Antidumping Duty Administrative Review; 2024-2025",
-      "title_en": "Forged Steel Fittings From Taiwan: Preliminary Results of Antidumping Duty Administrative Review; 2024-2025",
+      "title_zh": "美国对台锻钢管件复审初裁：Both-Well暂定2.89%，低于上一年度终裁",
+      "title_en": "US preliminary review of Taiwanese forged steel fittings: Both-Well at 2.89%, below prior final margin",
       "title_original": "Forged Steel Fittings From Taiwan: Preliminary Results of Antidumping Duty Administrative Review; 2024-2025",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "美国商务部A-583-863对中国台湾地区碳钢及合金钢锻制管件（含毛坯、粗锻件和成品）2024-09-01至2025-08-31行政复审初裁，仅涉及Both-Well Steel Fittings，暂定2.89%；上一年度2023—2024终裁为10.62%。本次初裁未改变当前进口保证金；最终结果刊发后才按终裁率调整，其他未获企业税率的制造商/出口商仍按116.17%规则。书面案件陈述公告后21日内，反驳随后5日内，听证申请30日内，ACCESS截止美国东部时间17:00。 2018年7月30日终裁附件列明：完全不锈钢制管件、法兰、对焊管件/支管座、短接及最高承压不超过300 PSI的管件排除；另有特定标准和标记/文件条件排除。参考HTSUS为7307.99.1000、7307.99.3000、7307.99.5045、7307.99.5060、7307.92.3010、7307.92.3030、7307.92.9000、7326.19.0010。以书面范围及实际产品为准。",
+      "summary_en": "Commerce's A-583-863 preliminary review for Taiwanese forged carbon/alloy steel fittings, unfinished or finished, covers 1 September 2024–31 August 2025 and only Both-Well Steel Fittings, with a 2.89% preliminary margin versus 10.62% in the preceding review's final results. Deposits change only on publication of the final results; the all-others rule remains 116.17%. Case briefs are due within 21 days of publication, rebuttal briefs five days later, hearing requests within 30 days; ACCESS deadlines are 5 p.m. Eastern Time. The July 2018 final determination annex excludes all-stainless fittings, flanges, butt-weld fittings/outlets, nipples, fittings rated at no more than 300 PSI and certain documented standards-based products. Indicative original HTSUS codes: 7307.99.1000, 7307.99.3000, 7307.99.5045, 7307.99.5060, 7307.92.3010, 7307.92.3030, 7307.92.9000 and 7326.19.0010; written scope controls.",
+      "impact_zh": "台湾竞争来源的预期赴美成本可能下降，但目前不得用2.89%替代生效税率。对美国管件采购逐票确认制造商、现行保证金及适用反倾销、反补贴规定，保留材质、工艺和规格；不涉及中国原产管件税令的直接变化。",
+      "impact_en": "Expected US landed costs for this Taiwanese supplier may fall, but do not substitute 2.89% for the operative rate today. Confirm producer, current deposit, applicable AD/CVD and specifications shipment by shipment. This does not change the separate China order.",
       "url": "https://federalregister.gov/documents/2026/12/03/2026-24458/forged-steel-fittings-from-taiwan-preliminary-results-of-antidumping-duty-administrative-review",
       "published_at": "2026-12-03T00:00:00Z",
       "source_published_date": "2026-12-03",
@@ -8841,16 +9138,28 @@
       "country": "美国",
       "region": "北美",
       "category": "贸易救济",
-      "status": "待核对",
+      "status": "官方公告核验／初裁",
       "importance": "中",
       "products": [],
       "products_en": [],
-      "tags": [],
-      "tags_en": [],
+      "tags": [
+        "美国",
+        "中国台湾",
+        "锻钢管件",
+        "反倾销",
+        "初裁"
+      ],
+      "tags_en": [
+        "US",
+        "Taiwan",
+        "forged steel fittings",
+        "anti-dumping",
+        "preliminary results"
+      ],
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-03T15:20:30Z",
       "last_seen": "2026-12-03T15:20:30Z",
       "source_excerpt": "The U.S. Department of Commerce (Commerce) preliminarily determines that Both-Well Steel Fittings Co., Ltd (Both-Well) made sales of subject merchandise below normal value (NV) during the period of review (POR), September 1, 2024, through August 31, 2025. Interested parties are invited to comment on these preliminary results of review.",
@@ -8870,59 +9179,17 @@
         "model": "Helsinki-NLP/opus-mt-en-zh",
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-12-03T15:21:56Z"
-      }
-    },
-    {
-      "id": "6f7136297035d4d540a6",
-      "title_zh": "Trade remedies notices: coated steel products from India, Taiwan, Turkey and Vietnam (anti-dumping)",
-      "title_en": "Trade remedies notices: coated steel products from India, Taiwan, Turkey and Vietnam (anti-dumping)",
-      "title_original": "Trade remedies notices: coated steel products from India, Taiwan, Turkey and Vietnam (anti-dumping)",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://gov.uk/government/publications/trade-remedies-notices-coated-steel-products-from-india-taiwan-turkey-and-vietnam-anti-dumping",
-      "published_at": "2026-12-03T00:00:00Z",
-      "source_published_date": "2026-12-03",
-      "source": {
-        "id": "govuk",
-        "name": "GOV.UK / 英国政府",
-        "kind": "official-notice",
-        "official": true
       },
-      "country": "英国",
-      "region": "欧洲",
-      "category": "贸易救济",
-      "status": "待核对",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-03T15:20:30Z",
-      "last_seen": "2026-12-03T15:20:30Z",
-      "source_excerpt": "Trade remedies notices published by the Secretary of State for Business, Innovation, Science and Trade (BIST) relating to the dumping investigation on imports of coated steel products originating from India, Taiwan, Turkey and Vietnam.",
-      "source_observation": {
-        "document": "7c1a59fe640a783370724088cac7e09cc8ce6b96ec5cba62a8cb80a7be39f0c1",
-        "govuk:title": "3b57c67390bbd73dff204848deaf986bacb911531523a4111a986aef4b65bba1",
-        "govuk:excerpt": "1efe676c8497cb3e3fdf537188110e84ebc8ca7807d204c2c34340835832c80a"
-      },
-      "source_revision_checked_at": "2026-12-03T15:20:30Z",
-      "priority_signal": {
-        "zh": "贸易救济程序 · 待核对",
-        "en": "Trade-remedy procedure · review needed"
-      },
-      "machine_translation": {
-        "title_zh": "贸易补救通知:印度、台湾、土耳其和越南的涂层钢制品(反倾销)",
-        "excerpt_zh": "商业、创新、科学和贸易国务秘书发布的贸易补救通知,涉及对源自印度、台湾、土耳其和越南的涂层钢产品的进口进行倾销调查。",
-        "fingerprint": "3542bbece8cff8247db4a24949d72e88605c3f469916c00aefa3c662d3e2e2fc",
-        "model": "Helsinki-NLP/opus-mt-en-zh",
-        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
-        "translated_at": "2026-12-03T15:21:57Z"
+      "follow_up": "关注终裁，实际截止日以ACCESS及假日规则为准。",
+      "evidence_url": "https://public-inspection.federalregister.gov/2026-24458.pdf",
+      "coverage": "核读商务部公示稿当前初裁、保证金/结算及陈述期限；核对上期终裁公告公示稿 https://public-inspection.federalregister.gov/2026-16014.pdf 。本次公告简述毛坯及成品；2018年7月30日原始终裁附件 https://www.govinfo.gov/content/pkg/FR-2018-07-30/pdf/2018-16194.pdf#page=2 核对完整产品范围、排除项和原列参考税号，仍须确认现行归类及具体标准条件。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-03T15:29:44Z",
+      "source_translation": {
+        "title_zh": "美国对中国台湾地区锻钢管件反倾销行政复审初裁（2024—2025年度）",
+        "translated_at": "2026-12-03T15:29:44Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
@@ -9932,6 +10199,10 @@
         {
           "name": "Energy & Climate Intelligence Unit | ECIU",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aV3AyVk5ZNFhDODZQVm9OaEdlbVBHSDBXMFBJMFpQVjB4c1l1a1M0UWFLSU5PRXVUcF9FMTdIUWFEN1JMR3ZiUGhEekZMX0wtMXhEckdWVjRERHVRYW5RUWFwZFRGYlMwZWVPWU9QRXo?oc=5"
+        },
+        {
+          "name": "Energy & Climate Intelligence Unit | ECIU",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5uTFJ6Y0FyeVZFVnRESDZaZDJjSzZRWFNxMHhZVm9tc1R3blRyWWJlNGlXVEZsWEduUlluS09mdUlFeHBEaUtpUG9TTjFuOERuTllENUtQeXFfOFhqWW9laGc5UHl0Z0lqZnlsWWlHSUtja1BQS0pR?oc=5"
         }
       ],
       "source_translation": {
@@ -13068,6 +13339,17 @@
         "model": "Helsinki-NLP/opus-mt-en-zh",
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-12-03T15:21:46Z"
+      },
+      "review_disposition": "duplicate",
+      "review_note_zh": "标题所述英国对四地涂镀钢板的启动调查对应TRA AD0098，主条已核验官方案卷。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-03T15:29:44Z",
+      "duplicate_of": "https://gov.uk/government/publications/trade-remedies-notices-coated-steel-products-from-india-taiwan-turkey-and-vietnam-anti-dumping",
+      "source_translation": {
+        "title_zh": "英国对四个来源地的涂镀钢板启动反倾销调查",
+        "translated_at": "2026-12-03T15:29:44Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
@@ -13111,42 +13393,18 @@
         "model": "Helsinki-NLP/opus-mt-en-zh",
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-12-03T15:21:46Z"
-      }
-    },
-    {
-      "id": "35d8d224701bb4bac733",
-      "title_zh": "[SMM Steel] Thailand reviews anti-dumping duty on hot-rolled steel from Vietnam and Egypt",
-      "title_en": "[SMM Steel] Thailand reviews anti-dumping duty on hot-rolled steel from Vietnam and Egypt",
-      "title_original": "[SMM Steel] Thailand reviews anti-dumping duty on hot-rolled steel from Vietnam and Egypt",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQckpjV1o3cmR1YWdxNlhDTVp5Z0Q1aGUteTBCcXlHOW82NGdNY2Y5Z2lRd2VjeUZjOC1pZHlmRFFXZkJ3MTc2c0x4U245YVptSWFxVVdQOEdNMDdZT0F2X3FyZzVWLV80ZV96V2tZWG04emRNa08zQ255YW1ITzJXdHZCWHpvX0RRZjkxV3NjMjc3ZURSS3ktbFpLci1GejBQMjhkNHl4UWJudEdnWldyRWFCQ0xYSzd4LUNpdnlLSEVwMHdGRUl2WVRZeDJRcXREWEtJVVdlWkxfODl0NEdvRzRWem1mdEFUV1RiR3BtY016QlRn?oc=5",
-      "published_at": "2026-12-03T10:42:00Z",
-      "source_published_date": "2026-12-03",
-      "source": {
-        "id": "rss",
-        "name": "Shanghai Metals Market",
-        "kind": "news",
-        "official": false
       },
-      "country": "全球",
-      "region": "全球",
-      "category": "贸易救济",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-03T15:20:30Z",
-      "last_seen": "2026-12-03T15:20:30Z",
-      "source_excerpt": "[SMM Steel] Thailand reviews anti-dumping duty on hot-rolled steel from Vietnam and Egypt Shanghai Metals Market"
+      "review_disposition": "duplicate",
+      "review_note_zh": "同一英国AD0098立案事件，主条已核验范围及原产地。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-03T15:29:44Z",
+      "duplicate_of": "https://gov.uk/government/publications/trade-remedies-notices-coated-steel-products-from-india-taiwan-turkey-and-vietnam-anti-dumping",
+      "source_translation": {
+        "title_zh": "英国对来自四个来源地的涂镀钢板进口启动反倾销调查",
+        "translated_at": "2026-12-03T15:29:44Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "ac95d5ba13c7d09754fe",
@@ -13181,60 +13439,25 @@
       "translation_state": "pending",
       "first_seen": "2026-12-03T08:19:24Z",
       "last_seen": "2026-12-03T15:20:30Z",
-      "source_excerpt": "从钢铁到制造业：欧盟碳关税规则正在改变中国企业的出口竞争逻辑 风闻"
-    },
-    {
-      "id": "0a9e953f19d0359ee47f",
-      "title_zh": "South Korea imposes four-month provisional AD duties on China’s steel bars",
-      "title_en": "South Korea imposes four-month provisional AD duties on China’s steel bars",
-      "title_original": "South Korea imposes four-month provisional AD duties on China’s steel bars",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWll3MWdUN2xzakJ6dEdacFhjUXllZldaZjRwRjF4SXIzcjV3bUlnU0ZKRXBwNWdnTmo0bk9rQlp4S0tjR2xzRFZfQl9jV0VDWWIxNXVnRHJTQWV5dmhiRzFkRS00dG9TTG9nM0FpYTROd0hMRXRJWXRJb3VySU52QjY5TGtUSHpGTmhsRktUdHE2N2hPZ2NEQjMwMk9iSDRtLUxhNjNyMnI?oc=5",
-      "published_at": "2026-12-03T03:53:52Z",
-      "source_published_date": "2026-12-03",
-      "source": {
-        "id": "rss",
-        "name": "Yieh Corp.",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "市场与产能",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-03T08:19:24Z",
-      "last_seen": "2026-12-03T15:20:30Z",
-      "source_excerpt": "South Korea imposes four-month provisional AD duties on China’s steel bars Yieh Corp.",
-      "machine_translation": {
-        "title_zh": "韩国对中国钢条征收四个月的临时反倾销税",
-        "excerpt_zh": "韩国对中国的钢条Yieh公司征收四个月的临时反倾销税。",
-        "fingerprint": "76be04b11e48d753c1361520871afaec2fb5b9796e4bd4e2e451874faae3577a",
-        "model": "Helsinki-NLP/opus-mt-en-zh",
-        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
-        "translated_at": "2026-12-03T08:20:37Z"
-      }
+      "source_excerpt": "从钢铁到制造业：欧盟碳关税规则正在改变中国企业的出口竞争逻辑 风闻",
+      "review_disposition": "blocked",
+      "review_note_zh": "队列仅提供评论性标题，精确标题及来源检索未取得可读原文。可能涉及CBAM扩围及出口竞争，但无法判断是否含新可执行信息。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-03T15:29:44Z",
+      "retry_after": "2026-12-10T15:29:44.000Z",
+      "retry_policy": "scheduled",
+      "review_evidence_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qMTZmZnpzQllqVU5ibjZueUl5VVMtbDBuLW5FZzJWTU1WRWg5V2xsQW9LbHVXcGwtUlFxNlJrb3JLTVFEakJzZEF3dnJKaXM3ZjB4VHpuMVhaQ3c?oc=5",
+      "review_coverage": "仅核对RSS标题与此前EU政治协议；未取得风闻全文，不判作已核验或重复。"
     },
     {
       "id": "76500fb0a9f95319ad7f",
-      "title_zh": "中钢协：坚定支持商务部就欧盟CBAM及其扩围对华影响公开征求意见",
-      "title_en": "中钢协：坚定支持商务部就欧盟CBAM及其扩围对华影响公开征求意见",
+      "title_zh": "中钢协支持商务部CBAM征询：行业测算默认值显著高于部分实际排放",
+      "title_en": "CISA supports China's CBAM consultation, citing large gaps in default versus actual emissions",
       "title_original": "中钢协：坚定支持商务部就欧盟CBAM及其扩围对华影响公开征求意见",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "中钢协12月2日发布声明支持商务部第66号公告，拟动员会员提交实际影响。协会引述中国钢铁全产业链EPD平台测算，几类基础产品欧盟默认值约为企业实际值两倍，个别细分差距更大；并认为默认值附加递增及不区分工艺将抬升合规成本。其引用180个下游分类的估算口径称2025年对欧相关产品涉钢量约500万吨，按默认值对应约2000万吨排放；这属于机构估计，非欧盟逐票核定结果。12月1日欧盟理事会明确临时政治协议拟纳入417项下游商品，两个分类口径不可直接等同；正式范围以最终法规附件为准。",
+      "summary_en": "On 2 December CISA supported MOFCOM Announcement 66 and said it would mobilise members to submit evidence. CISA cited the steel industry's EPD platform's estimates that EU defaults for several basic products are approximately twice actual company emissions, with larger gaps in some segments. It argued mark-ups and insufficient production-route differentiation raise costs. Using an earlier 180 downstream-category basis, it estimates 2025 exports to the EU incorporated about 5 million tonnes of steel and would represent about 20 million tonnes of emissions under defaults. These are industry estimates, not assessed shipment emissions. The EU Council's 1 December provisional political agreement refers to 417 downstream goods; the classifications are not interchangeable and the final annex will govern.",
+      "impact_zh": "向钢厂和下游客户按CN税号、工艺路线、批次及核查条件收集可追溯排放数据，比较默认与可核查实际排放成本，并于12月31日前向商务部提交具体案例。既有欧盟进口仍依现行CBAM规则申报，不把协会测算作统一报价参数或已获豁免。",
+      "impact_en": "Collect traceable data by CN code, process route and batch, compare verified versus default emissions costs, and provide concrete cases to MOFCOM by 31 December. Continue existing EU CBAM declarations under applicable rules; do not use association estimates as universal quotation inputs or assume exemptions.",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UQjB5dWRvaWRHLXFTeHNmZ2lyRnA5cHU0M2k0cTRuQmpPUzU0MGRIYjNxWkZ6QkoxcUN5NFFRSHYtNDdCREVuQXd1NVNaQ09IOUsxNUozbUVMLWV3QklhTkpRWlQ?oc=5",
       "published_at": "2026-12-03T02:50:45Z",
       "source_published_date": "2026-12-03",
@@ -13247,29 +13470,52 @@
       "country": "全球",
       "region": "全球",
       "category": "碳与环保",
-      "status": "新闻",
+      "status": "协会声明转载核验／机构测算",
       "importance": "中",
       "products": [],
       "products_en": [],
-      "tags": [],
-      "tags_en": [],
+      "tags": [
+        "中钢协",
+        "欧盟",
+        "CBAM",
+        "默认值",
+        "EPD"
+      ],
+      "tags_en": [
+        "CISA",
+        "EU",
+        "CBAM",
+        "default values",
+        "EPD"
+      ],
       "language": "zh",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-03T08:19:24Z",
       "last_seen": "2026-12-03T15:20:30Z",
-      "source_excerpt": "中钢协：坚定支持商务部就欧盟CBAM及其扩围对华影响公开征求意见 中国煤炭资源网"
+      "source_excerpt": "中钢协：坚定支持商务部就欧盟CBAM及其扩围对华影响公开征求意见 中国煤炭资源网",
+      "follow_up": "对具体产品以可核查实际排放和正式法规税号、核算规则为准。",
+      "evidence_url": "https://news.mysteel.com/a/26120218/3F23B3E966E33F5F.html",
+      "coverage": "核对Mysteel明确标注来源为中国钢铁工业协会的12月2日声明全文检索文本及《中国日报》 https://www.chinadaily.com.cn/a/202612/02/WS6b103ebae4b03ebf8519ff17.html ，另核对商务部公告 https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_886fbbd244e54f75a330220a8dfb5a2e.html 与12月1日欧盟理事会临时协议主条；协会官网原文入口未找到，未核平台底表或180分类映射。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-03T15:29:44Z",
+      "related_sources": [
+        {
+          "name": "China Daily",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1IWXF0NERpZEx2cnRCaFF3WXdkRnRDTy1vRXRkUXA5LVdHajV2c3oyeDEwUmhKZVozUHNjMmlxWFRZVmEzRmJONVFySEZJTlVwWWhSVXRKeXFYUnVtYUZ2bmxHamtKRGZnU19qTFpHeXJhMHVCendXakpSV3dCZw?oc=5"
+        }
+      ]
     },
     {
       "id": "4381d73754eab396fa33",
-      "title_zh": "11月河北省钢铁行业PMI继续处于荣枯线以下",
-      "title_en": "11月河北省钢铁行业PMI继续处于荣枯线以下",
+      "title_zh": "河北11月钢铁PMI降至43.5%，出口订单指数54.8%持平",
+      "title_en": "Hebei November steel PMI falls to 43.5%; export order index unchanged at 54.8%",
       "title_original": "11月河北省钢铁行业PMI继续处于荣枯线以下",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "河北省冶金行业协会12月1日公布11月PMI 43.5%，环比降0.2个百分点；新订单36.6%（升2.4点），产出41.5%（降4.8点），成品库存48.7%（降1.3点），新出口订单54.8%（持平）。协会调查显示板材订单好于建材，出口以锁定原有订单、按需排产为主；PMI为扩散指数而非产量、订单吨位或出口增速。",
+      "summary_en": "Hebei's metallurgical industry association released November PMI of 43.5 on 1 December, down 0.2 points; new orders 36.6 (+2.4 points), output 41.5 (-4.8), finished stocks 48.7 (-1.3), export orders 54.8 (unchanged). Survey comments indicate flat steel orders outperform construction steel, with exporters focusing on booked orders and production to demand. PMIs are diffusion indices, not volumes or export growth rates.",
+      "impact_zh": "河北建筑钢材需求偏弱而出口订单相对稳定，报价应关注唐山及河北实际钢坯、板材出厂价、检修和可交货期；不能仅按PMI推定出口普遍降价。对海外锁价订单确认钢厂排产，关注板材与建材差异。",
+      "impact_en": "Weak construction demand and relatively stable export orders warrant monitoring actual Tangshan/Hebei mill prices, maintenance and delivery windows. Do not infer broad export price cuts from PMI alone. Confirm production schedules for booked export orders and differentiate flats from long construction steel.",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlT2VpNk5mb2UyaU1JT2V2bzZRVWNjaG0yYk1pWHBnR1Jta0xOMk5abVJ1U3EyY1hTekxuM0VEajRuZ003LTJEZHFTN1NTUWgzQVVSZFFsX3VSeGx3Qng2N1o1bFk?oc=5",
       "published_at": "2026-12-03T00:58:34Z",
       "source_published_date": "2026-12-03",
@@ -13282,19 +13528,36 @@
       "country": "全球",
       "region": "全球",
       "category": "市场与产能",
-      "status": "新闻",
+      "status": "协会调查数据核验",
       "importance": "中",
       "products": [],
       "products_en": [],
-      "tags": [],
-      "tags_en": [],
+      "tags": [
+        "河北",
+        "钢铁PMI",
+        "板材",
+        "建材",
+        "出口订单"
+      ],
+      "tags_en": [
+        "Hebei",
+        "steel PMI",
+        "flat steel",
+        "construction steel",
+        "export orders"
+      ],
       "language": "zh",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-03T08:19:24Z",
       "last_seen": "2026-12-03T15:20:30Z",
-      "source_excerpt": "11月河北省钢铁行业PMI继续处于荣枯线以下 中国煤炭资源网"
+      "source_excerpt": "11月河北省钢铁行业PMI继续处于荣枯线以下 中国煤炭资源网",
+      "follow_up": "跟踪下期PMI、出厂价和排产。",
+      "evidence_url": "https://economy.hebccw.cn/system/2026/12/01/102249513.shtml",
+      "coverage": "核对长城网冀云通讯员转述河北省冶金行业协会发布数据及Mysteel PMI调查 https://gc.mysteel.com/a/26120117/105D87ED2D54A2FD.html 公开检索文本。未取得协会底层问卷；数据为协会调查。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-03T15:29:44Z"
     },
     {
       "id": "fc888afe6037d350fe12",
@@ -13337,6 +13600,17 @@
         "model": "Helsinki-NLP/opus-mt-en-zh",
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-12-03T08:20:37Z"
+      },
+      "review_disposition": "duplicate",
+      "review_note_zh": "China Daily正文系中钢协12月2日对商务部CBAM公开征询的同一声明，含相同机构测算；主条保留原文出处、估算口径和行动建议。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-03T15:29:44Z",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UQjB5dWRvaWRHLXFTeHNmZ2lyRnA5cHU0M2k0cTRuQmpPUzU0MGRIYjNxWkZ6QkoxcUN5NFFRSHYtNDdCREVuQXd1NVNaQ09IOUsxNUozbUVMLWV3QklhTkpRWlQ?oc=5",
+      "source_translation": {
+        "title_zh": "中国呼吁公平对待钢铁产品碳排放",
+        "translated_at": "2026-12-03T15:29:44Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
@@ -13372,7 +13646,12 @@
       "translation_state": "pending",
       "first_seen": "2026-12-03T08:19:24Z",
       "last_seen": "2026-12-03T15:20:30Z",
-      "source_excerpt": "商务部出手！征集CBAM及其扩围提案贸易影响意见 QQ News"
+      "source_excerpt": "商务部出手！征集CBAM及其扩围提案贸易影响意见 QQ News",
+      "review_disposition": "duplicate",
+      "review_note_zh": "为商务部第66号公告同一公开征求意见事项，12月31日截止已在main主条核验。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-03T15:29:44Z",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CWk82eVZiTEVYZUdhVjgxa2ZQd1U3LS1YNXh4WDdaaGdSbUR0ejc3UmRvaDd4bjA4YWJPa3pYaW9zMXY5THJYdWRKcldOSlBKanBUaWEwR1F4QWQxXzkwN3I4ZGo?oc=5"
     },
     {
       "id": "fc7c12889b087ac4a21c",
@@ -13430,13 +13709,13 @@
     },
     {
       "id": "91421fcb7d16fe098c45",
-      "title_zh": "Mysteel晚餐：唐山钢坯亏损大减，中国钢材出口发运创近5周新高",
-      "title_en": "Mysteel晚餐：唐山钢坯亏损大减，中国钢材出口发运创近5周新高",
+      "title_zh": "Mysteel：11月24—30日中国钢材对全球发运297.72万吨，环比增21.6%",
+      "title_en": "Mysteel: China steel shipments rise to 2.9772 Mt on 24–30 November, up 21.6% on week",
       "title_original": "Mysteel晚餐：唐山钢坯亏损大减，中国钢材出口发运创近5周新高",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "Mysteel 12月2日公布监测数据，11月24—30日中国钢材发往全球297.72万吨，较前周增52.92万吨（21.6%），同比增98.68万吨（49.6%），近5周最高；同期全球钢材到港448.5万吨，周降23.95%、同比降9.42%。唐山样本钢厂成本继续下降，以12月2日普方坯出厂2850元/吨测算亏损收窄。该口径为机构监测发运及到港数据，非海关月度出口或新签订单统计。",
+      "summary_en": "Mysteel reported on 2 December that China's monitored steel shipments worldwide reached 2.9772 million tonnes on 24–30 November, up 529,200 tonnes (21.6%) week on week and 986,800 tonnes (49.6%) year on year, the highest in five weeks. Global arrivals totalled 4.485 million tonnes, down 23.95% weekly and 9.42% annually. Tangshan sample mill costs fell, narrowing losses at a 2 December billet ex-works price of RMB 2,850/t. This is tracked shipments and arrivals, not official monthly customs exports or new bookings.",
+      "impact_zh": "近期发运集中可能影响舱位、装船及海外客户补库节奏；核对港口排船和承诺交期。钢坯亏损收窄可能减弱减产动力，不能据此判断所有钢品出口价格上涨或需求普遍回暖。报价结合具体牌号、现货与目的市场运费、贸易措施。",
+      "impact_en": "Concentrated shipments may affect vessel space, loading and overseas restocking timing; check port schedules and delivery commitments. Narrowing billet losses may weaken incentives to cut output, but do not infer universal price rises or stronger demand. Price by grade, availability, freight and destination remedies.",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hcm1pblpaM2tkWUhzcXVWX2VncjNuZGtSVEw5UkdzQXVJd18wcUk0cXFMU2g4RS1ReVJwWEEzZ1k1eHFYdEthS2k5blRYSHIyRG00M2lzYXNLV3A0ZkpTQ1JiTTB4RjJD?oc=5",
       "published_at": "2026-12-02T09:48:00Z",
       "source_published_date": "2026-12-02",
@@ -13449,19 +13728,34 @@
       "country": "全球",
       "region": "全球",
       "category": "市场与产能",
-      "status": "新闻",
+      "status": "机构市场监测核验",
       "importance": "中",
       "products": [],
       "products_en": [],
-      "tags": [],
-      "tags_en": [],
+      "tags": [
+        "中国",
+        "钢材发运",
+        "唐山",
+        "钢坯"
+      ],
+      "tags_en": [
+        "China",
+        "steel shipments",
+        "Tangshan",
+        "billet"
+      ],
       "language": "zh",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-03T08:19:24Z",
       "last_seen": "2026-12-03T15:20:30Z",
-      "source_excerpt": "Mysteel晚餐：唐山钢坯亏损大减，中国钢材出口发运创近5周新高 我的钢铁"
+      "source_excerpt": "Mysteel晚餐：唐山钢坯亏损大减，中国钢材出口发运创近5周新高 我的钢铁",
+      "follow_up": "结合海关数据及下一周发运，避免单周波动外推。",
+      "evidence_url": "https://news.mysteel.com/a/26120217/5940CDB7267DAB9F.html",
+      "coverage": "核对Mysteel同题原站可检索正文与新浪完整转载 https://cj.sina.com.cn/articles/view/2299163722/890a744a00102irrb ，发运和成本属于Mysteel监测；未取得样本明细或分目的国数据。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-03T15:29:44Z"
     },
     {
       "id": "59fbaf41ce77338dcf68",
@@ -14624,6 +14918,17 @@
         "model": "Helsinki-NLP/opus-mt-en-zh",
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-12-03T08:20:38Z"
+      },
+      "review_disposition": "duplicate",
+      "review_note_zh": "实际ECIU评论发表于11月20日，评述同一ETS互联谈判及潜在互免，未给出新的钢铁实施日期或税率；主要附加测算为化肥，非钢材。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-03T15:29:44Z",
+      "duplicate_of": "https://climate.ec.europa.eu/news-other-reads/news/negotiations-finalised-link-eu-and-uk-emissions-trading-systems-2026-11-20_en",
+      "source_translation": {
+        "title_zh": "英国能源与气候智库评论英欧排放交易体系互联",
+        "translated_at": "2026-12-03T15:29:44Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
@@ -15641,13 +15946,13 @@
     },
     {
       "id": "b51f9b7317f675fd7af8",
-      "title_zh": "Revolutionizing Steel Production: China's First National Standard for Hydrogen-Based Ironmaking",
-      "title_en": "Revolutionizing Steel Production: China's First National Standard for Hydrogen-Based Ironmaking",
+      "title_zh": "中国发布氢基竖炉直接还原炼铁推荐性国标，2027年5月1日实施",
+      "title_en": "China issues hydrogen-based shaft-furnace direct reduction ironmaking standard, effective 1 May 2027",
       "title_original": "Revolutionizing Steel Production: China's First National Standard for Hydrogen-Based Ironmaking",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "国家标准信息公共服务平台确认GB/T 48426-2026《氢基竖炉直接还原炼铁技术规范》由市场监管总局、国家标准委于2026-10-30发布，2027-05-01实施，主管和归口均为中钢协。行业报道说明依托河钢张宣科技焦炉煤气零重整氢冶金示范工程，服务于新/改/扩建氢基竖炉直接还原的设计、运行和管理。GB/T为推荐性国标，公告非新强制出口认证。未获得标准全文。",
+      "summary_en": "SAMR's national standards portal confirms GB/T 48426-2026, Technical specification for direct reduction iron-making in hydrogen-based shaft furnace, issued 30 October 2026 by SAMR and SAC and effective 1 May 2027, administered and coordinated by CISA. Industry reporting says it draws on HBIS Zhangxuan's coke-oven-gas hydrogen metallurgy demonstration and addresses design, operation and management for new, modified or expanded hydrogen-based shaft furnaces. It is a recommended national standard, not a newly mandated export certificate. Full text was not obtained.",
+      "impact_zh": "向绿色钢材、低碳DRI供应商了解标准落实计划及工艺证据，用于技术评估；对欧盟CBAM仍需按欧盟核算规则、边界、核查要求提供可验证实际排放，不能凭该国标取得豁免或自动认定零排放。",
+      "impact_en": "Ask low-carbon steel and DRI suppliers about implementation and process evidence for technical evaluation. For EU CBAM, verifiable actual emissions must still meet EU calculation boundaries and verification rules; the standard does not confer exemption or automatic zero emissions.",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNU3dJQTRjV2MxaXozMW1oZkN2Q2ZwX3dvZFNCLUpCZ3FzdUNHN1EzWkE1bG9lNUVmSFNTUTBKejJGN3Y1WEtYa2ZKblV4ZWl0Tjh5dWd0M0EyZ2xrb0JJdWlFZDZVTVJ6MlJOT3VhbDJ0MDQxcTA4NTlfWV9LYkppUDhULVZRMXhYY3J5d0hnSmU2cTZ5RlNFZXRnbF9YenpuWkhEWjVRdEVIM0c4RktUMWJQMFVKbEpDVURHNERSSQ?oc=5",
       "published_at": "2026-11-27T01:03:24Z",
       "source_published_date": "2026-11-27",
@@ -15659,17 +15964,29 @@
       },
       "country": "全球",
       "region": "全球",
-      "category": "市场与产能",
-      "status": "新闻",
+      "category": "碳与环保",
+      "status": "国家标准登记核验／技术全文未核",
       "importance": "中",
       "products": [],
       "products_en": [],
-      "tags": [],
-      "tags_en": [],
+      "tags": [
+        "中国",
+        "氢冶金",
+        "直接还原铁",
+        "国家标准",
+        "低碳钢"
+      ],
+      "tags_en": [
+        "China",
+        "hydrogen metallurgy",
+        "DRI",
+        "national standard",
+        "low-carbon steel"
+      ],
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-03T08:19:24Z",
       "last_seen": "2026-12-03T15:20:30Z",
       "source_excerpt": "Revolutionizing Steel Production: China's First National Standard for Hydrogen-Based Ironmaking Hydrogen Fuel News",
@@ -15680,6 +15997,17 @@
         "model": "Helsinki-NLP/opus-mt-en-zh",
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-12-03T08:20:38Z"
+      },
+      "follow_up": "跟踪2027年实施及钢厂实际工艺和独立碳核查数据。",
+      "evidence_url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=8046F845C028A105079B38758453BEF1",
+      "coverage": "核读国家标准平台登记信息（标准号、发布和实施日期、状态、机关）；行业说明见中国冶金报转载 https://www.cnmeti.com/zxzx/d164105.html 。平台在线全文无法预览，未核具体技术参数或强制性引用。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-03T15:29:44Z",
+      "source_translation": {
+        "title_zh": "中国发布首项氢基竖炉直接还原炼铁国家标准",
+        "translated_at": "2026-12-03T15:29:44Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
