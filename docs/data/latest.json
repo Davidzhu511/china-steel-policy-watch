@@ -696,7 +696,15 @@
         "govuk:title": "32a9ad9b446ec7366da4e0008b64d664e0853a997a7eea61a80f62d9b7c3ad67",
         "govuk:excerpt": "21091bb34d24dfe6033729eb5e4be945d8511be282bdc2d5c1aacc472fa615aa"
       },
-      "source_revision_checked_at": "2026-12-03T20:00:09Z"
+      "source_revision_checked_at": "2026-12-03T20:00:09Z",
+      "machine_translation": {
+        "title_zh": "调查进口涂层钢制品的TRA",
+        "excerpt_zh": "贸易补救局对印度、台湾、土耳其和越南的涂层钢制品进行了倾销调查。 贸易补救局(TRA)对印度、台湾、土耳其和越南的涂层钢制品进行了新的反倾销调查。 贸易补救局鼓励任何可能受到这一调查影响的企业参加,由17 12月 2026通过贸易补救局(我们的...)进行注册。",
+        "fingerprint": "226a0537a2edaafb07ec64a8f2d895ee18f9f9c3c55f137bdcfbf4362e0c7872",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-03T20:01:48Z"
+      }
     },
     {
       "id": "91421fcb7d16fe098c45",
@@ -844,7 +852,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-03T20:00:09Z",
       "last_seen": "2026-12-03T20:00:09Z",
-      "source_excerpt": "EUROFER welcomes stronger CBAM rules but warns of insufficient downstream coverage SteelOrbis"
+      "source_excerpt": "EUROFER welcomes stronger CBAM rules but warns of insufficient downstream coverage SteelOrbis",
+      "machine_translation": {
+        "title_zh": "欧洲外汇管制组织欢迎加强CBAM规则,但警告下游覆盖面不足",
+        "excerpt_zh": "欧洲竞争和外汇管制机构欢迎加强CBAM规则,但警告下游覆盖面不足",
+        "fingerprint": "7350bcd6eb09e65a59eff6531e12f3599a5aa5941195f8022ef988685ecab146",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-03T20:01:49Z"
+      }
     },
     {
       "id": "57ec075d8143fce1215d",
