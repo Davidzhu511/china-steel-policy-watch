@@ -173,17 +173,17 @@
       "importance": "中",
       "translation_state": "pending",
       "review_disposition": "blocked",
-      "review_note_zh": "Steel Market Update公开正文仅有协会认为拟议措施力度不足的导语，未取得AISI就11月25日决定发表的完整声明或新的具体诉求。USTR提案已有独立核验条目。",
+      "review_note_zh": "12月3日复查，Steel Market Update公开可读部分仍仅说明AISI希望USTR采取更强措施及11月25日调查决定，未见协会具体新增税率、产品或执行要求。AISI官网新闻稿目录已更新至12月1日，未找到其针对本次301决定的独立完整声明。USTR决定和拟议措施已有核验主条，本条仍待协会本次完整回应。",
       "review_evidence_url": "https://www.steelmarketupdate.com/2026/11/25/section-301-tariff-decisions-disappoint-aisi/",
-      "review_coverage": "核对SMU公开段落（https://www.steelmarketupdate.com/2026/11/25/section-301-tariff-decisions-disappoint-aisi/）、AISI既有政策页（https://www.steel.org/public-policy/trade/）及USTR 11月25日公告（https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural）。既有游说立场无法独立证明协会本次回应的全文，暂按有限证据保留。",
+      "review_coverage": "复核11月25日SMU公开正文、AISI新闻稿目录（https://www.steel.org/all-press-releases/）、3月13日立案阶段声明（https://www.steel.org/2026/03/aisi-statement-on-ustr-section-301-investigations/）及USTR 11月25日公告（https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural）。3月声明针对立案阶段，协会对11月25日拟议措施的具体新诉求仍缺原文。",
       "published_date": "2026-11-25",
       "source_excerpt": "Section 301 tariff decisions disappoint AISI Steel Market Update",
       "needs_translation": false,
       "title_zh": "美国钢铁协会对301关税提案力度表示失望",
-      "review_attempted_at": "2026-11-26T08:04:47Z",
+      "review_attempted_at": "2026-12-03T08:05:34Z",
       "evidence_fingerprint": "7363450055c069e9",
       "related_reviews": [],
-      "retry_after": "2026-12-03T08:04:47.000Z",
+      "retry_after": "2026-12-10T08:05:34.000Z",
       "retry_policy": "scheduled"
     },
     {
@@ -585,6 +585,6 @@
   ],
   "retry_items": [],
   "retry_due_count": 0,
-  "next_retry_at": "2026-12-03T08:04:47Z",
+  "next_retry_at": "2026-12-03T20:37:03Z",
   "work_fingerprint": "4f53cda18c2baa0c0354"
 }
