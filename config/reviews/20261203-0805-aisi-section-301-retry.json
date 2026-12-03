@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-03T08:05:34Z",
+  "triage": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcDA4d0VIaENydjhkRU1kQzdiZFdWYXZ6cTl0VWFEYUx3dWdvUWcydXRxVi1ldkN4Y1Q5TFp6dkljNmlCQV9xdmVUbEx1THI1R3FWdGRMMkY0TUJ3TXE2N1E2MGNGUlMySVBiWXg1eUhzN2c3dmIzbzA5aGlneGtIOW1od2J5ZXFDTy1UZHEwb1RxTU81?oc=5",
+      "published_date": "2026-11-25",
+      "decision": "blocked",
+      "attempted_at": "2026-12-03T08:05:34Z",
+      "reason_zh": "12月3日复查，Steel Market Update公开可读部分仍仅说明AISI希望USTR采取更强措施及11月25日调查决定，未见协会具体新增税率、产品或执行要求。AISI官网新闻稿目录已更新至12月1日，未找到其针对本次301决定的独立完整声明。USTR决定和拟议措施已有核验主条，本条仍待协会本次完整回应。",
+      "coverage": "复核11月25日SMU公开正文、AISI新闻稿目录（https://www.steel.org/all-press-releases/）、3月13日立案阶段声明（https://www.steel.org/2026/03/aisi-statement-on-ustr-section-301-investigations/）及USTR 11月25日公告（https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural）。3月声明针对立案阶段，协会对11月25日拟议措施的具体新诉求仍缺原文。",
+      "evidence_url": "https://www.steelmarketupdate.com/2026/11/25/section-301-tariff-decisions-disappoint-aisi/",
+      "retry_policy": "scheduled",
+      "retry_after": "2026-12-10T08:05:34.000Z"
+    }
+  ]
+}
