@@ -34,7 +34,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-04T21:14:37Z",
       "last_seen": "2026-12-04T21:14:37Z",
-      "source_excerpt": "Japan Imposes Anti-Dumping Duties on South Korean Steel Sheets 조선일보"
+      "source_excerpt": "Japan Imposes Anti-Dumping Duties on South Korean Steel Sheets 조선일보",
+      "machine_translation": {
+        "title_zh": "日本对韩国钢板征收反倾销税",
+        "excerpt_zh": "日本对韩国钢板征收反倾销税 _________________________________________________________________________________________",
+        "fingerprint": "72d1a0e238b2e6d364a02e71c327654ec0dc3afdfc7985cfa7bfb5edb2200374",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-04T21:15:53Z"
+      }
     },
     {
       "id": "0bd8126e56c38fb1dc82",
