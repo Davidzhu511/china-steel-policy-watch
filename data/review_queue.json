@@ -1,10 +1,66 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T15:24:05Z",
-  "pending_count": 21,
-  "actionable_count": 0,
+  "generated_at": "2026-12-04T21:14:37Z",
+  "pending_count": 23,
+  "actionable_count": 2,
   "blocked_count": 21,
-  "items": [],
+  "items": [
+    {
+      "id": "50fd897efe32d096b36c",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcmZpTlcxLUJPQTlGY2hTeDlvWC1MdFZSQ05nODJzRGg2T2pPZlk2THZKVGwyVWFVTFJBQngwZnBaRmpjM05tc1dXSFRON0JSNGdwb2p1VW5kRUpCc2FJX2J0QV93by1DVjhmMlpsUHZmbzUzUUNvTlRrRjktWDVfbVdHS1g1VHpU?oc=5",
+      "published_at": "2026-12-04T21:06:09Z",
+      "title_original": "Japan Imposes Anti-Dumping Duties on South Korean Steel Sheets",
+      "first_seen": "2026-12-04T21:14:37Z",
+      "last_seen": "2026-12-04T21:14:37Z",
+      "source": {
+        "id": "rss",
+        "name": "조선일보",
+        "kind": "news",
+        "official": false
+      },
+      "category": "贸易救济",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-04",
+      "source_excerpt": "Japan Imposes Anti-Dumping Duties on South Korean Steel Sheets 조선일보",
+      "needs_translation": true,
+      "title_zh": "Japan Imposes Anti-Dumping Duties on South Korean Steel Sheets",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "3c2d597364a18900",
+      "related_reviews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZFNCSWN2Ry1xV3dXRDFOcnZVOTVOMkUtYzBHSHhkdE9UQ0tUWlBwOVZqcEhxc1RKcnZGREZIa1RWUXVkdXhoVmxHSWhMZ1N3SlVEOERSOFA5U01EODJraVBLVS1qTHBuZmFSU3RBRnZiT1F2SC1ZYzU0QXR1OHNYd3l6NHd2TmZ0YjM0SVE0d3dCVHRpSFc2MEpDZUtHNWotamdQUjNQZ043Zlh6cWV0enBqbm1faFo0clNqSUxnSkpBYkJvLVdvZm1QQTVhcFZNTFEySmtoN1Z1Ukk0?oc=5",
+          "published_at": "2026-11-30T11:38:24Z",
+          "title_zh": "日本对中韩热镀锌钢板带作出终裁，12月3日起延续29.2%至55.3%反倾销税",
+          "evidence_url": "https://www.mof.go.jp/policy/customs_tariff/trade/plan/futou/ka20261127-1.html"
+        }
+      ]
+    },
+    {
+      "id": "140d2cd110756f8edcb1",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Qa012VFAxVVZtMmR2OXVBV1hNSG9fODdXcU9CWFNpZmxsVU4xQTNXS2tIRVZ5aUFhdWhNdHc4ZzFlVUVxamJaYnVwVXZ1YmozM2M4?oc=5",
+      "published_at": "2026-12-01T02:35:00Z",
+      "title_original": "明明年年亏损赔钱，还污染环境，为什么中国还要死守着钢铁产业？钢铁和粮食一样的作用",
+      "first_seen": "2026-12-04T21:14:37Z",
+      "last_seen": "2026-12-04T21:14:37Z",
+      "source": {
+        "id": "rss",
+        "name": "Sohu",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-01",
+      "source_excerpt": "明明年年亏损赔钱，还污染环境，为什么中国还要死守着钢铁产业？钢铁和粮食一样的作用 Sohu",
+      "needs_translation": false,
+      "title_zh": "明明年年亏损赔钱，还污染环境，为什么中国还要死守着钢铁产业？钢铁和粮食一样的作用",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "f3a77d375628cfd7",
+      "related_reviews": []
+    }
+  ],
   "blocked_items": [
     {
       "id": "0bd8126e56c38fb1dc82",
@@ -12,7 +68,7 @@
       "published_at": "2026-12-04T10:53:32Z",
       "title_original": "Lessons from Baosteel in the smart manufacturing model for industrial plants.",
       "first_seen": "2026-12-04T15:24:05Z",
-      "last_seen": "2026-12-04T15:24:05Z",
+      "last_seen": "2026-12-04T21:14:37Z",
       "source": {
         "id": "rss",
         "name": "Vietnam.vn",
@@ -72,7 +128,7 @@
       "published_at": "2026-12-01T08:00:00Z",
       "title_original": "从钢铁到制造业：欧盟碳关税规则正在改变中国企业的出口竞争逻辑",
       "first_seen": "2026-12-03T08:19:24Z",
-      "last_seen": "2026-12-04T15:24:05Z",
+      "last_seen": "2026-12-04T21:14:37Z",
       "source": {
         "id": "rss",
         "name": "风闻",
@@ -132,7 +188,7 @@
       "published_at": "2026-11-30T09:31:52Z",
       "title_original": "Steel tariffs don’t make a single kilowatt-hour cheaper",
       "first_seen": "2026-11-30T19:45:19Z",
-      "last_seen": "2026-12-04T15:24:05Z",
+      "last_seen": "2026-12-04T21:14:37Z",
       "source": {
         "id": "rss",
         "name": "Steel and Stainless Steel News",
@@ -646,5 +702,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-12-05T08:01:23Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "work_fingerprint": "c13fa0637201e960fe09"
 }
