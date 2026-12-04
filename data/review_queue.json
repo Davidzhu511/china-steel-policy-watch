@@ -1,13 +1,568 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T20:00:09Z",
-  "pending_count": 19,
-  "actionable_count": 0,
+  "generated_at": "2026-12-04T15:24:05Z",
+  "pending_count": 37,
+  "actionable_count": 18,
   "blocked_count": 19,
-  "items": [],
-  "blocked_items": [
+  "items": [
+    {
+      "id": "ab9088aca77c786aa311",
+      "url": "https://federalregister.gov/documents/2026/12/04/2026-24673/seamless-carbon-and-alloy-steel-standard-line-and-pressure-pipe-from-china-final-results-of-the",
+      "published_at": "2026-12-04T00:00:00Z",
+      "title_original": "Seamless Carbon and Alloy Steel Standard, Line, and Pressure Pipe From China: Final Results of the Expedited Third Sunset Review of the Countervailing Duty Order",
+      "first_seen": "2026-12-04T15:24:05Z",
+      "last_seen": "2026-12-04T15:24:05Z",
+      "source": {
+        "id": "federal_register",
+        "name": "U.S. Federal Register / 美国联邦公报",
+        "kind": "official-notice",
+        "official": true
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "priority_signal": {
+        "zh": "贸易救济程序 · 待核对",
+        "en": "Trade-remedy procedure · review needed"
+      },
+      "translation_state": "pending",
+      "published_date": "2026-12-04",
+      "source_excerpt": "The U.S. Department of Commerce (Commerce) finds that revocation of the countervailing duty (CVD) order on seamless carbon and alloy steel standard, line and pressure pipe (seamless pipe) from the People's Republic of China (China) would be likely to lead to continuation or recurrence of countervailable subsidies at the levels indicated in the \"Final Results of Sunset Review\" section of this notice.",
+      "needs_translation": true,
+      "title_zh": "Seamless Carbon and Alloy Steel Standard, Line, and Pressure Pipe From China: Final Results of the Expedited Third Sunset Review of the Countervailing Duty Order",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "b158c20c2ddcfac2",
+      "related_reviews": [
+        {
+          "url": "https://federalregister.gov/documents/2026/09/09/2026-18280/steel-grating-from-the-peoples-republic-of-china-final-results-of-the-expedited-third-sunset-review",
+          "published_at": "2026-09-09T00:00:00Z",
+          "title_zh": "美国钢格栅反补贴日落复审：认定撤销措施可能导致再发生",
+          "evidence_url": "https://federalregister.gov/documents/2026/09/09/2026-18280/steel-grating-from-the-peoples-republic-of-china-final-results-of-the-expedited-third-sunset-review"
+        },
+        {
+          "url": "https://federalregister.gov/documents/2026/11/09/2026-22836/seamless-carbon-and-alloy-steel-standard-line-and-pressure-pipe-from-india-initiation-of",
+          "published_at": "2026-11-09T00:00:00Z",
+          "title_zh": "来自印度的无缝碳和合金钢标准、线和压力管:启动反补贴税调查",
+          "evidence_url": "https://federalregister.gov/documents/2026/11/09/2026-22836/seamless-carbon-and-alloy-steel-standard-line-and-pressure-pipe-from-india-initiation-of"
+        }
+      ]
+    },
+    {
+      "id": "9e62dfeb1cf67f381de9",
+      "url": "https://federalregister.gov/documents/2026/12/04/2026-24663/seamless-carbon-and-alloy-steel-standard-line-and-pressure-pipe-from-the-peoples-republic-of-china",
+      "published_at": "2026-12-04T00:00:00Z",
+      "title_original": "Seamless Carbon and Alloy Steel Standard, Line, and Pressure Pipe From the People's Republic of China: Final Results of the Expedited Third Sunset Review of the Antidumping Duty Order",
+      "first_seen": "2026-12-04T15:24:05Z",
+      "last_seen": "2026-12-04T15:24:05Z",
+      "source": {
+        "id": "federal_register",
+        "name": "U.S. Federal Register / 美国联邦公报",
+        "kind": "official-notice",
+        "official": true
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "priority_signal": {
+        "zh": "贸易救济程序 · 待核对",
+        "en": "Trade-remedy procedure · review needed"
+      },
+      "translation_state": "pending",
+      "published_date": "2026-12-04",
+      "source_excerpt": "The U.S. Department of Commerce (Commerce) finds that revocation of the antidumping duty (AD) order on seamless carbon and alloy steel standard, line, and pressure pipe (seamless pipe) from the People's Republic of China (China) would be likely to lead to continuation or recurrence of dumping, at the levels indicated in the \"Final Results of Sunset Review\" section of this notice.",
+      "needs_translation": true,
+      "title_zh": "Seamless Carbon and Alloy Steel Standard, Line, and Pressure Pipe From the People's Republic of China: Final Results of the Expedited Third Sunset Review of the Antidumping Duty Order",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "f8ebf6e445eae98d",
+      "related_reviews": [
+        {
+          "url": "https://federalregister.gov/documents/2026/09/01/2026-17885/certain-steel-grating-from-the-peoples-republic-of-china-final-results-of-the-expedited-third-sunset",
+          "published_at": "2026-09-01T00:00:00Z",
+          "title_zh": "美国钢格栅反倾销日落复审：认定撤销措施可能导致再发生",
+          "evidence_url": "https://federalregister.gov/documents/2026/09/01/2026-17885/certain-steel-grating-from-the-peoples-republic-of-china-final-results-of-the-expedited-third-sunset"
+        },
+        {
+          "url": "https://federalregister.gov/documents/2026/09/09/2026-18280/steel-grating-from-the-peoples-republic-of-china-final-results-of-the-expedited-third-sunset-review",
+          "published_at": "2026-09-09T00:00:00Z",
+          "title_zh": "美国钢格栅反补贴日落复审：认定撤销措施可能导致再发生",
+          "evidence_url": "https://federalregister.gov/documents/2026/09/09/2026-18280/steel-grating-from-the-peoples-republic-of-china-final-results-of-the-expedited-third-sunset-review"
+        }
+      ]
+    },
+    {
+      "id": "80c7100e37af63cf6a34",
+      "url": "https://federalregister.gov/documents/2026/12/04/2026-24667/circular-welded-carbon-quality-steel-pipe-from-united-arab-emirates-preliminary-results-of",
+      "published_at": "2026-12-04T00:00:00Z",
+      "title_original": "Circular Welded Carbon-Quality Steel Pipe From United Arab Emirates: Preliminary Results of Antidumping Duty Administrative Review; 2024-2025",
+      "first_seen": "2026-12-04T15:24:05Z",
+      "last_seen": "2026-12-04T15:24:05Z",
+      "source": {
+        "id": "federal_register",
+        "name": "U.S. Federal Register / 美国联邦公报",
+        "kind": "official-notice",
+        "official": true
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "priority_signal": {
+        "zh": "贸易救济程序 · 待核对",
+        "en": "Trade-remedy procedure · review needed"
+      },
+      "translation_state": "pending",
+      "published_date": "2026-12-04",
+      "source_excerpt": "The U.S. Department of Commerce (Commerce) preliminarily determines that producers/exporters subject to this review made sales of subject merchandise at less than normal value (NV) during the period of review (POR), December 1, 2024, through November 30, 2025. Interested parties are invited to comment on these preliminary results of review.",
+      "needs_translation": true,
+      "title_zh": "Circular Welded Carbon-Quality Steel Pipe From United Arab Emirates: Preliminary Results of Antidumping Duty Administrative Review; 2024-2025",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "9fe3214b5da301ca",
+      "related_reviews": [
+        {
+          "url": "https://federalregister.gov/documents/2026/12/03/2026-24458/forged-steel-fittings-from-taiwan-preliminary-results-of-antidumping-duty-administrative-review",
+          "published_at": "2026-12-03T00:00:00Z",
+          "title_zh": "美国对台锻钢管件复审初裁：Both-Well暂定2.89%，低于上一年度终裁",
+          "evidence_url": "https://public-inspection.federalregister.gov/2026-24458.pdf"
+        },
+        {
+          "url": "https://federalregister.gov/documents/2026/11/16/2026-23266/steel-propane-cylinders-from-thailand-preliminary-results-of-antidumping-duty-administrative-review",
+          "published_at": "2026-11-16T00:00:00Z",
+          "title_zh": "来自泰国的钢气瓶:反倾销税行政审查的初步结果;2024-2025",
+          "evidence_url": "https://federalregister.gov/documents/2026/11/16/2026-23266/steel-propane-cylinders-from-thailand-preliminary-results-of-antidumping-duty-administrative-review"
+        }
+      ]
+    },
+    {
+      "id": "c9f342e7cf9bf831dff3",
+      "url": "https://federalregister.gov/documents/2026/12/04/2026-24666/heavy-walled-rectangular-welded-carbon-steel-pipes-and-tubes-from-the-republic-of-korea-preliminary",
+      "published_at": "2026-12-04T00:00:00Z",
+      "title_original": "Heavy Walled Rectangular Welded Carbon Steel Pipes and Tubes From the Republic of Korea: Preliminary Results and Intent To Rescind, in Part, of Antidumping Duty Administrative Review; 2024-2025",
+      "first_seen": "2026-12-04T15:24:05Z",
+      "last_seen": "2026-12-04T15:24:05Z",
+      "source": {
+        "id": "federal_register",
+        "name": "U.S. Federal Register / 美国联邦公报",
+        "kind": "official-notice",
+        "official": true
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "priority_signal": {
+        "zh": "贸易救济程序 · 待核对",
+        "en": "Trade-remedy procedure · review needed"
+      },
+      "translation_state": "pending",
+      "published_date": "2026-12-04",
+      "source_excerpt": "The U.S. Department of Commerce (Commerce) preliminarily finds that subject merchandise was not sold at less than normal value during the period of review (POR) September 1, 2024, through August 31, 2025. Interested parties are invited to comment on these preliminary results of review.",
+      "needs_translation": true,
+      "title_zh": "Heavy Walled Rectangular Welded Carbon Steel Pipes and Tubes From the Republic of Korea: Preliminary Results and Intent To Rescind, in Part, of Antidumping Duty Administrative Review; 2024-2025",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "5484598e72d8c9d8",
+      "related_reviews": [
+        {
+          "url": "https://federalregister.gov/documents/2026/11/04/2026-22526/certain-steel-nails-from-the-peoples-republic-of-china-preliminary-results-and-rescission-in-part-of",
+          "published_at": "2026-11-04T00:00:00Z",
+          "title_zh": "美国对华钢钉2024—2025年度反倾销复审初裁：悦达9.27%，9家企业终止复审",
+          "evidence_url": "https://public-inspection.federalregister.gov/2026-22526.pdf"
+        },
+        {
+          "url": "https://federalregister.gov/documents/2026/11/16/2026-23278/finished-carbon-steel-flanges-from-india-preliminary-results-and-rescission-in-part-of-antidumping",
+          "published_at": "2026-11-16T00:00:00Z",
+          "title_zh": "来自印度的碳钢板:初步结果和撤销,载于反倾销税行政审查的一部分;2024-2025",
+          "evidence_url": "https://federalregister.gov/documents/2026/11/16/2026-23278/finished-carbon-steel-flanges-from-india-preliminary-results-and-rescission-in-part-of-antidumping"
+        }
+      ]
+    },
+    {
+      "id": "a1187e838deead5dde71",
+      "url": "https://federalregister.gov/documents/2026/12/04/2026-24665/stainless-steel-flanges-from-india-preliminary-results-and-rescission-in-part-of-antidumping-duty",
+      "published_at": "2026-12-04T00:00:00Z",
+      "title_original": "Stainless Steel Flanges From India: Preliminary Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2024-2025",
+      "first_seen": "2026-12-04T15:24:05Z",
+      "last_seen": "2026-12-04T15:24:05Z",
+      "source": {
+        "id": "federal_register",
+        "name": "U.S. Federal Register / 美国联邦公报",
+        "kind": "official-notice",
+        "official": true
+      },
+      "category": "贸易救济",
+      "importance": "中",
+      "priority_signal": {
+        "zh": "贸易救济程序 · 待核对",
+        "en": "Trade-remedy procedure · review needed"
+      },
+      "translation_state": "pending",
+      "published_date": "2026-12-04",
+      "source_excerpt": "The U.S. Department of Commerce (Commerce) preliminarily determines that producers and/or exporters subject to this review made sales of subject merchandise at less than normal value (NV) during the period of review (POR), October 1, 2024, through September 30, 2025. In addition, we are rescinding this review with respect to Cetus Engineering Private Limited (Cetus) and Jai Auto Pvt. Ltd. (Jai Auto). Interested parties are invited to comment on these preliminary results of review.",
+      "needs_translation": true,
+      "title_zh": "Stainless Steel Flanges From India: Preliminary Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2024-2025",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "07eeb41a002d79d8",
+      "related_reviews": [
+        {
+          "url": "https://federalregister.gov/documents/2026/11/16/2026-23278/finished-carbon-steel-flanges-from-india-preliminary-results-and-rescission-in-part-of-antidumping",
+          "published_at": "2026-11-16T00:00:00Z",
+          "title_zh": "来自印度的碳钢板:初步结果和撤销,载于反倾销税行政审查的一部分;2024-2025",
+          "evidence_url": "https://federalregister.gov/documents/2026/11/16/2026-23278/finished-carbon-steel-flanges-from-india-preliminary-results-and-rescission-in-part-of-antidumping"
+        },
+        {
+          "url": "https://federalregister.gov/documents/2026/11/16/2026-23270/finished-carbon-steel-flanges-from-india-preliminary-results-and-rescission-in-part-of",
+          "published_at": "2026-11-16T00:00:00Z",
+          "title_zh": "来自印度的碳钢板:初步结果和撤销,载于反补贴税行政审查的一部分;2024",
+          "evidence_url": "https://federalregister.gov/documents/2026/11/16/2026-23270/finished-carbon-steel-flanges-from-india-preliminary-results-and-rescission-in-part-of"
+        }
+      ]
+    },
+    {
+      "id": "2600ad52f4a35de030fb",
+      "url": "https://federalregister.gov/documents/2026/12/04/2026-24664/certain-hot-rolled-steel-flat-products-from-the-republic-of-korea-preliminary-results-and-rescission",
+      "published_at": "2026-12-04T00:00:00Z",
+      "title_original": "Certain Hot-Rolled Steel Flat Products From the Republic of Korea: Preliminary Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2024-2025",
+      "first_seen": "2026-12-04T15:24:05Z",
+      "last_seen": "2026-12-04T15:24:05Z",
+      "source": {
+        "id": "federal_register",
+        "name": "U.S. Federal Register / 美国联邦公报",
+        "kind": "official-notice",
+        "official": true
+      },
+      "category": "贸易救济",
+      "importance": "中",
+      "priority_signal": {
+        "zh": "贸易救济程序 · 待核对",
+        "en": "Trade-remedy procedure · review needed"
+      },
+      "translation_state": "pending",
+      "published_date": "2026-12-04",
+      "source_excerpt": "The U.S. Department of Commerce (Commerce) preliminarily finds that certain hot-rolled steel flat products (hot-rolled steel) from the Republic of Korea (Korea) were sold in the United States at less than normal value during the period of review (POR) October 1, 2024, through September 30, 2025. In addition, Commerce is rescinding the review, in part, with respect to 45 companies that had no entries of subject merchandise during the POR. Interested parties are invited to comment on these preliminary results of review.",
+      "needs_translation": true,
+      "title_zh": "Certain Hot-Rolled Steel Flat Products From the Republic of Korea: Preliminary Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2024-2025",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "a78d5701bce3ba07",
+      "related_reviews": [
+        {
+          "url": "https://federalregister.gov/documents/2026/11/23/2026-23802/certain-cold-rolled-steel-flat-products-from-the-republic-of-korea-preliminary-results-and",
+          "published_at": "2026-11-23T00:00:00Z",
+          "title_zh": "美国对韩国冷轧板2024年度反补贴复审初裁：现代制铁0.66%，浦项1.10%",
+          "evidence_url": "https://www.federalregister.gov/d/2026-23802"
+        },
+        {
+          "url": "https://federalregister.gov/documents/2026/11/04/2026-22526/certain-steel-nails-from-the-peoples-republic-of-china-preliminary-results-and-rescission-in-part-of",
+          "published_at": "2026-11-04T00:00:00Z",
+          "title_zh": "美国对华钢钉2024—2025年度反倾销复审初裁：悦达9.27%，9家企业终止复审",
+          "evidence_url": "https://public-inspection.federalregister.gov/2026-22526.pdf"
+        }
+      ]
+    },
+    {
+      "id": "3a10544438054799e2a8",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZllKeWdjSDBGUlJFcXAxd3JpUkZWeHVYSlpCc2thQk8xRl9EVVpZaHlvbDdWM1hlbVZLbE1MOWNsREhRTmM2V2NpQk15VmgydUtYWUM4UThESW0tUGV2S0ptX25Bd3ZmN0Q1bXNFem1nTzI1NzBDN1NFRHRObXVMNG1TM1JhbG1IenF3WHNSX3VWS3NoVVVNWjYxbmdfdGRiR1FGVnBDWms0a252bTVpb2hEZkNfWjhtSzlBVzVzZlV4Q3gxT2tIVDhR?oc=5",
+      "published_at": "2026-12-04T12:03:11Z",
+      "title_original": "US opens additional tariff proposals targeting China's excess capacity for public consultation",
+      "first_seen": "2026-12-04T15:24:05Z",
+      "last_seen": "2026-12-04T15:24:05Z",
+      "source": {
+        "id": "rss",
+        "name": "SteelRadar",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-04",
+      "source_excerpt": "US opens additional tariff proposals targeting China's excess capacity for public consultation SteelRadar",
+      "needs_translation": true,
+      "title_zh": "US opens additional tariff proposals targeting China's excess capacity for public consultation",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "36600da6f6535baa",
+      "related_reviews": []
+    },
+    {
+      "id": "0bd8126e56c38fb1dc82",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZTdLUEJIVEdfNlFMR241NmZ0d2VMVW50VXNVYWxMWUlQRHFGZk9rUDFKSWtMVEttNXBETVZ5c0NsbWowSi1NMWVQUXhFQnlxWWhZU3JHOFJtelJrbVRkcVRsTnBOSE1CSm5tTFE0UUNHRE9zQkVteDhGUldJRjZiNG1yaUxicTJncktmT0YtNU9HNDlmRDVXTXNRUmQ1ZFhsVzBuaWJ3?oc=5",
+      "published_at": "2026-12-04T10:53:32Z",
+      "title_original": "Lessons from Baosteel in the smart manufacturing model for industrial plants.",
+      "first_seen": "2026-12-04T15:24:05Z",
+      "last_seen": "2026-12-04T15:24:05Z",
+      "source": {
+        "id": "rss",
+        "name": "Vietnam.vn",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-04",
+      "source_excerpt": "Lessons from Baosteel in the smart manufacturing model for industrial plants. Vietnam.vn",
+      "needs_translation": true,
+      "title_zh": "Lessons from Baosteel in the smart manufacturing model for industrial plants.",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "a702abbe6068bdbd",
+      "related_reviews": []
+    },
+    {
+      "id": "644dac7146e640d5687d",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UemYwNm9zN05ZOWxteVZzOVNRT3o4by1Db1RiOGtZTUJ6aFVRZVU2b2k3b25mWUlsX1pEUUgtWmgtTG85WG93cUNJbmJQTkd0Nzhib3NHeGtlWkoyV3BJd1RxUno4eURYSjdTa0hjeUlkMDIyMHc?oc=5",
+      "published_at": "2026-12-04T10:05:00Z",
+      "title_original": "Taiwan's China Steel Keeps Most January 2027 and Q1 Prices Flat, Raises Auto-Grade Coil by NT$500 and Hot-Rolled by NT$300",
+      "first_seen": "2026-12-04T15:24:05Z",
+      "last_seen": "2026-12-04T15:24:05Z",
+      "source": {
+        "id": "rss",
+        "name": "BigGo Finance",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-04",
+      "source_excerpt": "Taiwan's China Steel Keeps Most January 2027 and Q1 Prices Flat, Raises Auto-Grade Coil by NT$500 and Hot-Rolled by NT$300 BigGo Finance",
+      "needs_translation": true,
+      "title_zh": "Taiwan's China Steel Keeps Most January 2027 and Q1 Prices Flat, Raises Auto-Grade Coil by NT$500 and Hot-Rolled by NT$300",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "47f471c24d7ea253",
+      "related_reviews": []
+    },
+    {
+      "id": "7db3072594219357dd5d",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObTlvMHdzSy1EV2w3VDIyR2tjRFpXem51Zm9jUzdGdkNwQlZkRmxSRzQyUDZ6cXRLUEpnNHhjV0RZX3YyM0ZXbmtWamo2YTlLUTdPRVFCT1hWeEozZ2JZMTBFMDMtc2cwNDNIR3ROekxxcy1wVy1IcTNjU2xDemVrUGVmVGZ3Q2RNUlV2MC1nSFJXcG5Nc2c?oc=5",
+      "published_at": "2026-12-04T09:39:45Z",
+      "title_original": "Steel Groups Urge Congress to Revive China Committee",
+      "first_seen": "2026-12-04T15:24:05Z",
+      "last_seen": "2026-12-04T15:24:05Z",
+      "source": {
+        "id": "rss",
+        "name": "Wisevoter",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-04",
+      "source_excerpt": "Steel Groups Urge Congress to Revive China Committee Wisevoter",
+      "needs_translation": true,
+      "title_zh": "Steel Groups Urge Congress to Revive China Committee",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "b23cd584e2ba811c",
+      "related_reviews": []
+    },
+    {
+      "id": "7ba7a26814e55863ce15",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UUzE0T2hYQ2thQU85QUcwNnJpWjVLc2hkbXdmTkhWUkdqb1JVNWNwZmVQeTh3eElJWkRyY3EtMnFKR2ZjcWw4LVFseFdvOEhxTVBWYnEzLTZTclNTZDRJTTNwZWU?oc=5",
+      "published_at": "2026-12-04T08:34:48Z",
+      "title_original": "一周钢铁业要闻回顾（2026.12.04）",
+      "first_seen": "2026-12-04T15:24:05Z",
+      "last_seen": "2026-12-04T15:24:05Z",
+      "source": {
+        "id": "rss",
+        "name": "中国煤炭资源网",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-04",
+      "source_excerpt": "一周钢铁业要闻回顾（2026.12.04） 中国煤炭资源网",
+      "needs_translation": false,
+      "title_zh": "一周钢铁业要闻回顾（2026.12.04）",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "4f63445f840a9a2c",
+      "related_reviews": []
+    },
+    {
+      "id": "04f5efb60b5c7b2b2fda",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZnlIU2xoT3hKaFNFWXRNLXgyS3ZMU3JpM2ZNS3RvWVV1T3hEYjhtS2NPS1ZxQmtWTm5xMGpsZzd4VEVjdGVhaHo4ai1vWFh6a3dVZjNWWGFYU2ZtZFdCN0VhN2x5Rm5kSjVVOXEyZVhTT05TcDBMUE5MZGVHMmlYTDM3TVNsMWcxM28xRm14bTFwWjBGT3JOVWlEdk5qYmJtaG5xc2RMelN1UXJvSlVlV0lSYkZSYUJpOGpSMGJheDRxS0twX3hOZlpzd1RBWkY3Y0kwMlFuYWU3clJGcVVZZE1n?oc=5",
+      "published_at": "2026-12-04T07:02:56Z",
+      "title_original": "Steel fabricator’s LinkedIn post gets 300,000 impressions in tariff fight after Bournemouth snub",
+      "first_seen": "2026-12-04T15:24:05Z",
+      "last_seen": "2026-12-04T15:24:05Z",
+      "source": {
+        "id": "rss",
+        "name": "TheBusinessDesk.com",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-04",
+      "source_excerpt": "Steel fabricator’s LinkedIn post gets 300,000 impressions in tariff fight after Bournemouth snub TheBusinessDesk.com",
+      "needs_translation": true,
+      "title_zh": "Steel fabricator’s LinkedIn post gets 300,000 impressions in tariff fight after Bournemouth snub",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "7007e7fd476085ae",
+      "related_reviews": []
+    },
+    {
+      "id": "b394c9cbafce7ad266af",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TeGc5Sl9YSEZ0R2NxRmU2OWdqNUdlUXpsTWVjaVMwWGV5Z3lmTzJXZGg0OV9Yb2pybndXcFNBMXV1UFhyc0VMX2JMeDRkNlQ5QU1RRzFrZjZZRFIza0ZGOUFXdjJrRG9a?oc=5",
+      "published_at": "2026-12-04T03:41:00Z",
+      "title_original": "中国冰箱冷柜规模2026有望突破1.5亿台",
+      "first_seen": "2026-12-04T15:24:05Z",
+      "last_seen": "2026-12-04T15:24:05Z",
+      "source": {
+        "id": "rss",
+        "name": "我的钢铁",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-04",
+      "source_excerpt": "中国冰箱冷柜规模2026有望突破1.5亿台 我的钢铁",
+      "needs_translation": false,
+      "title_zh": "中国冰箱冷柜规模2026有望突破1.5亿台",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "7a7ea7dd753a07af",
+      "related_reviews": []
+    },
+    {
+      "id": "2326ac6afea0525d71ea",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOX3ZXcG1Ic2wydkhrWWhCTERrWEVpMGUwb0ZQRk44Z0xsVE10MG9ZNXRrV3VleFRjUjNmVk5FTFVRME9CaTN2dlpDS2Fva2FncEdySS15QmR1MGdlcUNGdFV2Y3FqMkp2SVZZOFgyclphbUE4VURBNzlHdExncm4yZ2xjdW1yRjZGT1lkTnhmbTVEUlVKakdYVlNvdWNFWktoTG14bjVBeDRjSWJKcXZ5Y1RheWFVMkRNY0IwaWpNcWhwTHNRblctRW9hNHNSdTBPdk12TFNmQlhia0FPcXN6RGZXcVkwR1U2THl6VXRBUHlhd0xXekt0X1Nfd29uT2RMYjdLYm5GamVvMVBIQ0RoZ2w3OVQ?oc=5",
+      "published_at": "2026-12-04T02:24:00Z",
+      "title_original": "[SMM Steel] UK launches anti-dumping investigation into coated steel imports from Vietnam and three other markets",
+      "first_seen": "2026-12-04T15:24:05Z",
+      "last_seen": "2026-12-04T15:24:05Z",
+      "source": {
+        "id": "rss",
+        "name": "Shanghai Metals Market",
+        "kind": "news",
+        "official": false
+      },
+      "category": "贸易救济",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-04",
+      "source_excerpt": "[SMM Steel] UK launches anti-dumping investigation into coated steel imports from Vietnam and three other markets Shanghai Metals Market",
+      "needs_translation": true,
+      "title_zh": "[SMM Steel] UK launches anti-dumping investigation into coated steel imports from Vietnam and three other markets",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "7a28602fc646d45d",
+      "related_reviews": []
+    },
+    {
+      "id": "de527b22222bbfed69ce",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcUxSLTVrLURYMEFjV1ZqMDJVVGU0NzRFTnBCZnF2dTRfSVJCcVFubnBTV29zbmM0WnduS0JlbTBZTlBld1oyWWxnY2g3aXA3eGdyUEpndHdNMkFJbG9mTEFjQzdyMWxDRDJkTEdURjVmZDBELWNrSk5sN25aVzZYaEt6cWhrMXFuZHlpQ3pMdWlZMUZ2RldFVzNsemRDWi1HYTU3NVdELWJFMlNFWHp6dUlEazJJRFlLamI2Q0FFTWVUblJDemNDYkQ2LTFtVnJ2NTBQekpkOXByMzRnZmtzTndlazVpWW5yQktaMzcwV3B3cThDbFZIRDRJWXhrYUE?oc=5",
+      "published_at": "2026-12-04T02:10:00Z",
+      "title_original": "[SMM Steel] UK launches anti-dumping probe into coated steel from India, Taiwan, Turkey and Vietnam",
+      "first_seen": "2026-12-04T15:24:05Z",
+      "last_seen": "2026-12-04T15:24:05Z",
+      "source": {
+        "id": "rss",
+        "name": "Shanghai Metals Market",
+        "kind": "news",
+        "official": false
+      },
+      "category": "贸易救济",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-04",
+      "source_excerpt": "[SMM Steel] UK launches anti-dumping probe into coated steel from India, Taiwan, Turkey and Vietnam Shanghai Metals Market",
+      "needs_translation": true,
+      "title_zh": "[SMM Steel] UK launches anti-dumping probe into coated steel from India, Taiwan, Turkey and Vietnam",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "2c879f278fe11307",
+      "related_reviews": [
+        {
+          "url": "https://gov.uk/government/publications/trade-remedies-notices-coated-steel-products-from-india-taiwan-turkey-and-vietnam-anti-dumping",
+          "published_at": "2026-12-03T00:00:00Z",
+          "title_zh": "英国AD0098：对印度、中国台湾地区、土耳其及越南涂镀钢板立案",
+          "evidence_url": "https://public-file.trade-remedies.service.gov.uk/case/ad0098"
+        }
+      ]
+    },
+    {
+      "id": "1000858f8c16373d0978",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZmJmTHFER2FLNHQ4MDltd1pxSFBQSnYxanJ3aUxJVWh0Qzcwdk9hSGdISDkwczVEYi1LMUwtbXdpZkxvZllFYnFNeGRjMG1KZmJvSzVBR1hSNDhMcUVoSldEREdxMnNVc3FXN3ItWlpYVFpaYmJUQmxIWmhDWkdfcjAtR2pkSlBaYkNqN2RYeG03ZW9hZ3RuSUdWV0h0a2plWXVsa0NDUVVXcXZoVzJTazJYbw?oc=5",
+      "published_at": "2026-12-03T11:52:22Z",
+      "title_original": "South Korea imposes provisional anti-dumping duties on steel bars from China",
+      "first_seen": "2026-12-04T15:24:05Z",
+      "last_seen": "2026-12-04T15:24:05Z",
+      "source": {
+        "id": "rss",
+        "name": "SteelRadar",
+        "kind": "news",
+        "official": false
+      },
+      "category": "贸易救济",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-03",
+      "source_excerpt": "South Korea imposes provisional anti-dumping duties on steel bars from China SteelRadar",
+      "needs_translation": true,
+      "title_zh": "South Korea imposes provisional anti-dumping duties on steel bars from China",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "045bcf2598845801",
+      "related_reviews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWll3MWdUN2xzakJ6dEdacFhjUXllZldaZjRwRjF4SXIzcjV3bUlnU0ZKRXBwNWdnTmo0bk9rQlp4S0tjR2xzRFZfQl9jV0VDWWIxNXVnRHJTQWV5dmhiRzFkRS00dG9TTG9nM0FpYTROd0hMRXRJWXRJb3VySU52QjY5TGtUSHpGTmhsRktUdHE2N2hPZ2NEQjMwMk9iSDRtLUxhNjNyMnI?oc=5",
+          "published_at": "2026-12-03T03:53:52Z",
+          "title_zh": "韩国对华碳钢及合金钢棒材临时反倾销税已生效：25.08%—27.96%",
+          "evidence_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000288738&listShowYn=Y&lsCoDbY=N&menuId=5&subMenuId=45&tabMenuId=203&tabMenuIdx=1"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZFNCSWN2Ry1xV3dXRDFOcnZVOTVOMkUtYzBHSHhkdE9UQ0tUWlBwOVZqcEhxc1RKcnZGREZIa1RWUXVkdXhoVmxHSWhMZ1N3SlVEOERSOFA5U01EODJraVBLVS1qTHBuZmFSU3RBRnZiT1F2SC1ZYzU0QXR1OHNYd3l6NHd2TmZ0YjM0SVE0d3dCVHRpSFc2MEpDZUtHNWotamdQUjNQZ043Zlh6cWV0enBqbm1faFo0clNqSUxnSkpBYkJvLVdvZm1QQTVhcFZNTFEySmtoN1Z1Ukk0?oc=5",
+          "published_at": "2026-11-30T11:38:24Z",
+          "title_zh": "日本对中韩热镀锌钢板带作出终裁，12月3日起延续29.2%至55.3%反倾销税",
+          "evidence_url": "https://www.mof.go.jp/policy/customs_tariff/trade/plan/futou/ka20261127-1.html"
+        }
+      ]
+    },
+    {
+      "id": "9d5b53d06d916300e59b",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSHJJMmxNQUhoQ2V6c3pYQVFnZFdjQXBCNVpZeHQxaDhtNTF0N1JKWWVrN1B0U3FXdS1FYXFlUi1zemRoVWlpSVV3dVU5endkUW9ncy1xSThwUnhFSlJxLUQ5TWVzWlpDZXg5ZHhVX3VkaGxDNEl5N291UXZHZDh0UU0tOXRUUHFYUW1hNFEzMGUtVVhndmFod3gxR1dYX1FiSWNhRHA3c1FTdHA3WlNUenRubUJsWnQ1MVFOQXFWQjNFM2xBMDdiZzlub0RSS0tkSmZyak1iNzJOSFJjYTUxQ2llbmpidEg5UmtGenZiakg?oc=5",
+      "published_at": "2026-11-30T13:19:52Z",
+      "title_original": "Guinea’s Simandou Iron Ore Reaches Europe for First Time, Raising Questions Over China’s Grip on Global Steel Trade",
+      "first_seen": "2026-12-04T15:24:05Z",
+      "last_seen": "2026-12-04T15:24:05Z",
+      "source": {
+        "id": "rss",
+        "name": "Business Upturn",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-11-30",
+      "source_excerpt": "Guinea’s Simandou Iron Ore Reaches Europe for First Time, Raising Questions Over China’s Grip on Global Steel Trade Business Upturn",
+      "needs_translation": true,
+      "title_zh": "Guinea’s Simandou Iron Ore Reaches Europe for First Time, Raising Questions Over China’s Grip on Global Steel Trade",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "7abd084c7f4ebbd8",
+      "related_reviews": []
+    },
     {
       "id": "ac95d5ba13c7d09754fe",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qMTZmZnpzQllqVU5ibjZueUl5VVMtbDBuLW5FZzJWTU1WRWg5V2xsQW9LbHVXcGwtUlFxNlJrb3JLTVFEakJzZEF3dnJKaXM3ZjB4VHpuMVhaQ3c?oc=5",
+      "published_at": "2026-12-01T08:00:00Z",
+      "title_original": "从钢铁到制造业：欧盟碳关税规则正在改变中国企业的出口竞争逻辑",
+      "first_seen": "2026-12-03T08:19:24Z",
+      "last_seen": "2026-12-04T15:24:05Z",
+      "source": {
+        "id": "rss",
+        "name": "风闻",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-01",
+      "source_excerpt": "从钢铁到制造业：欧盟碳关税规则正在改变中国企业的出口竞争逻辑 风闻",
+      "needs_translation": false,
+      "title_zh": "从钢铁到制造业：欧盟碳关税规则正在改变中国企业的出口竞争逻辑",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "91498a8df5a9cce9",
+      "related_reviews": []
+    }
+  ],
+  "blocked_items": [
+    {
+      "id": "ac95d5ba13c7d09754fe-2026-12-03",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qMTZmZnpzQllqVU5ibjZueUl5VVMtbDBuLW5FZzJWTU1WRWg5V2xsQW9LbHVXcGwtUlFxNlJrb3JLTVFEakJzZEF3dnJKaXM3ZjB4VHpuMVhaQ3c?oc=5",
       "published_at": "2026-12-03T07:28:29Z",
       "title_original": "从钢铁到制造业：欧盟碳关税规则正在改变中国企业的出口竞争逻辑",
@@ -72,7 +627,7 @@
       "published_at": "2026-11-30T09:31:52Z",
       "title_original": "Steel tariffs don’t make a single kilowatt-hour cheaper",
       "first_seen": "2026-11-30T19:45:19Z",
-      "last_seen": "2026-12-03T20:00:09Z",
+      "last_seen": "2026-12-04T15:24:05Z",
       "source": {
         "id": "rss",
         "name": "Steel and Stainless Steel News",
@@ -586,5 +1141,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-12-05T08:01:23Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "work_fingerprint": "1ecc228767b0f0c1b69d"
 }
