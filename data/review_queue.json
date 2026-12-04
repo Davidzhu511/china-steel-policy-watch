@@ -613,8 +613,39 @@
       "retry_policy": "manual"
     }
   ],
-  "retry_items": [],
-  "retry_due_count": 0,
-  "next_retry_at": "2026-12-04T08:06:44Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "retry_items": [
+    {
+      "id": "22f061cf816a006d8ed3",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jR0xuZWV4VWFPZ2pCeVQtel9rYmlqVVI1S01PQmRZMEZaMi1WSnZ4akJzWmxkUlpuVUI5SnVudDlGRGxSMHM0ZHJfclVFT0NJdmx0c1dFRWF6QTN6VjEwa2duQy0xUXEwWWc?oc=5",
+      "published_at": "2026-11-18T08:10:00Z",
+      "title_original": "海关总署：10月中国主要机电产品进出口数据出炉",
+      "first_seen": "2026-11-20T15:46:33Z",
+      "last_seen": "2026-11-25T02:49:37Z",
+      "source": {
+        "id": "rss",
+        "name": "钢铁网",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "review_disposition": "blocked",
+      "review_note_zh": "能定位我的钢铁网同标题文章，正文商品明细未能取得。可读的全国出口重点商品统计转载将机电产品金额与钢材数量分别列示，不能据此确定该报道是否提供钢材衍生品分项、市场去向或订单可用信息，保留复查。",
+      "review_evidence_url": "https://news.mysteel.com/a/26111816/3F5C99013F37F276.html",
+      "review_coverage": "核到我的钢铁网页面标题及日期；另找到全国出口重点商品量值表转载（钢之家，https://www.steelhome.com/detailspage.php?nid=4791031&ntype=n）用于确认统计口径。原文章的具体数据表和海关原始分项未取得。",
+      "published_date": "2026-11-18",
+      "source_excerpt": "海关总署：10月中国主要机电产品进出口数据出炉 钢铁网",
+      "needs_translation": false,
+      "title_zh": "海关总署：10月中国主要机电产品进出口数据出炉",
+      "review_attempted_at": "2026-11-27T08:06:44Z",
+      "evidence_fingerprint": "ef977a9a63c96616",
+      "related_reviews": [],
+      "retry_after": "2026-12-04T08:06:44Z",
+      "retry_policy": "scheduled"
+    }
+  ],
+  "retry_due_count": 1,
+  "next_retry_at": "2026-12-05T08:01:23Z",
+  "work_fingerprint": "a00b532dc49afd983080"
 }
