@@ -6,13 +6,13 @@
   "analysis_status": "unconfigured",
   "active_items": 439,
   "archived_items": 234,
-  "verified_items": 419,
-  "pending_analysis": 20,
+  "verified_items": 420,
+  "pending_analysis": 19,
   "pending_translation": 0,
-  "blocked_items": 20,
+  "blocked_items": 19,
   "actionable_count": 0,
-  "blocked_count": 20,
-  "retry_due_count": 1,
+  "blocked_count": 19,
+  "retry_due_count": 0,
   "next_retry_at": "2026-12-05T08:01:23Z",
   "pending_machine_translation": 0,
   "chinese_title_coverage": 100.0,
@@ -110,5 +110,5 @@
     "官方版本检查 EUR-Lex / 欧盟官方公报: HTTPError: 404 Client Error: Not Found for url: https://eur-lex.europa.eu/legal-content/AUTO?uri=CELEX%3A52026A"
   ],
   "translation_updated_at": "2026-12-03T20:01:49Z",
-  "editorial_updated_at": "2026-12-03T20:39:25Z"
+  "editorial_updated_at": "2026-12-04T15:22:35Z"
 }
