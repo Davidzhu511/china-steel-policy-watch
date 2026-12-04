@@ -34,7 +34,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-04T15:24:05Z",
       "last_seen": "2026-12-04T15:24:05Z",
-      "source_excerpt": "US opens additional tariff proposals targeting China's excess capacity for public consultation SteelRadar"
+      "source_excerpt": "US opens additional tariff proposals targeting China's excess capacity for public consultation SteelRadar",
+      "machine_translation": {
+        "title_zh": "美国针对中国的过度公共咨询能力提出额外的关税建议",
+        "excerpt_zh": "美国针对中国公共咨询能力过剩的钢铁拉达尔 提出额外的关税建议",
+        "fingerprint": "ddacbc3fa5454d70e327294b7652da32d6ba12ec240e9eb094e299a4d5a31109",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-04T15:25:34Z"
+      }
     },
     {
       "id": "0bd8126e56c38fb1dc82",
@@ -69,7 +77,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-04T15:24:05Z",
       "last_seen": "2026-12-04T15:24:05Z",
-      "source_excerpt": "Lessons from Baosteel in the smart manufacturing model for industrial plants. Vietnam.vn"
+      "source_excerpt": "Lessons from Baosteel in the smart manufacturing model for industrial plants. Vietnam.vn",
+      "machine_translation": {
+        "title_zh": "Baosteel在工业工厂的智能制造模型方面的经验教训。",
+        "excerpt_zh": "从Baosteel中学到的工业植物智能制造模型。",
+        "fingerprint": "a7f604fb77e8e8f9bb2b85c23caeb172b2b0d0866e0df656c39f90ef6e199c79",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-04T15:25:35Z"
+      }
     },
     {
       "id": "644dac7146e640d5687d",
@@ -139,7 +155,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-04T15:24:05Z",
       "last_seen": "2026-12-04T15:24:05Z",
-      "source_excerpt": "Steel Groups Urge Congress to Revive China Committee Wisevoter"
+      "source_excerpt": "Steel Groups Urge Congress to Revive China Committee Wisevoter",
+      "machine_translation": {
+        "title_zh": "钢铁集团敦促国会振兴中国委员会",
+        "excerpt_zh": "钢铁集团敦促国会振兴中国智者委员会",
+        "fingerprint": "c4694f7e9c53433cb326fbf00265e62c1d9b5b3cda2848dbbf83972a49bebd51",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-04T15:25:38Z"
+      }
     },
     {
       "id": "7ba7a26814e55863ce15",
@@ -209,7 +233,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-04T15:24:05Z",
       "last_seen": "2026-12-04T15:24:05Z",
-      "source_excerpt": "Steel fabricator’s LinkedIn post gets 300,000 impressions in tariff fight after Bournemouth snub TheBusinessDesk.com"
+      "source_excerpt": "Steel fabricator’s LinkedIn post gets 300,000 impressions in tariff fight after Bournemouth snub TheBusinessDesk.com",
+      "machine_translation": {
+        "title_zh": "钢铁制造者 LinkedIn 文章在Bournemouth stub 之后在关税斗争中得到 300,000 的印象",
+        "excerpt_zh": "钢铁制造商的LinkedIn 文章在伯恩茅斯的“商业面板”之后,在关税斗争中得到了300,000的印象。",
+        "fingerprint": "1a225b7dcbfb6acfb5e08467e26a948dd72d025af6b587cb65d322e6a7cc2b20",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-04T15:25:40Z"
+      }
     },
     {
       "id": "b394c9cbafce7ad266af",
@@ -279,7 +311,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-04T15:24:05Z",
       "last_seen": "2026-12-04T15:24:05Z",
-      "source_excerpt": "[SMM Steel] UK launches anti-dumping investigation into coated steel imports from Vietnam and three other markets Shanghai Metals Market"
+      "source_excerpt": "[SMM Steel] UK launches anti-dumping investigation into coated steel imports from Vietnam and three other markets Shanghai Metals Market",
+      "machine_translation": {
+        "title_zh": "[SMM Steel] 联合王国 推出反倾销调查从越南和其他三个市场进口的涂料钢",
+        "excerpt_zh": "[SMM钢 英国 推出反倾销调查从越南和其他三个市场进口的涂料钢",
+        "fingerprint": "c5b293d7cfb8758d27195cbcac0743c22ae9d60076cf7757233d3ef1ca3e7387",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-04T15:25:41Z"
+      }
     },
     {
       "id": "de527b22222bbfed69ce",
@@ -314,7 +354,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-04T15:24:05Z",
       "last_seen": "2026-12-04T15:24:05Z",
-      "source_excerpt": "[SMM Steel] UK launches anti-dumping probe into coated steel from India, Taiwan, Turkey and Vietnam Shanghai Metals Market"
+      "source_excerpt": "[SMM Steel] UK launches anti-dumping probe into coated steel from India, Taiwan, Turkey and Vietnam Shanghai Metals Market",
+      "machine_translation": {
+        "title_zh": "[SMM Steel] 联合王国 推出 从印度、台湾、土耳其和越南对涂层钢的反倾销探测",
+        "excerpt_zh": "[SMM Steel] 联合王国 推出 反倾销探测器,从印度、台湾、土耳其和越南上海金属市场进入涂层钢",
+        "fingerprint": "4f4c7be78452839357896356738734aa47b5086fd3d3797c15f849d588cd8910",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-04T15:25:42Z"
+      }
     },
     {
       "id": "ab9088aca77c786aa311",
@@ -358,6 +406,14 @@
       "priority_signal": {
         "zh": "贸易救济程序 · 待核对",
         "en": "Trade-remedy procedure · review needed"
+      },
+      "machine_translation": {
+        "title_zh": "无缝碳合金钢标准、线和来自中国的压力管道:反补贴税号快速第三日落复审号命令的最后结果",
+        "excerpt_zh": "美国商务部(商务部)认为,从中华人民共和国(中国)撤销关于无缝碳和合金钢标准、线和压力管(无缝管)的反补贴税(CVD)命令,可能会导致继续或重复本通知“日落复审最终结果”一节所示水平的反补贴。",
+        "fingerprint": "8d2f7d129bd881020fcde272d1bab1550fd8ca574572e5c61f392cc2a80b8a47",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-04T15:25:45Z"
       }
     },
     {
@@ -402,6 +458,14 @@
       "priority_signal": {
         "zh": "贸易救济程序 · 待核对",
         "en": "Trade-remedy procedure · review needed"
+      },
+      "machine_translation": {
+        "title_zh": "来自中华人民共和国的无缝碳合金钢标准、线和压力管:反倾销税号快速第三日落复审号命令的最后结果",
+        "excerpt_zh": "美国商务部(商务部)认为,撤销中华人民共和国(中国)关于无缝碳和合金钢标准、线和压力管(无缝管)的反倾销税(AD)命令,可能会导致继续或重复倾倒,达到本通知“日落复审最终结果”一节所述水平。",
+        "fingerprint": "0da9cecbb6027a7bb03a545da6bde5317c0650ec6edf72d3e70bab3ae99fcfa5",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-04T15:25:48Z"
       }
     },
     {
@@ -490,6 +554,14 @@
       "priority_signal": {
         "zh": "贸易救济程序 · 待核对",
         "en": "Trade-remedy procedure · review needed"
+      },
+      "machine_translation": {
+        "title_zh": "大韩民国的重壁形焊接碳钢管和管:初步结果和冲刺意图,载于反倾销税行政审查的一部分;2024-2025",
+        "excerpt_zh": "美国商务部(商务部)初步认定,在审查期间(POR)9月(1,2024)至8月(31,2025),标的商品的销售价值没有低于正常价值。 请有关各方就这些初步审查结果提出意见。",
+        "fingerprint": "1cdc8d5827aee617d2636d27d60f9c1d9318ccf9487f0720cd31cae38d6b3a83",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-04T15:25:54Z"
       }
     },
     {
@@ -534,6 +606,14 @@
       "priority_signal": {
         "zh": "贸易救济程序 · 待核对",
         "en": "Trade-remedy procedure · review needed"
+      },
+      "machine_translation": {
+        "title_zh": "来自印度的不锈钢 Flanges:《反倾销税行政审查部分的初步结果和撤销》;2024-2025",
+        "excerpt_zh": "美国商务部(商务部)初步确定,受本审查的生产商和(或)出口商在审查期间以低于正常价值(NV)出售标的商品,10月1、2024,至9月30、2025。 此外,我们撤销对Cetus工程私人有限公司(Cetus)和Jai Auto Pvt有限公司(Jai Auto.)的这项审查。",
+        "fingerprint": "c48fa50089e13a5e7bbb7f7b798d7a703fe7753aac2bac242753b21f0aac2378",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-04T15:25:59Z"
       }
     },
     {
@@ -613,7 +693,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-04T15:24:05Z",
       "last_seen": "2026-12-04T15:24:05Z",
-      "source_excerpt": "South Korea imposes provisional anti-dumping duties on steel bars from China SteelRadar"
+      "source_excerpt": "South Korea imposes provisional anti-dumping duties on steel bars from China SteelRadar",
+      "machine_translation": {
+        "title_zh": "韩国对来自中国的钢条征收临时反倾销税",
+        "excerpt_zh": "韩国对来自中国钢拉达的钢条征收临时反倾销税",
+        "fingerprint": "b418403cc1e74cda023c1b02bd3d63ecfdbe4185301b6efed2a11292ab001ec0",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-04T15:26:04Z"
+      }
     },
     {
       "id": "35d8d224701bb4bac733",
@@ -2549,7 +2637,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-04T15:24:05Z",
       "last_seen": "2026-12-04T15:24:05Z",
-      "source_excerpt": "Guinea’s Simandou Iron Ore Reaches Europe for First Time, Raising Questions Over China’s Grip on Global Steel Trade Business Upturn"
+      "source_excerpt": "Guinea’s Simandou Iron Ore Reaches Europe for First Time, Raising Questions Over China’s Grip on Global Steel Trade Business Upturn",
+      "machine_translation": {
+        "title_zh": "几内亚的Simandou铁矿石首次进入欧洲,对中国的全球钢铁贸易提出了问题",
+        "excerpt_zh": "几内亚的Simandou铁矿石首次进入欧洲,在中国关于全球钢铁贸易回升的Grip上提出了问题",
+        "fingerprint": "f25f2956c695eeafd028eea116b771243db306721f877932f5c346c666ee169e",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-04T15:26:05Z"
+      }
     },
     {
       "id": "92351af8962802aae746",
