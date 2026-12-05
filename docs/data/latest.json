@@ -1772,7 +1772,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-05T15:57:04Z",
       "last_seen": "2026-12-05T15:57:04Z",
-      "source_excerpt": "China Steel Group's November Shipments Return Above One Million Tons, Driven by Taiwan and U.S. Tech Infrastructure Demand finance.biggo.com"
+      "source_excerpt": "China Steel Group's November Shipments Return Above One Million Tons, Driven by Taiwan and U.S. Tech Infrastructure Demand finance.biggo.com",
+      "machine_translation": {
+        "title_zh": "中国钢铁集团11月的船运回百万吨以上,台湾和美国技术基础设施需求驱动",
+        "excerpt_zh": "中国钢铁集团11月的船运回百万吨以上,",
+        "fingerprint": "d331d8a97ab7304d15630cf4574660e37ce7097005974ef89ee9a581981a9fcb",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-05T15:58:19Z"
+      }
     },
     {
       "id": "d829ba192a5f7d4822f4",
