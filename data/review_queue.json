@@ -1,10 +1,66 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T15:57:04Z",
-  "pending_count": 20,
-  "actionable_count": 0,
+  "generated_at": "2026-12-05T20:57:04Z",
+  "pending_count": 22,
+  "actionable_count": 2,
   "blocked_count": 20,
-  "items": [],
+  "items": [
+    {
+      "id": "ff3c5f06a9fa14bd2557",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9TN3doOTlXVDB3TWNGOFM1dlFMeVMwM01rV01vT2N2LUw2UTFyU2wwd3dnY2N2V1BMT0Y2RXNUR1JTRlYzM0llRzJBWjk?oc=5",
+      "published_at": "2026-12-04T10:44:05Z",
+      "title_original": "中国钢铁工业协会：当前行业处于减量发展阶段 自律是必须做好的首要工作",
+      "first_seen": "2026-12-05T20:57:04Z",
+      "last_seen": "2026-12-05T20:57:04Z",
+      "source": {
+        "id": "rss",
+        "name": "凤凰网",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-04",
+      "source_excerpt": "中国钢铁工业协会：当前行业处于减量发展阶段 自律是必须做好的首要工作 凤凰网",
+      "needs_translation": false,
+      "title_zh": "中国钢铁工业协会：当前行业处于减量发展阶段 自律是必须做好的首要工作",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "4cce5598b63dc8a2",
+      "related_reviews": []
+    },
+    {
+      "id": "6c40de923a8c281254b1",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOalhyN0prcWxadFBCTGNUZmliWlFhSDc0dFd5SWRleEgtY1MtMEs3UzctREd6YWVkbHljT1VyQkVPbzZxR3FRcUV3YnJ2U0hPczVaLVZPQXUtRVVSVGF3MkN6SXRkUFhtaGpjNDNCak41S3ZqcGEtUF8xcUt5cklqdDJ4amtUcE9qaXRVZ2ZoeTZVeko2UzJDdnB1X29NRnFOS25FMEJKc0lvTTgxVXpGblZnc3JueE1MLWFETGNkZGE4X3M?oc=5",
+      "published_at": "2026-11-30T16:06:13Z",
+      "title_original": "Steel on the Border: Trade exposure and the implications of UK and EU CBAM for UK Steel",
+      "first_seen": "2026-12-05T20:57:04Z",
+      "last_seen": "2026-12-05T20:57:04Z",
+      "source": {
+        "id": "rss",
+        "name": "Energy & Climate Intelligence Unit | ECIU",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-11-30",
+      "source_excerpt": "Steel on the Border: Trade exposure and the implications of UK and EU CBAM for UK Steel Energy & Climate Intelligence Unit | ECIU",
+      "needs_translation": true,
+      "title_zh": "Steel on the Border: Trade exposure and the implications of UK and EU CBAM for UK Steel",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "279eb213e5536d8f",
+      "related_reviews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQnAwM3hVZmFmaEluZW1veE5NcHJNQkVQRUJkMGIzbjh0M1QtdjNZY1dVMk1BaGFVcjFYLWxBYmZHRjcwRzZXZ0s0T2dsQ2xkdmYzMVljWE5jUU5WR2o0d3NFRnFkNHh4S2F5T3dUT3hnNktNbTFJTkl6OHdSM2lRVlJvNDBHV0lsY3BMaHQzMGRqeUZLT0JMdF9IbTNjRFpRV1NGR0JXcHdFTGg0LTUydGZEbFAxMjRHcW82bg?oc=5",
+          "published_at": "2026-11-19T00:00:00Z",
+          "title_zh": "ECIU报告比较英欧CBAM：热轧卷默认排放成本按两套制度分别测算",
+          "evidence_url": "https://eciu.net/analysis/reports/steel-on-the-border-trade-exposure-and-the-implications-of-uk-and-eu-cbam-for-uk-steel"
+        }
+      ]
+    }
+  ],
   "blocked_items": [
     {
       "id": "7a57b14c7ef1b89c68c7",
@@ -12,7 +68,7 @@
       "published_at": "2026-11-30T06:08:00Z",
       "title_original": "不仅年年亏损赔钱，还污染环境，为什么中国还要\"死守\"钢铁产业？",
       "first_seen": "2026-12-05T15:57:04Z",
-      "last_seen": "2026-12-05T15:57:04Z",
+      "last_seen": "2026-12-05T20:57:04Z",
       "source": {
         "id": "rss",
         "name": "Sohu",
@@ -42,7 +98,7 @@
       "published_at": "2026-12-04T10:53:32Z",
       "title_original": "Lessons from Baosteel in the smart manufacturing model for industrial plants.",
       "first_seen": "2026-12-04T15:24:05Z",
-      "last_seen": "2026-12-05T15:57:04Z",
+      "last_seen": "2026-12-05T20:57:04Z",
       "source": {
         "id": "rss",
         "name": "Vietnam.vn",
@@ -102,7 +158,7 @@
       "published_at": "2026-12-01T08:00:00Z",
       "title_original": "从钢铁到制造业：欧盟碳关税规则正在改变中国企业的出口竞争逻辑",
       "first_seen": "2026-12-03T08:19:24Z",
-      "last_seen": "2026-12-04T21:14:37Z",
+      "last_seen": "2026-12-05T20:57:04Z",
       "source": {
         "id": "rss",
         "name": "风闻",
@@ -162,7 +218,7 @@
       "published_at": "2026-11-30T09:31:52Z",
       "title_original": "Steel tariffs don’t make a single kilowatt-hour cheaper",
       "first_seen": "2026-11-30T19:45:19Z",
-      "last_seen": "2026-12-05T15:57:04Z",
+      "last_seen": "2026-12-05T20:57:04Z",
       "source": {
         "id": "rss",
         "name": "Steel and Stainless Steel News",
@@ -616,5 +672,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-12-07T20:35:22Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "work_fingerprint": "bca56cc9fd9805f7670c"
 }
