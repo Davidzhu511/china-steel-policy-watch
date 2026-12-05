@@ -2792,7 +2792,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-05T20:57:04Z",
       "last_seen": "2026-12-05T20:57:04Z",
-      "source_excerpt": "Steel on the Border: Trade exposure and the implications of UK and EU CBAM for UK Steel Energy & Climate Intelligence Unit | ECIU"
+      "source_excerpt": "Steel on the Border: Trade exposure and the implications of UK and EU CBAM for UK Steel Energy & Climate Intelligence Unit | ECIU",
+      "machine_translation": {
+        "title_zh": "边境钢:贸易暴露情况以及联合王国和欧盟CBAM对联合王国钢的影响",
+        "excerpt_zh": "边界上的钢:贸易暴露情况以及联合王国和欧盟CBAM对联合王国钢能源和气候情报股的影响",
+        "fingerprint": "40de7af51b0afc8859fb9047e6a6a9aedc5eb3690f455247db5c8d37334232a4",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-05T20:58:24Z"
+      }
     },
     {
       "id": "7b1befcb3dc33b66be1b",
