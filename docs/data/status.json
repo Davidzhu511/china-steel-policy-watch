@@ -6,14 +6,14 @@
   "analysis_status": "unconfigured",
   "active_items": 455,
   "archived_items": 239,
-  "verified_items": 434,
-  "pending_analysis": 21,
+  "verified_items": 436,
+  "pending_analysis": 19,
   "pending_translation": 0,
-  "blocked_items": 21,
+  "blocked_items": 19,
   "actionable_count": 0,
-  "blocked_count": 21,
+  "blocked_count": 19,
   "retry_due_count": 0,
-  "next_retry_at": "2026-12-05T08:01:23Z",
+  "next_retry_at": "2026-12-07T20:35:22Z",
   "pending_machine_translation": 0,
   "chinese_title_coverage": 100.0,
   "oldest_actionable_hours": 0,
@@ -24,7 +24,7 @@
     "remaining": 0,
     "attempted_at": "2026-12-05T01:26:44Z"
   },
-  "machine_translated_items": 7,
+  "machine_translated_items": 6,
   "collected_items": 104,
   "processed_items": 1,
   "deferred_items": 0,
@@ -115,5 +115,5 @@
     "官方版本检查 哥伦比亚官方法规汇总 · L/U型钢铁型材反倾销: ValueError: Refusing a non-public URL"
   ],
   "translation_updated_at": "2026-12-05T01:26:44Z",
-  "editorial_updated_at": "2026-12-05T08:00:28Z"
+  "editorial_updated_at": "2026-12-05T15:22:33Z"
 }

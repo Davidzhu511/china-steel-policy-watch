@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "generated_at": "2026-12-05T01:25:16Z",
-  "pending_count": 21,
+  "pending_count": 19,
   "actionable_count": 0,
-  "blocked_count": 21,
+  "blocked_count": 19,
   "items": [],
   "blocked_items": [
     {
@@ -154,66 +154,6 @@
       "evidence_fingerprint": "9c27ca2c0d229c5e",
       "related_reviews": [],
       "retry_after": "2026-12-07T20:35:22.000Z",
-      "retry_policy": "scheduled"
-    },
-    {
-      "id": "584c03d408412da769b3",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3dpcFRSN2tiOTVZOXZXSEJPUWlfSGRySkMzV3ZJemczTFMtczFqSHkwdm4yZzczLVR4RXpSVWxTcm1fRXBCcGNMTHdPUXRNQkZURWRaWjhXTUpDcVRHMW5qTVJJaEE0bjUyR1FLUW1UZFBwVTRnQURWMWRXZHI0WDhBMmZubVR3V184UEtiaVQxdHJqa2FXeXNQZ2VVYS14dkU1bmRfZjdQcV9VaWRITlEwOA?oc=5",
-      "published_at": "2026-11-27T16:01:15Z",
-      "title_original": "Mexico Seeks US Steel Tariff Relief as Asia Gains Market Share",
-      "first_seen": "2026-11-28T01:41:35Z",
-      "last_seen": "2026-12-03T20:00:09Z",
-      "source": {
-        "id": "rss",
-        "name": "Mexico Business News",
-        "kind": "news",
-        "official": false
-      },
-      "category": "配额与关税",
-      "importance": "中",
-      "translation_state": "pending",
-      "review_disposition": "blocked",
-      "review_note_zh": "Mexico Business News目录可见标题和简述，原文未能打开。西语同期报道引述墨西哥企业协调委员会负责人称，墨方争取降低232税，并称越南、印尼和马来西亚供货竞争增强。已核官方材料仅确认谈判议题，仍待核对原报道的数据口径和是否有新议程。",
-      "review_evidence_url": "https://mexicobusiness.news/trade-and-investment",
-      "review_coverage": "核读发布者目录、墨西哥媒体所载企业协会现场访谈（https://www.diariodetabasco.mx/negocios/2026/11/27/mexico-pierde-mercado-de-acero-en-eu-frente-a-paises-asiaticos-por-aranceles-cce/）及USTR谈判声明（https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/july/united-states-and-mexico-convene-mexico-city-third-bilateral-negotiating-round-related-joint-review）。尚未核到新税率或安排生效的文件。",
-      "published_date": "2026-11-27",
-      "source_excerpt": "Mexico Seeks US Steel Tariff Relief as Asia Gains Market Share Mexico Business News",
-      "needs_translation": false,
-      "title_zh": "亚洲供应商扩大市场份额，墨西哥寻求美国下调钢铁关税",
-      "review_attempted_at": "2026-11-28T08:01:23Z",
-      "evidence_fingerprint": "1421d857656414a9",
-      "related_reviews": [],
-      "retry_after": "2026-12-05T08:01:23Z",
-      "retry_policy": "scheduled"
-    },
-    {
-      "id": "9b66f4582ebdec20a360",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wMWotallSaEZNbmlsT3pOalBmSHg1dlhjWnFUYjBYQlVzcnpnWWRnV0JQb2pld0hrcHE5N1FUU1pINmhiOWthUDBCR1pZVGJNOXVxQzJobk03QVlYaVNDbGs0dkk?oc=5",
-      "published_at": "2026-11-27T08:18:55Z",
-      "title_original": "一周钢铁业要闻回顾（2026.11.27）",
-      "first_seen": "2026-11-27T21:40:21Z",
-      "last_seen": "2026-11-28T15:50:39Z",
-      "source": {
-        "id": "rss",
-        "name": "中国煤炭资源网",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "review_disposition": "blocked",
-      "review_note_zh": "发布者目录可读到周报标题与摘要。原料成本子项已由中钢协数据单独核验。河南许昌资源增量及巴西矿业项目仅从摘要获知，原周报全文及可核对的建设进度未取得。",
-      "review_evidence_url": "https://www.sxcoal.com/",
-      "review_coverage": "核对中国煤炭资源网11月27日首页周报栏目及许昌资源新闻转载，保留巴西项目规模和两地投产时间的待核状态。",
-      "published_date": "2026-11-27",
-      "source_excerpt": "一周钢铁业要闻回顾（2026.11.27） 中国煤炭资源网",
-      "needs_translation": false,
-      "title_zh": "一周钢铁业要闻回顾（2026.11.27）",
-      "review_attempted_at": "2026-11-28T08:01:23Z",
-      "evidence_fingerprint": "2aa50154c556a3ef",
-      "related_reviews": [],
-      "retry_after": "2026-12-05T08:01:23Z",
       "retry_policy": "scheduled"
     },
     {
@@ -645,6 +585,6 @@
   ],
   "retry_items": [],
   "retry_due_count": 0,
-  "next_retry_at": "2026-12-05T08:01:23Z",
+  "next_retry_at": "2026-12-07T20:35:22Z",
   "work_fingerprint": "4f53cda18c2baa0c0354"
 }
