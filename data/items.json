@@ -13843,13 +13843,13 @@
     },
     {
       "id": "7a19464be9733852aeaf",
-      "title_zh": "China Iron and Steel Association: The industry is currently in a phase of contraction-based development, making self-discipline the top priority.",
-      "title_en": "China Iron and Steel Association: The industry is currently in a phase of contraction-based development, making self-discipline the top priority.",
+      "title_zh": "中钢协钢材市场年会倡导有序出口，关注高端品种、周边市场及合规经营",
+      "title_en": "CISA steel market committee calls for orderly exports in a phase of contracting demand",
       "title_original": "China Iron and Steel Association: The industry is currently in a phase of contraction-based development, making self-discipline the top priority.",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "12月3日中钢协钢材市场工作委员会年会在上海举行。会议认为行业进入减量发展阶段，面临国内需求偏弱和外部需求不稳。副会长骆铁军提出促进高端出口、稳定周边市场、强化监管及自律，并强调企业兼顾销量和利润、避免恶性竞争。市场调研部报告认为，1至10月钢材出口数量总体下降、价格上升，钢坯出口增长明显，贸易约束逐步涵盖配额、碳成本及原产地等。2027年委员会拟继续推进市场监测、行业自律和贸易摩擦应对。本次系协会会议意见。",
+      "summary_en": "CISA’s steel market committee met in Shanghai on 3 December. It described the industry as entering a contraction phase with weak domestic and uncertain external demand. Vice chairman Luo Tiejun advocated higher-end exports, stable neighbouring markets and stronger compliance, while balancing volume and profitability. Its market research report described lower January–October steel export volume, higher prices, notable billet export growth and expanding trade constraints involving quotas, carbon costs and origin. The committee plans continued monitoring and trade-friction work in 2027. These are association meeting positions.",
+      "impact_zh": "对普通热卷、钢坯及汽车板等业务，结合不同市场的合规成本、工厂供货条件、实际客户需求和订单毛利自主核价。关注粗钢减量实际执行、热卷及钢坯可供量和排产变化；会议未公布新的强制出口数量限制、税率或实施日期，现有订单继续按适用法规和合同执行。",
+      "impact_en": "For HRC, billets and higher-grade automotive steel, assess market compliance costs, mill supply, actual customer demand and order margin when pricing independently. Monitor implemented output reductions and available rolling schedules. The meeting announcement gives no new binding export quota, duty rate or effective date; handle open contracts under applicable rules.",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQzVFWFhfRmNUREZybDZpOVFBVzM1ZzQxNG9nc3JpTWNBS1RBc3Z5QlFuRHJjeHM5aXlXRzVDVEprcWFlbEtoeXZFS1lmMzNDd1ZQOEZkOC1mYmYzVXZGWWpLWjdOZ2RSYTcwYkJJaHN4Q3BTVUFwVHJfemVHSVRLVFA1OGN3YlZNVjNueTJqQW9hOF9zOG9uemhnVXY4WHM0RDZ4TnNQZw?oc=5",
       "published_at": "2026-12-04T17:07:15Z",
       "source_published_date": "2026-12-04",
@@ -13871,10 +13871,20 @@
       "language": "zh",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-05T15:57:04Z",
       "last_seen": "2026-12-05T15:57:04Z",
-      "source_excerpt": "China Iron and Steel Association: The industry is currently in a phase of contraction-based development, making self-discipline the top priority. 富途牛牛"
+      "source_excerpt": "China Iron and Steel Association: The industry is currently in a phase of contraction-based development, making self-discipline the top priority. 富途牛牛",
+      "evidence_url": "https://cj.sina.com.cn/articles/view/5835524730/15bd30a7a02002de9k",
+      "coverage": "核对智通财经12月4日同题完整会议通稿转载（含会议主题报告及讨论）和中国冶金报来源的Mysteel同题报道 https://news.mysteel.com/a/26120416/0B8B64BD98E56D6B.html 。未取得富途原页面及中钢协独立官网通稿，已明确协会观点、市场判断及业务推断范围。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-05T20:37:58Z",
+      "source_translation": {
+        "title_zh": "中国钢铁工业协会：当前行业处于减量发展阶段，自律是首要工作",
+        "translated_at": "2026-12-05T20:37:58Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "3a10544438054799e2a8",
@@ -14573,7 +14583,11 @@
       "translation_state": "pending",
       "first_seen": "2026-12-05T15:57:04Z",
       "last_seen": "2026-12-05T15:57:04Z",
-      "source_excerpt": "好评中国丨钢铁长龙穿山越岭 互利共赢续写华章 凤凰网"
+      "source_excerpt": "好评中国丨钢铁长龙穿山越岭 互利共赢续写华章 凤凰网",
+      "review_disposition": "excluded",
+      "review_note_zh": "同题红网原文为中老铁路通车五周年评论，标题中的钢铁长龙指铁路列车或线路。正文聚焦客货运和区域互联互通，未涉及具体钢材出口订单、贸易措施或钢铁产能变化。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-05T20:37:58Z"
     },
     {
       "id": "76500fb0a9f95319ad7f",
@@ -15109,13 +15123,13 @@
     },
     {
       "id": "88d30bbf5d38468ebe75",
-      "title_zh": "China Steel Group's November Shipments Return Above One Million Tons, Driven by Taiwan and U.S. Tech Infrastructure Demand",
-      "title_en": "China Steel Group's November Shipments Return Above One Million Tons, Driven by Taiwan and U.S. Tech Infrastructure Demand",
+      "title_zh": "台湾中钢11月集团出货101.4万吨，环比增3.3%，外销46.2万吨",
+      "title_en": "Taiwan CSC group November shipments reached 1.014 Mt, up 3.3% month on month",
       "title_original": "China Steel Group's November Shipments Return Above One Million Tons, Driven by Taiwan and U.S. Tech Infrastructure Demand",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "台湾媒体12月1日至2日引述中钢披露，中钢与中龙11月集团出货（含钢坯）101.4万吨，较10月98.2万吨增加3.2万吨，超计划1.4万吨。其中中钢69.1万吨、中龙32.3万吨；内销55.2万吨，环比增加4.4万吨；外销46.2万吨，环比减少1.2万吨，企业称未达外销目标主要受船期调度影响。公司将整体出货回升归因于工作日增加、天候影响减弱，以及台湾半导体投资和美国基础设施、数据中心建设所带动的下游采购。",
+      "summary_en": "Taiwan media quoting CSC on 1–2 December report that CSC and Dragon Steel shipped 1.014 Mt including semis in November, up 32,000 tonnes from October’s 982,000 tonnes and 14,000 tonnes above plan. CSC shipped 691,000 tonnes and Dragon Steel 323,000. Domestic sales were 552,000 tonnes, up 44,000 month on month; exports were 462,000 tonnes, down 12,000, with vessel scheduling cited for missing the export target. Management attributed the overall recovery to more working days, fewer weather disruptions, and downstream demand from Taiwanese semiconductor investment and US infrastructure/data centres.",
+      "impact_zh": "对东亚和东南亚热卷、结构钢及钢板市场可关注中钢内销需求改善与后续出口可报资源；集团总出货回升主要来自内销，11月实际外销环比下降，不能据此判断外销竞争单方面增加。结合12月4日公布的2027年国内盘价、实际出口报价及交期判断竞争空间。若客户为赴美钢结构加工厂，按具体产品、原产地及适用美国关税核算。",
+      "impact_en": "For East and Southeast Asian HRC, structural and plate business, monitor CSC domestic demand and availability of export offers. Domestic volume drove the overall increase while monthly export shipments declined. Evaluate actual export quotes and lead times together with its announced January/Q1 domestic prices. For US-bound downstream fabricators, verify product, origin and applicable tariffs.",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xY3phU1FqSllSeDFyMGxwRnF6NW1HRlFRZUtZQnZwellNX3BvY0Z3VlRYTXdkN1BYUnRKaV8tc2l2NlhVellabWw2eEdWMGpUM2g0eWRDWm9xejV5Wmhlc0tfOWVSeF9LOU9yYzRaX2FXMnZoWmc?oc=5",
       "published_at": "2026-12-02T07:55:00Z",
       "source_published_date": "2026-12-02",
@@ -15137,7 +15151,7 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-05T15:57:04Z",
       "last_seen": "2026-12-05T15:57:04Z",
       "source_excerpt": "China Steel Group's November Shipments Return Above One Million Tons, Driven by Taiwan and U.S. Tech Infrastructure Demand finance.biggo.com",
@@ -15148,6 +15162,16 @@
         "model": "Helsinki-NLP/opus-mt-en-zh",
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-12-05T15:58:19Z"
+      },
+      "evidence_url": "https://www.nownews.com/news/6897504",
+      "coverage": "核对NOWnews 12月2日引述公司及管理层报道，与自由财经12月1日 https://ec.ltn.com.tw/article/breakingnews/5658994 及MoneyDJ12月2日 https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=a3901bf1-355f-4809-9bb2-4eeebd31c190&c=MB06 交叉核对。BigGo原文与公司官网同期集团出货明细尚未取得，依据可读媒体转述记录公司数据及归因，区分实际内外销吨数。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-05T20:37:58Z",
+      "source_translation": {
+        "title_zh": "台湾中钢集团11月出货重返百万吨，台湾及美国科技与基建需求带动",
+        "translated_at": "2026-12-05T20:37:58Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
@@ -16399,7 +16423,14 @@
       "translation_state": "pending",
       "first_seen": "2026-12-05T15:57:04Z",
       "last_seen": "2026-12-05T15:57:04Z",
-      "source_excerpt": "不仅年年亏损赔钱，还污染环境，为什么中国还要\"死守\"钢铁产业？ Sohu"
+      "source_excerpt": "不仅年年亏损赔钱，还污染环境，为什么中国还要\"死守\"钢铁产业？ Sohu",
+      "review_disposition": "blocked",
+      "review_note_zh": "队列只有关于钢铁产业总体意义的评论性标题，精确同题正文仍未找到；检索所得7月同类文章的标题与日期均不同，无法确认11月30日条目是否含新的钢材市场或出口政策信息。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-05T20:37:58Z",
+      "retry_after": "2026-12-12T20:37:58Z",
+      "review_evidence_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ndl8wbzM0TnJkaDV6LTVmVVpCX0ZiVy1YYU1uRDdGY1AwX1FDWVhvVVVoMVBvOEtvLTU1UVRscmFid0Nsb25GWnFYYXJva3M5Y1kw?oc=5",
+      "review_coverage": "尝试原RSS链接、搜狐站内关键词、标题及日期组合检索；未获对应完整正文，不沿用日期不符的其他评论。"
     },
     {
       "id": "8d1194816f934c7aceaa",

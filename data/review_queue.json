@@ -1,82 +1,11 @@
 {
   "schema_version": 2,
   "generated_at": "2026-12-05T15:57:04Z",
-  "pending_count": 23,
-  "actionable_count": 4,
-  "blocked_count": 19,
-  "items": [
-    {
-      "id": "7a19464be9733852aeaf",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQzVFWFhfRmNUREZybDZpOVFBVzM1ZzQxNG9nc3JpTWNBS1RBc3Z5QlFuRHJjeHM5aXlXRzVDVEprcWFlbEtoeXZFS1lmMzNDd1ZQOEZkOC1mYmYzVXZGWWpLWjdOZ2RSYTcwYkJJaHN4Q3BTVUFwVHJfemVHSVRLVFA1OGN3YlZNVjNueTJqQW9hOF9zOG9uemhnVXY4WHM0RDZ4TnNQZw?oc=5",
-      "published_at": "2026-12-04T17:07:15Z",
-      "title_original": "China Iron and Steel Association: The industry is currently in a phase of contraction-based development, making self-discipline the top priority.",
-      "first_seen": "2026-12-05T15:57:04Z",
-      "last_seen": "2026-12-05T15:57:04Z",
-      "source": {
-        "id": "rss",
-        "name": "富途牛牛",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-04",
-      "source_excerpt": "China Iron and Steel Association: The industry is currently in a phase of contraction-based development, making self-discipline the top priority. 富途牛牛",
-      "needs_translation": true,
-      "title_zh": "China Iron and Steel Association: The industry is currently in a phase of contraction-based development, making self-discipline the top priority.",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "5b69720a08019851",
-      "related_reviews": []
-    },
-    {
-      "id": "8b04cea176a6c4a1dfc9",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE40QnJrREhURWloQjVHc3k4T0VzR1hQTUhlOVRNM3pmSVg0S1BSU2M0aGpOcDBfbW55OGxldHhTdXdpTVZhOUljUjlncFM?oc=5",
-      "published_at": "2026-12-03T03:58:02Z",
-      "title_original": "好评中国丨钢铁长龙穿山越岭 互利共赢续写华章",
-      "first_seen": "2026-12-05T15:57:04Z",
-      "last_seen": "2026-12-05T15:57:04Z",
-      "source": {
-        "id": "rss",
-        "name": "凤凰网",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-03",
-      "source_excerpt": "好评中国丨钢铁长龙穿山越岭 互利共赢续写华章 凤凰网",
-      "needs_translation": false,
-      "title_zh": "好评中国丨钢铁长龙穿山越岭 互利共赢续写华章",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "fc54535fa8260d19",
-      "related_reviews": []
-    },
-    {
-      "id": "88d30bbf5d38468ebe75",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xY3phU1FqSllSeDFyMGxwRnF6NW1HRlFRZUtZQnZwellNX3BvY0Z3VlRYTXdkN1BYUnRKaV8tc2l2NlhVellabWw2eEdWMGpUM2g0eWRDWm9xejV5Wmhlc0tfOWVSeF9LOU9yYzRaX2FXMnZoWmc?oc=5",
-      "published_at": "2026-12-02T07:55:00Z",
-      "title_original": "China Steel Group's November Shipments Return Above One Million Tons, Driven by Taiwan and U.S. Tech Infrastructure Demand",
-      "first_seen": "2026-12-05T15:57:04Z",
-      "last_seen": "2026-12-05T15:57:04Z",
-      "source": {
-        "id": "rss",
-        "name": "finance.biggo.com",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-02",
-      "source_excerpt": "China Steel Group's November Shipments Return Above One Million Tons, Driven by Taiwan and U.S. Tech Infrastructure Demand finance.biggo.com",
-      "needs_translation": false,
-      "title_zh": "中国钢铁集团11月的船运回百万吨以上,台湾和美国技术基础设施需求驱动",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "08df6d18fb8669ce",
-      "related_reviews": []
-    },
+  "pending_count": 20,
+  "actionable_count": 0,
+  "blocked_count": 20,
+  "items": [],
+  "blocked_items": [
     {
       "id": "7a57b14c7ef1b89c68c7",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ndl8wbzM0TnJkaDV6LTVmVVpCX0ZiVy1YYU1uRDdGY1AwX1FDWVhvVVVoMVBvOEtvLTU1UVRscmFid0Nsb25GWnFYYXJva3M5Y1kw?oc=5",
@@ -93,16 +22,20 @@
       "category": "市场与产能",
       "importance": "中",
       "translation_state": "pending",
+      "review_disposition": "blocked",
+      "review_note_zh": "队列只有关于钢铁产业总体意义的评论性标题，精确同题正文仍未找到；检索所得7月同类文章的标题与日期均不同，无法确认11月30日条目是否含新的钢材市场或出口政策信息。",
+      "review_evidence_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ndl8wbzM0TnJkaDV6LTVmVVpCX0ZiVy1YYU1uRDdGY1AwX1FDWVhvVVVoMVBvOEtvLTU1UVRscmFid0Nsb25GWnFYYXJva3M5Y1kw?oc=5",
+      "review_coverage": "尝试原RSS链接、搜狐站内关键词、标题及日期组合检索；未获对应完整正文，不沿用日期不符的其他评论。",
       "published_date": "2026-11-30",
       "source_excerpt": "不仅年年亏损赔钱，还污染环境，为什么中国还要\"死守\"钢铁产业？ Sohu",
       "needs_translation": false,
       "title_zh": "不仅年年亏损赔钱，还污染环境，为什么中国还要\"死守\"钢铁产业？",
-      "review_attempted_at": "",
+      "review_attempted_at": "2026-12-05T20:37:58Z",
       "evidence_fingerprint": "800603484651e32c",
-      "related_reviews": []
-    }
-  ],
-  "blocked_items": [
+      "related_reviews": [],
+      "retry_after": "2026-12-12T20:37:58Z",
+      "retry_policy": "scheduled"
+    },
     {
       "id": "0bd8126e56c38fb1dc82",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZTdLUEJIVEdfNlFMR241NmZ0d2VMVW50VXNVYWxMWUlQRHFGZk9rUDFKSWtMVEttNXBETVZ5c0NsbWowSi1NMWVQUXhFQnlxWWhZU3JHOFJtelJrbVRkcVRsTnBOSE1CSm5tTFE0UUNHRE9zQkVteDhGUldJRjZiNG1yaUxicTJncktmT0YtNU9HNDlmRDVXTXNRUmQ1ZFhsVzBuaWJ3?oc=5",
@@ -683,5 +616,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-12-07T20:35:22Z",
-  "work_fingerprint": "b8ebe0949610662c89be"
+  "work_fingerprint": "4f53cda18c2baa0c0354"
 }

@@ -71,13 +71,13 @@
     },
     {
       "id": "7a19464be9733852aeaf",
-      "title_zh": "China Iron and Steel Association: The industry is currently in a phase of contraction-based development, making self-discipline the top priority.",
-      "title_en": "China Iron and Steel Association: The industry is currently in a phase of contraction-based development, making self-discipline the top priority.",
+      "title_zh": "中钢协钢材市场年会倡导有序出口，关注高端品种、周边市场及合规经营",
+      "title_en": "CISA steel market committee calls for orderly exports in a phase of contracting demand",
       "title_original": "China Iron and Steel Association: The industry is currently in a phase of contraction-based development, making self-discipline the top priority.",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "12月3日中钢协钢材市场工作委员会年会在上海举行。会议认为行业进入减量发展阶段，面临国内需求偏弱和外部需求不稳。副会长骆铁军提出促进高端出口、稳定周边市场、强化监管及自律，并强调企业兼顾销量和利润、避免恶性竞争。市场调研部报告认为，1至10月钢材出口数量总体下降、价格上升，钢坯出口增长明显，贸易约束逐步涵盖配额、碳成本及原产地等。2027年委员会拟继续推进市场监测、行业自律和贸易摩擦应对。本次系协会会议意见。",
+      "summary_en": "CISA’s steel market committee met in Shanghai on 3 December. It described the industry as entering a contraction phase with weak domestic and uncertain external demand. Vice chairman Luo Tiejun advocated higher-end exports, stable neighbouring markets and stronger compliance, while balancing volume and profitability. Its market research report described lower January–October steel export volume, higher prices, notable billet export growth and expanding trade constraints involving quotas, carbon costs and origin. The committee plans continued monitoring and trade-friction work in 2027. These are association meeting positions.",
+      "impact_zh": "对普通热卷、钢坯及汽车板等业务，结合不同市场的合规成本、工厂供货条件、实际客户需求和订单毛利自主核价。关注粗钢减量实际执行、热卷及钢坯可供量和排产变化；会议未公布新的强制出口数量限制、税率或实施日期，现有订单继续按适用法规和合同执行。",
+      "impact_en": "For HRC, billets and higher-grade automotive steel, assess market compliance costs, mill supply, actual customer demand and order margin when pricing independently. Monitor implemented output reductions and available rolling schedules. The meeting announcement gives no new binding export quota, duty rate or effective date; handle open contracts under applicable rules.",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQzVFWFhfRmNUREZybDZpOVFBVzM1ZzQxNG9nc3JpTWNBS1RBc3Z5QlFuRHJjeHM5aXlXRzVDVEprcWFlbEtoeXZFS1lmMzNDd1ZQOEZkOC1mYmYzVXZGWWpLWjdOZ2RSYTcwYkJJaHN4Q3BTVUFwVHJfemVHSVRLVFA1OGN3YlZNVjNueTJqQW9hOF9zOG9uemhnVXY4WHM0RDZ4TnNQZw?oc=5",
       "published_at": "2026-12-04T17:07:15Z",
       "source_published_date": "2026-12-04",
@@ -99,10 +99,20 @@
       "language": "zh",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-05T15:57:04Z",
       "last_seen": "2026-12-05T15:57:04Z",
-      "source_excerpt": "China Iron and Steel Association: The industry is currently in a phase of contraction-based development, making self-discipline the top priority. 富途牛牛"
+      "source_excerpt": "China Iron and Steel Association: The industry is currently in a phase of contraction-based development, making self-discipline the top priority. 富途牛牛",
+      "evidence_url": "https://cj.sina.com.cn/articles/view/5835524730/15bd30a7a02002de9k",
+      "coverage": "核对智通财经12月4日同题完整会议通稿转载（含会议主题报告及讨论）和中国冶金报来源的Mysteel同题报道 https://news.mysteel.com/a/26120416/0B8B64BD98E56D6B.html 。未取得富途原页面及中钢协独立官网通稿，已明确协会观点、市场判断及业务推断范围。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-05T20:37:58Z",
+      "source_translation": {
+        "title_zh": "中国钢铁工业协会：当前行业处于减量发展阶段，自律是首要工作",
+        "translated_at": "2026-12-05T20:37:58Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "0bd8126e56c38fb1dc82",
@@ -888,41 +898,6 @@
       "retry_policy": "scheduled",
       "review_evidence_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qMTZmZnpzQllqVU5ibjZueUl5VVMtbDBuLW5FZzJWTU1WRWg5V2xsQW9LbHVXcGwtUlFxNlJrb3JLTVFEakJzZEF3dnJKaXM3ZjB4VHpuMVhaQ3c?oc=5",
       "review_coverage": "仅核对RSS标题与此前EU政治协议；未取得风闻全文，不判作已核验或重复。"
-    },
-    {
-      "id": "8b04cea176a6c4a1dfc9",
-      "title_zh": "好评中国丨钢铁长龙穿山越岭 互利共赢续写华章",
-      "title_en": "好评中国丨钢铁长龙穿山越岭 互利共赢续写华章",
-      "title_original": "好评中国丨钢铁长龙穿山越岭 互利共赢续写华章",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE40QnJrREhURWloQjVHc3k4T0VzR1hQTUhlOVRNM3pmSVg0S1BSU2M0aGpOcDBfbW55OGxldHhTdXdpTVZhOUljUjlncFM?oc=5",
-      "published_at": "2026-12-03T03:58:02Z",
-      "source_published_date": "2026-12-03",
-      "source": {
-        "id": "rss",
-        "name": "凤凰网",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "市场与产能",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "zh",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-05T15:57:04Z",
-      "last_seen": "2026-12-05T15:57:04Z",
-      "source_excerpt": "好评中国丨钢铁长龙穿山越岭 互利共赢续写华章 凤凰网"
     },
     {
       "id": "0a9e953f19d0359ee47f",
@@ -1741,13 +1716,13 @@
     },
     {
       "id": "88d30bbf5d38468ebe75",
-      "title_zh": "China Steel Group's November Shipments Return Above One Million Tons, Driven by Taiwan and U.S. Tech Infrastructure Demand",
-      "title_en": "China Steel Group's November Shipments Return Above One Million Tons, Driven by Taiwan and U.S. Tech Infrastructure Demand",
+      "title_zh": "台湾中钢11月集团出货101.4万吨，环比增3.3%，外销46.2万吨",
+      "title_en": "Taiwan CSC group November shipments reached 1.014 Mt, up 3.3% month on month",
       "title_original": "China Steel Group's November Shipments Return Above One Million Tons, Driven by Taiwan and U.S. Tech Infrastructure Demand",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "台湾媒体12月1日至2日引述中钢披露，中钢与中龙11月集团出货（含钢坯）101.4万吨，较10月98.2万吨增加3.2万吨，超计划1.4万吨。其中中钢69.1万吨、中龙32.3万吨；内销55.2万吨，环比增加4.4万吨；外销46.2万吨，环比减少1.2万吨，企业称未达外销目标主要受船期调度影响。公司将整体出货回升归因于工作日增加、天候影响减弱，以及台湾半导体投资和美国基础设施、数据中心建设所带动的下游采购。",
+      "summary_en": "Taiwan media quoting CSC on 1–2 December report that CSC and Dragon Steel shipped 1.014 Mt including semis in November, up 32,000 tonnes from October’s 982,000 tonnes and 14,000 tonnes above plan. CSC shipped 691,000 tonnes and Dragon Steel 323,000. Domestic sales were 552,000 tonnes, up 44,000 month on month; exports were 462,000 tonnes, down 12,000, with vessel scheduling cited for missing the export target. Management attributed the overall recovery to more working days, fewer weather disruptions, and downstream demand from Taiwanese semiconductor investment and US infrastructure/data centres.",
+      "impact_zh": "对东亚和东南亚热卷、结构钢及钢板市场可关注中钢内销需求改善与后续出口可报资源；集团总出货回升主要来自内销，11月实际外销环比下降，不能据此判断外销竞争单方面增加。结合12月4日公布的2027年国内盘价、实际出口报价及交期判断竞争空间。若客户为赴美钢结构加工厂，按具体产品、原产地及适用美国关税核算。",
+      "impact_en": "For East and Southeast Asian HRC, structural and plate business, monitor CSC domestic demand and availability of export offers. Domestic volume drove the overall increase while monthly export shipments declined. Evaluate actual export quotes and lead times together with its announced January/Q1 domestic prices. For US-bound downstream fabricators, verify product, origin and applicable tariffs.",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xY3phU1FqSllSeDFyMGxwRnF6NW1HRlFRZUtZQnZwellNX3BvY0Z3VlRYTXdkN1BYUnRKaV8tc2l2NlhVellabWw2eEdWMGpUM2g0eWRDWm9xejV5Wmhlc0tfOWVSeF9LOU9yYzRaX2FXMnZoWmc?oc=5",
       "published_at": "2026-12-02T07:55:00Z",
       "source_published_date": "2026-12-02",
@@ -1769,7 +1744,7 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-05T15:57:04Z",
       "last_seen": "2026-12-05T15:57:04Z",
       "source_excerpt": "China Steel Group's November Shipments Return Above One Million Tons, Driven by Taiwan and U.S. Tech Infrastructure Demand finance.biggo.com",
@@ -1780,6 +1755,16 @@
         "model": "Helsinki-NLP/opus-mt-en-zh",
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-12-05T15:58:19Z"
+      },
+      "evidence_url": "https://www.nownews.com/news/6897504",
+      "coverage": "核对NOWnews 12月2日引述公司及管理层报道，与自由财经12月1日 https://ec.ltn.com.tw/article/breakingnews/5658994 及MoneyDJ12月2日 https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=a3901bf1-355f-4809-9bb2-4eeebd31c190&c=MB06 交叉核对。BigGo原文与公司官网同期集团出货明细尚未取得，依据可读媒体转述记录公司数据及归因，区分实际内外销吨数。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-05T20:37:58Z",
+      "source_translation": {
+        "title_zh": "台湾中钢集团11月出货重返百万吨，台湾及美国科技与基建需求带动",
+        "translated_at": "2026-12-05T20:37:58Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
@@ -2894,6 +2879,74 @@
       "source_translation": {
         "title_zh": "英国钢铁协会呼吁撤回对欧盟钢材的提前CBAM豁免安排",
         "translated_at": "2026-11-30T20:35:22Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
+      "id": "a72420070bfb9cf07a0d",
+      "title_zh": "日本对中韩热镀锌钢板带作出终裁，12月3日起延续29.2%至55.3%反倾销税",
+      "title_en": "Japan sets definitive anti-dumping duties of 29.2%–55.3% on Chinese and Korean hot-dip galvanised steel from 3 December",
+      "title_original": "Japan imposes final anti-dumping duties on hot-dip galvanised steel imports from South Korea, China",
+      "summary_zh": "日本财务省11月27日公告，内阁决定对原产于中国（不含香港、澳门）及韩国的涉案热镀锌钢卷、板及带延续反倾销税。拟12月2日公布政令，终裁期为2026年12月3日至2031年12月2日，税率与8月8日起的临时措施一致。11月20日财务省附件列中国一般税率55.3%，鞍钢、武钢、冠县创盛、天津轧一、宝钢股份、宝钢湛江、本钢浦项冷轧、本钢板材和包钢稀土钢板九家列名生产商50.1%。韩国浦项29.2%，SeAH Coated Metal及Dongkuk Coated Metal各30.6%，其余38.0%。调查参考税号7210.49、7212.30、7225.92及7226.99。日本海关调查说明列明，波纹板、符合条件的合金化热镀锌板（镀层铁含量至少7%）、达到所列镁铝或铝基合金镀层条件的产品排除。特定合金钢另有排除项，最终排除条款及报关细分代码须以12月2日政令及海关文件复核。",
+      "summary_en": "On 27 November Japan’s Ministry of Finance announced a Cabinet decision on in-scope hot-dip galvanised coil, sheet and strip from China excluding Hong Kong and Macao, and from South Korea. The order is scheduled for publication on 2 December. The definitive period runs from 3 December 2026 to 2 December 2031, at the same rates as the provisional measures in place since 8 August. The 20 November official annex lists China at 55.3%, with nine named producers at 50.1%. For Korea it lists POSCO at 29.2%, SeAH Coated Metal and Dongkuk Coated Metal at 30.6%, and other suppliers at 38.0%. The investigated subheadings are 7210.49, 7212.30, 7225.92 and 7226.99. Japan Customs’ investigation scope excludes corrugated steel, qualifying galvannealed products and specified alloy coatings, with further exclusions for certain alloy steels. Check the definitive order for legal scope and codes.",
+      "impact_zh": "日本在途卷板优先核对预计进口申报日、实际生产厂、镀层成分及日本海关税号。对首钢京唐、迁安生产的涉案货物，公开附件未列单独税率，报价暂按中国一般税率55.3%核算，并请日本进口商确认最终规则与具体货物适用性。含硼热镀锌钢可能落入合金钢调查税号，应按成分及镀层规格判断。对8月8日以来缴纳临时税的货物，核查最终结算方式，勿在合同中将临时税和最终税作为两项费用重复计提。",
+      "impact_en": "For Japan-bound flat steel, have the importer confirm expected entry dates, the producer, coating chemistry and the Japanese tariff line. Shougang Jingtang and Qian’an do not appear in the named-producer annex. Budget at the 55.3% residual rate for their in-scope shipments pending the importer’s confirmation. Check boron-bearing products against alloy-steel and coating criteria. Reconcile provisional duties paid since 8 August with the definitive assessment.",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZFNCSWN2Ry1xV3dXRDFOcnZVOTVOMkUtYzBHSHhkdE9UQ0tUWlBwOVZqcEhxc1RKcnZGREZIa1RWUXVkdXhoVmxHSWhMZ1N3SlVEOERSOFA5U01EODJraVBLVS1qTHBuZmFSU3RBRnZiT1F2SC1ZYzU0QXR1OHNYd3l6NHd2TmZ0YjM0SVE0d3dCVHRpSFc2MEpDZUtHNWotamdQUjNQZ043Zlh6cWV0enBqbm1faFo0clNqSUxnSkpBYkJvLVdvZm1QQTVhcFZNTFEySmtoN1Z1Ukk0?oc=5",
+      "published_at": "2026-11-30T11:38:24Z",
+      "source_published_date": "2026-11-30",
+      "source": {
+        "id": "rss",
+        "name": "BigMint",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "贸易救济",
+      "status": "官方核验／内阁决定",
+      "importance": "高",
+      "products": [],
+      "products_en": [],
+      "tags": [
+        "日本",
+        "中国",
+        "韩国",
+        "热镀锌板卷",
+        "反倾销"
+      ],
+      "tags_en": [
+        "Japan",
+        "China",
+        "South Korea",
+        "hot-dip galvanised flat steel",
+        "anti-dumping"
+      ],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-12-01T08:45:27Z",
+      "last_seen": "2026-12-01T08:45:27Z",
+      "source_excerpt": "Japan imposes final anti-dumping duties on hot-dip galvanised steel imports from South Korea, China BigMint",
+      "coverage": "核对日本财务省11月27日终裁公告（日文和英文，https://www.mof.go.jp/english/policy/customs_tariff/traderemedy/20261127-1_e.html）、11月20日企业税率附件（https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_tokusyu/material/20261120/kanb20261120siryo1-1.pdf）、财务省调查摘要（https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_tokusyu/material/20261120/kanb20261120siryo2-2.pdf）及日本海关调查范围和产品排除（https://www.customs.go.jp/english/traderemedy/youyuuaen_e.html）。BigMint可确认报道标题和日期（https://www.bigmint.co/insights/detail/japan-imposes-final-anti-dumping-duties-on-hot-dip-galvanised-steel-imports-from-south-korea-china-813380）。暂行报关细分代码为7210.49-030、7212.30-020、7225.92-930、7226.99-912（https://bbs.naccscenter.com/docs/2026080700041/）。具体最终政令和报关实施文件待按公布版本核对。",
+      "follow_up": "核查日本12月2日政令、12月3日生效的进口申报及企业识别规则。",
+      "evidence_url": "https://www.mof.go.jp/policy/customs_tariff/trade/plan/futou/ka20261127-1.html",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-01T15:20:37Z",
+      "related_sources": [
+        {
+          "name": "SteelRadar",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOREtyNFFQd0N5ZFVXQm52aFgyakx1V1lZYmpSMUpxVFVxLXlZQlYyT1l2aWZQcXJ2VllxY2lPVXJmdUtteS1nU19PVWtrcXV1WmxYZ3B2RjFLTkkzeHlnbU4zWkJmVllrZzRzbG95MHdXbHlmZmtYRFpJeEpkLTF2WlZWQ1p1WGtuQ3VjNnNGSHFkMC1wTERrUk5zbDhPTmxZM1J6WVFEVm4tdmpGQUVkc2E4WDRIZXpENTZJ?oc=5"
+        },
+        {
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wUDgxeXhNU0FGazMzZF9sNE9LQ19pcmFjN3NScVZuSUlrNGRWRFNiRmd2TDNHd08zeFlLNExSWWh6RDVmckFrZVhBQnNhclB4amNsanp6b0JpMnZTWUVvT1o2WkFkTHR1MjJVZUdMdWptajJ0WHc?oc=5"
+        }
+      ],
+      "source_translation": {
+        "title_zh": "日本决定对韩国和中国进口热镀锌钢材征收最终反倾销税",
+        "translated_at": "2026-12-01T15:20:37Z",
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
       }
