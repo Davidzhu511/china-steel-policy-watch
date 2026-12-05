@@ -34,7 +34,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-05T01:25:16Z",
       "last_seen": "2026-12-05T01:25:16Z",
-      "source_excerpt": "Japan Imposes Tariffs of Up to 38% on South Korean Galvanized Steel Sheets, Steel 'Korea-Japan Matchup' Kicks Off in Earnest BigGo Finance"
+      "source_excerpt": "Japan Imposes Tariffs of Up to 38% on South Korean Galvanized Steel Sheets, Steel 'Korea-Japan Matchup' Kicks Off in Earnest BigGo Finance",
+      "machine_translation": {
+        "title_zh": "日本将最高为38%的关税加在韩国的镀锌钢工作表上,钢“韩国-日本配对”踢入“收入最高”",
+        "excerpt_zh": "日本对韩国的镀锌钢工作表征收最高为38%的关税。",
+        "fingerprint": "53dcb1992f91d4665fc95e42c1e523bc268d264d6d0dbb1e7f74a4e8aa368e7b",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-05T01:26:44Z"
+      }
     },
     {
       "id": "50fd897efe32d096b36c",
