@@ -4,19 +4,19 @@
   "model": "gpt-4.1-mini",
   "translation_available": false,
   "analysis_status": "unconfigured",
-  "active_items": 457,
-  "archived_items": 237,
-  "verified_items": 433,
-  "pending_analysis": 24,
+  "active_items": 455,
+  "archived_items": 239,
+  "verified_items": 434,
+  "pending_analysis": 21,
   "pending_translation": 0,
   "blocked_items": 21,
-  "actionable_count": 3,
+  "actionable_count": 0,
   "blocked_count": 21,
   "retry_due_count": 0,
   "next_retry_at": "2026-12-05T08:01:23Z",
   "pending_machine_translation": 0,
   "chinese_title_coverage": 100.0,
-  "oldest_actionable_hours": 4.2,
+  "oldest_actionable_hours": 0,
   "offline_translation": {
     "status": "available",
     "translated": 1,
@@ -24,7 +24,7 @@
     "remaining": 0,
     "attempted_at": "2026-12-05T01:26:44Z"
   },
-  "machine_translated_items": 9,
+  "machine_translated_items": 7,
   "collected_items": 104,
   "processed_items": 1,
   "deferred_items": 0,
@@ -114,5 +114,6 @@
     "官方版本检查 DG TAXUD · CBAM News: HTTPError: 429 Client Error: Too Many Requests for url: https://taxation-customs.ec.europa.eu/document/download",
     "官方版本检查 哥伦比亚官方法规汇总 · L/U型钢铁型材反倾销: ValueError: Refusing a non-public URL"
   ],
-  "translation_updated_at": "2026-12-05T01:26:44Z"
+  "translation_updated_at": "2026-12-05T01:26:44Z",
+  "editorial_updated_at": "2026-12-05T08:00:28Z"
 }
