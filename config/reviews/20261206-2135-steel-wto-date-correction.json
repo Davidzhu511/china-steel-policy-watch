@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-06T20:35:31Z",
+  "translations": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOdlR3RTFya3hRNkllRkNhb05CaUtzS0tINXE0ZUNNZC1acHJTZ2hGSGtHZEJnRVVOUWRMNTZ1YkR6YmFTZnktenZEQldNbk1TT0hJeFN6ZjFNZGlBd2wzb0x6RjNCMURCSHZON0JqenlTTmRsZzJ3dkpMR203ZFdHU1duU1VaYUR4elFSQllRY1FJV0FLRE9BRklKSXhwWV80ZXk1Y0prcy1OR1lxdHk4WlZIU2Rmd3VnaDFhWTZMSHdHMU96YXVoXzdvQk9tMlhMcm55VGR4VzYyRVlYMVBEQUhjUDFIaTVDYXhBVUNfOUJnaUFHWHVnWHZVaHJRakJ0cmktS1RR?oc=5",
+      "published_date": "2026-12-02",
+      "title_original": "EU Proposes Higher Tariffs And Lower Quotas On Steel Imports, And Plans To Renegotiate Its WTO Tariff Commitments",
+      "title_zh": "欧盟提议提高钢材进口关税、削减配额，并计划重新谈判世贸组织关税减让承诺",
+      "translated_at": "2026-12-06T20:35:31Z"
+    }
+  ],
+  "editorial": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOdlR3RTFya3hRNkllRkNhb05CaUtzS0tINXE0ZUNNZC1acHJTZ2hGSGtHZEJnRVVOUWRMNTZ1YkR6YmFTZnktenZEQldNbk1TT0hJeFN6ZjFNZGlBd2wzb0x6RjNCMURCSHZON0JqenlTTmRsZzJ3dkpMR203ZFdHU1duU1VaYUR4elFSQllRY1FJV0FLRE9BRklKSXhwWV80ZXk1Y0prcy1OR1lxdHk4WlZIU2Rmd3VnaDFhWTZMSHdHMU96YXVoXzdvQk9tMlhMcm55VGR4VzYyRVlYMVBEQUhjUDFIaTVDYXhBVUNfOUJnaUFHWHVnWHZVaHJRakJ0cmktS1RR?oc=5",
+      "published_date": "2025-10-16",
+      "match_published_date": "2026-12-02",
+      "reviewed_at": "2026-12-06T20:35:31Z",
+      "category": "配额与关税",
+      "importance": "中",
+      "title_zh": "更正日期：欧盟钢铁配额提案为2025年旧文，现行条例已实施，WTO等值减让撤回期限延至2027年7月1日",
+      "title_en": "Date corrected: October 2025 EU steel proposal superseded; WTO withdrawal period extended to 1 July 2027",
+      "summary_zh": "Legal 500同题Akin文章原标2025年10月16日，Akin官网原稿为2025年10月14日，讨论欧委会当年10月7日的新钢铁措施提案。现行正式条例(EU) 2026/1384已自2026年7月1日实施，年度关税配额总量18,345,922吨，附件I涉案税目货物无可用配额时适用50%超配额税；欧委会说明涵盖30类产品，冰岛、列支敦士登、挪威享有EEA排除，其他双边安排依正式条例执行。旧提案所述季度配额不结转已改变：实施首年未用配额可结转同一年度下一季度，2027年7月1日起由实施法案调整结转规则。第4条第1款熔炼及浇铸国证明要求自2026年10月1日适用。根据WTO货物贸易理事会11月16日至17日会议说明，欧盟按GATT第28条修改特定钢铁产品关税减让的磋商仍在进行，理事会批准将受影响成员可撤回实质等值减让的期限延长六个月至2027年7月1日。欧盟现行配额及关税继续适用。",
+      "summary_en": "The matching Legal 500 article is dated 16 October 2025; Akin’s original is dated 14 October 2025 and discusses the Commission’s proposal of 7 October that year. Regulation (EU) 2026/1384 applies from 1 July 2026, with 18,345,922 tonnes of annual TRQs and a 50% duty where no quota is available for covered Annex I goods. The Commission identifies 30 categories and EEA exclusions for Iceland, Liechtenstein and Norway; other bilateral arrangements follow the adopted text. The earlier no-carry-over proposal changed: unused quota carries forward within the same quota year during the first year, with implementing acts from 1 July 2027 governing subsequent carry-over. The melt-and-pour evidence requirement applies from 1 October 2026. The WTO Goods Council meeting of 16–17 November 2026 approved a six-month extension, until 1 July 2027, for affected members to withdraw substantially equivalent concessions during ongoing GATT Article XXVIII negotiations on EU steel tariffs. Existing EU quotas and duties remain applicable.",
+      "impact_zh": "欧盟热卷、冷轧及镀层板订单须继续依据正式条例附件、实际配额号和清关日剩余配额，与进口商核对原产地及熔炼浇铸证明，DDP合同按实际超配额税风险定价。首年季度结转规则应以正式条例及实际海关额度更新为准；跟踪WTO磋商后的正式国别配额调整，只有颁布并适用的调整才可进入报价与清关安排。",
+      "impact_en": "For EU-bound hot-rolled, cold-rolled and coated flat steel, confirm the current Annex I scope, applicable quota order and available volume on the entry date, plus origin and melt-and-pour evidence. Price DDP exposure against the applicable out-of-quota risk. Apply first-year carry-over under the adopted regulation and actual customs balances. Monitor published country-allocation changes following WTO talks before changing price or clearance assumptions.",
+      "evidence_url": "https://eur-lex.europa.eu/eli/reg/2026/1384/oj",
+      "coverage": "核对Legal 500文章正文及真实日期 https://www.legal500.com/intelligence/global/international-law/eu-proposes-higher-tariffs-and-lower-quotas-on-steel-imports-and-plans-to-renegotiate-its-wto-tariff-commitments ，Akin原始稿件 https://www.akingump.com/en/insights/alerts/eu-proposes-higher-tariffs-and-lower-quotas-on-steel-imports-and-plans-to-renegotiate-its-wto-tariff-commitments ，欧盟正式条例(EU) 2026/1384第2、3、4、14条及附件、欧委会实施说明 https://policy.trade.ec.europa.eu/enforcement-and-protection/protecting-eu-steelmaking_en 、WTO货物理事会11月会议记录 https://www.wto.org/english/news_e/news26_e/good_16nov26_556_e.htm 和其请求文件G/L/1643。将原页面发布日期2025-10-16用于展示，保留队列匹配日期2026-12-02。新发现的WTO官方延期仅指撤回减让的期限。",
+      "status": "旧文日期已核正，现行条例及WTO程序已核验",
+      "follow_up": "继续以现行正式配额、实际余额及后续欧委会公布的调整为准。"
+    }
+  ],
+  "triage": []
+}
