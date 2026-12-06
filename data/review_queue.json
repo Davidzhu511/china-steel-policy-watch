@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T20:57:04Z",
+  "generated_at": "2026-12-06T00:36:40Z",
   "pending_count": 22,
   "actionable_count": 2,
   "blocked_count": 20,
@@ -11,7 +11,7 @@
       "published_at": "2026-12-04T10:44:05Z",
       "title_original": "中国钢铁工业协会：当前行业处于减量发展阶段 自律是必须做好的首要工作",
       "first_seen": "2026-12-05T20:57:04Z",
-      "last_seen": "2026-12-05T20:57:04Z",
+      "last_seen": "2026-12-06T00:36:40Z",
       "source": {
         "id": "rss",
         "name": "凤凰网",
@@ -35,7 +35,7 @@
       "published_at": "2026-11-30T16:06:13Z",
       "title_original": "Steel on the Border: Trade exposure and the implications of UK and EU CBAM for UK Steel",
       "first_seen": "2026-12-05T20:57:04Z",
-      "last_seen": "2026-12-05T20:57:04Z",
+      "last_seen": "2026-12-06T00:36:40Z",
       "source": {
         "id": "rss",
         "name": "Energy & Climate Intelligence Unit | ECIU",
@@ -68,7 +68,7 @@
       "published_at": "2026-11-30T06:08:00Z",
       "title_original": "不仅年年亏损赔钱，还污染环境，为什么中国还要\"死守\"钢铁产业？",
       "first_seen": "2026-12-05T15:57:04Z",
-      "last_seen": "2026-12-05T20:57:04Z",
+      "last_seen": "2026-12-06T00:36:40Z",
       "source": {
         "id": "rss",
         "name": "Sohu",
@@ -98,7 +98,7 @@
       "published_at": "2026-12-04T10:53:32Z",
       "title_original": "Lessons from Baosteel in the smart manufacturing model for industrial plants.",
       "first_seen": "2026-12-04T15:24:05Z",
-      "last_seen": "2026-12-05T20:57:04Z",
+      "last_seen": "2026-12-06T00:36:40Z",
       "source": {
         "id": "rss",
         "name": "Vietnam.vn",
@@ -158,7 +158,7 @@
       "published_at": "2026-12-01T08:00:00Z",
       "title_original": "从钢铁到制造业：欧盟碳关税规则正在改变中国企业的出口竞争逻辑",
       "first_seen": "2026-12-03T08:19:24Z",
-      "last_seen": "2026-12-05T20:57:04Z",
+      "last_seen": "2026-12-06T00:36:40Z",
       "source": {
         "id": "rss",
         "name": "风闻",
@@ -218,7 +218,7 @@
       "published_at": "2026-11-30T09:31:52Z",
       "title_original": "Steel tariffs don’t make a single kilowatt-hour cheaper",
       "first_seen": "2026-11-30T19:45:19Z",
-      "last_seen": "2026-12-05T20:57:04Z",
+      "last_seen": "2026-12-06T00:36:40Z",
       "source": {
         "id": "rss",
         "name": "Steel and Stainless Steel News",
