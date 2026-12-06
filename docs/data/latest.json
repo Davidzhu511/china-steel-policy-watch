@@ -34,7 +34,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-04T21:14:37Z",
       "last_seen": "2026-12-06T20:58:13Z",
-      "source_excerpt": "Japan and South Korea Impose Steel Tariffs Amid China Glut 조선일보"
+      "source_excerpt": "Japan and South Korea Impose Steel Tariffs Amid China Glut 조선일보",
+      "machine_translation": {
+        "title_zh": "日本和韩国在中国泥浆中征收钢铁关税",
+        "excerpt_zh": "日本和韩国在中国泥浆中征收钢铁关税",
+        "fingerprint": "24746c9be76f69821692581beb35b8e866fa6e0174e683e765a2d9dd9a332de1",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-06T21:00:11Z"
+      }
     },
     {
       "id": "50fd897efe32d096b36c-2026-12-04",
@@ -188,7 +196,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-06T20:58:13Z",
       "last_seen": "2026-12-06T20:58:13Z",
-      "source_excerpt": "Steel Still Faces 50% Duties as Washington's New Tariff Plan Tests the EU-US Deal Latin Times"
+      "source_excerpt": "Steel Still Faces 50% Duties as Washington's New Tariff Plan Tests the EU-US Deal Latin Times",
+      "machine_translation": {
+        "title_zh": "钢铁仍然面对50%税 作为华盛顿的新关税计划测试欧盟 - 美国交易",
+        "excerpt_zh": "钢铁仍然面对50%税 作为华盛顿的新关税计划测试 欧盟-美国交易拉丁时报",
+        "fingerprint": "f1698543205d9dcd2ddae613fc69fe1388915d649c165816a08305d73ca0cb0f",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-06T21:00:12Z"
+      }
     },
     {
       "id": "0bd8126e56c38fb1dc82",
