@@ -1,35 +1,10 @@
 {
   "schema_version": 2,
   "generated_at": "2026-12-06T15:58:43Z",
-  "pending_count": 21,
-  "actionable_count": 1,
+  "pending_count": 20,
+  "actionable_count": 0,
   "blocked_count": 20,
-  "items": [
-    {
-      "id": "d548ff019bcac3361163",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOdlR3RTFya3hRNkllRkNhb05CaUtzS0tINXE0ZUNNZC1acHJTZ2hGSGtHZEJnRVVOUWRMNTZ1YkR6YmFTZnktenZEQldNbk1TT0hJeFN6ZjFNZGlBd2wzb0x6RjNCMURCSHZON0JqenlTTmRsZzJ3dkpMR203ZFdHU1duU1VaYUR4elFSQllRY1FJV0FLRE9BRklKSXhwWV80ZXk1Y0prcy1OR1lxdHk4WlZIU2Rmd3VnaDFhWTZMSHdHMU96YXVoXzdvQk9tMlhMcm55VGR4VzYyRVlYMVBEQUhjUDFIaTVDYXhBVUNfOUJnaUFHWHVnWHZVaHJRakJ0cmktS1RR?oc=5",
-      "published_at": "2026-12-02T12:33:28Z",
-      "title_original": "EU Proposes Higher Tariffs And Lower Quotas On Steel Imports, And Plans To Renegotiate Its WTO Tariff Commitments",
-      "first_seen": "2026-12-06T15:58:43Z",
-      "last_seen": "2026-12-06T15:58:43Z",
-      "source": {
-        "id": "rss",
-        "name": "Legal 500",
-        "kind": "news",
-        "official": false
-      },
-      "category": "配额与关税",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-02",
-      "source_excerpt": "EU Proposes Higher Tariffs And Lower Quotas On Steel Imports, And Plans To Renegotiate Its WTO Tariff Commitments Legal 500",
-      "needs_translation": false,
-      "title_zh": "欧盟提议提高钢进口关税和降低配额,并计划重新谈判其世贸组织关税承诺",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "e527d047a04720c0",
-      "related_reviews": []
-    }
-  ],
+  "items": [],
   "blocked_items": [
     {
       "id": "7a57b14c7ef1b89c68c7",
@@ -641,5 +616,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-12-07T20:35:22Z",
-  "work_fingerprint": "82d468c9868dc210f331"
+  "work_fingerprint": "4f53cda18c2baa0c0354"
 }

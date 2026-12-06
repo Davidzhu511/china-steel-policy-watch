@@ -1555,49 +1555,6 @@
       }
     },
     {
-      "id": "d548ff019bcac3361163",
-      "title_zh": "EU Proposes Higher Tariffs And Lower Quotas On Steel Imports, And Plans To Renegotiate Its WTO Tariff Commitments",
-      "title_en": "EU Proposes Higher Tariffs And Lower Quotas On Steel Imports, And Plans To Renegotiate Its WTO Tariff Commitments",
-      "title_original": "EU Proposes Higher Tariffs And Lower Quotas On Steel Imports, And Plans To Renegotiate Its WTO Tariff Commitments",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOdlR3RTFya3hRNkllRkNhb05CaUtzS0tINXE0ZUNNZC1acHJTZ2hGSGtHZEJnRVVOUWRMNTZ1YkR6YmFTZnktenZEQldNbk1TT0hJeFN6ZjFNZGlBd2wzb0x6RjNCMURCSHZON0JqenlTTmRsZzJ3dkpMR203ZFdHU1duU1VaYUR4elFSQllRY1FJV0FLRE9BRklKSXhwWV80ZXk1Y0prcy1OR1lxdHk4WlZIU2Rmd3VnaDFhWTZMSHdHMU96YXVoXzdvQk9tMlhMcm55VGR4VzYyRVlYMVBEQUhjUDFIaTVDYXhBVUNfOUJnaUFHWHVnWHZVaHJRakJ0cmktS1RR?oc=5",
-      "published_at": "2026-12-02T12:33:28Z",
-      "source_published_date": "2026-12-02",
-      "source": {
-        "id": "rss",
-        "name": "Legal 500",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "配额与关税",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-06T15:58:43Z",
-      "last_seen": "2026-12-06T15:58:43Z",
-      "source_excerpt": "EU Proposes Higher Tariffs And Lower Quotas On Steel Imports, And Plans To Renegotiate Its WTO Tariff Commitments Legal 500",
-      "machine_translation": {
-        "title_zh": "欧盟提议提高钢进口关税和降低配额,并计划重新谈判其世贸组织关税承诺",
-        "excerpt_zh": "欧盟提议提高钢进口关税和降低配额,并计划重新谈判其世贸组织关税承诺法律500",
-        "fingerprint": "a5d1f32de88cc712cd026b5b672c9e3bb19e95e28e3df884cb7187df3515fd3f",
-        "model": "Helsinki-NLP/opus-mt-en-zh",
-        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
-        "translated_at": "2026-12-06T16:00:36Z"
-      }
-    },
-    {
       "id": "91421fcb7d16fe098c45",
       "title_zh": "Mysteel：11月24—30日中国钢材对全球发运297.72万吨，环比增21.6%",
       "title_en": "Mysteel: China steel shipments rise to 2.9772 Mt on 24–30 November, up 21.6% on week",
@@ -2928,6 +2885,74 @@
       "source_translation": {
         "title_zh": "英国钢铁协会呼吁撤回对欧盟钢材的提前CBAM豁免安排",
         "translated_at": "2026-11-30T20:35:22Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
+      "id": "a72420070bfb9cf07a0d",
+      "title_zh": "日本对中韩热镀锌钢板带作出终裁，12月3日起延续29.2%至55.3%反倾销税",
+      "title_en": "Japan sets definitive anti-dumping duties of 29.2%–55.3% on Chinese and Korean hot-dip galvanised steel from 3 December",
+      "title_original": "Japan imposes final anti-dumping duties on hot-dip galvanised steel imports from South Korea, China",
+      "summary_zh": "日本财务省11月27日公告，内阁决定对原产于中国（不含香港、澳门）及韩国的涉案热镀锌钢卷、板及带延续反倾销税。拟12月2日公布政令，终裁期为2026年12月3日至2031年12月2日，税率与8月8日起的临时措施一致。11月20日财务省附件列中国一般税率55.3%，鞍钢、武钢、冠县创盛、天津轧一、宝钢股份、宝钢湛江、本钢浦项冷轧、本钢板材和包钢稀土钢板九家列名生产商50.1%。韩国浦项29.2%，SeAH Coated Metal及Dongkuk Coated Metal各30.6%，其余38.0%。调查参考税号7210.49、7212.30、7225.92及7226.99。日本海关调查说明列明，波纹板、符合条件的合金化热镀锌板（镀层铁含量至少7%）、达到所列镁铝或铝基合金镀层条件的产品排除。特定合金钢另有排除项，最终排除条款及报关细分代码须以12月2日政令及海关文件复核。",
+      "summary_en": "On 27 November Japan’s Ministry of Finance announced a Cabinet decision on in-scope hot-dip galvanised coil, sheet and strip from China excluding Hong Kong and Macao, and from South Korea. The order is scheduled for publication on 2 December. The definitive period runs from 3 December 2026 to 2 December 2031, at the same rates as the provisional measures in place since 8 August. The 20 November official annex lists China at 55.3%, with nine named producers at 50.1%. For Korea it lists POSCO at 29.2%, SeAH Coated Metal and Dongkuk Coated Metal at 30.6%, and other suppliers at 38.0%. The investigated subheadings are 7210.49, 7212.30, 7225.92 and 7226.99. Japan Customs’ investigation scope excludes corrugated steel, qualifying galvannealed products and specified alloy coatings, with further exclusions for certain alloy steels. Check the definitive order for legal scope and codes.",
+      "impact_zh": "日本在途卷板优先核对预计进口申报日、实际生产厂、镀层成分及日本海关税号。对首钢京唐、迁安生产的涉案货物，公开附件未列单独税率，报价暂按中国一般税率55.3%核算，并请日本进口商确认最终规则与具体货物适用性。含硼热镀锌钢可能落入合金钢调查税号，应按成分及镀层规格判断。对8月8日以来缴纳临时税的货物，核查最终结算方式，勿在合同中将临时税和最终税作为两项费用重复计提。",
+      "impact_en": "For Japan-bound flat steel, have the importer confirm expected entry dates, the producer, coating chemistry and the Japanese tariff line. Shougang Jingtang and Qian’an do not appear in the named-producer annex. Budget at the 55.3% residual rate for their in-scope shipments pending the importer’s confirmation. Check boron-bearing products against alloy-steel and coating criteria. Reconcile provisional duties paid since 8 August with the definitive assessment.",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZFNCSWN2Ry1xV3dXRDFOcnZVOTVOMkUtYzBHSHhkdE9UQ0tUWlBwOVZqcEhxc1RKcnZGREZIa1RWUXVkdXhoVmxHSWhMZ1N3SlVEOERSOFA5U01EODJraVBLVS1qTHBuZmFSU3RBRnZiT1F2SC1ZYzU0QXR1OHNYd3l6NHd2TmZ0YjM0SVE0d3dCVHRpSFc2MEpDZUtHNWotamdQUjNQZ043Zlh6cWV0enBqbm1faFo0clNqSUxnSkpBYkJvLVdvZm1QQTVhcFZNTFEySmtoN1Z1Ukk0?oc=5",
+      "published_at": "2026-11-30T11:38:24Z",
+      "source_published_date": "2026-11-30",
+      "source": {
+        "id": "rss",
+        "name": "BigMint",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "贸易救济",
+      "status": "官方核验／内阁决定",
+      "importance": "高",
+      "products": [],
+      "products_en": [],
+      "tags": [
+        "日本",
+        "中国",
+        "韩国",
+        "热镀锌板卷",
+        "反倾销"
+      ],
+      "tags_en": [
+        "Japan",
+        "China",
+        "South Korea",
+        "hot-dip galvanised flat steel",
+        "anti-dumping"
+      ],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-12-01T08:45:27Z",
+      "last_seen": "2026-12-01T08:45:27Z",
+      "source_excerpt": "Japan imposes final anti-dumping duties on hot-dip galvanised steel imports from South Korea, China BigMint",
+      "coverage": "核对日本财务省11月27日终裁公告（日文和英文，https://www.mof.go.jp/english/policy/customs_tariff/traderemedy/20261127-1_e.html）、11月20日企业税率附件（https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_tokusyu/material/20261120/kanb20261120siryo1-1.pdf）、财务省调查摘要（https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_tokusyu/material/20261120/kanb20261120siryo2-2.pdf）及日本海关调查范围和产品排除（https://www.customs.go.jp/english/traderemedy/youyuuaen_e.html）。BigMint可确认报道标题和日期（https://www.bigmint.co/insights/detail/japan-imposes-final-anti-dumping-duties-on-hot-dip-galvanised-steel-imports-from-south-korea-china-813380）。暂行报关细分代码为7210.49-030、7212.30-020、7225.92-930、7226.99-912（https://bbs.naccscenter.com/docs/2026080700041/）。具体最终政令和报关实施文件待按公布版本核对。",
+      "follow_up": "核查日本12月2日政令、12月3日生效的进口申报及企业识别规则。",
+      "evidence_url": "https://www.mof.go.jp/policy/customs_tariff/trade/plan/futou/ka20261127-1.html",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-01T15:20:37Z",
+      "related_sources": [
+        {
+          "name": "SteelRadar",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOREtyNFFQd0N5ZFVXQm52aFgyakx1V1lZYmpSMUpxVFVxLXlZQlYyT1l2aWZQcXJ2VllxY2lPVXJmdUtteS1nU19PVWtrcXV1WmxYZ3B2RjFLTkkzeHlnbU4zWkJmVllrZzRzbG95MHdXbHlmZmtYRFpJeEpkLTF2WlZWQ1p1WGtuQ3VjNnNGSHFkMC1wTERrUk5zbDhPTmxZM1J6WVFEVm4tdmpGQUVkc2E4WDRIZXpENTZJ?oc=5"
+        },
+        {
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wUDgxeXhNU0FGazMzZF9sNE9LQ19pcmFjN3NScVZuSUlrNGRWRFNiRmd2TDNHd08zeFlLNExSWWh6RDVmckFrZVhBQnNhclB4amNsanp6b0JpMnZTWUVvT1o2WkFkTHR1MjJVZUdMdWptajJ0WHc?oc=5"
+        }
+      ],
+      "source_translation": {
+        "title_zh": "日本决定对韩国和中国进口热镀锌钢材征收最终反倾销税",
+        "translated_at": "2026-12-01T15:20:37Z",
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
       }
