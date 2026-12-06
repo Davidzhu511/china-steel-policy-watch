@@ -7377,6 +7377,10 @@
         {
           "name": "Energy & Climate Intelligence Unit | ECIU",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQnAwM3hVZmFmaEluZW1veE5NcHJNQkVQRUJkMGIzbjh0M1QtdjNZY1dVMk1BaGFVcjFYLWxBYmZHRjcwRzZXZ0s0T2dsQ2xkdmYzMVljWE5jUU5WR2o0d3NFRnFkNHh4S2F5T3dUT3hnNktNbTFJTkl6OHdSM2lRVlJvNDBHV0lsY3BMaHQzMGRqeUZLT0JMdF9IbTNjRFpRV1NGR0JXcHdFTGg0LTUydGZEbFAxMjRHcW82bg?oc=5"
+        },
+        {
+          "name": "Energy & Climate Intelligence Unit | ECIU",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOalhyN0prcWxadFBCTGNUZmliWlFhSDc0dFd5SWRleEgtY1MtMEs3UzctREd6YWVkbHljT1VyQkVPbzZxR3FRcUV3YnJ2U0hPczVaLVZPQXUtRVVSVGF3MkN6SXRkUFhtaGpjNDNCak41S3ZqcGEtUF8xcUt5cklqdDJ4amtUcE9qaXRVZ2ZoeTZVeko2UzJDdnB1X29NRnFOS25FMEJKc0lvTTgxVXpGblZnc3JueE1MLWFETGNkZGE4X3M?oc=5"
         }
       ]
     },
@@ -10021,6 +10025,10 @@
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-11-30T00:53:29Z"
       },
+      "priority_signal": {
+        "zh": "贸易救济程序 · 待核对",
+        "en": "Trade-remedy procedure · review needed"
+      },
       "review_disposition": "duplicate",
       "review_note_zh": "同为美国A-533-810案第2026-24181号更正。将Meltroll列入终止复审名单并删除与Laxcon关联的误述，已核验主条逐项覆盖。",
       "review_note_en": "",
@@ -10031,10 +10039,6 @@
         "translated_at": "2026-11-30T08:05:04Z",
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
-      },
-      "priority_signal": {
-        "zh": "贸易救济程序 · 待核对",
-        "en": "Trade-remedy procedure · review needed"
       }
     },
     {
@@ -11986,14 +11990,14 @@
       "first_seen": "2026-11-06T14:38:14Z",
       "last_seen": "2026-11-16T16:28:58Z",
       "source_excerpt": "News article 6 November 2026 Commission initiates safeguard investigation into imports of PET resin chemicals Today, the Commission initiated a safeguard investigation to assess whether safeguard measures are needed to protect EU industry from a significant increase in imports of polyethylene terephthalate (PET) resin chemicals. 1 min read",
-      "review_disposition": "excluded",
-      "review_note_zh": "欧委会11月6日正式启动对PET、PTA、MEG等树脂及上游化工原料的保障措施调查；并未对钢铁、钢板或钢管启动新措施。钢铁政策看板排除该化工专案，避免把“保障措施”关键词错误归类为钢铁配额。",
-      "review_note_en": "Outside the steel trade-policy editorial scope; not a new steel regulation.",
-      "review_attempted_at": "2026-11-07",
       "priority_signal": {
         "zh": "贸易救济程序 · 待核对",
         "en": "Trade-remedy procedure · review needed"
-      }
+      },
+      "review_disposition": "excluded",
+      "review_note_zh": "欧委会11月6日正式启动对PET、PTA、MEG等树脂及上游化工原料的保障措施调查；并未对钢铁、钢板或钢管启动新措施。钢铁政策看板排除该化工专案，避免把“保障措施”关键词错误归类为钢铁配额。",
+      "review_note_en": "Outside the steel trade-policy editorial scope; not a new steel regulation.",
+      "review_attempted_at": "2026-11-07"
     },
     {
       "id": "102690e3f2b920c6fae2",
@@ -13879,6 +13883,12 @@
       "coverage": "核对智通财经12月4日同题完整会议通稿转载（含会议主题报告及讨论）和中国冶金报来源的Mysteel同题报道 https://news.mysteel.com/a/26120416/0B8B64BD98E56D6B.html 。未取得富途原页面及中钢协独立官网通稿，已明确协会观点、市场判断及业务推断范围。",
       "review_method": "source_checked",
       "reviewed_at": "2026-12-05T20:37:58Z",
+      "related_sources": [
+        {
+          "name": "凤凰网",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9TN3doOTlXVDB3TWNGOFM1dlFMeVMwM01rV01vT2N2LUw2UTFyU2wwd3dnY2N2V1BMT0Y2RXNUR1JTRlYzM0llRzJBWjk?oc=5"
+        }
+      ],
       "source_translation": {
         "title_zh": "中国钢铁工业协会：当前行业处于减量发展阶段，自律是首要工作",
         "translated_at": "2026-12-05T20:37:58Z",
@@ -14029,7 +14039,18 @@
       "translation_state": "pending",
       "first_seen": "2026-12-05T20:57:04Z",
       "last_seen": "2026-12-06T00:36:40Z",
-      "source_excerpt": "中国钢铁工业协会：当前行业处于减量发展阶段 自律是必须做好的首要工作 凤凰网"
+      "source_excerpt": "中国钢铁工业协会：当前行业处于减量发展阶段 自律是必须做好的首要工作 凤凰网",
+      "review_disposition": "duplicate",
+      "review_note_zh": "同为12月3日上海中钢协钢材市场工作委员会年会通稿。凤凰网刊载智通财经转载，正文所述行业减量发展、出口自律和2027年委员会工作方向与12月5日已核验主条相同。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-06T08:05:52Z",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQzVFWFhfRmNUREZybDZpOVFBVzM1ZzQxNG9nc3JpTWNBS1RBc3Z5QlFuRHJjeHM5aXlXRzVDVEprcWFlbEtoeXZFS1lmMzNDd1ZQOEZkOC1mYmYzVXZGWWpLWjdOZ2RSYTcwYkJJaHN4Q3BTVUFwVHJfemVHSVRLVFA1OGN3YlZNVjNueTJqQW9hOF9zOG9uemhnVXY4WHM0RDZ4TnNQZw?oc=5",
+      "source_translation": {
+        "title_zh": "中国钢铁工业协会：当前行业处于减量发展阶段，行业自律是首要工作",
+        "translated_at": "2026-12-06T08:05:52Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "644dac7146e640d5687d",
@@ -16076,6 +16097,17 @@
         "model": "Helsinki-NLP/opus-mt-en-zh",
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-12-05T20:58:24Z"
+      },
+      "review_disposition": "duplicate",
+      "review_note_zh": "ECIU页面显示原始发布日期11月19日、最新更新日期11月30日。本轮重读PDF表1与11月22日已核验主条一致，英国热卷默认值2.649至3.778吨CO₂e/吨及示例费率9.69英镑/吨CO₂e，测算约26至37英镑/吨。中国热卷欧盟2026和2027情景仍约179及208欧元/吨，未发现本次更新改变这些关键测算。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-06T08:05:52Z",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQnAwM3hVZmFmaEluZW1veE5NcHJNQkVQRUJkMGIzbjh0M1QtdjNZY1dVMk1BaGFVcjFYLWxBYmZHRjcwRzZXZ0s0T2dsQ2xkdmYzMVljWE5jUU5WR2o0d3NFRnFkNHh4S2F5T3dUT3hnNktNbTFJTkl6OHdSM2lRVlJvNDBHV0lsY3BMaHQzMGRqeUZLT0JMdF9IbTNjRFpRV1NGR0JXcHdFTGg0LTUydGZEbFAxMjRHcW82bg?oc=5",
+      "source_translation": {
+        "title_zh": "钢铁与边境贸易：英国钢铁业的贸易敞口及英欧CBAM的影响",
+        "translated_at": "2026-12-06T08:05:52Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
