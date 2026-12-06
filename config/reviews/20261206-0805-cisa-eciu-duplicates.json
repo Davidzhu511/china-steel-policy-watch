@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-06T08:05:52Z",
+  "translations": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9TN3doOTlXVDB3TWNGOFM1dlFMeVMwM01rV01vT2N2LUw2UTFyU2wwd3dnY2N2V1BMT0Y2RXNUR1JTRlYzM0llRzJBWjk?oc=5",
+      "published_date": "2026-12-04",
+      "title_original": "中国钢铁工业协会：当前行业处于减量发展阶段 自律是必须做好的首要工作",
+      "title_zh": "中国钢铁工业协会：当前行业处于减量发展阶段，行业自律是首要工作",
+      "translated_at": "2026-12-06T08:05:52Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOalhyN0prcWxadFBCTGNUZmliWlFhSDc0dFd5SWRleEgtY1MtMEs3UzctREd6YWVkbHljT1VyQkVPbzZxR3FRcUV3YnJ2U0hPczVaLVZPQXUtRVVSVGF3MkN6SXRkUFhtaGpjNDNCak41S3ZqcGEtUF8xcUt5cklqdDJ4amtUcE9qaXRVZ2ZoeTZVeko2UzJDdnB1X29NRnFOS25FMEJKc0lvTTgxVXpGblZnc3JueE1MLWFETGNkZGE4X3M?oc=5",
+      "published_date": "2026-11-30",
+      "title_original": "Steel on the Border: Trade exposure and the implications of UK and EU CBAM for UK Steel",
+      "title_zh": "钢铁与边境贸易：英国钢铁业的贸易敞口及英欧CBAM的影响",
+      "translated_at": "2026-12-06T08:05:52Z"
+    }
+  ],
+  "triage": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9TN3doOTlXVDB3TWNGOFM1dlFMeVMwM01rV01vT2N2LUw2UTFyU2wwd3dnY2N2V1BMT0Y2RXNUR1JTRlYzM0llRzJBWjk?oc=5",
+      "published_date": "2026-12-04",
+      "decision": "duplicate",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQzVFWFhfRmNUREZybDZpOVFBVzM1ZzQxNG9nc3JpTWNBS1RBc3Z5QlFuRHJjeHM5aXlXRzVDVEprcWFlbEtoeXZFS1lmMzNDd1ZQOEZkOC1mYmYzVXZGWWpLWjdOZ2RSYTcwYkJJaHN4Q3BTVUFwVHJfemVHSVRLVFA1OGN3YlZNVjNueTJqQW9hOF9zOG9uemhnVXY4WHM0RDZ4TnNQZw?oc=5",
+      "attempted_at": "2026-12-06T08:05:52Z",
+      "reason_zh": "同为12月3日上海中钢协钢材市场工作委员会年会通稿。凤凰网刊载智通财经转载，正文所述行业减量发展、出口自律和2027年委员会工作方向与12月5日已核验主条相同。",
+      "coverage": "核读凤凰网12月4日原文及其注明来自中国钢铁工业协会微信公众号的完整通稿转载，并对照中国冶金报来源的Mysteel报道（https://news.mysteel.com/a/26120416/0B8B64BD98E56D6B.html）及已核验主条。未取得协会官网独立文章链接，未发现新增强制性措施或具体执行日期。",
+      "evidence_url": "https://feng.ifeng.com/c/8yaPXZM6SdA"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOalhyN0prcWxadFBCTGNUZmliWlFhSDc0dFd5SWRleEgtY1MtMEs3UzctREd6YWVkbHljT1VyQkVPbzZxR3FRcUV3YnJ2U0hPczVaLVZPQXUtRVVSVGF3MkN6SXRkUFhtaGpjNDNCak41S3ZqcGEtUF8xcUt5cklqdDJ4amtUcE9qaXRVZ2ZoeTZVeko2UzJDdnB1X29NRnFOS25FMEJKc0lvTTgxVXpGblZnc3JueE1MLWFETGNkZGE4X3M?oc=5",
+      "published_date": "2026-11-30",
+      "decision": "duplicate",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQnAwM3hVZmFmaEluZW1veE5NcHJNQkVQRUJkMGIzbjh0M1QtdjNZY1dVMk1BaGFVcjFYLWxBYmZHRjcwRzZXZ0s0T2dsQ2xkdmYzMVljWE5jUU5WR2o0d3NFRnFkNHh4S2F5T3dUT3hnNktNbTFJTkl6OHdSM2lRVlJvNDBHV0lsY3BMaHQzMGRqeUZLT0JMdF9IbTNjRFpRV1NGR0JXcHdFTGg0LTUydGZEbFAxMjRHcW82bg?oc=5",
+      "attempted_at": "2026-12-06T08:05:52Z",
+      "reason_zh": "ECIU页面显示原始发布日期11月19日、最新更新日期11月30日。本轮重读PDF表1与11月22日已核验主条一致，英国热卷默认值2.649至3.778吨CO₂e/吨及示例费率9.69英镑/吨CO₂e，测算约26至37英镑/吨。中国热卷欧盟2026和2027情景仍约179及208欧元/吨，未发现本次更新改变这些关键测算。",
+      "coverage": "核对ECIU报告页面、PDF第2.2.1节和表1（https://ca1-eci.edcdn.com/Steel-on-the-Border.pdf?v=1795089697），与已合并PR #133中的既有主条比对。来源未提供逐项更新日志，未将11月30日页面更新视为独立新报告或新政策。",
+      "evidence_url": "https://eciu.net/analysis/reports/2026/steel-on-the-border-trade-exposure-and-the-implications-of-uk-and-eu-cbam-for-uk-steel"
+    }
+  ]
+}
