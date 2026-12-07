@@ -1,59 +1,10 @@
 {
   "schema_version": 2,
   "generated_at": "2026-12-07T00:42:05Z",
-  "pending_count": 22,
-  "actionable_count": 2,
+  "pending_count": 20,
+  "actionable_count": 0,
   "blocked_count": 20,
-  "items": [
-    {
-      "id": "4ffbefccc57ecbd515dc",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqSlIyUS1xdXVuTkdhQXg3RDRGM055LTN2Qlo0UzA5NEZaeU4tQTk2NVI1NWVYRVpWVktpdElYYkZxMFhaUDcwNjl6cHdURXdYSVRrdDBtSTdWSEtMclRaUVVQNzdKYXhLNkc0SmR3?oc=5",
-      "published_at": "2026-12-04T16:12:39Z",
-      "title_original": "Steel Still Faces 50% Duties as Washington's New Tariff Plan Tests the EU-US Deal",
-      "first_seen": "2026-12-06T20:58:13Z",
-      "last_seen": "2026-12-07T00:42:05Z",
-      "source": {
-        "id": "rss",
-        "name": "Latin Times",
-        "kind": "news",
-        "official": false
-      },
-      "category": "配额与关税",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-04",
-      "source_excerpt": "Steel Still Faces 50% Duties as Washington's New Tariff Plan Tests the EU-US Deal Latin Times",
-      "needs_translation": false,
-      "title_zh": "钢铁仍然面对50%税 作为华盛顿的新关税计划测试欧盟 - 美国交易",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "8d67298ca7335331",
-      "related_reviews": []
-    },
-    {
-      "id": "50fd897efe32d096b36c",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcmZpTlcxLUJPQTlGY2hTeDlvWC1MdFZSQ05nODJzRGg2T2pPZlk2THZKVGwyVWFVTFJBQngwZnBaRmpjM05tc1dXSFRON0JSNGdwb2p1VW5kRUpCc2FJX2J0QV93by1DVjhmMlpsUHZmbzUzUUNvTlRrRjktWDVfbVdHS1g1VHpU?oc=5",
-      "published_at": "2026-12-05T08:53:57Z",
-      "title_original": "Japan and South Korea Impose Steel Tariffs Amid China Glut",
-      "first_seen": "2026-12-04T21:14:37Z",
-      "last_seen": "2026-12-07T00:42:05Z",
-      "source": {
-        "id": "rss",
-        "name": "조선일보",
-        "kind": "news",
-        "official": false
-      },
-      "category": "配额与关税",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-05",
-      "source_excerpt": "Japan and South Korea Impose Steel Tariffs Amid China Glut 조선일보",
-      "needs_translation": false,
-      "title_zh": "日本和韩国在中国泥浆中征收钢铁关税",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "42312c84f9f8bc45",
-      "related_reviews": []
-    }
-  ],
+  "items": [],
   "blocked_items": [
     {
       "id": "7a57b14c7ef1b89c68c7",
@@ -665,5 +616,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-12-07T20:35:22Z",
-  "work_fingerprint": "49f2cf67190a07d17c7b"
+  "work_fingerprint": "4f53cda18c2baa0c0354"
 }

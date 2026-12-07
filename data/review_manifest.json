@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "generated_at": "2026-12-07T00:42:05Z",
-  "updated_at": "2026-12-07T00:42:58Z",
-  "work_fingerprint": "49f2cf67190a07d17c7b",
-  "actionable_count": 2,
+  "updated_at": "2026-12-07T08:04:41Z",
+  "work_fingerprint": "4f53cda18c2baa0c0354",
+  "actionable_count": 0,
   "blocked_count": 20,
   "retry_due_count": 0,
   "next_retry_at": "2026-12-07T20:35:22Z",
   "pending_translation": 0,
   "pending_machine_translation": 0,
   "chinese_title_coverage": 100.0,
-  "oldest_actionable_hours": 51.5,
+  "oldest_actionable_hours": 0,
   "queue_path": "data/review_queue.json",
   "batch_path": "config/reviews/"
 }
