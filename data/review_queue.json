@@ -643,8 +643,39 @@
       "retry_policy": "manual"
     }
   ],
-  "retry_items": [],
-  "retry_due_count": 0,
-  "next_retry_at": "2026-12-07T20:35:22Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "retry_items": [
+    {
+      "id": "9fd198c5d1d2167aeef0",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNS0NLNkZCUlRzbVB5Nk9OMGwtQnhmVXVKdjBOM0llanU3ME1FSmtmLWRXZk9aTDY5OV9MR0QyNmVjd080VGdwWVV1bGdMX1czWXJaSXF3SDJBM0p5Y0tiWDhabzFVRmN3QVF1bDFuMnY1QmREWmhib0NHajBESjR0ag?oc=5",
+      "published_at": "2026-11-30T09:31:52Z",
+      "title_original": "Steel tariffs don’t make a single kilowatt-hour cheaper",
+      "first_seen": "2026-11-30T19:45:19Z",
+      "last_seen": "2026-12-07T00:42:05Z",
+      "source": {
+        "id": "rss",
+        "name": "Steel and Stainless Steel News",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "review_disposition": "blocked",
+      "review_note_zh": "只取得RSS及聚合页索引标题。检索发布站、标题及关键词，未取得可归属于本条的正文或原始数据，保留待核验。",
+      "review_evidence_url": "https://www.geopoliticsalpha.com/trump-tracker",
+      "review_coverage": "核对聚合页索引、发布站入口及同题检索，证据范围为标题。",
+      "published_date": "2026-11-30",
+      "source_excerpt": "Steel tariffs don’t make a single kilowatt-hour cheaper Steel and Stainless Steel News",
+      "needs_translation": false,
+      "title_zh": "钢材关税无法让任何一千瓦时电变便宜",
+      "review_attempted_at": "2026-11-30T20:35:22Z",
+      "evidence_fingerprint": "9c27ca2c0d229c5e",
+      "related_reviews": [],
+      "retry_after": "2026-12-07T20:35:22.000Z",
+      "retry_policy": "scheduled"
+    }
+  ],
+  "retry_due_count": 1,
+  "next_retry_at": "2026-12-09T08:02:19Z",
+  "work_fingerprint": "f2a86d5609d00feaf79e"
 }
