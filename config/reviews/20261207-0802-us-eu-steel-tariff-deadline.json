@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-07T08:02:21Z",
+  "translations": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqSlIyUS1xdXVuTkdhQXg3RDRGM055LTN2Qlo0UzA5NEZaeU4tQTk2NVI1NWVYRVpWVktpdElYYkZxMFhaUDcwNjl6cHdURXdYSVRrdDBtSTdWSEtMclRaUVVQNzdKYXhLNkc0SmR3?oc=5",
+      "published_date": "2026-12-04",
+      "title_original": "Steel Still Faces 50% Duties as Washington's New Tariff Plan Tests the EU-US Deal",
+      "title_zh": "美国钢材关税仍为50%，美方新关税提案考验欧盟与美国贸易协议",
+      "translated_at": "2026-12-07T08:02:21Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcmZpTlcxLUJPQTlGY2hTeDlvWC1MdFZSQ05nODJzRGg2T2pPZlk2THZKVGwyVWFVTFJBQngwZnBaRmpjM05tc1dXSFRON0JSNGdwb2p1VW5kRUpCc2FJX2J0QV93by1DVjhmMlpsUHZmbzUzUUNvTlRrRjktWDVfbVdHS1g1VHpU?oc=5",
+      "published_date": "2026-12-05",
+      "title_original": "Japan and South Korea Impose Steel Tariffs Amid China Glut",
+      "title_zh": "中国钢铁供应过剩背景下，日本和韩国相继征收钢材关税",
+      "translated_at": "2026-12-07T08:02:21Z"
+    }
+  ],
+  "editorial": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqSlIyUS1xdXVuTkdhQXg3RDRGM055LTN2Qlo0UzA5NEZaeU4tQTk2NVI1NWVYRVpWVktpdElYYkZxMFhaUDcwNjl6cHdURXdYSVRrdDBtSTdWSEtMclRaUVVQNzdKYXhLNkc0SmR3?oc=5",
+      "published_date": "2026-12-04",
+      "reviewed_at": "2026-12-07T08:02:21Z",
+      "title_zh": "美国对欧301提案正式刊登，拟排除已适用232钢材，欧盟12月31日迎衍生品减税节点",
+      "title_en": "US Section 301 notice retains proposed Section 232 steel exemptions as EU derivative-tariff deadline approaches",
+      "summary_zh": "美国12月3日正式刊登对欧盟产能过剩301调查认定和拟议措施（FR 2026-24543）。与11月25日预公布相比，税率方案未变。欧盟货物通常拟适用15%，扣除最惠国和既有301税率。若磋商及承诺结果被认为不足，另考虑最高20%、扣除已有301税率的方案。拟排除已适用232税的钢、铝、铜及相关钢铝衍生品、列明车辆和零部件等，另有HTSUS附件以及部分球团矿等排除。书面意见USTR-2026-0730及听证申请USTR-2026-0741均于2027年1月5日截止，1月25日10时（华盛顿当地时间）开始听证。拟议措施尚无起征日期。现行232自2026年4月6日起按所列货物全额海关价值计算，核心钢材及特定衍生品50%，部分衍生品25%，部分机械设备另有适用优惠及临时安排，需按最新HTSUS核实。欧盟条例(EU)2026/1455第3条第2款规定，若截至12月31日美国对欧盟原产钢铝衍生品关税仍高于15%，欧委会可通过实施法暂停附件I所列CN第72、73、76章美国原产货物的关税优惠。欧洲议会贸易委员会12月1日议程列出欧委会报告事项，S&D党团12月2日声明称听取报告后仍担忧降税进展，委员会主席Lange计划1月26日会同利益相关方评估。此为政策进展而非已实施的新增欧盟关税。",
+      "summary_en": "The 3 December Federal Register notice (2026-24543) confirms the EU manufacturing-overcapacity Section 301 determination and proposal announced on 25 November. It retains a proposed 15% rate net of MFN and existing Section 301 duties, or an alternative of up to 20% net of existing Section 301 duties if consultations are inadequate. Goods already subject to Section 232, including covered steel, aluminium and copper articles and steel/aluminium derivatives, plus specified vehicles and other exclusions, are proposed to be exempt. Written comments (USTR-2026-0730) and hearing requests (USTR-2026-0741) are due 5 January 2027. Hearings start at 10 a.m. Washington time on 25 January. No effective date for the new duty is set. Current Section 232 rules generally apply to full customs value for covered goods, with core steel at 50%, certain derivatives at 25%, and special tiers for some equipment. Under Article 3(2) of EU Regulation 2026/1455, if US tariffs on EU steel and aluminium derivatives still exceed 15% on 31 December, the Commission may adopt an implementing act suspending preferences for Annex I goods from the US in CN chapters 72, 73 and 76. INTA scheduled the Commission report on 1 December. On 2 December the S&D group expressed concern after the report, and Chair Lange announced a 26 January review with stakeholders.",
+      "impact_zh": "中国钢厂向欧洲供应热卷、汽车板、镀锌板或机械制造用钢时，可请有美国终端业务的欧洲客户明确最终制品HTSUS、原产地和熔炼浇铸证明，按现行232等措施复算到岸成本。此前预估钢铝衍生品仅按金属含量征税的项目需用现行计税口径核查。现有对欧中国原产钢材报价不因本项欧盟对美措施自动改变。12月31日观察美方减税进展及欧盟后续实施法；如生效再评估美国产钢材与制品对欧供货及欧洲下游出口订单的竞争变化。",
+      "impact_en": "For Chinese HRC, automotive sheet, coated steel and machinery-grade sales to EU customers with US exposure, confirm final-product HTSUS classifications, origin and melt-and-pour documentation with the customer. Review any estimates that still assess Section 232 solely on metal content and calculate landed costs under current rules. No automatic change follows for Chinese-origin imports into the EU. Monitor the 31 December milestone and subsequent implementing acts before adjusting assumptions for US-origin competition in Europe and European downstream export demand.",
+      "evidence_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/html/2026-24543.htm",
+      "coverage": "核对Latin Times 12月4日可检索正文（https://www.latintimes.com/us-proposes-tariff-eu-goods-602116）、美国12月3日公报第V至VIII节及附件说明、11月25日已核验主条。核对欧盟2026/1455第1、3、5条（https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32026R1455）、欧洲议会INTA官方议程第9项（https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iCmOj/INTA-OJ-2026-11-30-1/INTA-OJ-2026-11-30-1_en.pdf）、12月2日S&D原声明（https://socialistsanddemocrats.eu/newsroom/deadline-approaches-us-tariffs-steel-and-aluminium-derivatives-remain-too-high）。欧委会报告完整独立文稿未找到，党团判断按原声明归因。现行232另交叉核对美国第11021号总统公告（https://www.govinfo.gov/content/pkg/FR-2026-04-09/pdf/2026-06960.pdf）、6月1日公告（https://www.whitehouse.gov/presidential-actions/2026/06/further-adjusting-the-tariff-regimes-for-imports-of-aluminum-steel-and-copper-into-the-united-states/）及欧委会市场准入数据库（https://trade.ec.europa.eu/access-to-markets/ga/barriers/details?barrier_id=14162）。报道的2025年金属含量计税口径已按2026年公告校正。未逐一审查拟议附件税号或认定任何新的优惠暂停。",
+      "status": "官方核验／征求意见及欧盟年末条件",
+      "category": "配额与关税",
+      "importance": "高",
+      "tags": [
+        "美国",
+        "欧盟",
+        "301",
+        "232",
+        "钢铝衍生品",
+        "关税"
+      ],
+      "tags_en": [
+        "US",
+        "EU",
+        "Section 301",
+        "Section 232",
+        "steel derivatives",
+        "tariffs"
+      ],
+      "follow_up": "12月31日检查美方对欧盟钢铝衍生品税率及欧盟实施法，1月5日意见截止，1月25日美方听证及1月26日欧洲议会评估。"
+    }
+  ],
+  "triage": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcmZpTlcxLUJPQTlGY2hTeDlvWC1MdFZSQ05nODJzRGg2T2pPZlk2THZKVGwyVWFVTFJBQngwZnBaRmpjM05tc1dXSFRON0JSNGdwb2p1VW5kRUpCc2FJX2J0QV93by1DVjhmMlpsUHZmbzUzUUNvTlRrRjktWDVfbVdHS1g1VHpU?oc=5",
+      "published_date": "2026-12-05",
+      "decision": "duplicate",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZFNCSWN2Ry1xV3dXRDFOcnZVOTVOMkUtYzBHSHhkdE9UQ0tUWlBwOVZqcEhxc1RKcnZGREZIa1RWUXVkdXhoVmxHSWhMZ1N3SlVEOERSOFA5U01EODJraVBLVS1qTHBuZmFSU3RBRnZiT1F2SC1ZYzU0QXR1OHNYd3l6NHd2TmZ0YjM0SVE0d3dCVHRpSFc2MEpDZUtHNWotamdQUjNQZ043Zlh6cWV0enBqbm1faFo0clNqSUxnSkpBYkJvLVdvZm1QQTVhcFZNTFEySmtoN1Z1Ukk0?oc=5",
+      "attempted_at": "2026-12-07T08:02:21Z",
+      "reason_zh": "与12月5日已核验的《朝鲜日报》同一报道原始RSS URL，标题及队列发布日期更新为12月5日。本次公开韩文原文仍讨论日本自12月3日对中韩热镀锌板终裁征税，以及韩国此前对日本热轧板措施。没有新的生效税率或批准的价格承诺；关联既有独立核验主条，并保留上一版本12月4日对应的第365号政令及退税程序研判。",
+      "coverage": "核对朝鲜日报英文页面新标题及韩文原文更新信息（https://www.chosun.com/economy/industry-company/2026/12/05/FBTC7NEM7FDG5JVFR7HKYQ4KGQ/），与12月5日已核验批次和日本海关现行税率交叉核对。韩国此前热卷措施及关于后续价格承诺的媒体讨论在旧版报道已有；没有确认新的日本价格承诺程序或豁免。",
+      "evidence_url": "https://www.customs.go.jp/tokusyu/kazeikamotsu_index.htm"
+    }
+  ]
+}
