@@ -34,7 +34,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-07T20:15:56Z",
       "last_seen": "2026-12-07T20:15:56Z",
-      "source_excerpt": "MOL charters out capesize newbuilding for Chinese steel group’s Simandou exports TradeWinds News"
+      "source_excerpt": "MOL charters out capesize newbuilding for Chinese steel group’s Simandou exports TradeWinds News",
+      "machine_translation": {
+        "title_zh": "中国钢铁集团Simandou出口新建筑的租约",
+        "excerpt_zh": "中国钢铁集团的Simandou出口新建筑的MOL包机",
+        "fingerprint": "fb968fb81c80ad975ac6e21415ffcf0c5c3d81c75d72661244c61c4c316ed9dd",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-07T20:17:55Z"
+      }
     },
     {
       "id": "db3f0ab78de17277b1ec",
@@ -69,7 +77,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-07T20:15:56Z",
       "last_seen": "2026-12-07T20:15:56Z",
-      "source_excerpt": "CBAM 2027: who is accounting for the risks and rewards? Construction News"
+      "source_excerpt": "CBAM 2027: who is accounting for the risks and rewards? Construction News",
+      "machine_translation": {
+        "title_zh": "CBAM 2027:谁负责风险和回报?",
+        "excerpt_zh": "CBAM 2027:谁负责风险和回报?",
+        "fingerprint": "5b9923f0e715a535b9d963d44f1566774b09d90a2441d66ad4f74135f7ccbf5b",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-07T20:17:56Z"
+      }
     },
     {
       "id": "91a0294b6b41c5edf715",
@@ -104,7 +120,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-07T20:15:56Z",
       "last_seen": "2026-12-07T20:15:56Z",
-      "source_excerpt": "Taiwan's China Steel Wins Anti-Dumping Petition; Taiwan's Finance Ministry Opens Investigation into South Korean, Chinese Cold-Rolled Steel BigGo Finance"
+      "source_excerpt": "Taiwan's China Steel Wins Anti-Dumping Petition; Taiwan's Finance Ministry Opens Investigation into South Korean, Chinese Cold-Rolled Steel BigGo Finance",
+      "machine_translation": {
+        "title_zh": "台湾的中国钢赢得反倾销请愿;台湾财政部对韩国、中国冷轧钢开放调查",
+        "excerpt_zh": "台湾的中国钢赢得反倾销请愿;台湾财政部对韩国、中国的冷轧钢 BigGo金融开放调查",
+        "fingerprint": "776584717b07b3cc434299ff703962d0efe71fa57aabdbc28b29e8a51ccbc557",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-07T20:17:58Z"
+      }
     },
     {
       "id": "f5061b9140d20320e1f9",
@@ -139,7 +163,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-07T20:15:56Z",
       "last_seen": "2026-12-07T20:15:56Z",
-      "source_excerpt": "SMM Steel | MOL charters out capesize newbuilding for Baowu's Simandou iron ore exports Shanghai Metals Market"
+      "source_excerpt": "SMM Steel | MOL charters out capesize newbuilding for Baowu's Simandou iron ore exports Shanghai Metals Market",
+      "machine_translation": {
+        "title_zh": "SMM 钢铁 MOL 包租了新建筑,供Baowu的Simandou铁矿石出口",
+        "excerpt_zh": "SMM 钢铁 MOL 包租了新建筑 供保武的锡曼杜铁矿石出口 上海金属市场",
+        "fingerprint": "8b17e7efac2653e8c643363e7e9e5cd93e8afc43389f7894a5afe3b54a547563",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-07T20:17:59Z"
+      }
     },
     {
       "id": "3aecd07d3197a04dd12d",
@@ -174,7 +206,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-07T20:15:56Z",
       "last_seen": "2026-12-07T20:15:56Z",
-      "source_excerpt": "Uzbekistan signs memorandum with China's Shanghai Haitai Steel Tube Trend News Agency"
+      "source_excerpt": "Uzbekistan signs memorandum with China's Shanghai Haitai Steel Tube Trend News Agency",
+      "machine_translation": {
+        "title_zh": "乌兹别克斯坦与中国上海钢管签署备忘录",
+        "excerpt_zh": "乌兹别克斯坦与中国上海钢铁网新闻社签署备忘录",
+        "fingerprint": "d0189e48ab44bd716d27f84d29e890a53671472f505da402878f4dfa358db6f8",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-07T20:17:59Z"
+      }
     },
     {
       "id": "ace568397654a2b5d9a2",
@@ -209,7 +249,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-07T20:15:56Z",
       "last_seen": "2026-12-07T20:15:56Z",
-      "source_excerpt": "REIDsteel in Christchurch calls for tariffs after AFC Bournemouth steel decision Yahoo News UK"
+      "source_excerpt": "REIDsteel in Christchurch calls for tariffs after AFC Bournemouth steel decision Yahoo News UK",
+      "machine_translation": {
+        "title_zh": "ReIDsteel in Christchurch 在AFC 伯恩茅斯钢铁决定后 要求关税",
+        "excerpt_zh": "英国雅虎新闻(Yahoo News United Kingdom)决定后,",
+        "fingerprint": "e55c5638f6446d45ddabd7d4bf8210f06a056b56e0ea6782b55a1ff93e06d0ec",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-07T20:18:01Z"
+      }
     },
     {
       "id": "bd5814c6acacd51f5063",
@@ -665,7 +713,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-07T20:15:56Z",
       "last_seen": "2026-12-07T20:15:56Z",
-      "source_excerpt": "Quota expectations drive finished products and raw materials to rise in tandem, steel mill profits slightly recover [SMM Analysis] Shanghai Metals Market"
+      "source_excerpt": "Quota expectations drive finished products and raw materials to rise in tandem, steel mill profits slightly recover [SMM Analysis] Shanghai Metals Market",
+      "machine_translation": {
+        "title_zh": "配额预期促使制成品和原材料同步增长,钢厂的利润略有恢复[SMM 分析]",
+        "excerpt_zh": "配额预期促使制成品和原材料同步增长,钢厂的利润略有回升[SMM 上海金属市场",
+        "fingerprint": "963708622059ffe61208fe65a7dde0c7b2f43ebcc10776223e7c3c8567eba733",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-07T20:18:02Z"
+      }
     },
     {
       "id": "04f5efb60b5c7b2b2fda",
