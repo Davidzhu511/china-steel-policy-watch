@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T20:58:13Z",
-  "updated_at": "2026-12-06T21:00:12Z",
+  "generated_at": "2026-12-07T00:42:05Z",
+  "updated_at": "2026-12-07T00:42:58Z",
   "work_fingerprint": "49f2cf67190a07d17c7b",
   "actionable_count": 2,
   "blocked_count": 20,
@@ -10,7 +10,7 @@
   "pending_translation": 0,
   "pending_machine_translation": 0,
   "chinese_title_coverage": 100.0,
-  "oldest_actionable_hours": 47.8,
+  "oldest_actionable_hours": 51.5,
   "queue_path": "data/review_queue.json",
   "batch_path": "config/reviews/"
 }
