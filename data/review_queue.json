@@ -1,34 +1,11 @@
 {
   "schema_version": 2,
   "generated_at": "2026-12-07T20:15:56Z",
-  "pending_count": 28,
-  "actionable_count": 8,
-  "blocked_count": 20,
-  "items": [
-    {
-      "id": "406362f5a49cac2d7d57",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUENNTDExdXNtY2M4UWdrNkxrX1hnT1RidV8wWUhmcmMyWEtTbkpkbnVkdFFoSDVzOW9KTEg1X0pub0EyTkZwQ2xkR1pYb0FrSkl3MWxxUGVPYTdSQkpJTFFHM0gzYWpWeWkzMzhWYTRLTFJuSXd5eDd3WkdqVXdWRnc5VkF3bFZfOC05dWdiTk5LdWFvMm9mdVlHYVRDYVdnVFFCemgzWTFBNVhuNTNtaC1ScWpTdHVkbF9hSW9OQTJaY2hQMUNLTkNSWQ?oc=5",
-      "published_at": "2026-12-07T15:00:00Z",
-      "title_original": "MOL charters out capesize newbuilding for Chinese steel group’s Simandou exports",
-      "first_seen": "2026-12-07T20:15:56Z",
-      "last_seen": "2026-12-07T20:15:56Z",
-      "source": {
-        "id": "rss",
-        "name": "TradeWinds News",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-07",
-      "source_excerpt": "MOL charters out capesize newbuilding for Chinese steel group’s Simandou exports TradeWinds News",
-      "needs_translation": false,
-      "title_zh": "中国钢铁集团Simandou出口新建筑的租约",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "469de8ee09babc79",
-      "related_reviews": []
-    },
+  "pending_count": 21,
+  "actionable_count": 0,
+  "blocked_count": 21,
+  "items": [],
+  "blocked_items": [
     {
       "id": "db3f0ab78de17277b1ec",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRkdhc3FUQ1F6RjFZTHlVdnRLUlBCOWFaTEhlby10VjNMcl9UZmFmRGV2ZHA3UXJBcE5SSmdvUm5JMk1DMWRORkV4cFRudnU3cE1uTThUNlZaN1loX1NBVmJYWWZYOVlxSV9QSmtKWjZMY0pZWWhBVHJhbXJORHlKbEZ1SW9maDNtd0M4Q1V4QXdLRWNxaHVTSlVQdDJBbVlKazhDdmFlMmRHQTZTWDhSaE96dUYwUEtqNGRXXzhHWFh0akxEUG4w?oc=5",
@@ -45,160 +22,20 @@
       "category": "碳与环保",
       "importance": "中",
       "translation_state": "pending",
+      "review_disposition": "blocked",
+      "review_note_zh": "Construction News同题公开索引只提供标题，原文订阅/访问限制，未获正文；不能据题判定2027年CBAM新规则、风险承担主体、适用产品或测算。稳定付费墙，待获得授权正文或新公开证据后复查。",
+      "review_evidence_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRkdhc3FUQ1F6RjFZTHlVdnRLUlBCOWFaTEhlby10VjNMcl9UZmFmRGV2ZHA3UXJBcE5SSmdvUm5JMk1DMWRORkV4cFRudnU3cE1uTThUNlZaN1loX1NBVmJYWWZYOVlxSV9QSmtKWjZMY0pZWWhBVHJhbXJORHlKbEZ1SW9maDNtd0M4Q1V4QXdLRWNxaHVTSlVQdDJBbVlKazhDdmFlMmRHQTZTWDhSaE96dUYwUEtqNGRXXzhHWFh0akxEUG4w?oc=5",
+      "review_coverage": "检索精确标题、Construction News及公开聚合索引；原文受限，仅核对标题。既有英国HMRC CBAM指南不能证明本文内容或其政策辖区。",
       "published_date": "2026-12-07",
       "source_excerpt": "CBAM 2027: who is accounting for the risks and rewards? Construction News",
       "needs_translation": false,
-      "title_zh": "CBAM 2027:谁负责风险和回报?",
-      "review_attempted_at": "",
+      "title_zh": "2027年CBAM：谁在核算风险与收益？",
+      "review_attempted_at": "2026-12-07T20:31:25Z",
       "evidence_fingerprint": "11493314c6b2adbb",
-      "related_reviews": []
+      "related_reviews": [],
+      "retry_after": "2026-12-14T20:31:25.000Z",
+      "retry_policy": "manual"
     },
-    {
-      "id": "91a0294b6b41c5edf715",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xWVVNWXRILS1kNFBlRDFqTDRNU0IzX056M2pESVI5MEYwZ01nYlUxOFRzTy03UmhtWS1vNjZqVEtZRzNHOFBFVEtpWEUzVXEyejBEQW5qMUZMNWsteTBWVG9ZN1dQb0hTU09kcXdBcXQ4SUR4Wmc?oc=5",
-      "published_at": "2026-12-07T11:55:00Z",
-      "title_original": "Taiwan's China Steel Wins Anti-Dumping Petition; Taiwan's Finance Ministry Opens Investigation into South Korean, Chinese Cold-Rolled Steel",
-      "first_seen": "2026-12-07T20:15:56Z",
-      "last_seen": "2026-12-07T20:15:56Z",
-      "source": {
-        "id": "rss",
-        "name": "BigGo Finance",
-        "kind": "news",
-        "official": false
-      },
-      "category": "贸易救济",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-07",
-      "source_excerpt": "Taiwan's China Steel Wins Anti-Dumping Petition; Taiwan's Finance Ministry Opens Investigation into South Korean, Chinese Cold-Rolled Steel BigGo Finance",
-      "needs_translation": false,
-      "title_zh": "台湾的中国钢赢得反倾销请愿;台湾财政部对韩国、中国冷轧钢开放调查",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "0274692a07c3630e",
-      "related_reviews": []
-    },
-    {
-      "id": "f5061b9140d20320e1f9",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNS1BLWIwYk9pWlBaVk1RMndGM3dPdEVNWUtlYUZpVnJ1NTJjcE9zbWdPbzhtdXlzVG9jYTZKX3QtU3lZcVVmUDVROVF1dVJhM2tXajRGT0N6VDdCTFF3cWNlZTFkTGxUTWY3VFExMzRhV1V6dWRVN2pDZzRodU96Mk5PUUlRQ2JnYzBGRHRMNkVRZy1fUURKRDVoMGFZYnI0dUZWcDQ0QmJUaXVBSnNUV0daSWtyWnk4cURpdFRCZGx1S2d2MGdBSGZKWDdaeWVKM0lPZjZCOGJzS0pMdEVUblk4RlpXVE5vT1FWRjNrZFhUZTEy?oc=5",
-      "published_at": "2026-12-07T09:35:00Z",
-      "title_original": "SMM Steel | MOL charters out capesize newbuilding for Baowu's Simandou iron ore exports",
-      "first_seen": "2026-12-07T20:15:56Z",
-      "last_seen": "2026-12-07T20:15:56Z",
-      "source": {
-        "id": "rss",
-        "name": "Shanghai Metals Market",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-07",
-      "source_excerpt": "SMM Steel | MOL charters out capesize newbuilding for Baowu's Simandou iron ore exports Shanghai Metals Market",
-      "needs_translation": false,
-      "title_zh": "SMM 钢铁 MOL 包租了新建筑,供Baowu的Simandou铁矿石出口",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "0e9a10bb3f5cb3c1",
-      "related_reviews": []
-    },
-    {
-      "id": "3aecd07d3197a04dd12d",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IZmtKSUFWejZBbzhBQTRmejJJbFhNWXJUM2Qtd1FIMXl1V2pEUGRibHdZRWcyS2IyZ0NBVnBYanRYVjNaVnJtT29IeHlXNXZaSWZkRk4zc1dQYnhPQU44?oc=5",
-      "published_at": "2026-12-07T08:07:19Z",
-      "title_original": "Uzbekistan signs memorandum with China's Shanghai Haitai Steel Tube",
-      "first_seen": "2026-12-07T20:15:56Z",
-      "last_seen": "2026-12-07T20:15:56Z",
-      "source": {
-        "id": "rss",
-        "name": "Trend News Agency",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-07",
-      "source_excerpt": "Uzbekistan signs memorandum with China's Shanghai Haitai Steel Tube Trend News Agency",
-      "needs_translation": false,
-      "title_zh": "乌兹别克斯坦与中国上海钢管签署备忘录",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "27c88c43be8029fc",
-      "related_reviews": []
-    },
-    {
-      "id": "ace568397654a2b5d9a2",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUjBVc2wxN0lSUTVxalVOQm11YU9KcTJ1M3RsWTE0dl9hQ3Vrb3pJUlE5dHFFNURDTjN3RTd4dk9mYm9vQmVQbkRnXzdVMEZRZGJ6MXNuVWVoeUFYZ2YtNllFZjY5RDFZNU5YX0laRFR1SWpON25RWkQxYUVHUTFyU0FpSEdVVG85?oc=5",
-      "published_at": "2026-12-07T05:00:00Z",
-      "title_original": "REIDsteel in Christchurch calls for tariffs after AFC Bournemouth steel decision",
-      "first_seen": "2026-12-07T20:15:56Z",
-      "last_seen": "2026-12-07T20:15:56Z",
-      "source": {
-        "id": "rss",
-        "name": "Yahoo News UK",
-        "kind": "news",
-        "official": false
-      },
-      "category": "配额与关税",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-07",
-      "source_excerpt": "REIDsteel in Christchurch calls for tariffs after AFC Bournemouth steel decision Yahoo News UK",
-      "needs_translation": false,
-      "title_zh": "ReIDsteel in Christchurch 在AFC 伯恩茅斯钢铁决定后 要求关税",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "66d2768f0e7d69e0",
-      "related_reviews": []
-    },
-    {
-      "id": "bd5814c6acacd51f5063",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xUktLYWlMZ2VoTzV4VE9TQkFzN0FvTWpyTnJNQ0ptUFFudW1tbFU2bmhpUURCbGR6TndBQktuMm1rcDZGdUpQb3hXZG1PRDdKYy1IR2lQYmJSeHZTOWFKeUEyNnM?oc=5",
-      "published_at": "2026-12-07T02:06:42Z",
-      "title_original": "骆铁军：钢材出口要做好自律",
-      "first_seen": "2026-12-07T20:15:56Z",
-      "last_seen": "2026-12-07T20:15:56Z",
-      "source": {
-        "id": "rss",
-        "name": "中国煤炭资源网",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-07",
-      "source_excerpt": "骆铁军：钢材出口要做好自律 中国煤炭资源网",
-      "needs_translation": false,
-      "title_zh": "骆铁军：钢材出口要做好自律",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "1239b349fd1e75d3",
-      "related_reviews": []
-    },
-    {
-      "id": "01ca292c46cadbd7cebb",
-      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNVlJBbnZNcnFTZWpycWl2U1pwMDE0UGxUTlBjMTRpdzR2UEo2Tnh5U3BIZWZZZzl1dGxrR0N5OHY1WWtUM0JQb0phNXZlbFRLV2p0eEdZUG16QnBfajJ2VUI4RmtrNEVobm5IYjNIY3ZHRklMTlo3T3JXcmRRbm1tSlV2Tm5HLWhDREV2WTUwZG1zYVB4eS1GRGxCWW9UWjYwa1NEY3ljNExQc1RONFBHVWMyS2tJdnFqTl9CVEFiR2g3MFJORi1HaTVWWjJwd2ZtaGVZcm4wZ0o5LVRnQ1dPYndCeUxBbVlCTzhPREU1V1BYdmJVcGV6bGJHTXVrR25QQUdMY1hKMzBtM1hOUW5Jd2s4UXEyOFp2b3lETXg1RlVvMi04T2NWRmNR?oc=5",
-      "published_at": "2026-12-04T08:31:00Z",
-      "title_original": "Quota expectations drive finished products and raw materials to rise in tandem, steel mill profits slightly recover [SMM Analysis]",
-      "first_seen": "2026-12-07T20:15:56Z",
-      "last_seen": "2026-12-07T20:15:56Z",
-      "source": {
-        "id": "rss",
-        "name": "Shanghai Metals Market",
-        "kind": "news",
-        "official": false
-      },
-      "category": "配额与关税",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-04",
-      "source_excerpt": "Quota expectations drive finished products and raw materials to rise in tandem, steel mill profits slightly recover [SMM Analysis] Shanghai Metals Market",
-      "needs_translation": false,
-      "title_zh": "配额预期促使制成品和原材料同步增长,钢厂的利润略有恢复[SMM 分析]",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "e1b54a09e65f3f2c",
-      "related_reviews": []
-    }
-  ],
-  "blocked_items": [
     {
       "id": "7a57b14c7ef1b89c68c7",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ndl8wbzM0TnJkaDV6LTVmVVpCX0ZiVy1YYU1uRDdGY1AwX1FDWVhvVVVoMVBvOEtvLTU1UVRscmFid0Nsb25GWnFYYXJva3M5Y1kw?oc=5",
@@ -809,5 +646,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-12-07T20:35:22Z",
-  "work_fingerprint": "571de8e73cae6f1fbe7e"
+  "work_fingerprint": "4f53cda18c2baa0c0354"
 }

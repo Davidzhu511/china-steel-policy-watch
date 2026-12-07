@@ -3,13 +3,13 @@
   "items": [
     {
       "id": "406362f5a49cac2d7d57",
-      "title_zh": "MOL charters out capesize newbuilding for Chinese steel group’s Simandou exports",
-      "title_en": "MOL charters out capesize newbuilding for Chinese steel group’s Simandou exports",
+      "title_zh": "宝武与商船三井签署物流合作备忘录，21万载重吨LNG双燃料船将运输西芒杜铁矿石",
+      "title_en": "MOL and Baowu agree logistics cooperation and charter for 210,000 dwt LNG dual-fuel Simandou ore carrier",
       "title_original": "MOL charters out capesize newbuilding for Chinese steel group’s Simandou exports",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "商船三井12月7日公告同宝武资源签署海运物流、环保与安全合作备忘录；其新加坡子公司MOL Ocean Bulk已于12月1日同宝武航运签订新造LNG双燃料海岬型散货船租约，由青岛北海造船建造，21万载重吨，计划2027财年下半年交付、用于几内亚至中国铁矿石运输。西芒杜全项目满产后预计年出口上限1.2亿吨为公司项目预测，不是现有实运量或单船运输量。",
+      "summary_en": "MOL announced on 7 December an MOU with Baowu Resources on marine logistics, environmental initiatives and safety. Its Singapore subsidiary signed a charter with Baowu Shipping on 1 December for a new 210,000 dwt LNG dual-fuel Capesize bulker from Qingdao Beihai Shipbuilding, scheduled for delivery in the second half of FY2027 for Guinea–China ore transport. The stated 120 Mt annual export potential concerns the entire Simandou project at full capacity, not current shipments or this vessel.",
+      "impact_zh": "这是中国原料长期保供和船运安排的新一环，可能改善高品位铁矿石物流稳定性；不代表短期铁矿石到岸成本已下降，亦不涉及成品钢出口税费。跟踪船舶如期交付、西芒杜发运及到岸成本，暂不据此调整冷轧、热轧出口报价。",
+      "impact_en": "The deal supports longer-term ore logistics and diversification for Chinese mills, not an immediate landed ore cost decline or a change in finished-steel tariffs. Monitor delivery, actual Simandou shipments and landed ore costs; no immediate sheet export quote change is indicated.",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUENNTDExdXNtY2M4UWdrNkxrX1hnT1RidV8wWUhmcmMyWEtTbkpkbnVkdFFoSDVzOW9KTEg1X0pub0EyTkZwQ2xkR1pYb0FrSkl3MWxxUGVPYTdSQkpJTFFHM0gzYWpWeWkzMzhWYTRLTFJuSXd5eDd3WkdqVXdWRnc5VkF3bFZfOC05dWdiTk5LdWFvMm9mdVlHYVRDYVdnVFFCemgzWTFBNVhuNTNtaC1ScWpTdHVkbF9hSW9OQTJaY2hQMUNLTkNSWQ?oc=5",
       "published_at": "2026-12-07T15:00:00Z",
       "source_published_date": "2026-12-07",
@@ -31,7 +31,7 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-07T20:15:56Z",
       "last_seen": "2026-12-07T20:15:56Z",
       "source_excerpt": "MOL charters out capesize newbuilding for Chinese steel group’s Simandou exports TradeWinds News",
@@ -42,6 +42,22 @@
         "model": "Helsinki-NLP/opus-mt-en-zh",
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-12-07T20:17:55Z"
+      },
+      "evidence_url": "https://www.mol.co.jp/en/pr/2026/26052.html",
+      "coverage": "核对TradeWinds同题索引及商船三井12月7日企业公告全文（包括签约时间、船舶参数、交付期和航线）；未取得TradeWinds订阅正文。以交易方公司公告为事实依据，项目满产量为公司预测。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-07T20:31:25Z",
+      "related_sources": [
+        {
+          "name": "Shanghai Metals Market",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNS1BLWIwYk9pWlBaVk1RMndGM3dPdEVNWUtlYUZpVnJ1NTJjcE9zbWdPbzhtdXlzVG9jYTZKX3QtU3lZcVVmUDVROVF1dVJhM2tXajRGT0N6VDdCTFF3cWNlZTFkTGxUTWY3VFExMzRhV1V6dWRVN2pDZzRodU96Mk5PUUlRQ2JnYzBGRHRMNkVRZy1fUURKRDVoMGFZYnI0dUZWcDQ0QmJUaXVBSnNUV0daSWtyWnk4cURpdFRCZGx1S2d2MGdBSGZKWDdaeWVKM0lPZjZCOGJzS0pMdEVUblk4RlpXVE5vT1FWRjNrZFhUZTEy?oc=5"
+        }
+      ],
+      "source_translation": {
+        "title_zh": "商船三井出租新造海岬型散货船，用于中国钢铁集团西芒杜铁矿石运输",
+        "translated_at": "2026-12-07T20:31:25Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
@@ -85,17 +101,31 @@
         "model": "Helsinki-NLP/opus-mt-en-zh",
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-12-07T20:17:56Z"
+      },
+      "review_disposition": "blocked",
+      "review_note_zh": "Construction News同题公开索引只提供标题，原文订阅/访问限制，未获正文；不能据题判定2027年CBAM新规则、风险承担主体、适用产品或测算。稳定付费墙，待获得授权正文或新公开证据后复查。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-07T20:31:25Z",
+      "retry_after": "2026-12-14T20:31:25.000Z",
+      "retry_policy": "manual",
+      "review_evidence_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRkdhc3FUQ1F6RjFZTHlVdnRLUlBCOWFaTEhlby10VjNMcl9UZmFmRGV2ZHA3UXJBcE5SSmdvUm5JMk1DMWRORkV4cFRudnU3cE1uTThUNlZaN1loX1NBVmJYWWZYOVlxSV9QSmtKWjZMY0pZWWhBVHJhbXJORHlKbEZ1SW9maDNtd0M4Q1V4QXdLRWNxaHVTSlVQdDJBbVlKazhDdmFlMmRHQTZTWDhSaE96dUYwUEtqNGRXXzhHWFh0akxEUG4w?oc=5",
+      "review_coverage": "检索精确标题、Construction News及公开聚合索引；原文受限，仅核对标题。既有英国HMRC CBAM指南不能证明本文内容或其政策辖区。",
+      "source_translation": {
+        "title_zh": "2027年CBAM：谁在核算风险与收益？",
+        "translated_at": "2026-12-07T20:31:25Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
       "id": "91a0294b6b41c5edf715",
-      "title_zh": "Taiwan's China Steel Wins Anti-Dumping Petition; Taiwan's Finance Ministry Opens Investigation into South Korean, Chinese Cold-Rolled Steel",
-      "title_en": "Taiwan's China Steel Wins Anti-Dumping Petition; Taiwan's Finance Ministry Opens Investigation into South Korean, Chinese Cold-Rolled Steel",
+      "title_zh": "台湾地区对中国大陆及韩国特定冷轧钢材启动反倾销调查，首钢等列名，应诉期20日",
+      "title_en": "Taiwan opens anti-dumping investigation into certain cold-rolled flats from mainland China and South Korea; 20-day response window",
       "title_original": "Taiwan's China Steel Wins Anti-Dumping Petition; Taiwan's Finance Ministry Opens Investigation into South Korean, Chinese Cold-Rolled Steel",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "台湾地区财政主管部门12月7日发布台财关字第1151032545号公告，继11月24日关税税率审议小组决定后正式立案；申请人为台湾中钢（中国钢铁股份有限公司），并申请临时及追溯征税。涉案为卷状或非卷状、未经进一步加工的冷轧非合金及其他合金钢扁平产品，厚度0.13–3.70毫米（含端点），铁为主、碳≤2.00%，其他元素须符合公告上限（如锰2.50%、硅1.5%、铬1.25%、镍2.00%）；符合其余条件的含硼钢不限硼含量，非矩形裁切及指定磷酸盐、锆盐表面处理亦纳入。参考41项台湾地区CCC税号（见核验范围），用于汽车、家电、电子及建筑等。公告明确列名首钢集团、北京首钢股份、宝武、宝钢股份、鞍钢、河钢、韩国浦项、现代制铁、KG Steel和Dongkuk Coated Metal等，未列名企业亦可应诉。申请人测算2025年三季度至2026年二季度倾销幅度大陆37.39%、韩国3.15%及32.55%，并主张采用韩国作为大陆替代国；这些是申请人主张，并非裁定或企业实际税率。倾销调查期为2025-10-01至2026-09-30，损害调查期另定。制造商、出口商、进口商应于公告之日起20日内申请应诉；非生产出口商须与生产商共同申请，产品范围意见同期限提交。经济主管部门拟于接获通知翌日起40日内完成损害初步认定；如认定有损害，财政主管部门再于接获通知翌日起70日内作出倾销初步认定，并据此考虑临时措施。申请人要求在临时征税前90日内进口的货物追溯征税；目前尚未决定征收任何新增反倾销税，也未公布个别税率。公告规定自两地输入的涉案货物无论是否产于两地均属本次调查对象，此为调查范围，不等同已确定征税原产地。",
+      "summary_en": "On 7 December Taiwan formally initiated case No. 1151032545 following a 24 November tariff review committee decision, on Taiwan CSC's application for anti-dumping, provisional and retroactive duties on certain cold-rolled non-alloy and other alloy flat products from mainland China and South Korea. Scope covers coils and cut lengths 0.13–3.70 mm inclusive, subject to specified composition limits; qualifying boron-bearing steel, non-rectangular cuts and specified phosphate/zirconium surface treatments are included. Forty-one reference tariff codes apply. Named companies include Shougang Group, Beijing Shougang, Baowu, Baosteel, Ansteel, HBIS, POSCO and Hyundai Steel, among others. The applicant calculated alleged margins of 37.39% for mainland China and 3.15% and 32.55% for Korea for Q3 2025–Q2 2026, and proposed Korea as a surrogate for mainland China; no margin, individual rate or duty has been determined. Dumping POI: 1 October 2025–30 September 2026. Interested producers, exporters and importers have 20 days from announcement to apply to participate and submit scope comments; non-producing exporters must apply with the manufacturer. Injury preliminary determination is due 40 days after notice, followed, if affirmative, by a dumping preliminary determination within 70 days after notice. Requested retroactivity covers imports in the 90 days before any provisional duty. The investigation also covers subject goods shipped from the two jurisdictions regardless of manufacture location; this is not a final origin-based duty decision.",
+      "impact_zh": "直接关注台湾市场汽车板、家电冷轧基板、普通冷轧卷板及符合范围的合金品种，不能仅凭含硼、特殊牌号或参考税号判断排除。首钢集团及北京首钢股份应立即协调法务、生产厂、出口公司和台湾进口商，逐单核对材质证明、化学成分、厚度、加工状态、CCC税号、生产及贸易路线，梳理调查期内销/出口及成本凭证，联合应诉以争取个别税率。建议在12月24日前完成申报准备并尽快向关务署确认正式截止日、收件方式及所需材料（公告仅规定20日，未列具体日历日期）。复核未清关及计划发货的台湾订单中的税费承担、价格有效期及追溯风险条款，与进口商协商应急安排；现阶段不将37.39%直接加作实征关税，也不因韩国同时被调查而假定中国自动取得替代订单或免税。",
+      "impact_en": "Prioritize Taiwan-bound automotive and appliance cold-rolled grades and other qualifying flats. Verify chemistry, thickness, processing, reference CCC code and producer/exporter documentation; do not assume boron addition or a different shipping route excludes the goods. Shougang Group and Beijing Shougang should coordinate legal, mill, exporter and Taiwanese importer teams, gather POI sales and costs, and apply jointly where appropriate to seek an individual rate. Target readiness before 24 December and confirm the actual deadline, submission method and forms with Customs; the notice specifies 20 days but no fixed calendar date. Review outstanding contracts, tax allocation, price validity, shipment dates and retroactive-duty contingencies. Do not apply the alleged 37.39% as a current duty or presume automatic sourcing advantage over Korea.",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xWVVNWXRILS1kNFBlRDFqTDRNU0IzX056M2pESVI5MEYwZ01nYlUxOFRzTy03UmhtWS1vNjZqVEtZRzNHOFBFVEtpWEUzVXEyejBEQW5qMUZMNWsteTBWVG9ZN1dQb0hTU09kcXdBcXQ4SUR4Wmc?oc=5",
       "published_at": "2026-12-07T11:55:00Z",
       "source_published_date": "2026-12-07",
@@ -109,7 +139,7 @@
       "region": "全球",
       "category": "贸易救济",
       "status": "新闻",
-      "importance": "中",
+      "importance": "高",
       "products": [],
       "products_en": [],
       "tags": [],
@@ -117,7 +147,7 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-07T20:15:56Z",
       "last_seen": "2026-12-07T20:15:56Z",
       "source_excerpt": "Taiwan's China Steel Wins Anti-Dumping Petition; Taiwan's Finance Ministry Opens Investigation into South Korean, Chinese Cold-Rolled Steel BigGo Finance",
@@ -128,60 +158,28 @@
         "model": "Helsinki-NLP/opus-mt-en-zh",
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-12-07T20:17:58Z"
-      }
-    },
-    {
-      "id": "f5061b9140d20320e1f9",
-      "title_zh": "SMM Steel | MOL charters out capesize newbuilding for Baowu's Simandou iron ore exports",
-      "title_en": "SMM Steel | MOL charters out capesize newbuilding for Baowu's Simandou iron ore exports",
-      "title_original": "SMM Steel | MOL charters out capesize newbuilding for Baowu's Simandou iron ore exports",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNS1BLWIwYk9pWlBaVk1RMndGM3dPdEVNWUtlYUZpVnJ1NTJjcE9zbWdPbzhtdXlzVG9jYTZKX3QtU3lZcVVmUDVROVF1dVJhM2tXajRGT0N6VDdCTFF3cWNlZTFkTGxUTWY3VFExMzRhV1V6dWRVN2pDZzRodU96Mk5PUUlRQ2JnYzBGRHRMNkVRZy1fUURKRDVoMGFZYnI0dUZWcDQ0QmJUaXVBSnNUV0daSWtyWnk4cURpdFRCZGx1S2d2MGdBSGZKWDdaeWVKM0lPZjZCOGJzS0pMdEVUblk4RlpXVE5vT1FWRjNrZFhUZTEy?oc=5",
-      "published_at": "2026-12-07T09:35:00Z",
-      "source_published_date": "2026-12-07",
-      "source": {
-        "id": "rss",
-        "name": "Shanghai Metals Market",
-        "kind": "news",
-        "official": false
       },
-      "country": "全球",
-      "region": "全球",
-      "category": "市场与产能",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-07T20:15:56Z",
-      "last_seen": "2026-12-07T20:15:56Z",
-      "source_excerpt": "SMM Steel | MOL charters out capesize newbuilding for Baowu's Simandou iron ore exports Shanghai Metals Market",
-      "machine_translation": {
-        "title_zh": "SMM 钢铁 MOL 包租了新建筑,供Baowu的Simandou铁矿石出口",
-        "excerpt_zh": "SMM 钢铁 MOL 包租了新建筑 供保武的锡曼杜铁矿石出口 上海金属市场",
-        "fingerprint": "8b17e7efac2653e8c643363e7e9e5cd93e8afc43389f7894a5afe3b54a547563",
-        "model": "Helsinki-NLP/opus-mt-en-zh",
-        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
-        "translated_at": "2026-12-07T20:17:59Z"
+      "follow_up": "立即联系台湾进口商和关务署（02-2550-5500转1009）确认应诉截止及文件递交方式，在12月24日前完成申报准备；官方应诉表入口 https://web.customs.gov.tw/singlehtml/717?cntId=cus1_179457_717 。后续跟踪损害初裁、倾销初裁、临时及追溯征税和个别税率。",
+      "evidence_url": "https://web.customs.gov.tw/singlehtml/698?cntId=e06ffe992c7e4c358a1430ce6882fe92",
+      "coverage": "核对关务署正式立案公告全文（台财关字第1151032545号）及财政主管部门12月7日新闻稿 https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=250b545bcd514b2eb9e04557b4128e61 ，调查中案件页面 https://web.customs.gov.tw/singlehtml/717?cntId=cus1_179457_717 已列应诉申请表与申请书附件，附件下载未取得，未声称已读问卷或申请书全文。公告列示41项CCC参考号：72091510、72091520、72091530、72091610、72091620、72091630、72091710、72091720、72091730、72091810、72091820、72091830、72092510、72092520、72092530、72092610、72092620、72092630、72092710、72092720、72092730、72092810、72092820、72092830、72099010、72099021、72099029、72099031、72099039、72112310、72112320、72112911、72112912、72112920、72119010、72119020、72119030、72255000、72259990、72269290、72269990。范围以公告文字为准；超出厚度、元素含量或加工范围需按实际产品核实。公告无确定日历截止日或适用税率。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-07T20:31:25Z",
+      "source_translation": {
+        "title_zh": "台湾中钢反倾销申请获受理，台湾地区对韩国、中国大陆冷轧钢材启动调查",
+        "translated_at": "2026-12-07T20:31:25Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
       "id": "3aecd07d3197a04dd12d",
-      "title_zh": "Uzbekistan signs memorandum with China's Shanghai Haitai Steel Tube",
-      "title_en": "Uzbekistan signs memorandum with China's Shanghai Haitai Steel Tube",
+      "title_zh": "乌兹别克斯坦工业合作与政府采购机构同上海海泰钢管签署产业技术合作备忘录",
+      "title_en": "Uzbek industrial cooperation and procurement agency signs industrial and technology MOU with Shanghai Haitai Steel Tube",
       "title_original": "Uzbekistan signs memorandum with China's Shanghai Haitai Steel Tube",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "12月7日Trend报道乌兹别克斯坦工业合作与政府采购机构代表团考察宝钢钢管及上海海泰钢管（集团）有限公司，并同海泰签署产业和技术合作备忘录，考察钢管制造工艺、质量控制以及在乌本地化替代进口的可能性。该机构12月5日乌语社交渠道帖文的公开镜像交叉证实上述信息。尚未公布具体产品产线、投资规模、产能、厂址、投产计划或采购承诺。",
+      "summary_en": "Trend reported on 7 December that Uzbekistan's industrial cooperation and public procurement agency delegation visited Baosteel Steel Pipe and Shanghai Haitai Steel Tube (Group), signing an industrial and technology cooperation MOU with Haitai. A public mirror of the agency's 5 December Uzbek-language post corroborates visits and exploration of pipe manufacturing, quality control and import-substituting local production. No investment, mill capacity, site, commissioned line or purchase commitment was disclosed.",
+      "impact_zh": "中亚钢管供应商可关注乌方对能源、工业及通用钢管的本地化需求，评估成品管出口、加工合作及设备技术方案。当前仅备忘录，不能计为新增竞争产能或确定工程订单；无须立即改价或改清关安排。",
+      "impact_en": "Pipe exporters to Central Asia should watch potential localization demand and consider finished pipes, processing partnerships and technology offerings. An MOU does not establish new capacity or confirmed orders; no immediate quote or customs change is warranted.",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IZmtKSUFWejZBbzhBQTRmejJJbFhNWXJUM2Qtd1FIMXl1V2pEUGRibHdZRWcyS2IyZ0NBVnBYanRYVjNaVnJtT29IeHlXNXZaSWZkRk4zc1dQYnhPQU44?oc=5",
       "published_at": "2026-12-07T08:07:19Z",
       "source_published_date": "2026-12-07",
@@ -203,7 +201,7 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-07T20:15:56Z",
       "last_seen": "2026-12-07T20:15:56Z",
       "source_excerpt": "Uzbekistan signs memorandum with China's Shanghai Haitai Steel Tube Trend News Agency",
@@ -214,85 +212,17 @@
         "model": "Helsinki-NLP/opus-mt-en-zh",
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-12-07T20:17:59Z"
-      }
-    },
-    {
-      "id": "ace568397654a2b5d9a2",
-      "title_zh": "REIDsteel in Christchurch calls for tariffs after AFC Bournemouth steel decision",
-      "title_en": "REIDsteel in Christchurch calls for tariffs after AFC Bournemouth steel decision",
-      "title_original": "REIDsteel in Christchurch calls for tariffs after AFC Bournemouth steel decision",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUjBVc2wxN0lSUTVxalVOQm11YU9KcTJ1M3RsWTE0dl9hQ3Vrb3pJUlE5dHFFNURDTjN3RTd4dk9mYm9vQmVQbkRnXzdVMEZRZGJ6MXNuVWVoeUFYZ2YtNllFZjY5RDFZNU5YX0laRFR1SWpON25RWkQxYUVHUTFyU0FpSEdVVG85?oc=5",
-      "published_at": "2026-12-07T05:00:00Z",
-      "source_published_date": "2026-12-07",
-      "source": {
-        "id": "rss",
-        "name": "Yahoo News UK",
-        "kind": "news",
-        "official": false
       },
-      "country": "全球",
-      "region": "全球",
-      "category": "配额与关税",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-07T20:15:56Z",
-      "last_seen": "2026-12-07T20:15:56Z",
-      "source_excerpt": "REIDsteel in Christchurch calls for tariffs after AFC Bournemouth steel decision Yahoo News UK",
-      "machine_translation": {
-        "title_zh": "ReIDsteel in Christchurch 在AFC 伯恩茅斯钢铁决定后 要求关税",
-        "excerpt_zh": "英国雅虎新闻(Yahoo News United Kingdom)决定后,",
-        "fingerprint": "e55c5638f6446d45ddabd7d4bf8210f06a056b56e0ea6782b55a1ff93e06d0ec",
-        "model": "Helsinki-NLP/opus-mt-en-zh",
-        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
-        "translated_at": "2026-12-07T20:18:01Z"
+      "evidence_url": "https://www.azerbaijantimes.org/news/2623739",
+      "coverage": "核对Trend同题同日完整转载、海泰企业官网 https://www.ht-st.com/ （仅确认公司身份）及乌工业合作与政府采购机构12月5日乌语帖文的第三方公开镜像 https://telemoon.app/channel/icppa （编号1799，原帖 https://t.me/icppa/1799 未能直开），政府门户未找到本次独立新闻稿，未取得备忘录原件。12月7日为队列报道日期，12月5日为机构帖文日期，未混淆。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-07T20:31:25Z",
+      "source_translation": {
+        "title_zh": "乌兹别克斯坦与中国上海海泰钢管签署合作备忘录",
+        "translated_at": "2026-12-07T20:31:25Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
-    },
-    {
-      "id": "bd5814c6acacd51f5063",
-      "title_zh": "骆铁军：钢材出口要做好自律",
-      "title_en": "骆铁军：钢材出口要做好自律",
-      "title_original": "骆铁军：钢材出口要做好自律",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xUktLYWlMZ2VoTzV4VE9TQkFzN0FvTWpyTnJNQ0ptUFFudW1tbFU2bmhpUURCbGR6TndBQktuMm1rcDZGdUpQb3hXZG1PRDdKYy1IR2lQYmJSeHZTOWFKeUEyNnM?oc=5",
-      "published_at": "2026-12-07T02:06:42Z",
-      "source_published_date": "2026-12-07",
-      "source": {
-        "id": "rss",
-        "name": "中国煤炭资源网",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "市场与产能",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "zh",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-07T20:15:56Z",
-      "last_seen": "2026-12-07T20:15:56Z",
-      "source_excerpt": "骆铁军：钢材出口要做好自律 中国煤炭资源网"
     },
     {
       "id": "50fd897efe32d096b36c-2026-12-04",
@@ -404,6 +334,10 @@
         {
           "name": "凤凰网",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9TN3doOTlXVDB3TWNGOFM1dlFMeVMwM01rV01vT2N2LUw2UTFyU2wwd3dnY2N2V1BMT0Y2RXNUR1JTRlYzM0llRzJBWjk?oc=5"
+        },
+        {
+          "name": "中国煤炭资源网",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xUktLYWlMZ2VoTzV4VE9TQkFzN0FvTWpyTnJNQ0ptUFFudW1tbFU2bmhpUURCbGR6TndBQktuMm1rcDZGdUpQb3hXZG1PRDdKYy1IR2lQYmJSeHZTOWFKeUEyNnM?oc=5"
         }
       ],
       "source_translation": {
@@ -682,13 +616,13 @@
     },
     {
       "id": "01ca292c46cadbd7cebb",
-      "title_zh": "Quota expectations drive finished products and raw materials to rise in tandem, steel mill profits slightly recover [SMM Analysis]",
-      "title_en": "Quota expectations drive finished products and raw materials to rise in tandem, steel mill profits slightly recover [SMM Analysis]",
+      "title_zh": "SMM：镍矿配额收紧预期推升不锈钢链价格，304冷轧测算利润率回升",
+      "title_en": "SMM: nickel ore quota expectations lift stainless prices; modeled 304 cold-rolled margins recover",
       "title_original": "Quota expectations drive finished products and raw materials to rise in tandem, steel mill profits slightly recover [SMM Analysis]",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "上海有色网12月4日周度分析称，印度尼西亚2027年RKAB镍矿配额收紧消息带动不锈钢期货、现货及镍生铁回暖，钢厂测算304冷轧按即期原料成本的利润率为3.44%、按库存原料成本为3.93%，均较上周回升。库存较充足限制钢厂高价采购，铬铁供给偏宽松、成本支撑增强，废不锈钢采购仍受发票约束。SMM认为尚非趋势反转，并提示等待印尼2027年RKAB配额正式确认和实施细节；本条并非钢材出口配额或关税调整。",
+      "summary_en": "In its 4 December weekly analysis SMM attributed gains in stainless futures, spot and NPI to news of tighter Indonesian 2027 RKAB nickel ore quotas. Its modeled 304 cold-rolled margins were 3.44% at current input costs and 3.93% at inventory input costs, both higher week on week. Inventories constrained high-priced restocking, ferrochrome supply remained loose and scrap purchasing faced invoice constraints. SMM saw no confirmed trend reversal and called for official confirmation and implementation details of RKAB quotas; this is not a steel export quota or tariff change.",
+      "impact_zh": "对中国304不锈钢冷轧出口核对现货镍价、镍生铁及铬铁成本、锁价期限和现有库存成本；对长交期订单设置明确价格有效期。待印尼主管机关公布实际矿山配额与执行安排后再调整长期原料假设。普通碳钢冷轧报价无需因本条直接变化。",
+      "impact_en": "For Chinese 304 stainless cold-rolled exports, recheck current nickel, NPI and ferrochrome costs, inventory costs and quote validity on long lead-time orders. Confirm official Indonesian mine quota and implementation details before changing long-term input assumptions. No direct impact on carbon steel CRC quotes is evidenced.",
       "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNVlJBbnZNcnFTZWpycWl2U1pwMDE0UGxUTlBjMTRpdzR2UEo2Tnh5U3BIZWZZZzl1dGxrR0N5OHY1WWtUM0JQb0phNXZlbFRLV2p0eEdZUG16QnBfajJ2VUI4RmtrNEVobm5IYjNIY3ZHRklMTlo3T3JXcmRRbm1tSlV2Tm5HLWhDREV2WTUwZG1zYVB4eS1GRGxCWW9UWjYwa1NEY3ljNExQc1RONFBHVWMyS2tJdnFqTl9CVEFiR2g3MFJORi1HaTVWWjJwd2ZtaGVZcm4wZ0o5LVRnQ1dPYndCeUxBbVlCTzhPREU1V1BYdmJVcGV6bGJHTXVrR25QQUdMY1hKMzBtM1hOUW5Jd2s4UXEyOFp2b3lETXg1RlVvMi04T2NWRmNR?oc=5",
       "published_at": "2026-12-04T08:31:00Z",
       "source_published_date": "2026-12-04",
@@ -700,7 +634,7 @@
       },
       "country": "全球",
       "region": "全球",
-      "category": "配额与关税",
+      "category": "市场与产能",
       "status": "新闻",
       "importance": "中",
       "products": [],
@@ -710,7 +644,7 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-07T20:15:56Z",
       "last_seen": "2026-12-07T20:15:56Z",
       "source_excerpt": "Quota expectations drive finished products and raw materials to rise in tandem, steel mill profits slightly recover [SMM Analysis] Shanghai Metals Market",
@@ -721,6 +655,16 @@
         "model": "Helsinki-NLP/opus-mt-en-zh",
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-12-07T20:18:02Z"
+      },
+      "evidence_url": "https://news.metal.com/newscontent/BXBW3QNAG3IKBPICF3DN4HFXPQR4VNSBERPZCDQ-quota-expectations-drive-finished-products-and-raw-materials-to-rise-in-tandem-steel-mill-profits-slightly-recover-smm-analysis",
+      "coverage": "核对上海有色网12月4日分析全文及数据来源说明。利润率为SMM模型数据而非钢厂财报；印尼配额为消息及预期，原文尚待正式确认，未将其描述为已颁布配额。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-07T20:31:25Z",
+      "source_translation": {
+        "title_zh": "镍矿配额预期带动不锈钢成品和原料价格齐涨，钢厂利润略有回升（上海有色网分析）",
+        "translated_at": "2026-12-07T20:31:25Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
@@ -769,6 +713,12 @@
       "evidence_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44748/",
       "review_method": "source_checked",
       "reviewed_at": "2026-12-04T20:36:49Z",
+      "related_sources": [
+        {
+          "name": "Yahoo News UK",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUjBVc2wxN0lSUTVxalVOQm11YU9KcTJ1M3RsWTE0dl9hQ3Vrb3pJUlE5dHFFNURDTjN3RTd4dk9mYm9vQmVQbkRnXzdVMEZRZGJ6MXNuVWVoeUFYZ2YtNllFZjY5RDFZNU5YX0laRFR1SWpON25RWkQxYUVHUTFyU0FpSEdVVG85?oc=5"
+        }
+      ],
       "source_translation": {
         "title_zh": "英国钢结构加工企业在伯恩茅斯方面遭冷遇后发文呼吁征税，领英帖子获30万次曝光",
         "translated_at": "2026-12-04T20:36:49Z",
@@ -2839,6 +2789,195 @@
       "source_translation": {
         "title_zh": "亚洲和北非部分国家寻求扩大欧盟钢材关税配额",
         "translated_at": "2026-12-02T08:02:19Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
+      "id": "9892b94ce8418da756d4",
+      "title_zh": "欧委会估算CBAM扩围后覆盖的年进口额将由1110亿增至2650亿欧元",
+      "title_en": "Commission estimates annual imports covered by CBAM will rise from €111 billion to €265 billion",
+      "title_original": "EU Reaches Deal to More Than Double CBAM Carbon Tax Scope to €265 Billion in Imports",
+      "summary_zh": "欧盟委员会12月1日在临时政治协议说明中估算，CBAM覆盖的年进口货值预计由1110亿欧元增至2650亿欧元。拟纳入的417项下游商品多数用于工业供应链，普遍具有较高钢铝含量，计划自2028年1月1日起适用。仍待欧洲议会和欧盟理事会正式通过。",
+      "summary_en": "On 1 December the European Commission estimated that annual import value covered by CBAM would rise from €111 billion to €265 billion under the provisional deal. The 417 additional downstream items are mostly industrial supply chain goods with high steel or aluminium content, proposed for coverage from 1 January 2028. Formal adoption by Parliament and the Council remains pending.",
+      "impact_zh": "这组数值可用于判断欧盟下游供应链的受影响规模。出口含钢零部件、轻度加工或组装件的企业，可与欧盟进口商优先盘点CN编码和排放数据，待最终附件确认后逐个品项测算碳成本。",
+      "impact_en": "The estimate indicates the scale of downstream exposure. Exporters of steel-containing parts and lightly processed or assembled goods can map CN codes and emissions data with EU importers, then estimate carbon costs by product once the final annex is available.",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWHh0UjlNT3lQN2I2OGV6LW9DQ1FGV3JDUW5YQUk0LWlhYmZNSkFGNGYzV256dHJYdDZUZTlUY3FqOVNMaExuVE5DbXRjTUMyUzdpbkNlR3E4WnJ0SElJSUZDMTM2S2dCSHJONFgxblppQ3lCSzgwQzB6X2FZTTY2cS1MbGgxRTFKdS1xMzRZTnhpVXhuc0JlZjI1NXdXdzYwdENnZ1R2cUp5d1hONk5iaQ?oc=5",
+      "published_at": "2026-12-01T10:47:26Z",
+      "source_published_date": "2026-12-01",
+      "source": {
+        "id": "rss",
+        "name": "ESG Today",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "碳与环保",
+      "status": "新闻",
+      "importance": "中",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-12-02T15:20:08Z",
+      "last_seen": "2026-12-07T20:15:56Z",
+      "source_excerpt": "EU Reaches Deal to More Than Double CBAM Carbon Tax Scope to €265 Billion in Imports ESG Today",
+      "evidence_url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2634/IP_26_2634_EN.pdf",
+      "coverage": "核对欧委会临时协议新闻稿及理事会公告。1110亿和2650亿欧元均指覆盖的年度进口货值，后者为欧委会估算。最终品目及生效条款待公布。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-02T20:35:41Z",
+      "source_translation": {
+        "title_zh": "欧盟就CBAM扩围达成协议，所涉年进口额预计增至2650亿欧元，超过原来的两倍",
+        "translated_at": "2026-12-02T20:35:41Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
+      "id": "ac95d5ba13c7d09754fe",
+      "title_zh": "从钢铁到制造业：欧盟碳关税规则正在改变中国企业的出口竞争逻辑",
+      "title_en": "从钢铁到制造业：欧盟碳关税规则正在改变中国企业的出口竞争逻辑",
+      "title_original": "从钢铁到制造业：欧盟碳关税规则正在改变中国企业的出口竞争逻辑",
+      "summary_zh": "中文摘要暂未生成，请以原文为准。",
+      "summary_en": "The English brief is not available yet. Please review the original source.",
+      "impact_zh": "待自动分析；请先核对原文内容。",
+      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qMTZmZnpzQllqVU5ibjZueUl5VVMtbDBuLW5FZzJWTU1WRWg5V2xsQW9LbHVXcGwtUlFxNlJrb3JLTVFEakJzZEF3dnJKaXM3ZjB4VHpuMVhaQ3c?oc=5",
+      "published_at": "2026-12-01T08:00:00Z",
+      "source_published_date": "2026-12-01",
+      "source": {
+        "id": "rss",
+        "name": "风闻",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "市场与产能",
+      "status": "新闻",
+      "importance": "中",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "zh",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "pending",
+      "first_seen": "2026-12-03T08:19:24Z",
+      "last_seen": "2026-12-06T00:36:40Z",
+      "source_excerpt": "从钢铁到制造业：欧盟碳关税规则正在改变中国企业的出口竞争逻辑 风闻",
+      "review_disposition": "blocked",
+      "review_note_zh": "本次队列日期为12月1日，同URL此前12月3日版本已有待核记录。新版本原文仍未找到，无法确定是否含CBAM已核实规则或新可执行信息。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-04T20:36:49Z",
+      "retry_after": "2026-12-11T20:36:49Z",
+      "review_evidence_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qMTZmZnpzQllqVU5ibjZueUl5VVMtbDBuLW5FZzJWTU1WRWg5V2xsQW9LbHVXcGwtUlFxNlJrb3JLTVFEakJzZEF3dnJKaXM3ZjB4VHpuMVhaQ3c?oc=5",
+      "review_coverage": "按本轮实际匹配日期复查风闻标题、关键词和公开搜索，未取得同题正文；保留来源版本。",
+      "source_translation": {
+        "title_zh": "从钢铁到制造业：欧盟碳关税规则正在改变中国企业的出口竞争逻辑",
+        "translated_at": "2026-12-04T20:36:49Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
+      "id": "141900fdc1a738d0181b",
+      "title_zh": "欧盟就CBAM扩围达成临时政治协议，拟于2028年1月1日纳入417项下游商品",
+      "title_en": "EU reaches provisional CBAM deal to add 417 downstream goods from 1 January 2028",
+      "title_original": "Carbon border adjustment mechanism: Council and Parliament strike deal on stronger rules",
+      "summary_zh": "欧盟理事会12月1日宣布，理事会与欧洲议会就修订CBAM达成临时政治协议，拟自2028年1月1日起纳入417项下游商品，重点涉及含较多钢铁或铝、仅经轻度加工或组装的制品。较此前的三方谈判阶段，官方已确认协议范围总数及拟适用日期。协议还加强对规避行为以及通过重新分配高、低排放产品来规避碳成本的监管，拟在特定市场异常情形及部分欧盟最外围地区设置受限豁免安排。拟从2028年7月1日起，CBAM范围内的远程销售不论金额均须交证，由卖方负责。协议仍需两机构正式通过，技术定稿后将公布全文和商品清单。",
+      "summary_en": "On 1 December, the Council announced a provisional political agreement with Parliament on adding 417 downstream goods to CBAM from 1 January 2028. It targets goods with substantial iron, steel or aluminium content that undergo only minor processing or assembly. The deal strengthens anti-circumvention controls and provides for narrowly framed exemptions. From 1 July 2028 it would make sellers responsible for surrendering certificates for in-scope distance sales regardless of value. The product list and full legal text will follow technical finalisation. Formal adoption by both institutions is pending.",
+      "impact_zh": "对预计2028年起入欧的钢制部件及轻加工制品，先让进口商清点成品CN税号、用钢用铝物料和供应商排放资料，并在跨期合同中约定数据交付和新增成本分担。待正式附件核对具体货品，再将扩围计入报价。板坯、板卷等已纳入CBAM的订单继续按现行规则核算。",
+      "impact_en": "For steel components and lightly processed products expected to enter the EU from 2028, map finished-product CN codes and collect steel and aluminium input and emissions data with importers. Agree on data delivery and incremental cost allocation for contracts spanning the change. Update pricing once the legal annex confirms product coverage. Continue using existing CBAM rules for covered slabs and flat steel.",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOb3dud1NSd214RzhtUDV4WjFlRk9DeDVZd0lEVnpPWVEyUWYwTjdJOWVSS25QWTBqenU2UnV1OG5oVk50Y3JLZWFUQ1lRSXU1Z09Mckw1MUdkdEowd3pVREhweHVIV2s3dlVvb1JLSEhhUFIycE1Uel9VVGN6dlNKaV9yMVFzX0FfSE1UUG90Mm00d2Z0aGJKa280aFVucXExU1M2ekFMNWJjYXdhanBfbE0tTVBxSUIwWXYwMm5jTkt1R1Q3eG1HTXpidDJjU2R1VUw4aDdpTnYwemtZUjdjVnJEX2c2bE01Z0pJ?oc=5",
+      "published_at": "2026-12-01T05:14:53Z",
+      "source_published_date": "2026-12-01",
+      "source": {
+        "id": "rss",
+        "name": "Council, European Union",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "碳与环保",
+      "status": "官方核验／临时政治协议",
+      "importance": "高",
+      "products": [],
+      "products_en": [],
+      "tags": [
+        "欧盟",
+        "CBAM",
+        "钢铝下游",
+        "反规避",
+        "2028年"
+      ],
+      "tags_en": [
+        "EU",
+        "CBAM",
+        "downstream steel and aluminium",
+        "anti-circumvention",
+        "2028"
+      ],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-12-01T08:45:27Z",
+      "last_seen": "2026-12-07T20:15:56Z",
+      "source_excerpt": "Carbon border adjustment mechanism: Council and Parliament strike deal on stronger rules Council, European Union",
+      "machine_translation": {
+        "title_zh": "碳边境调节机制: 议会和议会关于更强有力的规则的罢工协议",
+        "excerpt_zh": "碳边境调节机制:欧盟理事会和议会关于更强有力的规则的罢工协议",
+        "fingerprint": "11e62d97d2ce0b6a1b79d0483e8f01b075de2015777a3c1faf26026aff752a8e",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-01T08:47:04Z"
+      },
+      "coverage": "核对欧盟理事会12月1日公告、欧洲议会程序2025/0419(COD)（https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025%2F0419%28COD%29）及SMM谈判报道（https://news.metal.com/newscontent/C5YHBQ7XOJCAYO5XDLKPLGZDVGWXWK5QM6AJICI-eu-opens-trilogue-talks-on-expanding-cbam-to-over-400-steel-and-aluminium-products）。SMM的422项来自谈判提案汇总，理事会公告列出的协议数字为417项。公告明确完整产品表将在技术定稿后公开，现阶段未逐项确认新增CN税号。",
+      "follow_up": "跟踪协议定稿、正式通过和产品附件，按成品CN税号复核钢铁下游订单。",
+      "evidence_url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules/",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-01T15:20:37Z",
+      "related_sources": [
+        {
+          "name": "Shanghai Metals Market",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWGhxMUxya2Jfc01OTVZWcWJHdHFyY1lZZHNXTG5jZ0hZcHZ0LXRnNnpzOU9JWXNic1E2cEsxNDN6T1ZMajVPYkZ3bHlUNzBfcW5oTThyZmd4dE1INXNFWTlhaWhod2FfdmpSTjNFWUxPM0RSOERLQnhidzFZaGU5cHpyQTZPN1prOEtVN2NkcG1HdkVQY29MbVZLNFBCT3ZKdEM2UWtaSDd4TXEyUE93b0lldDhSSHNwSkh6OE9yU3NESXc1VTJYN29VSlNFQXZWYURiNTM2VFRReURVZFlNdFl0cHJKVmdUNVlqSjRn?oc=5"
+        },
+        {
+          "name": "energynews.pro",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSHN6OVZMNThuc1lfUC1OVk8ydGc5RTdTcVkzckpNOGxjOG8tVXJlU3FlTTRUWUw4VmczS28xMnhndWJjakJMUW1XQVJEQXFLWFN4QjRpajl5cVB4ZFBNUlhmX1FhTnhwblM0U2Y2cVZFTU5FLWlORUtTM2hLdG9aTE1FZkx3Z0R6?oc=5"
+        },
+        {
+          "name": "GMK Center",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa25fd0JtdEdYcEpjNFFDMEl2ZXIzOGZMRlZtSW5waFNWbTRIejFFVDVfVFRfVEZPeGd3LWdzTEdzNmtHR2R3aF9LNHUyWm0yM29KQWMwdWpfYzVWZzV4SkhMMU4yV0EzQ2tDZGRjcXh6Rzl3WFZ6VlhJcGlHZV9JbmRVLTFTQdIBiwFBVV95cUxNeVdHcHRPeWRSeUd6X1dIeHFPenNpcnZYSkM2SFpvZnIxUTFtRmF3b3F3T0phR2NGa3FsYVdrNXh2b2RVSEExQXhRMXZYSlhTcGV2LUZCYmtmMFlOaHVWWGhEQUhJMHdYdWdMdm12RVAydDRHVEpKaUdWSzNIQlVUTzB3V0JHOWtwc2FB?oc=5"
+        },
+        {
+          "name": "AL Circle",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQc18yX2RvYUN2dzVpeVNSX3FhWEtqOEF1OWUzLUg4bkxzNmp6dV9qdzRLWUxBUWltU0x3bGlyakx6VG56UnI4dDFOSVp3eVBMSGFEZTBHV3lZaFY2TDdWZ1RRRVRMSmFOR21OR0FtWFZBdm9iQzZSU2ZwWklJb1ZHU2NJWE9QMGx2VUpuc3pkN0pBNnhBYk05MEtQM215RDhVaU16YkI4eVRZZFpPU0R6UDMzVUplWTNnNkdHOEZWajA1eW04UWdweVBETHYwN1E?oc=5"
+        },
+        {
+          "name": "Quantum Commodity Intelligence",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYmoxSEI1UGQtakhmc2o1X2RrX1VyQ1hpNnFXZXV6VnhoRlJKdjMwcnZsakRoLUhQd1NvcVJVSjlsNnJTRXk0MW9PYkxwUk9jNDVPTnQtUHRraTJ0a2xIMGlBUlNfRXlDMUhsQVd6T2IwMGtUWTcyMERweW9tNEh0c2dZYkt4SkM1UXVVNXVCQXB1LU5lYnltbHhpRjdpMlJlR09XVnBQMzJOZGc?oc=5"
+        },
+        {
+          "name": "IndexBox",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVGhuQlktZnA0OUpzTEMydFA2dXROY1hEY3NadFdsTWtOVXdxeXN0blVmVFh2bTRkdTJDaTRiaS05bE04UXBhR3BhYTA2MzhCRUlzRlh3ZkRsSEZnZE56YUt2TlE3VVQtVjltRkNFUWVBVVlfaXNONTExa0h0OTJCbWZqODF3WE5zMTZyY09yZEV4Q3BNU2FuSXl6dFBxMHNKdXFWSmZzZmVzYkJPU0JkUFJJeUU?oc=5"
+        },
+        {
+          "name": "edie",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdVZ0ZFpHdjQ4M3lYNHNpYlctM1N1Zkd2YXl1X3FMLXU5X3NxNUJzbzVLS2t0SENMNUhTVk9aWk1lUVloYjRXM3ZZektiNzVKX3VjN2JWWGVlV25XX0xNc2EwQUtIbWZiMm5zUm95Y1g1WmZRbFU3ZnBJR1BqSWd6dWo0eGpHdmZZ0gGIAUFVX3lxTE51VnRkWkd2NDgzeVg0c2liVy0zU3VmR3ZheXVfcUwtdTlfc3E1QnNvNUtLa3RIQ0w1SFNWT1paTWVRWWhiNFczdll6S2I3NUpfdWM3YlZYZWVXbldfTE1zYTBBS0htZmIybnNSb3ljWDVaZlFsVTdmcElHUGpJZ3p1ajR4akd2Zlk?oc=5"
+        }
+      ],
+      "source_translation": {
+        "title_zh": "欧盟理事会与欧洲议会就强化碳边境调节机制达成协议",
+        "translated_at": "2026-12-01T15:20:37Z",
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
       }
