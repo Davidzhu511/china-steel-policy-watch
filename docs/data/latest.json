@@ -69,7 +69,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-08T19:07:04Z",
       "last_seen": "2026-12-08T19:07:04Z",
-      "source_excerpt": "Baowu Steel eyes involvement in operations of Algerian state-owned steel mill Yieh Corp."
+      "source_excerpt": "Baowu Steel eyes involvement in operations of Algerian state-owned steel mill Yieh Corp.",
+      "machine_translation": {
+        "title_zh": "Baowu钢铁公司参与阿尔及利亚国有钢铁厂的业务",
+        "excerpt_zh": "Baowu钢铁公司参与阿尔及利亚国有炼钢厂Yieh公司的业务。",
+        "fingerprint": "d045f6ea21969842cc1aff00cf7121fb5a981be43bf69347468f0422dc1fa673",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-08T19:08:23Z"
+      }
     },
     {
       "id": "d5e4d0ec535deddaabcf",
@@ -104,7 +112,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-08T19:07:04Z",
       "last_seen": "2026-12-08T19:07:04Z",
-      "source_excerpt": "Mitsui and Baowu sign charter agreement for LNG dual-fuel vessel to transport Simandou iron ore SteelOrbis"
+      "source_excerpt": "Mitsui and Baowu sign charter agreement for LNG dual-fuel vessel to transport Simandou iron ore SteelOrbis",
+      "machine_translation": {
+        "title_zh": "Mitsui和Baowu签署LNG双燃料船运输Simandou铁矿石的包租协议",
+        "excerpt_zh": "Mitsui和Baowu签署运输Simandou铁矿石Orbis的LNG双燃料船包租协议",
+        "fingerprint": "49d9d8961efb3d568f20171d7037c83ff14683a09fba301f582b9e2cd52d991d",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-08T19:08:23Z"
+      }
     },
     {
       "id": "7bf8dcc0c1228a9d82fd",
@@ -139,7 +155,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-08T19:07:04Z",
       "last_seen": "2026-12-08T19:07:04Z",
-      "source_excerpt": "SMM Steel | Mexico Finalizes Anti-Dumping Duties on Vietnamese Coated Steel, Reaching Over 224 USD/Tonne Shanghai Metals Market"
+      "source_excerpt": "SMM Steel | Mexico Finalizes Anti-Dumping Duties on Vietnamese Coated Steel, Reaching Over 224 USD/Tonne Shanghai Metals Market",
+      "machine_translation": {
+        "title_zh": "墨西哥最终确定了越南涂层钢的反倾销税,达到224美元/吨",
+        "excerpt_zh": "墨西哥最终确定了越南涂层钢的反倾销税,达到224美元/东上海金属市场",
+        "fingerprint": "47ef80bb686945047239966edda897ddf06329795a02384036f139450fb6291a",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-08T19:08:24Z"
+      }
     },
     {
       "id": "605a0a420034693e15fe",
@@ -174,7 +198,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-08T19:07:04Z",
       "last_seen": "2026-12-08T19:07:04Z",
-      "source_excerpt": "SMM Steel | Mexico imposes provisional anti-dumping duties on Vietnamese wire ropes, up to $2,100 per ton. Shanghai Metals Market"
+      "source_excerpt": "SMM Steel | Mexico imposes provisional anti-dumping duties on Vietnamese wire ropes, up to $2,100 per ton. Shanghai Metals Market",
+      "machine_translation": {
+        "title_zh": "墨西哥的SMM钢铁公司对越南铁丝网征收临时反倾销税,每吨最高为2,100美元。",
+        "excerpt_zh": "墨西哥对越南铁丝网征收临时反倾销税,每吨最高为2,100。",
+        "fingerprint": "5b429a7519652238841d28d387e685de137691cdb3f4b2b6208f5c4cc7308283",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-08T19:08:25Z"
+      }
     },
     {
       "id": "684a6b1e0da4c324be35",
@@ -283,6 +315,14 @@
       "source_observation": {
         "ec_watch_pages:title": "3271c6eee389d94a62c7187de47f8a228e5cee977af2825b3f47c0c48d913add",
         "ec_watch_pages:excerpt": "d60a93aaa95e799dba2df91af441f04fb0031eacfb532b3e4dad5068631e687a"
+      },
+      "machine_translation": {
+        "title_zh": "联合王国的钢贸易措施来自1 7月2026",
+        "excerpt_zh": "英国的钢贸易量度来自 1 7月 2026 - GOV.UK Cookies 。 我们使用一些必需的饼干来使这个网站发挥作用。 我们想要设置更多的饼干来理解你如何使用 GOV. UK, 记住您的设置并改进政府服务。 我们还使用其他网站设置的饼干来帮助我们从它们的服务中传递内容。 您已经接受了额外的饼干。 您可以随时修改您的饼干设置 。 您拒绝了添加它 。",
+        "fingerprint": "f65828156303c0e5e9f2f91c72439043c4c6629612c85c0190697ba3283beed5",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-08T19:08:29Z"
       }
     },
     {
@@ -323,7 +363,15 @@
         "federal_register:title": "f9044a0e99a89cb04933ac5c52388f095e2eea28fa37cf048017974a6f066c1b",
         "federal_register:excerpt": "ec8f8a40c1f8105a59957850d1c9c679b0dbf6d54c1c0e7c495841e646d87f1a"
       },
-      "source_revision_checked_at": "2026-12-08T19:07:04Z"
+      "source_revision_checked_at": "2026-12-08T19:07:04Z",
+      "machine_translation": {
+        "title_zh": "来自中国的无缝碳合金钢标准、线和压力管;快速五年审查日程安排",
+        "excerpt_zh": "委员会特此通知,根据《1930关税法》(“该法”)安排快速审查,以确定撤销关于某些无缝碳和合金钢标准、线和压力管的反倾销和反补贴税命令是否会在合理可预见的时间内导致物质伤害的继续或重复。",
+        "fingerprint": "884683c24d57d48244bca4d3bfa3ec4ed6c6e71818fe5bdca70b29d70d4de80e",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-08T19:08:31Z"
+      }
     },
     {
       "id": "4acf5a533b3ed5758d2d",
@@ -465,7 +513,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-08T19:07:04Z",
       "last_seen": "2026-12-08T19:07:04Z",
-      "source_excerpt": "MOL lands LNG-fuelled capesize charter for Guinea-China iron ore trade Portnews"
+      "source_excerpt": "MOL lands LNG-fuelled capesize charter for Guinea-China iron ore trade Portnews",
+      "machine_translation": {
+        "title_zh": "几内亚-中国铁矿石贸易LNG燃料包租",
+        "excerpt_zh": "为几内亚-中国铁矿石贸易提供LNG燃料包租",
+        "fingerprint": "22186435da90fafa76d59304833831123b596209c601472a0f751f221d01ea5e",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-08T19:08:32Z"
+      }
     },
     {
       "id": "fcb545d9da6a7d496ef6",
@@ -500,7 +556,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-08T19:07:04Z",
       "last_seen": "2026-12-08T19:07:04Z",
-      "source_excerpt": "Vietnamese steel industry grapples with tariff hikes. Vietnam.vn"
+      "source_excerpt": "Vietnamese steel industry grapples with tariff hikes. Vietnam.vn",
+      "machine_translation": {
+        "title_zh": "越南钢铁工业面临着关税提高的问题。",
+        "excerpt_zh": "越南钢铁工业面临着关税提高的问题。",
+        "fingerprint": "65da605fdd9dff08b8145f489b24d51379b65cf219de8078dfc020c6ff34e17b",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-08T19:08:33Z"
+      }
     },
     {
       "id": "db3f0ab78de17277b1ec",
@@ -1242,7 +1306,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-08T19:07:04Z",
       "last_seen": "2026-12-08T19:07:04Z",
-      "source_excerpt": "WindEurope regrets the outcome of negotiations on extending the EU’s Carbon Border Adjustment Mechanism (CBAM) WindEurope"
+      "source_excerpt": "WindEurope regrets the outcome of negotiations on extending the EU’s Carbon Border Adjustment Mechanism (CBAM) WindEurope",
+      "machine_translation": {
+        "title_zh": "风欧洲对延长欧盟碳边境调节机制(CBAM)的谈判结果感到遗憾",
+        "excerpt_zh": "风欧洲对延长欧盟碳边境调节机制(CBAM)的谈判结果感到遗憾",
+        "fingerprint": "cb260b10ff98c22e0c2e87c99bcd69e070476dd88abe6b45788816c45615c89b",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-08T19:08:33Z"
+      }
     },
     {
       "id": "7ba7a26814e55863ce15",
@@ -1935,7 +2007,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-08T19:07:04Z",
       "last_seen": "2026-12-08T19:07:04Z",
-      "source_excerpt": "EU widens CBAM to 417 downstream goods, retains safeguard clause EUROMETAL"
+      "source_excerpt": "EU widens CBAM to 417 downstream goods, retains safeguard clause EUROMETAL",
+      "machine_translation": {
+        "title_zh": "欧盟将CBAM扩大到417下游货物,保留保障条款",
+        "excerpt_zh": "欧盟将CBAM扩大到417下游货物,保留保障条款EUROMETAL",
+        "fingerprint": "bf4c90730c210cbf01e227e8788e794bf182a4f24de0bc55b803f603ed56d394",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-08T19:08:34Z"
+      }
     },
     {
       "id": "35d8d224701bb4bac733",
