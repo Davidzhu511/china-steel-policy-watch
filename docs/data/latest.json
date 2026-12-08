@@ -34,7 +34,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-08T02:38:06Z",
       "last_seen": "2026-12-08T02:38:06Z",
-      "source_excerpt": "Mitsui O.S.K. Lines Signs Baowu Iron Ore Pact Wisevoter"
+      "source_excerpt": "Mitsui O.S.K. Lines Signs Baowu Iron Ore Pact Wisevoter",
+      "machine_translation": {
+        "title_zh": "Mitsui O. S. K. 线条标志Baowu铁矿石协定",
+        "excerpt_zh": "Mitsui O. S. K. 线条标志Baowu铁矿石协定 Wisevoter",
+        "fingerprint": "f78d85f2b086f87ca69e917ef861c8a4d4e878926e4e00ab59283b1bec52ddb7",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-08T02:39:11Z"
+      }
     },
     {
       "id": "406362f5a49cac2d7d57",
@@ -128,7 +136,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-08T02:38:06Z",
       "last_seen": "2026-12-08T02:38:06Z",
-      "source_excerpt": "MOL Signs Comprehensive Collaboration MOU and Charter Deal with China's Baowu Resources -Supporting Transport of High-grade Iron Ore from Guinea's Simandou Project- | Press Release | Mitsui O.S.K. Lines, Ltd. 商船三井"
+      "source_excerpt": "MOL Signs Comprehensive Collaboration MOU and Charter Deal with China's Baowu Resources -Supporting Transport of High-grade Iron Ore from Guinea's Simandou Project- | Press Release | Mitsui O.S.K. Lines, Ltd. 商船三井",
+      "machine_translation": {
+        "title_zh": "外交部签署《全面合作谅解备忘录》和《宪章》,涉及中国的包武资源——支持从几内亚的Simandou项目运输高等级铁矿石——新闻稿“Mitsui O.S.K. Lines, Ltd.”",
+        "excerpt_zh": "教育部签署《全面合作谅解备忘录》和《宪章》,涉及中国的包武资源——支持从几内亚的Simandou项目运输高等级铁矿石——新闻稿“Mitsui O.S.K. Lines, Ltd. ”",
+        "fingerprint": "d6ebaacf76dc069208a64db07f778470ebf296960771c5b2ce49329f68a5eee7",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-08T02:39:12Z"
+      }
     },
     {
       "id": "db3f0ab78de17277b1ec",
@@ -362,7 +378,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-08T02:38:06Z",
       "last_seen": "2026-12-08T02:38:06Z",
-      "source_excerpt": "Japan and South Korea Trade Steel Tariffs Amid China's Export Surge 조선일보"
+      "source_excerpt": "Japan and South Korea Trade Steel Tariffs Amid China's Export Surge 조선일보",
+      "machine_translation": {
+        "title_zh": "日本和韩国在中国出口激增时的贸易钢关税",
+        "excerpt_zh": "日本和韩国在中国出口激增时的贸易钢关税",
+        "fingerprint": "9293bc6f6f00ef67fe6322d806ebd14b643934c19942e75e3c987f9046f88a8f",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-08T02:39:13Z"
+      }
     },
     {
       "id": "50fd897efe32d096b36c-2026-12-04",
@@ -588,7 +612,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-08T02:38:06Z",
       "last_seen": "2026-12-08T02:38:06Z",
-      "source_excerpt": "German steel associations diverge on CBAM extension Kallanish Commodities"
+      "source_excerpt": "German steel associations diverge on CBAM extension Kallanish Commodities",
+      "machine_translation": {
+        "title_zh": "德国钢协会在 CBAM 扩展上的差异",
+        "excerpt_zh": "德国钢铁协会在CBAM扩展产品上存在分歧",
+        "fingerprint": "25e6f329a576a982d3e4f6272ef8a34e1ecadedd97ce3ce21c225f2baf04daea",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-08T02:39:14Z"
+      }
     },
     {
       "id": "0bd8126e56c38fb1dc82",

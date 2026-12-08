@@ -10151,6 +10151,10 @@
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-11-30T00:53:29Z"
       },
+      "priority_signal": {
+        "zh": "贸易救济程序 · 待核对",
+        "en": "Trade-remedy procedure · review needed"
+      },
       "review_disposition": "duplicate",
       "review_note_zh": "同为美国A-533-810案第2026-24181号更正。将Meltroll列入终止复审名单并删除与Laxcon关联的误述，已核验主条逐项覆盖。",
       "review_note_en": "",
@@ -10161,10 +10165,6 @@
         "translated_at": "2026-11-30T08:05:04Z",
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
-      },
-      "priority_signal": {
-        "zh": "贸易救济程序 · 待核对",
-        "en": "Trade-remedy procedure · review needed"
       }
     },
     {
@@ -12116,14 +12116,14 @@
       "first_seen": "2026-11-06T14:38:14Z",
       "last_seen": "2026-11-16T16:28:58Z",
       "source_excerpt": "News article 6 November 2026 Commission initiates safeguard investigation into imports of PET resin chemicals Today, the Commission initiated a safeguard investigation to assess whether safeguard measures are needed to protect EU industry from a significant increase in imports of polyethylene terephthalate (PET) resin chemicals. 1 min read",
-      "review_disposition": "excluded",
-      "review_note_zh": "欧委会11月6日正式启动对PET、PTA、MEG等树脂及上游化工原料的保障措施调查；并未对钢铁、钢板或钢管启动新措施。钢铁政策看板排除该化工专案，避免把“保障措施”关键词错误归类为钢铁配额。",
-      "review_note_en": "Outside the steel trade-policy editorial scope; not a new steel regulation.",
-      "review_attempted_at": "2026-11-07",
       "priority_signal": {
         "zh": "贸易救济程序 · 待核对",
         "en": "Trade-remedy procedure · review needed"
-      }
+      },
+      "review_disposition": "excluded",
+      "review_note_zh": "欧委会11月6日正式启动对PET、PTA、MEG等树脂及上游化工原料的保障措施调查；并未对钢铁、钢板或钢管启动新措施。钢铁政策看板排除该化工专案，避免把“保障措施”关键词错误归类为钢铁配额。",
+      "review_note_en": "Outside the steel trade-policy editorial scope; not a new steel regulation.",
+      "review_attempted_at": "2026-11-07"
     },
     {
       "id": "102690e3f2b920c6fae2",
@@ -13950,7 +13950,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-08T02:38:06Z",
       "last_seen": "2026-12-08T02:38:06Z",
-      "source_excerpt": "Mitsui O.S.K. Lines Signs Baowu Iron Ore Pact Wisevoter"
+      "source_excerpt": "Mitsui O.S.K. Lines Signs Baowu Iron Ore Pact Wisevoter",
+      "machine_translation": {
+        "title_zh": "Mitsui O. S. K. 线条标志Baowu铁矿石协定",
+        "excerpt_zh": "Mitsui O. S. K. 线条标志Baowu铁矿石协定 Wisevoter",
+        "fingerprint": "f78d85f2b086f87ca69e917ef861c8a4d4e878926e4e00ab59283b1bec52ddb7",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-08T02:39:11Z"
+      }
     },
     {
       "id": "406362f5a49cac2d7d57",
@@ -14044,7 +14052,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-08T02:38:06Z",
       "last_seen": "2026-12-08T02:38:06Z",
-      "source_excerpt": "MOL Signs Comprehensive Collaboration MOU and Charter Deal with China's Baowu Resources -Supporting Transport of High-grade Iron Ore from Guinea's Simandou Project- | Press Release | Mitsui O.S.K. Lines, Ltd. 商船三井"
+      "source_excerpt": "MOL Signs Comprehensive Collaboration MOU and Charter Deal with China's Baowu Resources -Supporting Transport of High-grade Iron Ore from Guinea's Simandou Project- | Press Release | Mitsui O.S.K. Lines, Ltd. 商船三井",
+      "machine_translation": {
+        "title_zh": "外交部签署《全面合作谅解备忘录》和《宪章》,涉及中国的包武资源——支持从几内亚的Simandou项目运输高等级铁矿石——新闻稿“Mitsui O.S.K. Lines, Ltd.”",
+        "excerpt_zh": "教育部签署《全面合作谅解备忘录》和《宪章》,涉及中国的包武资源——支持从几内亚的Simandou项目运输高等级铁矿石——新闻稿“Mitsui O.S.K. Lines, Ltd. ”",
+        "fingerprint": "d6ebaacf76dc069208a64db07f778470ebf296960771c5b2ce49329f68a5eee7",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-08T02:39:12Z"
+      }
     },
     {
       "id": "db3f0ab78de17277b1ec",
@@ -14378,7 +14394,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-08T02:38:06Z",
       "last_seen": "2026-12-08T02:38:06Z",
-      "source_excerpt": "Japan and South Korea Trade Steel Tariffs Amid China's Export Surge 조선일보"
+      "source_excerpt": "Japan and South Korea Trade Steel Tariffs Amid China's Export Surge 조선일보",
+      "machine_translation": {
+        "title_zh": "日本和韩国在中国出口激增时的贸易钢关税",
+        "excerpt_zh": "日本和韩国在中国出口激增时的贸易钢关税",
+        "fingerprint": "9293bc6f6f00ef67fe6322d806ebd14b643934c19942e75e3c987f9046f88a8f",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-08T02:39:13Z"
+      }
     },
     {
       "id": "50fd897efe32d096b36c",
@@ -14576,7 +14600,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-08T02:38:06Z",
       "last_seen": "2026-12-08T02:38:06Z",
-      "source_excerpt": "German steel associations diverge on CBAM extension Kallanish Commodities"
+      "source_excerpt": "German steel associations diverge on CBAM extension Kallanish Commodities",
+      "machine_translation": {
+        "title_zh": "德国钢协会在 CBAM 扩展上的差异",
+        "excerpt_zh": "德国钢铁协会在CBAM扩展产品上存在分歧",
+        "fingerprint": "25e6f329a576a982d3e4f6272ef8a34e1ecadedd97ce3ce21c225f2baf04daea",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-08T02:39:14Z"
+      }
     },
     {
       "id": "3a10544438054799e2a8",
