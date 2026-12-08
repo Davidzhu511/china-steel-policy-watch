@@ -1,179 +1,10 @@
 {
   "schema_version": 2,
   "generated_at": "2026-12-08T06:16:33Z",
-  "pending_count": 28,
-  "actionable_count": 7,
+  "pending_count": 21,
+  "actionable_count": 0,
   "blocked_count": 21,
-  "items": [
-    {
-      "id": "d1163646d382cae8c141",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNNnFnM1FKTTdtdk5OdWZHUDJrYXZKd3lFU3hVRFpLU3N5WkR2bFNtR1pVWGh5UDdQWW1DNUY3WVZxT0VWRjFfejk2UWVockpjTmNnbEtsdkk4QzJ2YXMyWXdydXZBUmxEeUR0X05jT2xYYTFnQjJ2dG9MWDlucThjemZlVm5vbHFIdVRWMWswb3NsTUtZa3E5MTFUeGFEb1c4Qzk5Tm9sYk9rRGlfWEVaNWNITkNLaThSWFJkTVA1WW9zVUwzak5Hd2RmOHJSLTExNDRJLUhucWJaaXRnUVBjODNmekpORnVSM2J1QnFuRzFHWUFBOThQeGdaRk9aeXZxaXp1WFJWaUg?oc=5",
-      "published_at": "2026-12-04T08:06:00Z",
-      "title_original": "[SMM Analysis] Indonesia’s Smaller 2027 Ore Quota Drives Stainless to a Second Weekly Gain as Nickel Lags",
-      "first_seen": "2026-12-08T06:16:33Z",
-      "last_seen": "2026-12-08T06:16:33Z",
-      "source": {
-        "id": "rss",
-        "name": "Shanghai Metals Market",
-        "kind": "news",
-        "official": false
-      },
-      "category": "配额与关税",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-04",
-      "source_excerpt": "[SMM Analysis] Indonesia’s Smaller 2027 Ore Quota Drives Stainless to a Second Weekly Gain as Nickel Lags Shanghai Metals Market",
-      "needs_translation": false,
-      "title_zh": "[SMM 分析] 印度尼西亚小型2027 Ore配额驱动无脊椎动物成为镍湖第二周增益",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "a4316722dad29baf",
-      "related_reviews": []
-    },
-    {
-      "id": "0a1961ddf5124da0d6dd",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMnlsaHpWNXdIaFBkaW9DMmh3QlFyMU9LSVh3M3JISDQxelR5NG5PeVRFVkdkYVl4RUs4NjY0X2QtUUwxMHRyOXNiZUo3UmxGekFSNXA2cjRkMUpHT2NYZnpmTkdFcW1kQWYtQ2NHR2l0Njg0SncxdlZFX1JyQzJWWTBpQ2h2ZnRD?oc=5",
-      "published_at": "2026-12-07T22:17:00Z",
-      "title_original": "Mitsui O.S.K. Lines Signs Baowu Iron Ore Pact",
-      "first_seen": "2026-12-08T02:38:06Z",
-      "last_seen": "2026-12-08T06:16:33Z",
-      "source": {
-        "id": "rss",
-        "name": "Wisevoter",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-07",
-      "source_excerpt": "Mitsui O.S.K. Lines Signs Baowu Iron Ore Pact Wisevoter",
-      "needs_translation": false,
-      "title_zh": "Mitsui O. S. K. 线条标志Baowu铁矿石协定",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "ebb7b9ccf2e3d222",
-      "related_reviews": []
-    },
-    {
-      "id": "a372826815c2f0f6b388",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85ZVJaYUZNTWhFWGpwY2NJUEZ5MkZnWEFPRDU5em9XeUVRdFZ0Wk9vMGNTd3hjT2hhaWZ2X0VQY2t2cUNfOVVEUFozR2EyZHpnV05CcF9B?oc=5",
-      "published_at": "2026-12-07T12:30:23Z",
-      "title_original": "MOL Signs Comprehensive Collaboration MOU and Charter Deal with China's Baowu Resources -Supporting Transport of High-grade Iron Ore from Guinea's Simandou Project- | Press Release | Mitsui O.S.K. Lines, Ltd.",
-      "first_seen": "2026-12-08T02:38:06Z",
-      "last_seen": "2026-12-08T06:16:33Z",
-      "source": {
-        "id": "rss",
-        "name": "商船三井",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-07",
-      "source_excerpt": "MOL Signs Comprehensive Collaboration MOU and Charter Deal with China's Baowu Resources -Supporting Transport of High-grade Iron Ore from Guinea's Simandou Project- | Press Release | Mitsui O.S.K. Lines, Ltd. 商船三井",
-      "needs_translation": false,
-      "title_zh": "外交部签署《全面合作谅解备忘录》和《宪章》,涉及中国的包武资源——支持从几内亚的Simandou项目运输高等级铁矿石——新闻稿“Mitsui O.S.K. Lines, Ltd.”",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "9f330a3ee7fe6b08",
-      "related_reviews": []
-    },
-    {
-      "id": "b585d084d3ef166ce5d7",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcWpUMWo5Q0dWWFpaTWdhOGZ6YkZXQmN6WWtoR2gxZGVoS1BoNTliQ3ZzcXFsMUNfUHB6STh4aGh3WUE5a2FkSmEtSjNKR2hQLUg3ZWdZV1dMT3pyQ05CV3JEd0tTdmc2a09icm9DX2UzR0g5T1V0Z1ltNVItelBockVvdFRGME9lSzl5bDNTMVhUWTVJRW5pWFVVVml0TFl5MXp4NkxDaFlTeGRDSTdXRDlmTG5qZ9IBuwFBVV95cUxOM3p5WVJMOVNqVG5xMWxsZHFPVmFyZnQwbFdoOGJDcXRKanNJdGl5aWtrdlRPRHFBNmJsakNIOVdxWGI2cjRXNFlkYk5WV0FIRTEyb2xvcHE1c3BPTWdjVGhNbjdlbEhTSEc0VzlubERQdmhlWXFuUk9iTk1adTZ3a2xLa1k0SVZNeXhtYy05dFlZcjBGMm9YdmN6a2dKSmRkOTBYNmhXdldrT1BHMFpsM2wxOU9vMlo5NW9j?oc=5",
-      "published_at": "2026-12-07T11:05:40Z",
-      "title_original": "European Commission allocates €5.2 billion from EU ETS for green transition investments",
-      "first_seen": "2026-12-08T02:38:06Z",
-      "last_seen": "2026-12-08T06:16:33Z",
-      "source": {
-        "id": "rss",
-        "name": "GMK Center",
-        "kind": "news",
-        "official": false
-      },
-      "category": "碳与环保",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-07",
-      "source_excerpt": "European Commission allocates €5.2 billion from EU ETS for green transition investments GMK Center",
-      "needs_translation": true,
-      "title_zh": "European Commission allocates €5.2 billion from EU ETS for green transition investments",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "fb03fed3eeb3ece8",
-      "related_reviews": []
-    },
-    {
-      "id": "1966cef0ae09c08e1bd6",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUTVENEhvcVhmbVpycTZ5MUpGTnY2bGJBd25adXlPb2JWOXhHQk0ycjZNQTlzSGYySnBfOFd5azZleDNGd0IxV0M0V3A4ai1MMVNXWWxYZ281bFdUekpUcDVaMW91Z21SMF9qckx1TURJMHdTT1lhNWNIbjFTQTI4OFZFdWE2VVQ4?oc=5",
-      "published_at": "2026-12-06T15:39:10Z",
-      "title_original": "Japan and South Korea Trade Steel Tariffs Amid China's Export Surge",
-      "first_seen": "2026-12-08T02:38:06Z",
-      "last_seen": "2026-12-08T06:16:33Z",
-      "source": {
-        "id": "rss",
-        "name": "조선일보",
-        "kind": "news",
-        "official": false
-      },
-      "category": "配额与关税",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-06",
-      "source_excerpt": "Japan and South Korea Trade Steel Tariffs Amid China's Export Surge 조선일보",
-      "needs_translation": false,
-      "title_zh": "日本和韩国在中国出口激增时的贸易钢关税",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "3708ec81b3f7f46e",
-      "related_reviews": []
-    },
-    {
-      "id": "8cdf2abf7c16b4f18895",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQU81YjQwLTJTU3ZSN3E5QzBsaVE4VGROcmZPZlVya2R4Vi1kclNhb1dhLXh4cDhIZF9mYjlpNU02ZjhvMHRBMHA5TTByN1kwRHRZVnJSLTJ0Z19sazhnR0hFNi1BdnAxXzJNT1Q1VE4zZEpfOFhGRDFqT1VQQkVTU3pQb3ZZNlNua2kxTW12ZldWUDhFVmk0S2tRT0g1c0JsVXVPM3d0NDlxejRyb0xSOGY4TmttYkNSUWNhQzI3NGw?oc=5",
-      "published_at": "2026-12-04T14:43:16Z",
-      "title_original": "German steel associations diverge on CBAM extension",
-      "first_seen": "2026-12-08T02:38:06Z",
-      "last_seen": "2026-12-08T02:38:06Z",
-      "source": {
-        "id": "rss",
-        "name": "Kallanish Commodities",
-        "kind": "news",
-        "official": false
-      },
-      "category": "碳与环保",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-04",
-      "source_excerpt": "German steel associations diverge on CBAM extension Kallanish Commodities",
-      "needs_translation": false,
-      "title_zh": "德国钢协会在 CBAM 扩展上的差异",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "d7ef8c734361679f",
-      "related_reviews": []
-    },
-    {
-      "id": "f31e03a4ff3c74c52ac4",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOX1J4TEt2Yl9abGZXbGZxU0ZWdkxvNUZaczN3RERmWEFYU1VOOEVLNjBCOHFkLXJVV0xXT2tXMTl5cE1odTFBSWpuRGVsc3pGckNFUVlmSm5VdEVRYjJyaUVRaC1UakQ5Tm1qVFVPWE1kODZ0Y3NVdU5lS3hJOHl2N3ZIaldUSWdfWmVtczg4QTFvaGhDaGZOcEhzS3hlSF9ha0lqSWRqT0FscVJZRXJTZmU2dm8ycVJmbVdDTDVWa0RBQWdTVmV4OHB3LVVlci0yRk9jTFdIbDFoQ0Vqc0xWOW1zem1LZ1k3eVJyOXd1MzNzVVhuN0gxd3RtZTZ5aTdFWGtxMmpTSG85WnVXekxPVnpn?oc=5",
-      "published_at": "2026-12-03T01:54:00Z",
-      "title_original": "[SMM Stainless Steel Flash] EUROFER welcomes tougher CBAM rules but warns downstream coverage still falls short",
-      "first_seen": "2026-12-08T02:38:06Z",
-      "last_seen": "2026-12-08T06:16:33Z",
-      "source": {
-        "id": "rss",
-        "name": "Shanghai Metals Market",
-        "kind": "news",
-        "official": false
-      },
-      "category": "碳与环保",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-03",
-      "source_excerpt": "[SMM Stainless Steel Flash] EUROFER welcomes tougher CBAM rules but warns downstream coverage still falls short Shanghai Metals Market",
-      "needs_translation": true,
-      "title_zh": "[SMM Stainless Steel Flash] EUROFER welcomes tougher CBAM rules but warns downstream coverage still falls short",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "e7dbb9b7d23abb26",
-      "related_reviews": []
-    }
-  ],
+  "items": [],
   "blocked_items": [
     {
       "id": "db3f0ab78de17277b1ec",
@@ -372,17 +203,17 @@
       "importance": "中",
       "translation_state": "pending",
       "review_disposition": "blocked",
-      "review_note_zh": "只取得RSS及聚合页索引标题。检索发布站、标题及关键词，未取得可归属于本条的正文或原始数据，保留待核验。",
+      "review_note_zh": "到期复查仍未获得可明确归属队列标题的完整原文或独立公开摘要。按标题、发布站名称及关键词检索，原聚合页可读但当前不再显示该标题；没有依据确认评论涉及的钢材、政策、市场或数据。保留待核，暂不据此调整贸易研判。",
       "review_evidence_url": "https://www.geopoliticsalpha.com/trump-tracker",
-      "review_coverage": "核对聚合页索引、发布站入口及同题检索，证据范围为标题。",
+      "review_coverage": "仅有队列原始标题和RSS摘录；复查Geopolitics Alpha Trump Tracker索引及同题检索，无对应正文。在没有识别原始作者、文章地址和正文前不推断内容。",
       "published_date": "2026-11-30",
       "source_excerpt": "Steel tariffs don’t make a single kilowatt-hour cheaper Steel and Stainless Steel News",
       "needs_translation": false,
       "title_zh": "钢材关税无法让任何一千瓦时电变便宜",
-      "review_attempted_at": "2026-11-30T20:35:22Z",
+      "review_attempted_at": "2026-12-08T08:01:26Z",
       "evidence_fingerprint": "9c27ca2c0d229c5e",
       "related_reviews": [],
-      "retry_after": "2026-12-07T20:35:22.000Z",
+      "retry_after": "2026-12-15T08:01:26Z",
       "retry_policy": "scheduled"
     },
     {
@@ -812,39 +643,8 @@
       "retry_policy": "manual"
     }
   ],
-  "retry_items": [
-    {
-      "id": "9fd198c5d1d2167aeef0",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNS0NLNkZCUlRzbVB5Nk9OMGwtQnhmVXVKdjBOM0llanU3ME1FSmtmLWRXZk9aTDY5OV9MR0QyNmVjd080VGdwWVV1bGdMX1czWXJaSXF3SDJBM0p5Y0tiWDhabzFVRmN3QVF1bDFuMnY1QmREWmhib0NHajBESjR0ag?oc=5",
-      "published_at": "2026-11-30T09:31:52Z",
-      "title_original": "Steel tariffs don’t make a single kilowatt-hour cheaper",
-      "first_seen": "2026-11-30T19:45:19Z",
-      "last_seen": "2026-12-07T00:42:05Z",
-      "source": {
-        "id": "rss",
-        "name": "Steel and Stainless Steel News",
-        "kind": "news",
-        "official": false
-      },
-      "category": "配额与关税",
-      "importance": "中",
-      "translation_state": "pending",
-      "review_disposition": "blocked",
-      "review_note_zh": "只取得RSS及聚合页索引标题。检索发布站、标题及关键词，未取得可归属于本条的正文或原始数据，保留待核验。",
-      "review_evidence_url": "https://www.geopoliticsalpha.com/trump-tracker",
-      "review_coverage": "核对聚合页索引、发布站入口及同题检索，证据范围为标题。",
-      "published_date": "2026-11-30",
-      "source_excerpt": "Steel tariffs don’t make a single kilowatt-hour cheaper Steel and Stainless Steel News",
-      "needs_translation": false,
-      "title_zh": "钢材关税无法让任何一千瓦时电变便宜",
-      "review_attempted_at": "2026-11-30T20:35:22Z",
-      "evidence_fingerprint": "9c27ca2c0d229c5e",
-      "related_reviews": [],
-      "retry_after": "2026-12-07T20:35:22.000Z",
-      "retry_policy": "scheduled"
-    }
-  ],
-  "retry_due_count": 1,
+  "retry_items": [],
+  "retry_due_count": 0,
   "next_retry_at": "2026-12-09T08:02:19Z",
-  "work_fingerprint": "dba37130674a44dfe707"
+  "work_fingerprint": "4f53cda18c2baa0c0354"
 }
