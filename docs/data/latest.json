@@ -907,7 +907,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-08T06:16:33Z",
       "last_seen": "2026-12-08T06:16:33Z",
-      "source_excerpt": "[SMM Analysis] Indonesia’s Smaller 2027 Ore Quota Drives Stainless to a Second Weekly Gain as Nickel Lags Shanghai Metals Market"
+      "source_excerpt": "[SMM Analysis] Indonesia’s Smaller 2027 Ore Quota Drives Stainless to a Second Weekly Gain as Nickel Lags Shanghai Metals Market",
+      "machine_translation": {
+        "title_zh": "[SMM 分析] 印度尼西亚小型2027 Ore配额驱动无脊椎动物成为镍湖第二周增益",
+        "excerpt_zh": "[SMM 分析] 印度尼西亚小型2027 Ore配额驱动无脊椎动物作为镍湖上海金属市场获得第二周收益",
+        "fingerprint": "01743a1ba3c49fa2b20ce4ec0043834a3f8924145db686546fba100435f3f854",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-08T06:18:02Z"
+      }
     },
     {
       "id": "04f5efb60b5c7b2b2fda",
