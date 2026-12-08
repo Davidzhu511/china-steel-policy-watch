@@ -1,17 +1,41 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T02:38:06Z",
-  "pending_count": 27,
-  "actionable_count": 6,
+  "generated_at": "2026-12-08T06:16:33Z",
+  "pending_count": 28,
+  "actionable_count": 7,
   "blocked_count": 21,
   "items": [
+    {
+      "id": "d1163646d382cae8c141",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNNnFnM1FKTTdtdk5OdWZHUDJrYXZKd3lFU3hVRFpLU3N5WkR2bFNtR1pVWGh5UDdQWW1DNUY3WVZxT0VWRjFfejk2UWVockpjTmNnbEtsdkk4QzJ2YXMyWXdydXZBUmxEeUR0X05jT2xYYTFnQjJ2dG9MWDlucThjemZlVm5vbHFIdVRWMWswb3NsTUtZa3E5MTFUeGFEb1c4Qzk5Tm9sYk9rRGlfWEVaNWNITkNLaThSWFJkTVA1WW9zVUwzak5Hd2RmOHJSLTExNDRJLUhucWJaaXRnUVBjODNmekpORnVSM2J1QnFuRzFHWUFBOThQeGdaRk9aeXZxaXp1WFJWaUg?oc=5",
+      "published_at": "2026-12-04T08:06:00Z",
+      "title_original": "[SMM Analysis] Indonesia’s Smaller 2027 Ore Quota Drives Stainless to a Second Weekly Gain as Nickel Lags",
+      "first_seen": "2026-12-08T06:16:33Z",
+      "last_seen": "2026-12-08T06:16:33Z",
+      "source": {
+        "id": "rss",
+        "name": "Shanghai Metals Market",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-04",
+      "source_excerpt": "[SMM Analysis] Indonesia’s Smaller 2027 Ore Quota Drives Stainless to a Second Weekly Gain as Nickel Lags Shanghai Metals Market",
+      "needs_translation": true,
+      "title_zh": "[SMM Analysis] Indonesia’s Smaller 2027 Ore Quota Drives Stainless to a Second Weekly Gain as Nickel Lags",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "a4316722dad29baf",
+      "related_reviews": []
+    },
     {
       "id": "0a1961ddf5124da0d6dd",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMnlsaHpWNXdIaFBkaW9DMmh3QlFyMU9LSVh3M3JISDQxelR5NG5PeVRFVkdkYVl4RUs4NjY0X2QtUUwxMHRyOXNiZUo3UmxGekFSNXA2cjRkMUpHT2NYZnpmTkdFcW1kQWYtQ2NHR2l0Njg0SncxdlZFX1JyQzJWWTBpQ2h2ZnRD?oc=5",
       "published_at": "2026-12-07T22:17:00Z",
       "title_original": "Mitsui O.S.K. Lines Signs Baowu Iron Ore Pact",
       "first_seen": "2026-12-08T02:38:06Z",
-      "last_seen": "2026-12-08T02:38:06Z",
+      "last_seen": "2026-12-08T06:16:33Z",
       "source": {
         "id": "rss",
         "name": "Wisevoter",
@@ -35,7 +59,7 @@
       "published_at": "2026-12-07T12:30:23Z",
       "title_original": "MOL Signs Comprehensive Collaboration MOU and Charter Deal with China's Baowu Resources -Supporting Transport of High-grade Iron Ore from Guinea's Simandou Project- | Press Release | Mitsui O.S.K. Lines, Ltd.",
       "first_seen": "2026-12-08T02:38:06Z",
-      "last_seen": "2026-12-08T02:38:06Z",
+      "last_seen": "2026-12-08T06:16:33Z",
       "source": {
         "id": "rss",
         "name": "商船三井",
@@ -59,7 +83,7 @@
       "published_at": "2026-12-07T11:05:40Z",
       "title_original": "European Commission allocates €5.2 billion from EU ETS for green transition investments",
       "first_seen": "2026-12-08T02:38:06Z",
-      "last_seen": "2026-12-08T02:38:06Z",
+      "last_seen": "2026-12-08T06:16:33Z",
       "source": {
         "id": "rss",
         "name": "GMK Center",
@@ -83,7 +107,7 @@
       "published_at": "2026-12-06T15:39:10Z",
       "title_original": "Japan and South Korea Trade Steel Tariffs Amid China's Export Surge",
       "first_seen": "2026-12-08T02:38:06Z",
-      "last_seen": "2026-12-08T02:38:06Z",
+      "last_seen": "2026-12-08T06:16:33Z",
       "source": {
         "id": "rss",
         "name": "조선일보",
@@ -131,7 +155,7 @@
       "published_at": "2026-12-03T01:54:00Z",
       "title_original": "[SMM Stainless Steel Flash] EUROFER welcomes tougher CBAM rules but warns downstream coverage still falls short",
       "first_seen": "2026-12-08T02:38:06Z",
-      "last_seen": "2026-12-08T02:38:06Z",
+      "last_seen": "2026-12-08T06:16:33Z",
       "source": {
         "id": "rss",
         "name": "Shanghai Metals Market",
@@ -157,7 +181,7 @@
       "published_at": "2026-12-07T12:06:22Z",
       "title_original": "CBAM 2027: who is accounting for the risks and rewards?",
       "first_seen": "2026-12-07T20:15:56Z",
-      "last_seen": "2026-12-07T20:15:56Z",
+      "last_seen": "2026-12-08T06:16:33Z",
       "source": {
         "id": "rss",
         "name": "Construction News",
@@ -822,5 +846,5 @@
   ],
   "retry_due_count": 1,
   "next_retry_at": "2026-12-09T08:02:19Z",
-  "work_fingerprint": "01b71a4d8af9f4eab38a"
+  "work_fingerprint": "dba37130674a44dfe707"
 }
