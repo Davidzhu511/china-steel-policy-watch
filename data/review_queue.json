@@ -1,10 +1,265 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T03:56:15Z",
-  "pending_count": 20,
-  "actionable_count": 0,
+  "generated_at": "2026-12-09T21:45:52Z",
+  "pending_count": 29,
+  "actionable_count": 9,
   "blocked_count": 20,
-  "items": [],
+  "items": [
+    {
+      "id": "073a77450327b18b41b2",
+      "url": "https://gov.uk/guidance/imported-carbon-border-adjustment-cbam-goods-that-may-not-contribute-towards-the-registration-threshold",
+      "published_at": "2026-12-09T00:00:00Z",
+      "title_original": "Imported Carbon Border Adjustment (CBAM) goods that may not contribute towards the registration threshold",
+      "first_seen": "2026-07-22T09:30:52Z",
+      "last_seen": "2026-12-09T21:45:52Z",
+      "source": {
+        "id": "govuk",
+        "name": "GOV.UK / 英国政府",
+        "kind": "official-notice",
+        "official": true
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "priority_signal": {
+        "zh": "CBAM 执行信息 · 待核对",
+        "en": "CBAM implementation · review needed"
+      },
+      "translation_state": "pending",
+      "published_date": "2026-12-09",
+      "source_excerpt": "Find out which imported CBAM goods may not contribute towards the registration threshold of £50,000. If you import CBAM goods of UK origin, they’re exempt from CBAM even when released into free circulation. You import aluminium wire (which is in scope of the CBAM ) from China. The aluminium wire was originally made in the UK. CBAM will be charged on goods which originate from outside of the UK according to the UK’s non-preferential rules of origin . CBAM tax will not apply to goods that originate in the EU , EEA or Switzerland and then are imported to the UK. Any goods originating from the EU…",
+      "needs_translation": true,
+      "title_zh": "Imported Carbon Border Adjustment (CBAM) goods that may not contribute towards the registration threshold",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "af08ae7fc6734e61",
+      "related_reviews": [
+        {
+          "url": "https://gov.uk/guidance/imported-carbon-border-adjustment-cbam-goods-that-may-not-contribute-towards-the-registration-threshold",
+          "published_at": "2026-11-23T00:00:00Z",
+          "title_zh": "英国CBAM注册指南更新：区分拟豁免原产货物与经欧洲转运的第三国货物",
+          "evidence_url": "https://www.gov.uk/guidance/imported-carbon-border-adjustment-cbam-goods-that-may-not-contribute-towards-the-registration-threshold"
+        },
+        {
+          "url": "https://gov.uk/guidance/imported-carbon-border-adjustment-cbam-goods-that-may-not-contribute-towards-the-registration-threshold",
+          "published_at": "2026-07-16T07:58:10Z",
+          "title_zh": "英国CBAM：私人用途、退运及特殊海关程序如何影响注册门槛",
+          "evidence_url": "https://gov.uk/guidance/imported-carbon-border-adjustment-cbam-goods-that-may-not-contribute-towards-the-registration-threshold"
+        }
+      ]
+    },
+    {
+      "id": "aa2c3e056f7bb5dda5bc",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBvUWdhRlp6ZjJ2R2I3b3Bta09YcHFublVXbWNRMHZ3b0J4QXIwYmp1VE01TmNtV0FHZmtuRGlzN3JGVkFQMkh0VlNYMG1Ic1U2eVFzWnJnSlplUkJidW1IYmtBZFdoSnpRQ0RSeXNTZzJ0SlJqdkEw?oc=5",
+      "published_at": "2026-12-09T19:08:00Z",
+      "title_original": "Think tank proposes steel, auto, tariff deals to end U.S.-Mexico impasse",
+      "first_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-09T21:45:52Z",
+      "source": {
+        "id": "rss",
+        "name": "Automotive News",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-09",
+      "source_excerpt": "Think tank proposes steel, auto, tariff deals to end U.S.-Mexico impasse Automotive News",
+      "needs_translation": true,
+      "title_zh": "Think tank proposes steel, auto, tariff deals to end U.S.-Mexico impasse",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "6e2ab87b0b5a5a76",
+      "related_reviews": []
+    },
+    {
+      "id": "f4442a6d3ace067b6c8a",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV3BoaWItVkt3a1Zab1k0TnBHVDBCY2g3Uy1yQXo4d20xMHhFNFlVaXRYLTdmdUdGOThsMWdBUWZuNi1CV3JDSmRSdExZWmdVSVpTcXdmYWlzSzFFajNORDVhd2l2TWxDNmhvbHJ4UmY2OUs1ekxWcVBnWDZfZXNyNmVYZXlYUXJQeEIzdkI1UkYtOS1CQVRUNTFtQU9HMk0zaFVNb0lrQ25FVzVnNlJlb3FfbmFDUQ?oc=5",
+      "published_at": "2026-12-09T16:55:47Z",
+      "title_original": "EU Agrees to Extend CBAM to 417 Downstream Steel and Aluminium Products",
+      "first_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-09T21:45:52Z",
+      "source": {
+        "id": "rss",
+        "name": "Akin Gump Strauss Hauer & Feld LLP",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-09",
+      "source_excerpt": "EU Agrees to Extend CBAM to 417 Downstream Steel and Aluminium Products Akin Gump Strauss Hauer & Feld LLP",
+      "needs_translation": true,
+      "title_zh": "EU Agrees to Extend CBAM to 417 Downstream Steel and Aluminium Products",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "e8e5ddd2ffc613f9",
+      "related_reviews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQb0JXYTgxemVfcndRcDYwR1lYRFRzSmxyOXowUUJPY1E3Wmg1bU5SdkQ1QkN2OU1tT0poOTA4Yjk4UElqT0VZNWJzSzJiRWVranZZVS1YZU5SUXdGejFMOWJ3VTc0czFiTDRmSUhPeExycThnN1ZxQ3NKM1dRZ29XWFdwZVBXVjB4c3RhN3RhWUg4OUpQdkNGQU5GRGxPUkRnbktjaGVFMmI2Ri1qU2xnSFNTVmlNMElUQ3o4V0Z0QnlDR2hIMUh4VHBJbVlVY1pCUzBFM0phWHlCVzRZb1E?oc=5",
+          "published_at": "2026-11-18T11:35:08Z",
+          "title_zh": "欧盟ETS工业排放2025年下降3.3%；CBAM扩大至约180种下游钢铝制品仍属立法提案",
+          "evidence_url": "https://eurometal.net/eu-industrial-emissions-fall-as-commission-outlines-proposed-cbam-extension-to-180-downstream-steel-and-aluminium-products/"
+        }
+      ]
+    },
+    {
+      "id": "7fc3f43335454f3ee010",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeFoxVmhLZWstMlh5dHpJUUdtWEVGNWEwNExsek8za0VvY0JWRlhsQWxOOU1Gai10S0l4YUxpb2xNT1BWUTI2VWZORThyWWpPc3FpRjBBZjF3elJJRk80aFppazQwQjloZmtCWkdiMlE2bTJRZ1V3MG9GelVwV283QjZUZHhTckk2YkR1ZkhONA?oc=5",
+      "published_at": "2026-12-09T10:19:00Z",
+      "title_original": "CBAM拟扩围至下游产品，中国汽配、家电出口或受影响",
+      "first_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-09T21:45:52Z",
+      "source": {
+        "id": "rss",
+        "name": "21财经",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-09",
+      "source_excerpt": "CBAM拟扩围至下游产品，中国汽配、家电出口或受影响 21财经",
+      "needs_translation": false,
+      "title_zh": "CBAM拟扩围至下游产品，中国汽配、家电出口或受影响",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "c1ad1c3c9490d86a",
+      "related_reviews": []
+    },
+    {
+      "id": "1e035937533d4ca8b51f",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX1JiYTBQX2hIaHQwcXM3VDBYMWNOb0ZuQ3lja3lFeHQxVmF1OTVxanRDeG5GNE5leVkzWVo3OWhVZVo3SkM1dU5sYm11UUpaQjVNdkU0ek56QkhibFJJMWFkR0QyYmwzMVJNTjc4T1dOeS1uVHpRVE5XUFNUeTNmSWY2Vm9OMGV5VGEyQXd5M0tlNlBsUmFsQQ?oc=5",
+      "published_at": "2026-12-09T08:49:00Z",
+      "title_original": "Taiwan Launches Antidumping Probe Into Cold Rolled Steel Imports From China and South Korea",
+      "first_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-09T21:45:52Z",
+      "source": {
+        "id": "rss",
+        "name": "Wisevoter",
+        "kind": "news",
+        "official": false
+      },
+      "category": "贸易救济",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-09",
+      "source_excerpt": "Taiwan Launches Antidumping Probe Into Cold Rolled Steel Imports From China and South Korea Wisevoter",
+      "needs_translation": true,
+      "title_zh": "Taiwan Launches Antidumping Probe Into Cold Rolled Steel Imports From China and South Korea",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "8b0cf52656a54652",
+      "related_reviews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOG5JcXhDSkRfalpNRjdrdk8xOGZrQS1SUUVFbk5kNTBKLWxhSEx6Y2pvSm14b1ZORmJDMDJDYWhZdnQ5TTRZWmt3Uk0wQldkSm5nOENaMnc4a2tYWnBzWGd3MUhpczZVRkdPSU9VbG1YSjJvWElEYWxZczZZbGxKckJTTVhhaEVjUjFtcWFrSFhCOUVaRThuVUpYcndoMkRVZzhHT2pzLTRFZHllQXFOUUdacGZyUGZyeGR1ZzE5eVN3OEpRR25fUklEd3hZSmM?oc=5",
+          "published_at": "2026-11-18T07:48:10Z",
+          "title_zh": "澳大利亚复审中韩中厚板反倾销决定，12月18日前可提交意见",
+          "evidence_url": "https://www.industry.gov.au/sites/default/files/adrp/2026-11/2026_184-notice-of-intention-to-conduct-a-review_1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "a415edb874fec202b24a",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSTZOQ0xfdEVVcVdkaGIwZ1hDaDhZaWxGTUlIbWhhTmxDa3FjaGxYNFFHM1ExdlVvekhqYUN4dkdmYnRwNXVfcUZYb1pqZmNtY1c0V3BQdnV4cmI4YjlEbEh4U0EyOTh3enZwdFJhMWk3WTl1MXR6SkFWazMxUXB2LUtVT2dpTTRkMnlRV1BCZk9peHo5emhkOHJiTElzd29a?oc=5",
+      "published_at": "2026-12-08T22:16:14Z",
+      "title_original": "Baowu and MOL sign agreement to transport Simandou iron ore to China",
+      "first_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-09T21:45:52Z",
+      "source": {
+        "id": "rss",
+        "name": "SteelRadar",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-08",
+      "source_excerpt": "Baowu and MOL sign agreement to transport Simandou iron ore to China SteelRadar",
+      "needs_translation": true,
+      "title_zh": "Baowu and MOL sign agreement to transport Simandou iron ore to China",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "735d283986007e8b",
+      "related_reviews": []
+    },
+    {
+      "id": "54a2fcb81326814d5835",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOU5mZ2F4OFZST0JvTUdabXBjVHhjSWQtbmtIM1VMc0tNYWpTS1lpSDVsRzQ4ZXY4emNxUmdOVjliSU8zZ2lQODFJdHoyVHlydDdXQWhlX190anlxUzVUYWZMbjlOVHFtYnFkRy1JRXZUNHpBQTM0bFJDMzN5NDFtQTdnMlp6WWdOVk1nZDJmOUdlNUlIallhbHpkVm1WSVVyM1VTQWVB?oc=5",
+      "published_at": "2026-12-07T16:46:29Z",
+      "title_original": "He initiated an anti-dumping investigation into certain coated steel products from Vietnam.",
+      "first_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-09T21:45:52Z",
+      "source": {
+        "id": "rss",
+        "name": "Vietnam.vn",
+        "kind": "news",
+        "official": false
+      },
+      "category": "贸易救济",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-07",
+      "source_excerpt": "He initiated an anti-dumping investigation into certain coated steel products from Vietnam. Vietnam.vn",
+      "needs_translation": true,
+      "title_zh": "He initiated an anti-dumping investigation into certain coated steel products from Vietnam.",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "5160890e5f253e55",
+      "related_reviews": []
+    },
+    {
+      "id": "7eb0060e963ae8e50d53",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeEpfU0hIMVRtNFZtQVhfWTQydm9ubFBTTDFWVWJkcm4wdXhsRk9TQnVEQ3lEdVhmS0ZRaHZsd1p4MGl0Z2twdl9ENC1kRjBMQVhobWs2YmcxRVl0THZYa3NTVTlVaWo5N182cnFaTzBrYk5VVDVNeFE3VkRSdU1TaV9Edm42ZXhhVzBzZWUyVmtVUEZpSFE4NUdfakQyVXduLVJ2ZFBFRVg4Q2VnRVd6ZmxRWjZHc3l6MG5Ka2ZQdmlFb0p5a1pzc2hucWE3eGt3RURN?oc=5",
+      "published_at": "2026-12-02T22:07:00Z",
+      "title_original": "Algoma Steel loses bid to have Ontario court decide tariff-related dispute with U.S. Steel",
+      "first_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-09T21:45:52Z",
+      "source": {
+        "id": "rss",
+        "name": "CTV News",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-02",
+      "source_excerpt": "Algoma Steel loses bid to have Ontario court decide tariff-related dispute with U.S. Steel CTV News",
+      "needs_translation": true,
+      "title_zh": "Algoma Steel loses bid to have Ontario court decide tariff-related dispute with U.S. Steel",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "53a7f70bd8f341bb",
+      "related_reviews": []
+    },
+    {
+      "id": "78283eeb6f95ca6b7727",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb2dKc25zeWVJYWd4ekp5MDlSS0REVHJwZUFOSWpoZWhJUHNJT2dUb0tSSEw0LVBZcDViSTlDVVBlZ1oxNV8xanRPamdndFJuT2lfaENoaVdtOU5FMi1sWkVYelhNZlh5SDcyXzRhUU9JaHhUZmI0SFJ5NkZyZnF4Wk9uTTU4QmdRaGh6VVBqLVhpSzdUZUVPbEhnLUtzaWRpQTJBeTFCSQ?oc=5",
+      "published_at": "2026-12-08T06:28:47Z",
+      "title_original": "Fears for Welsh steel plant after India handed expanded import quota",
+      "first_seen": "2026-11-27T16:59:48Z",
+      "last_seen": "2026-12-09T21:45:52Z",
+      "source": {
+        "id": "rss",
+        "name": "Herald.Wales",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-08",
+      "source_excerpt": "Fears for Welsh steel plant after India handed expanded import quota Herald.Wales",
+      "needs_translation": true,
+      "title_zh": "Fears for Welsh steel plant after India handed expanded import quota",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "3d46e8d4603cd5a8",
+      "related_reviews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb2dKc25zeWVJYWd4ekp5MDlSS0REVHJwZUFOSWpoZWhJUHNJT2dUb0tSSEw0LVBZcDViSTlDVVBlZ1oxNV8xanRPamdndFJuT2lfaENoaVdtOU5FMi1sWkVYelhNZlh5SDcyXzRhUU9JaHhUZmI0SFJ5NkZyZnF4Wk9uTTU4QmdRaGh6VVBqLVhpSzdUZUVPbEhnLUtzaWRpQTJBeTFCSQ?oc=5",
+          "published_at": "2026-07-19T00:00:00Z",
+          "title_zh": "英国第4类金属涂镀板配额复核：印度年配额125,796吨",
+          "evidence_url": "https://www.gov.uk/government/publications/uks-steel-trade-measure-from-1-july-2026/uks-steel-trade-measure-from-1-july-2026"
+        }
+      ]
+    }
+  ],
   "blocked_items": [
     {
       "id": "db3f0ab78de17277b1ec",
@@ -12,7 +267,7 @@
       "published_at": "2026-12-07T12:06:22Z",
       "title_original": "CBAM 2027: who is accounting for the risks and rewards?",
       "first_seen": "2026-12-07T20:15:56Z",
-      "last_seen": "2026-12-08T23:48:32Z",
+      "last_seen": "2026-12-09T21:45:52Z",
       "source": {
         "id": "rss",
         "name": "Construction News",
@@ -613,8 +868,69 @@
       "retry_policy": "manual"
     }
   ],
-  "retry_items": [],
-  "retry_due_count": 0,
-  "next_retry_at": "2026-12-09T20:35:41Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "retry_items": [
+    {
+      "id": "4f8d776c1b4a6b52fca4",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9fSFhOUUp3bE8wTkNwQzRiUHNrcl9yX3NnakxrbnlOZGdEM1VFeE9WZzdsNFpTOVMxVnFQdEFna0JycGRpbU42WUp1M1NFZFhs?oc=5",
+      "published_at": "2026-11-25T16:24:27Z",
+      "title_original": "特朗普威胁加拿大汽车钢铁加税关税或成谈判筹码",
+      "first_seen": "2026-11-25T17:38:41Z",
+      "last_seen": "2026-11-29T00:04:19Z",
+      "source": {
+        "id": "rss",
+        "name": "VanPeople",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "review_disposition": "blocked",
+      "review_note_zh": "复查取得Global News正文，11月25日的新增信息是美国贸易代表格里尔谈及在北美钢铝及汽车关税安排中顾及加拿大。报道回溯8月关税威胁。路透12月2日引述加方首席谈判代表重申，涉及加拿大汽车及零部件的加税威胁仍无行政令。队列中文原报道正文及钢铁新税令待核。",
+      "review_evidence_url": "https://globalnews.ca/news/12165941/us-accommodate-canada-sectoral-tariffs-trump/",
+      "review_coverage": "复查Global News对11月25日CNBC访谈的报道及路透12月2日加方谈判代表消息，检索白宫、USTR和联邦公报。汽车和零部件的威胁日期未作为钢铁措施的适用日期。",
+      "published_date": "2026-11-25",
+      "source_excerpt": "特朗普威胁加拿大汽车钢铁加税关税或成谈判筹码 VanPeople",
+      "needs_translation": false,
+      "title_zh": "特朗普威胁提高加拿大汽车和钢铁关税，关税或成谈判筹码",
+      "review_attempted_at": "2026-12-02T20:35:41Z",
+      "evidence_fingerprint": "f3c29a80682df76d",
+      "related_reviews": [],
+      "retry_after": "2026-12-09T20:35:41Z",
+      "retry_policy": "scheduled"
+    },
+    {
+      "id": "639422b18795ed6ef2c1",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zRVo5VUxjb3dvVUpJMllIQ1JTR1MxanR5aFA3enBfaTY4NElBZ2laQVAxc3l1THpIZW5QR3diSXRkRDI5SWpfMkE3ekRyRVdjTkRrd3BJYmRqRzd3RThfdkgzbk5fVE55?oc=5",
+      "published_at": "2026-11-18T03:03:00Z",
+      "title_original": "海关总署：10月中国出口钢铁板材574万吨，同比降3.9%",
+      "first_seen": "2026-11-18T15:59:14Z",
+      "last_seen": "2026-11-25T02:49:37Z",
+      "source": {
+        "id": "rss",
+        "name": "钢铁网",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "review_disposition": "blocked",
+      "review_note_zh": "Mysteel及西本资讯所载口径一致，10月中国钢铁板材出口574万吨、同比降3.9%，1至10月累计5620万吨、同比降7.0%。原始海关分项表仍待取得，现阶段按行业媒体转引保留。",
+      "review_evidence_url": "https://news.mysteel.com/a/26111811/4DE65EBC229F6BD9.html",
+      "review_coverage": "复查Mysteel、西本资讯及同口径海关统计页面。可读行业正文支持转引数值，未取得海关板材分类范围和明细原表。",
+      "published_date": "2026-11-18",
+      "source_excerpt": "海关总署：10月中国出口钢铁板材574万吨，同比降3.9% 钢铁网",
+      "needs_translation": false,
+      "title_zh": "海关总署：10月中国钢铁板材出口574万吨，同比下降3.9%",
+      "review_attempted_at": "2026-12-02T20:35:41Z",
+      "evidence_fingerprint": "d7e1737dd52dc8dc",
+      "related_reviews": [],
+      "retry_after": "2026-12-09T20:35:41Z",
+      "retry_policy": "scheduled"
+    }
+  ],
+  "retry_due_count": 2,
+  "next_retry_at": "2026-12-10T08:05:34Z",
+  "work_fingerprint": "fc42cf6299402c09b62a"
 }
