@@ -6679,6 +6679,12 @@
       "coverage": "核对TRA公开案件页及产品排除、官网新闻稿 https://www.gov.uk/government/news/tra-to-investigate-imported-coated-steel-products ，案卷立案书与时间表页面 https://public-file.trade-remedies.service.gov.uk/case/ad0098/submission/1306 和 https://public-file.trade-remedies.service.gov.uk/case/ad0098/submission/1307 均有官方文件但PDF下载失败；越南工贸部12月7日官方索引 https://moit.gov.vn/tin-tuc/anh-khoi-xuong-dieu-tra-chong-ban-pha-gia-doi-voi-mot-so-san-pham-thep-ma-nhap-khau-tu-an-do-dai-loan-trung-quoc-tho-nhi.html 明确23:59 GMT，完整页面未打开；SMM完整原文 https://news.metal.com/newscontent/LDAJPQWYQENY5GJN3UQPKSNBS3H44O26MSV2S4A-smm-steel-uk-launches-anti-dumping-probe-into-galvanized-steel-from-vietnam-and-others 补充POI/IP，英方PDF未直读故按报道归因，不声称验证精确67项。",
       "review_method": "source_checked",
       "reviewed_at": "2026-12-08T20:33:43Z",
+      "related_sources": [
+        {
+          "name": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb2xfRTdnNzhKNzZqV21tcVA3ZXNDVUZycGRrZUZFMjdrOWh6cHd0Z3c3UnJ0SHc0MU1IOWQtcGZPbXl4UHJGWGIzTEV1eTRDZFFnbFcxWUhwTzN4d0tsVzFyMmZhbU8zZWtKYjY3bjVpUGNqSTRkZFg4akxTYmJVTXdMUm1OYzVlVF9lUEtWSS1EcXdEbTNuSnJn?oc=5"
+        }
+      ],
       "source_translation": {
         "title_zh": "上海有色网：英国对越南等来源的镀锌钢材启动反倾销调查",
         "translated_at": "2026-12-08T20:33:43Z",
@@ -7305,6 +7311,10 @@
         {
           "name": "BusinessGreen",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMXAwVGhiWEZMRzNDekd4N0VKTk5JdlN2Y05zdThWOEdTYmVSbTBvZHhaYmVYVG02MHJiV1JfbDRSUjI5dnVlYmd1Tzhla1pSb00tZjZDNDdFMkRBdHM5NFR2Y0NwejE5RkU1VVdOdTJhWkNhMmhRVkM4NUJBcW9yX2VVczhoNXlrX1VXeVpzSzdrRjJuZk5rakFibTZJVUxnbWhyNTgtRWtCRllobDhz?oc=5"
+        },
+        {
+          "name": "Environment, Land & Resources",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZzJyTE15S0pUd2Zod3E3MEJSSkNhZW5VVWRWc2NuOFhvYzBTQ2hQM1BwdldRVFMtdUFTd2tWLVA3ZmRIanEtQXkxNVNPd2R4Q3BPdTVveXdsY0FweVRIOTN0U3NYM0E2ZnBXSzVyUGxmUFY2TVI0ZFVna3A1Z1IyNmN0aEVqQ3J6SmtpSkcwSV95X2YxNnZ4STVUZzhfSzlpdk5pNTB4MTFaeFgydWc5UG5YWERXZ2FqaV9tN2tjeHhFNjd2eGxrTg?oc=5"
         }
       ],
       "source_translation": {
@@ -9857,13 +9867,13 @@
     },
     {
       "id": "92e07fe68386c4fc219e",
-      "title_zh": "唐山港京唐港口岸单票钢材出口货值创新高",
-      "title_en": "唐山港京唐港口岸单票钢材出口货值创新高",
+      "title_zh": "京唐港约5万吨冷轧卷发往土耳其，报道所载单票申报货值创1.41亿元纪录",
+      "title_en": "Jingtang Port ships around 50,000 tonnes of cold-rolled coil to Türkiye; reported single-declaration value reaches RMB141 million",
       "title_original": "唐山港京唐港口岸单票钢材出口货值创新高",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "中国一带一路网12月4日转载长城网12月3日报道：一艘装载约5万吨冷轧卷的货轮从唐山港京唐港区发往土耳其，文中披露该批货物单票出口货值为1.41亿元，创当地口岸钢材单票货值纪录。报道引述京唐港海关关员称，针对高端钢材出口采取提前对接排产、预约通关、船边查验、抵港直装和防潮防锈管理等措施，并指导企业关注CBAM等绿色贸易规则。报道统计2026年前10个月京唐港海关监管出口高端钢材205.8万吨，同比增长88.21%。该口径为京唐港海关监管高端钢材，并非中国冷轧卷总出口或土耳其进口总量；原文未披露钢种、合同单价、贸易术语、申报单据或土方清关凭证。",
+      "summary_en": "On 4 December the Belt and Road Portal reproduced a 3 December Great Wall Network report of a vessel carrying about 50,000 tonnes of cold-rolled coils from Jingtang Port to Türkiye, with a reported single export declaration value of RMB141 million, a local record. Jingtang Customs officials described coordinated production and clearance arrangements, quayside inspection, direct loading, moisture/rust protection and guidance on green trade requirements. The report puts high-end steel exports supervised by Jingtang Customs in January–October at 2.058 million tonnes, up 88.21% year on year. This is a local port/product classification, not national CRC exports or total Turkish imports. No grades, commercial price, trade terms or declaration documents were disclosed.",
+      "impact_zh": "研判：对土耳其及其他地中海市场大批量冷轧卷订单，可与港口、船代、报关行提前落实防潮堆存、天气装卸窗口、报关预约、批次质量和保险责任，并由进口商复核实际税号、原产地及适用贸易措施。报道的单票货值与约数装载量不是经核实的同口径FOB成交价，不据此调整报价或推断土方进口豁免。海关提供CBAM准备指导也不表示土耳其目的港自动适用欧盟CBAM，若后续产品输入欧盟应按实际进口产品、原产地和现行规则核对。",
+      "impact_en": "For large-volume CRC orders to Türkiye and other Mediterranean markets, align weather-sensitive loading, covered storage, inspection appointments, lot quality and insurance with the port, agent and broker. Ask the importer to verify actual HS classification, origin and applicable measures. Do not use the reported single declaration value and approximate shipload to infer a verified FOB transaction price, or treat logistics facilitation as tariff relief or direct application of EU CBAM to Turkish imports.",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qMVpreElxLTdjdW04S0N4WTNOQ05PUVBfMHdUVUIxT1BJUVBhRTBKMUg2SFpPLVJaWGUxVnI0djJhbHhMSl94dl9nYUpKZEVCZ0prMm9TSQ?oc=5",
       "published_at": "2026-12-04T08:00:00Z",
       "source_published_date": "2026-12-04",
@@ -9875,17 +9885,31 @@
       },
       "country": "中国",
       "region": "亚洲",
-      "category": "法规与正式文件",
-      "status": "待核对",
+      "category": "市场与产能",
+      "status": "报道核验／港口及出口业务",
       "importance": "中",
       "products": [],
       "products_en": [],
-      "tags": [],
-      "tags_en": [],
+      "tags": [
+        "唐山",
+        "京唐港",
+        "土耳其",
+        "冷轧卷",
+        "物流",
+        "通关"
+      ],
+      "tags_en": [
+        "Tangshan",
+        "Jingtang Port",
+        "Türkiye",
+        "Cold-rolled coil",
+        "Logistics",
+        "Customs clearance"
+      ],
       "language": "zh",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-09T03:56:15Z",
       "last_seen": "2026-12-09T03:56:15Z",
       "source_excerpt": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
@@ -9893,7 +9917,11 @@
         "rss:title": "6f193b145542b566965070531cd7a99194c1a1c46ab817317a673b1ca3556daa",
         "rss:excerpt": "510e2b859f5efe81b0713d5051f5a852d929391fd55b3c7f5a4a3a424b1db977"
       },
-      "source_revision_checked_at": "2026-12-09T03:56:15Z"
+      "source_revision_checked_at": "2026-12-09T03:56:15Z",
+      "coverage": "核读队列对应中国一带一路网12月4日完整转载及长城网12月3日同题原报道可检索全文（https://economy.hebccw.cn/system/2026/12/03/102250222.shtml）；两者系同稿而非两套统计。核对报道引述京唐港海关关员及河北安丰钢铁相关负责人发言，未取得独立海关原始统计表、船货清单、报关单及境外清关记录。",
+      "evidence_url": "https://www.yidaiyilu.gov.cn/p/0CF6L2GI.html",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-09T08:06:37Z"
     },
     {
       "id": "c9f342e7cf9bf831dff3",
@@ -14372,6 +14400,17 @@
         "model": "Helsinki-NLP/opus-mt-en-zh",
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-12-09T03:57:28Z"
+      },
+      "review_disposition": "duplicate",
+      "review_note_zh": "报道对应2025/0419(COD)同一临时政治协议，417项下游商品拟2028年1月1日纳入，远程销售拟2028年7月1日纳入交证要求，仍待正式通过和最终清单；并非12月8日新增法律变化。关联12月1日理事会公告已核验主条。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-09T08:06:37Z",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOb3dud1NSd214RzhtUDV4WjFlRk9DeDVZd0lEVnpPWVEyUWYwTjdJOWVSS25QWTBqenU2UnV1OG5oVk50Y3JLZWFUQ1lRSXU1Z09Mckw1MUdkdEowd3pVREhweHVIV2s3dlVvb1JLSEhhUFIycE1Uel9VVGN6dlNKaV9yMVFzX0FfSE1UUG90Mm00d2Z0aGJKa280aFVucXExU1M2ekFMNWJjYXdhanBfbE0tTVBxSUIwWXYwMm5jTkt1R1Q3eG1HTXpidDJjU2R1VUw4aDdpTnYwemtZUjdjVnJEX2c2bE01Z0pJ?oc=5",
+      "source_translation": {
+        "title_zh": "欧盟理事会与欧洲议会就将CBAM扩展至下游产品达成协议",
+        "translated_at": "2026-12-09T08:06:37Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
@@ -14621,6 +14660,17 @@
         "model": "Helsinki-NLP/opus-mt-en-zh",
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-12-09T03:57:29Z"
+      },
+      "review_disposition": "duplicate",
+      "review_note_zh": "Vietnam.vn 12月7日转述越南工贸部AD0098通报，与上一轮已核验主条同一英国涂镀钢反倾销立案，12月17日23:59 GMT登记期限、倾销及损害期均一致。媒体所称67个十位税号仍不作为完成官方附件核验的依据；未披露新的裁定、税率或登记期限。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-09T08:06:37Z",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNNnFyQzdPRWgzUUZWX3phNEZaT01DSVpHcG1wNi1EaFItTG5Ub2tSM0xxNEdLRjktU1VLbWNNNHlIV3RuV3oyWFFCQnhoTUVaRXZXbW1VYmZWeFhXdnpBRW5JZDhwT2lnWi1fNlJjb1UxR0NoSUhnVDg3UllaX1lBLWY2T1JnMjBmTFpZRkhQdk5fdGRIYTNDa1hiTEVmcDk4SnZaVTdKTTdTNWRzenJuX05kbnlOMDg3ZjFTX0pjZ0hCOTFGTkZIZXFxWFhNQXZsV2REZ0pJeThjU255dkNkVlVsalJuYTIzR1pzZEEtYnVmM1k?oc=5",
+      "source_translation": {
+        "title_zh": "英国对进口自越南的镀锌钢发起反倾销调查",
+        "translated_at": "2026-12-09T08:06:37Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
@@ -17378,13 +17428,13 @@
     },
     {
       "id": "4488c33e62aac40ec4bb",
-      "title_zh": "10月我国对东盟、非盟钢材出口环比走弱",
-      "title_en": "10月我国对东盟、非盟钢材出口环比走弱",
+      "title_zh": "中钢协10月钢材出口月报：东盟、非盟环比走弱，海合会及欧盟回升（区域原表待核）",
+      "title_en": "CISA October steel export report: ASEAN and African Union shipments weaken as GCC and EU recover; regional tables pending",
       "title_original": "10月我国对东盟、非盟钢材出口环比走弱",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "商务部商品价格网转载中钢协12月1日月报：10月中国钢材出口985.4万吨，环比下降6.1%、同比增长0.7%，出口均价725.8美元/吨；1–10月累计9549.5万吨，同比下降2.3%。中国期货业协会转载《期货日报》报道确认月报所述区域方向：对东盟、非盟环比回落，对海合会、欧盟环比增长；全国镀层板带、涂层板带、冷轧薄宽钢带出口环比下降，中厚宽钢带及线材为增量品种。中国能源产业发展网转引行业简讯称东盟238.9万吨、降7.4%，非盟降16.6%，海合会及欧盟分别增长22.7%、15.5%；这些区域具体量和比例仍仅属媒体转述。南钢转载中钢协9月月报的东盟258.1万吨与10月转述方向相符，但不能代替10月原始区域表。",
+      "summary_en": "MOFCOM's price portal republishes CISA's report showing October steel exports at 9.854 million tonnes, down 6.1% month on month and up 0.7% year on year, with an average value of US$725.8/t; January–October exports were 95.495 million tonnes, down 2.3% year on year. An article republished by the China Futures Association confirms the reported direction: ASEAN and African Union down, GCC and EU up; coated and painted flat steel and thin-gauge wide cold-rolled strip declined nationwide, while medium/thick wide strip and wire rod added volume. An industry news digest cites ASEAN 2.389Mt, down 7.4%; AU down 16.6%; GCC and EU up 22.7% and 15.5%. These precise regional figures remain media-reported, pending the original table. CISA's September report republished by Nanjing Iron & Steel gives ASEAN 2.581Mt, consistent with the reported direction but not proof of October data.",
+      "impact_zh": "研判：全国品类数据不能直接套到单个地区。对东盟及非洲的冷轧、涂镀板和长材询盘应重新核对各国采购节奏，而不是按总量下降统一降价；对海湾及欧盟的板卷或线材机会，需核查终端需求、实际配额和原产地合规，不将月度回升视为持续趋势。由于区域原表未取得，不用这些区域增减率直接制定吨位目标或报价折扣。当前无新的清关政策变化。",
+      "impact_en": "National product movements cannot be assigned directly to each destination. Refresh country-specific order books for flat and long steel in ASEAN and Africa rather than uniformly discounting. Screen GCC and EU flat or wire rod opportunities against actual buyer demand, available quota and origin compliance. Do not use unverified regional percentages to set shipment targets or price discounts. No customs change is implied.",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13Vkd1Yk5ZeGZSNzlyYVdINTBCM1BvRGR3aGQ5Y29HblNNeXVzZmFhZndJOEszU2tJUWFSSjF4aW5UbGd4YnVOTGRpWmgzcXF2dVZCTEgyR1J2a0VSc05wTFVfc1c?oc=5",
       "published_at": "2026-12-02T00:30:48Z",
       "source_published_date": "2026-12-02",
@@ -17397,27 +17447,40 @@
       "country": "全球",
       "region": "全球",
       "category": "市场与产能",
-      "status": "新闻",
+      "status": "部分核验／区域原表待核",
       "importance": "中",
       "products": [],
       "products_en": [],
-      "tags": [],
-      "tags_en": [],
+      "tags": [
+        "中国",
+        "东盟",
+        "非盟",
+        "海合会",
+        "欧盟",
+        "钢材出口",
+        "区域统计"
+      ],
+      "tags_en": [
+        "China",
+        "ASEAN",
+        "African Union",
+        "GCC",
+        "EU",
+        "Steel exports",
+        "Regional statistics"
+      ],
       "language": "zh",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-02T03:38:47Z",
       "last_seen": "2026-12-03T20:00:09Z",
       "source_excerpt": "10月我国对东盟、非盟钢材出口环比走弱 中国煤炭资源网",
-      "review_disposition": "blocked",
-      "review_note_zh": "中国煤炭资源网公开摘录将东盟238.9万吨、环比降7.4%及非盟环比降16.6%归于中钢协，汇总媒体同样转述这些数字。中钢协月报转载页的可读部分确认全国总量，尚缺区域表原文供逐项核对。",
-      "review_note_en": "",
-      "review_attempted_at": "2026-12-02T08:02:19Z",
-      "retry_after": "2026-12-09T08:02:19.000Z",
-      "retry_policy": "scheduled",
-      "review_evidence_url": "https://news.mysteel.com/a/26120208/43E10078407C9D1B.html",
-      "review_coverage": "核对中国煤炭资源网首页索引、中国能源产业发展网简讯和Mysteel转载中钢协月报的公开开头。区域数据仍待协会原表核验。",
+      "coverage": "本轮核读中国期货业协会12月2日转载《期货日报》完整短讯，及商务部商品价格网转载中钢协全国数据（https://price.mofcom.gov.cn/article/tjzx/jskcl/202612/65614.html）；中国能源产业发展网汇总媒体口径（https://www.ccedia.com/finance_detail/1577614192006270976.html）、南钢股份转载中钢协9月月报（https://www.600282.net/News/Details/4a97bdca-441a-44fb-b90b-1096400438ff）供交叉核对。队列原始RSS未能直开，煤炭资源网未找到该条全文，中钢协统计发布页未取得10月原始区域表，Mysteel月报可检索部分仅列全国数据。保留区域数据待核验。",
+      "follow_up": "取得中钢协10月月报区域表及原报道正文后校核分区域吨数、同比及环比和品类分布。",
+      "evidence_url": "https://www.cfachina.org/industrydynamics/mediaviewoffuturesmarket/202612/t20261202_92194.html",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-09T08:06:37Z",
       "source_translation": {
         "title_zh": "10月中国对东盟、非盟的钢材出口环比下降",
         "translated_at": "2026-12-02T08:02:19Z",

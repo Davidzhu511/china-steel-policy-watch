@@ -1,90 +1,10 @@
 {
   "schema_version": 2,
   "generated_at": "2026-12-09T03:56:15Z",
-  "pending_count": 24,
-  "actionable_count": 3,
-  "blocked_count": 21,
-  "items": [
-    {
-      "id": "92e07fe68386c4fc219e",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qMVpreElxLTdjdW04S0N4WTNOQ05PUVBfMHdUVUIxT1BJUVBhRTBKMUg2SFpPLVJaWGUxVnI0djJhbHhMSl94dl9nYUpKZEVCZ0prMm9TSQ?oc=5",
-      "published_at": "2026-12-04T08:00:00Z",
-      "title_original": "唐山港京唐港口岸单票钢材出口货值创新高",
-      "first_seen": "2026-12-09T03:56:15Z",
-      "last_seen": "2026-12-09T03:56:15Z",
-      "source": {
-        "id": "rss",
-        "name": "中国一带一路网",
-        "kind": "official-notice",
-        "official": true
-      },
-      "category": "法规与正式文件",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-04",
-      "source_excerpt": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "needs_translation": false,
-      "title_zh": "唐山港京唐港口岸单票钢材出口货值创新高",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "de71ef6eeb57bb5e",
-      "related_reviews": []
-    },
-    {
-      "id": "bf13b28df250d16bb59d",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZzJyTE15S0pUd2Zod3E3MEJSSkNhZW5VVWRWc2NuOFhvYzBTQ2hQM1BwdldRVFMtdUFTd2tWLVA3ZmRIanEtQXkxNVNPd2R4Q3BPdTVveXdsY0FweVRIOTN0U3NYM0E2ZnBXSzVyUGxmUFY2TVI0ZFVna3A1Z1IyNmN0aEVqQ3J6SmtpSkcwSV95X2YxNnZ4STVUZzhfSzlpdk5pNTB4MTFaeFgydWc5UG5YWERXZ2FqaV9tN2tjeHhFNjd2eGxrTg?oc=5",
-      "published_at": "2026-12-08T14:23:25Z",
-      "title_original": "European Council and Parliament Reach Agreement to Extend EU CBAM Scope to Downstream Products",
-      "first_seen": "2026-12-09T03:56:15Z",
-      "last_seen": "2026-12-09T03:56:15Z",
-      "source": {
-        "id": "rss",
-        "name": "Environment, Land & Resources",
-        "kind": "news",
-        "official": false
-      },
-      "category": "碳与环保",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-08",
-      "source_excerpt": "European Council and Parliament Reach Agreement to Extend EU CBAM Scope to Downstream Products Environment, Land & Resources",
-      "needs_translation": false,
-      "title_zh": "欧洲理事会和议会达成协定,将欧盟CBAM范围扩大到下游产品",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "08952221e3e2c39f",
-      "related_reviews": []
-    },
-    {
-      "id": "75794884ab663fd65fd1",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb2xfRTdnNzhKNzZqV21tcVA3ZXNDVUZycGRrZUZFMjdrOWh6cHd0Z3c3UnJ0SHc0MU1IOWQtcGZPbXl4UHJGWGIzTEV1eTRDZFFnbFcxWUhwTzN4d0tsVzFyMmZhbU8zZWtKYjY3bjVpUGNqSTRkZFg4akxTYmJVTXdMUm1OYzVlVF9lUEtWSS1EcXdEbTNuSnJn?oc=5",
-      "published_at": "2026-12-07T16:44:31Z",
-      "title_original": "The UK initiated an anti-dumping investigation into imported galvanized steel from Vietnam.",
-      "first_seen": "2026-12-09T03:56:15Z",
-      "last_seen": "2026-12-09T03:56:15Z",
-      "source": {
-        "id": "rss",
-        "name": "Vietnam.vn",
-        "kind": "news",
-        "official": false
-      },
-      "category": "贸易救济",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-07",
-      "source_excerpt": "The UK initiated an anti-dumping investigation into imported galvanized steel from Vietnam. Vietnam.vn",
-      "needs_translation": false,
-      "title_zh": "联合王国对从越南进口的镀锌钢进行了反倾销调查。",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "b85e72820d96fdce",
-      "related_reviews": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNNnFyQzdPRWgzUUZWX3phNEZaT01DSVpHcG1wNi1EaFItTG5Ub2tSM0xxNEdLRjktU1VLbWNNNHlIV3RuV3oyWFFCQnhoTUVaRXZXbW1VYmZWeFhXdnpBRW5JZDhwT2lnWi1fNlJjb1UxR0NoSUhnVDg3UllaX1lBLWY2T1JnMjBmTFpZRkhQdk5fdGRIYTNDa1hiTEVmcDk4SnZaVTdKTTdTNWRzenJuX05kbnlOMDg3ZjFTX0pjZ0hCOTFGTkZIZXFxWFhNQXZsV2REZ0pJeThjU255dkNkVlVsalJuYTIzR1pzZEEtYnVmM1k?oc=5",
-          "published_at": "2026-12-08T02:04:00Z",
-          "title_zh": "英国AD0098涂镀钢调查：官方案件页补核产品排除，越南工贸部确认12月17日23:59 GMT登记截止",
-          "evidence_url": "https://public-file.trade-remedies.service.gov.uk/case/ad0098"
-        }
-      ]
-    }
-  ],
+  "pending_count": 20,
+  "actionable_count": 0,
+  "blocked_count": 20,
+  "items": [],
   "blocked_items": [
     {
       "id": "db3f0ab78de17277b1ec",
@@ -234,36 +154,6 @@
       "evidence_fingerprint": "91498a8df5a9cce9",
       "related_reviews": [],
       "retry_after": "2026-12-11T20:36:49Z",
-      "retry_policy": "scheduled"
-    },
-    {
-      "id": "4488c33e62aac40ec4bb",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13Vkd1Yk5ZeGZSNzlyYVdINTBCM1BvRGR3aGQ5Y29HblNNeXVzZmFhZndJOEszU2tJUWFSSjF4aW5UbGd4YnVOTGRpWmgzcXF2dVZCTEgyR1J2a0VSc05wTFVfc1c?oc=5",
-      "published_at": "2026-12-02T00:30:48Z",
-      "title_original": "10月我国对东盟、非盟钢材出口环比走弱",
-      "first_seen": "2026-12-02T03:38:47Z",
-      "last_seen": "2026-12-03T20:00:09Z",
-      "source": {
-        "id": "rss",
-        "name": "中国煤炭资源网",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "review_disposition": "blocked",
-      "review_note_zh": "中国煤炭资源网公开摘录将东盟238.9万吨、环比降7.4%及非盟环比降16.6%归于中钢协，汇总媒体同样转述这些数字。中钢协月报转载页的可读部分确认全国总量，尚缺区域表原文供逐项核对。",
-      "review_evidence_url": "https://news.mysteel.com/a/26120208/43E10078407C9D1B.html",
-      "review_coverage": "核对中国煤炭资源网首页索引、中国能源产业发展网简讯和Mysteel转载中钢协月报的公开开头。区域数据仍待协会原表核验。",
-      "published_date": "2026-12-02",
-      "source_excerpt": "10月我国对东盟、非盟钢材出口环比走弱 中国煤炭资源网",
-      "needs_translation": false,
-      "title_zh": "10月中国对东盟、非盟的钢材出口环比下降",
-      "review_attempted_at": "2026-12-02T08:02:19Z",
-      "evidence_fingerprint": "12b0047f71909ed8",
-      "related_reviews": [],
-      "retry_after": "2026-12-09T08:02:19.000Z",
       "retry_policy": "scheduled"
     },
     {
@@ -725,6 +615,6 @@
   ],
   "retry_items": [],
   "retry_due_count": 0,
-  "next_retry_at": "2026-12-09T08:02:19Z",
-  "work_fingerprint": "716c5feab521cbf900d3"
+  "next_retry_at": "2026-12-09T20:35:41Z",
+  "work_fingerprint": "4f53cda18c2baa0c0354"
 }

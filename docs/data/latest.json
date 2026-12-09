@@ -2,49 +2,6 @@
   "generated_at": "2026-12-09T03:56:15Z",
   "items": [
     {
-      "id": "bf13b28df250d16bb59d",
-      "title_zh": "European Council and Parliament Reach Agreement to Extend EU CBAM Scope to Downstream Products",
-      "title_en": "European Council and Parliament Reach Agreement to Extend EU CBAM Scope to Downstream Products",
-      "title_original": "European Council and Parliament Reach Agreement to Extend EU CBAM Scope to Downstream Products",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZzJyTE15S0pUd2Zod3E3MEJSSkNhZW5VVWRWc2NuOFhvYzBTQ2hQM1BwdldRVFMtdUFTd2tWLVA3ZmRIanEtQXkxNVNPd2R4Q3BPdTVveXdsY0FweVRIOTN0U3NYM0E2ZnBXSzVyUGxmUFY2TVI0ZFVna3A1Z1IyNmN0aEVqQ3J6SmtpSkcwSV95X2YxNnZ4STVUZzhfSzlpdk5pNTB4MTFaeFgydWc5UG5YWERXZ2FqaV9tN2tjeHhFNjd2eGxrTg?oc=5",
-      "published_at": "2026-12-08T14:23:25Z",
-      "source_published_date": "2026-12-08",
-      "source": {
-        "id": "rss",
-        "name": "Environment, Land & Resources",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "碳与环保",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-09T03:56:15Z",
-      "last_seen": "2026-12-09T03:56:15Z",
-      "source_excerpt": "European Council and Parliament Reach Agreement to Extend EU CBAM Scope to Downstream Products Environment, Land & Resources",
-      "machine_translation": {
-        "title_zh": "欧洲理事会和议会达成协定,将欧盟CBAM范围扩大到下游产品",
-        "excerpt_zh": "欧洲理事会和议会达成协定,将欧盟CBAM的范围扩大到下游产品环境、土地和资源",
-        "fingerprint": "410a9c97b01fa0b451ee29e3fd27ae8f40f978c3e2031a72dca0caf1b89e24fc",
-        "model": "Helsinki-NLP/opus-mt-en-zh",
-        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
-        "translated_at": "2026-12-09T03:57:28Z"
-      }
-    },
-    {
       "id": "4caa88a7cf8790f84913",
       "title_zh": "欧盟ETS改革进入新阶段：ENVI委员会12月7日通过报告，理事会拟12月11日议定立场",
       "title_en": "EU ETS overhaul advances: ENVI adopts reports on 7 December; Council seeks position on 11 December",
@@ -332,6 +289,12 @@
       "coverage": "核对TRA公开案件页及产品排除、官网新闻稿 https://www.gov.uk/government/news/tra-to-investigate-imported-coated-steel-products ，案卷立案书与时间表页面 https://public-file.trade-remedies.service.gov.uk/case/ad0098/submission/1306 和 https://public-file.trade-remedies.service.gov.uk/case/ad0098/submission/1307 均有官方文件但PDF下载失败；越南工贸部12月7日官方索引 https://moit.gov.vn/tin-tuc/anh-khoi-xuong-dieu-tra-chong-ban-pha-gia-doi-voi-mot-so-san-pham-thep-ma-nhap-khau-tu-an-do-dai-loan-trung-quoc-tho-nhi.html 明确23:59 GMT，完整页面未打开；SMM完整原文 https://news.metal.com/newscontent/LDAJPQWYQENY5GJN3UQPKSNBS3H44O26MSV2S4A-smm-steel-uk-launches-anti-dumping-probe-into-galvanized-steel-from-vietnam-and-others 补充POI/IP，英方PDF未直读故按报道归因，不声称验证精确67项。",
       "review_method": "source_checked",
       "reviewed_at": "2026-12-08T20:33:43Z",
+      "related_sources": [
+        {
+          "name": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb2xfRTdnNzhKNzZqV21tcVA3ZXNDVUZycGRrZUZFMjdrOWh6cHd0Z3c3UnJ0SHc0MU1IOWQtcGZPbXl4UHJGWGIzTEV1eTRDZFFnbFcxWUhwTzN4d0tsVzFyMmZhbU8zZWtKYjY3bjVpUGNqSTRkZFg4akxTYmJVTXdMUm1OYzVlVF9lUEtWSS1EcXdEbTNuSnJn?oc=5"
+        }
+      ],
       "source_translation": {
         "title_zh": "上海有色网：英国对越南等来源的镀锌钢材启动反倾销调查",
         "translated_at": "2026-12-08T20:33:43Z",
@@ -455,49 +418,6 @@
         "translated_at": "2026-12-08T20:33:43Z",
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
-      }
-    },
-    {
-      "id": "75794884ab663fd65fd1",
-      "title_zh": "The UK initiated an anti-dumping investigation into imported galvanized steel from Vietnam.",
-      "title_en": "The UK initiated an anti-dumping investigation into imported galvanized steel from Vietnam.",
-      "title_original": "The UK initiated an anti-dumping investigation into imported galvanized steel from Vietnam.",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb2xfRTdnNzhKNzZqV21tcVA3ZXNDVUZycGRrZUZFMjdrOWh6cHd0Z3c3UnJ0SHc0MU1IOWQtcGZPbXl4UHJGWGIzTEV1eTRDZFFnbFcxWUhwTzN4d0tsVzFyMmZhbU8zZWtKYjY3bjVpUGNqSTRkZFg4akxTYmJVTXdMUm1OYzVlVF9lUEtWSS1EcXdEbTNuSnJn?oc=5",
-      "published_at": "2026-12-07T16:44:31Z",
-      "source_published_date": "2026-12-07",
-      "source": {
-        "id": "rss",
-        "name": "Vietnam.vn",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "贸易救济",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-09T03:56:15Z",
-      "last_seen": "2026-12-09T03:56:15Z",
-      "source_excerpt": "The UK initiated an anti-dumping investigation into imported galvanized steel from Vietnam. Vietnam.vn",
-      "machine_translation": {
-        "title_zh": "联合王国对从越南进口的镀锌钢进行了反倾销调查。",
-        "excerpt_zh": "联合王国对从越南进口的镀锌钢进行了反倾销调查。",
-        "fingerprint": "c0ca359767860ead20d3ddd081879eca269f1720b93aa7f059b56cdfd6ce0902",
-        "model": "Helsinki-NLP/opus-mt-en-zh",
-        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
-        "translated_at": "2026-12-09T03:57:29Z"
       }
     },
     {
@@ -1563,13 +1483,13 @@
     },
     {
       "id": "92e07fe68386c4fc219e",
-      "title_zh": "唐山港京唐港口岸单票钢材出口货值创新高",
-      "title_en": "唐山港京唐港口岸单票钢材出口货值创新高",
+      "title_zh": "京唐港约5万吨冷轧卷发往土耳其，报道所载单票申报货值创1.41亿元纪录",
+      "title_en": "Jingtang Port ships around 50,000 tonnes of cold-rolled coil to Türkiye; reported single-declaration value reaches RMB141 million",
       "title_original": "唐山港京唐港口岸单票钢材出口货值创新高",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "中国一带一路网12月4日转载长城网12月3日报道：一艘装载约5万吨冷轧卷的货轮从唐山港京唐港区发往土耳其，文中披露该批货物单票出口货值为1.41亿元，创当地口岸钢材单票货值纪录。报道引述京唐港海关关员称，针对高端钢材出口采取提前对接排产、预约通关、船边查验、抵港直装和防潮防锈管理等措施，并指导企业关注CBAM等绿色贸易规则。报道统计2026年前10个月京唐港海关监管出口高端钢材205.8万吨，同比增长88.21%。该口径为京唐港海关监管高端钢材，并非中国冷轧卷总出口或土耳其进口总量；原文未披露钢种、合同单价、贸易术语、申报单据或土方清关凭证。",
+      "summary_en": "On 4 December the Belt and Road Portal reproduced a 3 December Great Wall Network report of a vessel carrying about 50,000 tonnes of cold-rolled coils from Jingtang Port to Türkiye, with a reported single export declaration value of RMB141 million, a local record. Jingtang Customs officials described coordinated production and clearance arrangements, quayside inspection, direct loading, moisture/rust protection and guidance on green trade requirements. The report puts high-end steel exports supervised by Jingtang Customs in January–October at 2.058 million tonnes, up 88.21% year on year. This is a local port/product classification, not national CRC exports or total Turkish imports. No grades, commercial price, trade terms or declaration documents were disclosed.",
+      "impact_zh": "研判：对土耳其及其他地中海市场大批量冷轧卷订单，可与港口、船代、报关行提前落实防潮堆存、天气装卸窗口、报关预约、批次质量和保险责任，并由进口商复核实际税号、原产地及适用贸易措施。报道的单票货值与约数装载量不是经核实的同口径FOB成交价，不据此调整报价或推断土方进口豁免。海关提供CBAM准备指导也不表示土耳其目的港自动适用欧盟CBAM，若后续产品输入欧盟应按实际进口产品、原产地和现行规则核对。",
+      "impact_en": "For large-volume CRC orders to Türkiye and other Mediterranean markets, align weather-sensitive loading, covered storage, inspection appointments, lot quality and insurance with the port, agent and broker. Ask the importer to verify actual HS classification, origin and applicable measures. Do not use the reported single declaration value and approximate shipload to infer a verified FOB transaction price, or treat logistics facilitation as tariff relief or direct application of EU CBAM to Turkish imports.",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qMVpreElxLTdjdW04S0N4WTNOQ05PUVBfMHdUVUIxT1BJUVBhRTBKMUg2SFpPLVJaWGUxVnI0djJhbHhMSl94dl9nYUpKZEVCZ0prMm9TSQ?oc=5",
       "published_at": "2026-12-04T08:00:00Z",
       "source_published_date": "2026-12-04",
@@ -1581,17 +1501,31 @@
       },
       "country": "中国",
       "region": "亚洲",
-      "category": "法规与正式文件",
-      "status": "待核对",
+      "category": "市场与产能",
+      "status": "报道核验／港口及出口业务",
       "importance": "中",
       "products": [],
       "products_en": [],
-      "tags": [],
-      "tags_en": [],
+      "tags": [
+        "唐山",
+        "京唐港",
+        "土耳其",
+        "冷轧卷",
+        "物流",
+        "通关"
+      ],
+      "tags_en": [
+        "Tangshan",
+        "Jingtang Port",
+        "Türkiye",
+        "Cold-rolled coil",
+        "Logistics",
+        "Customs clearance"
+      ],
       "language": "zh",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-09T03:56:15Z",
       "last_seen": "2026-12-09T03:56:15Z",
       "source_excerpt": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
@@ -1599,7 +1533,11 @@
         "rss:title": "6f193b145542b566965070531cd7a99194c1a1c46ab817317a673b1ca3556daa",
         "rss:excerpt": "510e2b859f5efe81b0713d5051f5a852d929391fd55b3c7f5a4a3a424b1db977"
       },
-      "source_revision_checked_at": "2026-12-09T03:56:15Z"
+      "source_revision_checked_at": "2026-12-09T03:56:15Z",
+      "coverage": "核读队列对应中国一带一路网12月4日完整转载及长城网12月3日同题原报道可检索全文（https://economy.hebccw.cn/system/2026/12/03/102250222.shtml）；两者系同稿而非两套统计。核对报道引述京唐港海关关员及河北安丰钢铁相关负责人发言，未取得独立海关原始统计表、船货清单、报关单及境外清关记录。",
+      "evidence_url": "https://www.yidaiyilu.gov.cn/p/0CF6L2GI.html",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-09T08:06:37Z"
     },
     {
       "id": "04f5efb60b5c7b2b2fda",
@@ -2891,6 +2829,122 @@
       "coverage": "核对Mysteel同题原站可检索正文与新浪完整转载 https://cj.sina.com.cn/articles/view/2299163722/890a744a00102irrb ，发运和成本属于Mysteel监测；未取得样本明细或分目的国数据。",
       "review_method": "source_checked",
       "reviewed_at": "2026-12-03T15:29:44Z"
+    },
+    {
+      "id": "59fbaf41ce77338dcf68",
+      "title_zh": "印尼矿业主管官员称2027年镍矿配额目标为2.25亿至2.50亿吨",
+      "title_en": "Indonesian mining official puts 2027 nickel-ore quota target at 225–250 million tonnes",
+      "title_original": "Nickel ore quota 2027: Indonesia announces another cut",
+      "summary_zh": "印尼能源与矿产资源部矿产和煤炭总局局长Tri Winarno 12月1日在部门办公室表示，2027年全国镍矿生产工作计划和预算（RKAB）的目标区间为2.25亿至2.50亿公吨。同期媒体报道将2026年初目标、核准量与预计实产使用不同口径，不能直接比较成同一种配额降幅。矿山企业申请量也与政府审批量分开。仍待正式批准文件及分矿山额度。",
+      "summary_en": "Minerals and Coal Director General Tri Winarno told reporters on 1 December that Indonesia is targeting a 225–250 million metric tonne 2027 nickel-ore RKAB quota. Reports distinguish initial policy targets, approved plans and estimated output for 2026. Applications from miners are separate from approved quotas. Formal approved allocations are pending.",
+      "impact_zh": "把这一目标视为印尼镍铁和300系不锈钢成本的潜在上行因素。核对供应商的实际批复、备矿与镍铁成交后，再决定是否缩短报价有效期或调整不锈钢报价。",
+      "impact_en": "Treat this as a possible cost risk for Indonesian nickel pig iron and 300-series stainless steel. Check approvals, supplier ore stocks and NPI transactions before shortening quote validity or repricing.",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13SWhpZVczWmxqVlVDb291N2RTQWZDSTBqXzZOd1J3M3QyZTB1V1JELVExRUlCSUVoRVdERGM4ejRyLV9BOE9NaS1RVDlBYkhmbXNrVlU1bmxSRjFvUTVwak9CQzQ0MWtodC1vazBaU1BXcmdmVWRj?oc=5",
+      "published_at": "2026-12-02T09:24:27Z",
+      "source_published_date": "2026-12-02",
+      "source": {
+        "id": "rss",
+        "name": "Steel and Stainless Steel News",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "市场与产能",
+      "status": "报道核验／政策目标",
+      "importance": "中",
+      "products": [],
+      "products_en": [],
+      "tags": [
+        "印尼",
+        "镍矿",
+        "配额",
+        "不锈钢"
+      ],
+      "tags_en": [
+        "Indonesia",
+        "nickel ore",
+        "quota",
+        "stainless steel"
+      ],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-12-02T11:21:49Z",
+      "last_seen": "2026-12-09T03:56:15Z",
+      "source_excerpt": "Nickel ore quota 2027: Indonesia announces another cut Steel and Stainless Steel News",
+      "machine_translation": {
+        "title_zh": "镍矿石配额 2027: 印度尼西亚宣布再次削减",
+        "excerpt_zh": "镍矿配额 2027: 印度尼西亚宣布再次削减钢铁和不锈钢 新闻",
+        "fingerprint": "3d489e9a9227cb5ff1feaba352868cc9156842b2ce6d5ca7a66d80e24279ffde",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-02T11:23:16Z"
+      },
+      "coverage": "核读引述矿业主管官员现场发言的Bloomberg Technoz及队列全文（https://steelnews.biz/nickel-ore-quota-2027-indonesia-announces-cut/），与印尼镍业媒体（https://nikel.co.id/2026/12/02/esdm-pertahankan-kuota-rkab-nikel-2027-sebesar-225-250-juta-ton/）交叉核对。尚未取得2027年全国配额正式批准文件或分矿山清单。",
+      "evidence_url": "https://www.bloombergtechnoz.com/detail-news/129432/kuota-rkab-2027-direm-esdm-bidik-nikel-bisa-tembus-us-19-000-ton",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-02T15:15:53Z",
+      "source_translation": {
+        "title_zh": "印度尼西亚宣布拟进一步收紧2027年镍矿生产配额",
+        "translated_at": "2026-12-02T15:15:53Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
+      "id": "57ec075d8143fce1215d",
+      "title_zh": "上海有色网：12月2日江阴港方坯出口报价456至460美元/吨FOB",
+      "title_en": "SMM puts Jiangyin square billet export offers at $456–460/t FOB on 2 December",
+      "title_original": "[SMM Steel] China Steel Billet Export Daily Review – 20261202",
+      "summary_zh": "SMM称，12月2日中国方坯出口报价持稳，江阴港报价为456至460美元/吨FOB。同日细分报价显示，150×150毫米3SP方坯报460美元/吨FOB江阴。SMM调研称，东北部分出口商为接单让价，南方报价相对坚挺。数据采用市场询报口径。",
+      "summary_en": "SMM reported steady Chinese square billet offers on 2 December at $456–460/t FOB Jiangyin. Its same-day specification quote put 150×150 mm 3SP billet at $460/t FOB Jiangyin. According to SMM market feedback, some northeastern sellers conceded on price to win orders, while southern offers were firmer. These are market indications.",
+      "impact_zh": "方坯出口询价可用该区间校对江阴FOB盘价。对东南亚等目的港报CFR前，另确认钢号、截面、装期、最低装量和实际海运费，并向供应商复核当天可执行价。",
+      "impact_en": "For square billet enquiries, use the range to check Jiangyin FOB indications. Confirm grade, dimensions, laycan, minimum lot and actual freight before quoting CFR to Southeast Asia or another destination, and reconfirm executable prices with suppliers.",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUENHSG5DdENYMzBuMWRVLW5YMDBmbGVKZUJ5VVhjQjNvZWRaM3I5NzFzdml4UFQ3ZzhRMGF4cFZZYkVlbFhSQUtITGVocklQemlsdDNVTV83N0JMaGR4cDhiUERCUkJTQ25YWjZFUVZqUy1rd0dmTUF0eHZMdGZudmhZanJZUUdfOGc2WUptdnRFZHlsQW9nTE81S1pfeW5kZkFsZ1gwNURqRVNfckFQNFRoMmRpcG5McmFhYVRUMlkxWV9wcFQwckpoWmllS2FmMXBnMy0wN056UQ?oc=5",
+      "published_at": "2026-12-02T08:46:00Z",
+      "source_published_date": "2026-12-02",
+      "source": {
+        "id": "rss",
+        "name": "Shanghai Metals Market",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "市场与产能",
+      "status": "新闻",
+      "importance": "中",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-12-02T15:20:08Z",
+      "last_seen": "2026-12-04T15:24:05Z",
+      "source_excerpt": "[SMM Steel] China Steel Billet Export Daily Review – 20261202 Shanghai Metals Market",
+      "machine_translation": {
+        "title_zh": "[SMM钢 中国钢块出口日报 - 20261202",
+        "excerpt_zh": "[SMM钢 中国钢块出口日报 - 20261202 上海金属市场",
+        "fingerprint": "cfcac2cb7af7ca38f356997780aa933ce1b881ce41cb46965786eeec06731cc2",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-02T15:21:29Z"
+      },
+      "evidence_url": "https://news.metal.com/newscontent/3TADP3GKSO2ZA425YTDOFJYLLRW4NFQQ27AP34A-smm-steel-china-steel-billet-export-daily-review-%E2%80%93-20261202",
+      "coverage": "核对SMM当日市场报价和同日150×150毫米3SP方坯细分报价 https://news.metal.com/newscontent/TRLNCL65JDB5ULMLRFKGHJDMS6ERFIMKAMQP4DA-smm-steel-china-steel-billet-export-daily-review-%E2%80%93-20261202 。覆盖江阴FOB询报盘，未见可核成交。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-02T20:35:41Z",
+      "source_translation": {
+        "title_zh": "上海有色网：中国钢坯出口日报（12月2日）",
+        "translated_at": "2026-12-02T20:35:41Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     }
   ]
 }
