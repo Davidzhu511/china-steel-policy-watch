@@ -34,7 +34,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-09T03:56:15Z",
       "last_seen": "2026-12-09T03:56:15Z",
-      "source_excerpt": "European Council and Parliament Reach Agreement to Extend EU CBAM Scope to Downstream Products Environment, Land & Resources"
+      "source_excerpt": "European Council and Parliament Reach Agreement to Extend EU CBAM Scope to Downstream Products Environment, Land & Resources",
+      "machine_translation": {
+        "title_zh": "欧洲理事会和议会达成协定,将欧盟CBAM范围扩大到下游产品",
+        "excerpt_zh": "欧洲理事会和议会达成协定,将欧盟CBAM的范围扩大到下游产品环境、土地和资源",
+        "fingerprint": "410a9c97b01fa0b451ee29e3fd27ae8f40f978c3e2031a72dca0caf1b89e24fc",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-09T03:57:28Z"
+      }
     },
     {
       "id": "4caa88a7cf8790f84913",
@@ -482,7 +490,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-09T03:56:15Z",
       "last_seen": "2026-12-09T03:56:15Z",
-      "source_excerpt": "The UK initiated an anti-dumping investigation into imported galvanized steel from Vietnam. Vietnam.vn"
+      "source_excerpt": "The UK initiated an anti-dumping investigation into imported galvanized steel from Vietnam. Vietnam.vn",
+      "machine_translation": {
+        "title_zh": "联合王国对从越南进口的镀锌钢进行了反倾销调查。",
+        "excerpt_zh": "联合王国对从越南进口的镀锌钢进行了反倾销调查。",
+        "fingerprint": "c0ca359767860ead20d3ddd081879eca269f1720b93aa7f059b56cdfd6ce0902",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-09T03:57:29Z"
+      }
     },
     {
       "id": "406362f5a49cac2d7d57",
