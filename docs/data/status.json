@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-08T23:48:32Z",
+  "generated_at": "2026-12-09T03:56:15Z",
   "run_ok": true,
   "model": "gpt-4.1-mini",
   "translation_available": false,
   "analysis_status": "unconfigured",
-  "active_items": 479,
+  "active_items": 482,
   "archived_items": 254,
   "verified_items": 458,
-  "pending_analysis": 21,
-  "pending_translation": 0,
+  "pending_analysis": 24,
+  "pending_translation": 2,
   "blocked_items": 21,
-  "actionable_count": 0,
+  "actionable_count": 3,
   "blocked_count": 21,
   "retry_due_count": 0,
   "next_retry_at": "2026-12-09T08:02:19Z",
-  "pending_machine_translation": 0,
-  "chinese_title_coverage": 100.0,
-  "oldest_actionable_hours": 0,
+  "pending_machine_translation": 2,
+  "chinese_title_coverage": 99.6,
+  "oldest_actionable_hours": 0.0,
   "offline_translation": {
     "status": "queued",
     "translated": 0,
     "warnings": []
   },
   "machine_translated_items": 7,
-  "collected_items": 105,
-  "processed_items": 0,
+  "collected_items": 97,
+  "processed_items": 3,
   "deferred_items": 0,
-  "new_items": 0,
-  "total_items": 733,
+  "new_items": 3,
+  "total_items": 736,
   "source_success": 6,
   "source_total": 6,
   "sources": [
@@ -37,10 +37,10 @@
       "ok": true,
       "count": 17,
       "error": "",
-      "duration_ms": 10190,
+      "duration_ms": 7575,
       "warnings": [],
-      "last_success_at": "2026-12-08T23:48:32Z",
-      "last_observed_at": "2026-12-08T23:48:32Z",
+      "last_success_at": "2026-12-09T03:56:15Z",
+      "last_observed_at": "2026-12-09T03:56:15Z",
       "consecutive_failures": 0
     },
     {
@@ -49,10 +49,10 @@
       "ok": true,
       "count": 17,
       "error": "",
-      "duration_ms": 10733,
+      "duration_ms": 18299,
       "warnings": [],
-      "last_success_at": "2026-12-08T23:48:32Z",
-      "last_observed_at": "2026-12-08T23:48:32Z",
+      "last_success_at": "2026-12-09T03:56:15Z",
+      "last_observed_at": "2026-12-09T03:56:15Z",
       "consecutive_failures": 0
     },
     {
@@ -61,9 +61,9 @@
       "ok": true,
       "count": 0,
       "error": "",
-      "duration_ms": 447,
+      "duration_ms": 584,
       "warnings": [],
-      "last_success_at": "2026-12-08T23:48:32Z",
+      "last_success_at": "2026-12-09T03:56:15Z",
       "last_observed_at": "2026-12-07T00:42:05Z",
       "consecutive_failures": 0
     },
@@ -73,10 +73,10 @@
       "ok": true,
       "count": 21,
       "error": "",
-      "duration_ms": 907,
+      "duration_ms": 631,
       "warnings": [],
-      "last_success_at": "2026-12-08T23:48:32Z",
-      "last_observed_at": "2026-12-08T23:48:32Z",
+      "last_success_at": "2026-12-09T03:56:15Z",
+      "last_observed_at": "2026-12-09T03:56:15Z",
       "consecutive_failures": 0
     },
     {
@@ -85,27 +85,28 @@
       "ok": true,
       "count": 15,
       "error": "",
-      "duration_ms": 3511,
+      "duration_ms": 5832,
       "warnings": [],
-      "last_success_at": "2026-12-08T23:48:32Z",
-      "last_observed_at": "2026-12-08T23:48:32Z",
+      "last_success_at": "2026-12-09T03:56:15Z",
+      "last_observed_at": "2026-12-09T03:56:15Z",
       "consecutive_failures": 0
     },
     {
       "id": "rss",
       "name": "RSS / Google News 新闻发现",
       "ok": true,
-      "count": 36,
+      "count": 28,
       "error": "",
-      "duration_ms": 2569,
-      "warnings": [],
-      "last_success_at": "2026-12-08T23:48:32Z",
-      "last_observed_at": "2026-12-08T23:48:32Z",
+      "duration_ms": 2724,
+      "warnings": [
+        "https://news.google.com/rss/search?q=%28Shougang%20OR%20Baowu%20OR%20Baosteel%20OR%20Ansteel%20OR%20HBIS%20OR%20Tsingshan%29%20steel%20when%3A7d&hl=en-GB&gl=GB&ceid=GB%3Aen: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28Shougang%20OR%20Baowu%20OR%20Baoste"
+      ],
+      "last_success_at": "2026-12-09T03:56:15Z",
+      "last_observed_at": "2026-12-09T03:56:15Z",
       "consecutive_failures": 0
     }
   ],
   "warnings": [
-    "官方版本检查 上海国际能源交易中心 · LME上海热轧卷板合约: ValueError: Refusing a non-public URL",
-    "官方版本检查 哥伦比亚官方法规汇总 · L/U型钢铁型材反倾销: ValueError: Refusing a non-public URL"
+    "https://news.google.com/rss/search?q=%28Shougang%20OR%20Baowu%20OR%20Baosteel%20OR%20Ansteel%20OR%20HBIS%20OR%20Tsingshan%29%20steel%20when%3A7d&hl=en-GB&gl=GB&ceid=GB%3Aen: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28Shougang%20OR%20Baowu%20OR%20Baoste"
   ]
 }
