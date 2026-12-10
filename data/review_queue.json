@@ -1,307 +1,11 @@
 {
   "schema_version": 2,
   "generated_at": "2026-12-10T07:56:47Z",
-  "pending_count": 36,
-  "actionable_count": 16,
-  "blocked_count": 20,
-  "items": [
-    {
-      "id": "f5835c4212e9a08fa982",
-      "url": "https://federalregister.gov/documents/2026/12/10/2026-25119/certain-steel-racks-and-parts-thereof-from-the-peoples-republic-of-china-preliminary-results-and",
-      "published_at": "2026-12-10T00:00:00Z",
-      "title_original": "Certain Steel Racks and Parts Thereof From the People's Republic of China: Preliminary Results and Intent To Rescind, in Part, of Countervailing Duty Administrative Review; 2024",
-      "first_seen": "2026-12-10T07:56:47Z",
-      "last_seen": "2026-12-10T07:56:47Z",
-      "source": {
-        "id": "federal_register",
-        "name": "U.S. Federal Register / 美国联邦公报",
-        "kind": "official-notice",
-        "official": true
-      },
-      "category": "贸易救济",
-      "importance": "中",
-      "priority_signal": {
-        "zh": "贸易救济程序 · 待核对",
-        "en": "Trade-remedy procedure · review needed"
-      },
-      "translation_state": "pending",
-      "published_date": "2026-12-10",
-      "source_excerpt": "The U.S. Department of Commerce (Commerce) preliminarily determines that countervailable subsidies were provided to exporters of certain steel racks and parts thereof (steel racks) from the People's Republic of China (China). The period of review (POR) is January 1, 2024, through December 31, 2024. Further, Commerce intends to rescind this review with respect to 33 companies. Interested parties are invited to comment on these preliminary results.",
-      "needs_translation": false,
-      "title_zh": "中华人民共和国的某些钢架及其部件:初步结果和有意予以消除,载于反补贴税行政审查的一部分;2024",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "9f61a66fe7094d51",
-      "related_reviews": [
-        {
-          "url": "https://federalregister.gov/documents/2026/09/15/2026-18791/certain-steel-racks-and-parts-thereof-from-the-peoples-republic-of-china-final-results-and",
-          "published_at": "2026-09-15T00:00:00Z",
-          "title_zh": "美国钢制货架复审终裁：Nova及JISE为10.34%，Urgo适用全国实体税率",
-          "evidence_url": "https://federalregister.gov/documents/2026/09/15/2026-18791/certain-steel-racks-and-parts-thereof-from-the-peoples-republic-of-china-final-results-and"
-        },
-        {
-          "url": "https://federalregister.gov/documents/2026/11/04/2026-22526/certain-steel-nails-from-the-peoples-republic-of-china-preliminary-results-and-rescission-in-part-of",
-          "published_at": "2026-11-04T00:00:00Z",
-          "title_zh": "美国对华钢钉2024—2025年度反倾销复审初裁：悦达9.27%，9家企业终止复审",
-          "evidence_url": "https://public-inspection.federalregister.gov/2026-22526.pdf"
-        }
-      ]
-    },
-    {
-      "id": "a15228253c749228689c",
-      "url": "https://federalregister.gov/documents/2026/12/10/2026-25114/certain-brake-drums-from-the-peoples-republic-of-china-final-affirmative-determination-of",
-      "published_at": "2026-12-10T00:00:00Z",
-      "title_original": "Certain Brake Drums From the People's Republic of China: Final Affirmative Determination of Circumvention of the Antidumping Duty and Countervailing Duty Orders",
-      "first_seen": "2026-12-10T07:56:47Z",
-      "last_seen": "2026-12-10T07:56:47Z",
-      "source": {
-        "id": "federal_register",
-        "name": "U.S. Federal Register / 美国联邦公报",
-        "kind": "official-notice",
-        "official": true
-      },
-      "category": "贸易救济",
-      "importance": "中",
-      "priority_signal": {
-        "zh": "贸易救济程序 · 待核对",
-        "en": "Trade-remedy procedure · review needed"
-      },
-      "translation_state": "pending",
-      "published_date": "2026-12-10",
-      "source_excerpt": "The U.S. Department of Commerce (Commerce) determines that imports of compacted graphite iron (CGI) brake drums from the People's Republic of China (China) constitute later-developed merchandise that is circumventing the antidumping duty (AD) and countervailing duty (CVD) orders on certain brake drums (brake drums) from China.",
-      "needs_translation": false,
-      "title_zh": "中华人民共和国的某些制动鼓:最终确定反倾销税和反补贴税的规避令",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "2a7782b8fda838a9",
-      "related_reviews": [
-        {
-          "url": "https://federalregister.gov/documents/2026/09/22/2026-19372/certain-brake-drums-from-the-peoples-republic-of-china-preliminary-affirmative-determination-of",
-          "published_at": "2026-09-22T00:00:00Z",
-          "title_zh": "美国初裁中国球墨铸铁制动鼓规避双反令，追溯至2026年1月27日",
-          "evidence_url": null
-        },
-        {
-          "url": "https://federalregister.gov/documents/2026/12/02/2026-24377/certain-steel-wheels-from-the-peoples-republic-of-china-preliminary-affirmative-determination-of",
-          "published_at": "2026-12-02T00:00:00Z",
-          "title_zh": "美国初裁认定泰国使用中国热轧钢生产的涉案车轮构成规避，保证金追溯至3月19日",
-          "evidence_url": "https://public-inspection.federalregister.gov/2026-24377.pdf#page=3"
-        }
-      ]
-    },
-    {
-      "id": "5d1df3625869cbc92aae",
-      "url": "https://federalregister.gov/documents/2026/12/10/2026-25113/certain-cold-rolled-steel-flat-products-from-the-republic-of-korea-preliminary-results-and",
-      "published_at": "2026-12-10T00:00:00Z",
-      "title_original": "Certain Cold-Rolled Steel Flat Products From the Republic of Korea: Preliminary Results and Rescission, in Part, of Antidumping Administrative Review; 2024-2025",
-      "first_seen": "2026-12-10T07:56:47Z",
-      "last_seen": "2026-12-10T07:56:47Z",
-      "source": {
-        "id": "federal_register",
-        "name": "U.S. Federal Register / 美国联邦公报",
-        "kind": "official-notice",
-        "official": true
-      },
-      "category": "贸易救济",
-      "importance": "中",
-      "priority_signal": {
-        "zh": "贸易救济程序 · 待核对",
-        "en": "Trade-remedy procedure · review needed"
-      },
-      "translation_state": "pending",
-      "published_date": "2026-12-10",
-      "source_excerpt": "The U.S. Department of Commerce (Commerce) preliminarily determines that producers/exporters subject to this review did not make sales of subject merchandise at less than normal value (NV) during the period of review (POR), September 1, 2024, through August 31, 2025. In addition, Commerce is rescinding the review with respect to 35 companies. Interested parties are invited to comment on these preliminary results of review.",
-      "needs_translation": false,
-      "title_zh": "大韩民国的某些冷轧钢平板产品:反倾销行政审查的初步结果和部分撤销;2024-2025",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "9d9f2f5f6324a311",
-      "related_reviews": [
-        {
-          "url": "https://federalregister.gov/documents/2026/12/04/2026-24664/certain-hot-rolled-steel-flat-products-from-the-republic-of-korea-preliminary-results-and-rescission",
-          "published_at": "2026-12-04T00:00:00Z",
-          "title_zh": "美国韩国热轧扁平钢材复审初裁：现代制铁2.95%、浦项合并实体1.95%",
-          "evidence_url": "https://public-inspection.federalregister.gov/2026-24664.pdf"
-        },
-        {
-          "url": "https://federalregister.gov/documents/2026/11/23/2026-23802/certain-cold-rolled-steel-flat-products-from-the-republic-of-korea-preliminary-results-and",
-          "published_at": "2026-11-23T00:00:00Z",
-          "title_zh": "美国对韩国冷轧板2024年度反补贴复审初裁：现代制铁0.66%，浦项1.10%",
-          "evidence_url": "https://www.federalregister.gov/d/2026-23802"
-        }
-      ]
-    },
-    {
-      "id": "a856339b0e4711a62011",
-      "url": "https://federalregister.gov/documents/2026/12/10/2026-25015/carbon-and-alloy-steel-cut-to-length-plate-from-the-republic-of-korea-final-results-of-antidumping",
-      "published_at": "2026-12-10T00:00:00Z",
-      "title_original": "Carbon and Alloy Steel Cut-to-Length Plate From the Republic of Korea: Final Results of Antidumping Duty Administrative Review; 2024-2025",
-      "first_seen": "2026-12-10T07:56:47Z",
-      "last_seen": "2026-12-10T07:56:47Z",
-      "source": {
-        "id": "federal_register",
-        "name": "U.S. Federal Register / 美国联邦公报",
-        "kind": "official-notice",
-        "official": true
-      },
-      "category": "碳与环保",
-      "importance": "中",
-      "priority_signal": {
-        "zh": "贸易救济程序 · 待核对",
-        "en": "Trade-remedy procedure · review needed"
-      },
-      "translation_state": "pending",
-      "published_date": "2026-12-10",
-      "source_excerpt": "The U.S. Department of Commerce (Commerce) determines that POSCO, POSCO International Corporation, POSCO Mobility Solution, Taechang Steel Co., Ltd. and Winsteel Co., Ltd. (collectively, the POSCO single entity), the sole exporter subject to this administrative review, made sales of certain carbon and alloy steel cut-to-length plate (CTL plate) from the Republic of Korea (Korea) at less than normal value during the period of review (POR) May 1, 2024, through April 30, 2025.",
-      "needs_translation": false,
-      "title_zh": "大韩民国的碳和合金钢切成龙板:反倾销税行政审查的最后结果;2024-2025",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "0f1251609b1410ad",
-      "related_reviews": [
-        {
-          "url": "https://federalregister.gov/documents/2026/11/30/2026-24179/certain-carbon-and-alloy-steel-cut-to-length-plate-from-the-federal-republic-of-germany-final",
-          "published_at": "2026-11-30T00:00:00Z",
-          "title_zh": "美国德国定尺中厚板反倾销复审终裁，迪林根维持0.00%",
-          "evidence_url": "https://public-inspection.federalregister.gov/2026-24179.pdf"
-        },
-        {
-          "url": "https://federalregister.gov/documents/2026/11/20/2026-23623/certain-carbon-and-alloy-steel-cut-to-length-plate-from-france-final-results-of-antidumping-duty",
-          "published_at": "2026-11-20T00:00:00Z",
-          "title_zh": "美国对法国碳钢及合金钢定尺中厚板反倾销行政复审（2024—2025年）终裁结果",
-          "evidence_url": "https://federalregister.gov/documents/2026/11/20/2026-23623/certain-carbon-and-alloy-steel-cut-to-length-plate-from-france-final-results-of-antidumping-duty"
-        }
-      ]
-    },
-    {
-      "id": "073a77450327b18b41b2",
-      "url": "https://gov.uk/guidance/imported-carbon-border-adjustment-cbam-goods-that-may-not-contribute-towards-the-registration-threshold",
-      "published_at": "2026-12-09T00:00:00Z",
-      "title_original": "Imported Carbon Border Adjustment (CBAM) goods that may not contribute towards the registration threshold",
-      "first_seen": "2026-07-22T09:30:52Z",
-      "last_seen": "2026-12-10T07:56:47Z",
-      "source": {
-        "id": "govuk",
-        "name": "GOV.UK / 英国政府",
-        "kind": "official-notice",
-        "official": true
-      },
-      "category": "碳与环保",
-      "importance": "中",
-      "priority_signal": {
-        "zh": "CBAM 执行信息 · 待核对",
-        "en": "CBAM implementation · review needed"
-      },
-      "translation_state": "pending",
-      "published_date": "2026-12-09",
-      "source_excerpt": "Find out which imported CBAM goods may not contribute towards the registration threshold of £50,000. If you import CBAM goods of UK origin, they’re exempt from CBAM even when released into free circulation. You import aluminium wire (which is in scope of the CBAM ) from China. The aluminium wire was originally made in the UK. CBAM will be charged on goods which originate from outside of the UK according to the UK’s non-preferential rules of origin . CBAM tax will not apply to goods that originate in the EU , EEA or Switzerland and then are imported to the UK. Any goods originating from the EU…",
-      "needs_translation": true,
-      "title_zh": "Imported Carbon Border Adjustment (CBAM) goods that may not contribute towards the registration threshold",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "af08ae7fc6734e61",
-      "related_reviews": [
-        {
-          "url": "https://gov.uk/guidance/imported-carbon-border-adjustment-cbam-goods-that-may-not-contribute-towards-the-registration-threshold",
-          "published_at": "2026-11-23T00:00:00Z",
-          "title_zh": "英国CBAM注册指南更新：区分拟豁免原产货物与经欧洲转运的第三国货物",
-          "evidence_url": "https://www.gov.uk/guidance/imported-carbon-border-adjustment-cbam-goods-that-may-not-contribute-towards-the-registration-threshold"
-        },
-        {
-          "url": "https://gov.uk/guidance/imported-carbon-border-adjustment-cbam-goods-that-may-not-contribute-towards-the-registration-threshold",
-          "published_at": "2026-07-16T07:58:10Z",
-          "title_zh": "英国CBAM：私人用途、退运及特殊海关程序如何影响注册门槛",
-          "evidence_url": "https://gov.uk/guidance/imported-carbon-border-adjustment-cbam-goods-that-may-not-contribute-towards-the-registration-threshold"
-        }
-      ]
-    },
-    {
-      "id": "44116c2e9f27e21099d6",
-      "url": "https://gov.uk/government/collections/check-if-youll-need-to-register-for-carbon-border-adjustment-mechanism-cbam",
-      "published_at": "2026-11-10T00:00:00Z",
-      "title_original": "Check if you’ll need to register for Carbon Border Adjustment Mechanism (CBAM)",
-      "first_seen": "2026-12-10T07:56:47Z",
-      "last_seen": "2026-12-10T07:56:47Z",
-      "source": {
-        "id": "govuk",
-        "name": "GOV.UK / 英国政府",
-        "kind": "official-notice",
-        "official": true
-      },
-      "category": "碳与环保",
-      "importance": "中",
-      "translation_state": "pending",
-      "source_revision": "97aedfca1c0ff04e",
-      "published_date": "2026-11-10",
-      "source_excerpt": "Find out if you need to register for CBAM when you import selected CBAM goods from the aluminium, cement, fertiliser, hydrogen, iron and steel sectors from 1 January 2027.",
-      "needs_translation": false,
-      "title_zh": "检查您是否需要注册 碳边境调节机制 (CBAM)",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "bf287af6385db4e1",
-      "related_reviews": [
-        {
-          "url": "https://gov.uk/guidance/responsibilities-if-you-accredit-verifiers-for-carbon-border-adjustment-mechanism-cbam-goods",
-          "published_at": "2026-10-16T00:00:00Z",
-          "title_zh": "英国公布CBAM认可机构条件，要求公开英文核查机构名单和证书",
-          "evidence_url": "https://gov.uk/guidance/responsibilities-if-you-accredit-verifiers-for-carbon-border-adjustment-mechanism-cbam-goods"
-        },
-        {
-          "url": "https://gov.uk/government/publications/check-the-default-values-for-the-carbon-border-adjustment-mechanism-cbam",
-          "published_at": "2026-10-16T00:00:00Z",
-          "title_zh": "英国钢铁CBAM默认值按8位编码适用，已用默认值申报后不能改填实际值",
-          "evidence_url": "https://www.gov.uk/government/publications/check-the-default-values-for-the-carbon-border-adjustment-mechanism-cbam/iron-and-steel-default-values"
-        }
-      ]
-    },
-    {
-      "id": "466cf7083d636a517a0d",
-      "url": "https://policy.trade.ec.europa.eu/consultations/monitoring-functioning-new-eu-steel-regulation_en",
-      "published_at": "2026-09-28T00:00:00Z",
-      "title_original": "Monitoring the functioning of the new EU Steel Regulation",
-      "first_seen": "2026-12-10T03:45:41Z",
-      "last_seen": "2026-12-10T07:56:47Z",
-      "source": {
-        "id": "ec_watch_pages",
-        "name": "DG TRADE · Steel consultations",
-        "kind": "official-notice",
-        "official": true
-      },
-      "category": "配额与关税",
-      "importance": "中",
-      "translation_state": "pending",
-      "consultation": {
-        "status": "CLOSED",
-        "opens_at": "2026-09-28T00:00:00Z",
-        "closes_at": "2026-10-11T21:59:00Z"
-      },
-      "source_revision": "06ba9ca3cfc6e213",
-      "published_date": "2026-09-28",
-      "source_excerpt": "A targeted consultation seeking stakeholders' feedback on the implementation of the new EU Steel Regulation Steel producers (upstream), steel users (downstream), business associations, third country governments and exporters, and any other interested stakeholders. EU Regulation 2026/1384 establishes a tariff rate quota system to protect the Union steel market from negative trade-related effects of global overcapacity. Considering the end of the first quarter of application of the Regulation and in order to establish a strong and targeted monitoring mechanism enabling an ongoing assessment of…",
-      "needs_translation": false,
-      "title_zh": "监测新的欧盟钢铁条例的运作情况",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "7d85600235ea03e3",
-      "related_reviews": []
-    },
-    {
-      "id": "1dec7550fbd970c6427a",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVlNfS1piekMzSVNfa2JTaG9vWUdfQWFsekN3MmRyRXdwbmpNV2phTi1mV0lUQXRjVFpCZlJrRWE5QU9wUk9xcElpRUVGUkx2TC1ZTGxwUGw3eVIwN2ZLYVRoeGs5LWNMYlVaTUNtdmdocFpockV1ZFdPWEtYdDNqd1J0TkQwZUllZ0lvVzhPX0Y4S1JLd25SV2doMWJUS1hLY3c?oc=5",
-      "published_at": "2026-12-09T20:42:00Z",
-      "title_original": "U.S. Trade Agencies Announce Antidumping and Countervailing Duty Actions on Steel and Paper From India, China and Mexico",
-      "first_seen": "2026-12-10T03:45:41Z",
-      "last_seen": "2026-12-10T03:45:41Z",
-      "source": {
-        "id": "rss",
-        "name": "Wisevoter",
-        "kind": "news",
-        "official": false
-      },
-      "category": "贸易救济",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-09",
-      "source_excerpt": "U.S. Trade Agencies Announce Antidumping and Countervailing Duty Actions on Steel and Paper From India, China and Mexico Wisevoter",
-      "needs_translation": false,
-      "title_zh": "美国贸易机构宣布印度、中国和墨西哥的反倾销和反补贴税钢铁和纸张行动",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "e359c370fe26666b",
-      "related_reviews": []
-    },
+  "pending_count": 21,
+  "actionable_count": 0,
+  "blocked_count": 21,
+  "items": [],
+  "blocked_items": [
     {
       "id": "aa2c3e056f7bb5dda5bc",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBvUWdhRlp6ZjJ2R2I3b3Bta09YcHFublVXbWNRMHZ3b0J4QXIwYmp1VE01TmNtV0FHZmtuRGlzN3JGVkFQMkh0VlNYMG1Ic1U2eVFzWnJnSlplUkJidW1IYmtBZFdoSnpRQ0RSeXNTZzJ0SlJqdkEw?oc=5",
@@ -318,205 +22,20 @@
       "category": "配额与关税",
       "importance": "中",
       "translation_state": "pending",
+      "review_disposition": "blocked",
+      "review_note_zh": "未取得Automotive News报道正文及所述智库方案，不能确认机制或税率；墨西哥官方仅证实232谈判，尚非生效协定。",
+      "review_evidence_url": "https://www.gob.mx/presidencia/es/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-04-de-diciembre-de-2026",
+      "review_coverage": "原站robots限制，检索原题及变体未取得方案完整文本；墨西哥总统12月4日公开记者会记录及路透12月9日谈判报道 https://www.reuters.com/business/autos-transportation/us-mexico-meeting-g20-hinges-trade-deal-sheinbaum-says-2026-12-09/ 可交叉确认谈判仍在进行。",
       "published_date": "2026-12-09",
       "source_excerpt": "Think tank proposes steel, auto, tariff deals to end U.S.-Mexico impasse Automotive News",
       "needs_translation": false,
-      "title_zh": "智囊团提出钢铁、汽车、关税交易,以结束美国-墨西哥的僵局",
-      "review_attempted_at": "",
+      "title_zh": "智库提出钢铁、汽车及关税协议建议，以打破美墨谈判僵局",
+      "review_attempted_at": "2026-12-10T08:06:56Z",
       "evidence_fingerprint": "6e2ab87b0b5a5a76",
-      "related_reviews": []
+      "related_reviews": [],
+      "retry_after": "2026-12-17T08:06:56.000Z",
+      "retry_policy": "scheduled"
     },
-    {
-      "id": "f4442a6d3ace067b6c8a",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV3BoaWItVkt3a1Zab1k0TnBHVDBCY2g3Uy1yQXo4d20xMHhFNFlVaXRYLTdmdUdGOThsMWdBUWZuNi1CV3JDSmRSdExZWmdVSVpTcXdmYWlzSzFFajNORDVhd2l2TWxDNmhvbHJ4UmY2OUs1ekxWcVBnWDZfZXNyNmVYZXlYUXJQeEIzdkI1UkYtOS1CQVRUNTFtQU9HMk0zaFVNb0lrQ25FVzVnNlJlb3FfbmFDUQ?oc=5",
-      "published_at": "2026-12-09T16:55:47Z",
-      "title_original": "EU Agrees to Extend CBAM to 417 Downstream Steel and Aluminium Products",
-      "first_seen": "2026-12-09T21:45:52Z",
-      "last_seen": "2026-12-10T03:45:41Z",
-      "source": {
-        "id": "rss",
-        "name": "Akin Gump Strauss Hauer & Feld LLP",
-        "kind": "news",
-        "official": false
-      },
-      "category": "碳与环保",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-09",
-      "source_excerpt": "EU Agrees to Extend CBAM to 417 Downstream Steel and Aluminium Products Akin Gump Strauss Hauer & Feld LLP",
-      "needs_translation": false,
-      "title_zh": "欧盟同意将CBAM扩展至417下流钢和铝制品",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "e8e5ddd2ffc613f9",
-      "related_reviews": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQb0JXYTgxemVfcndRcDYwR1lYRFRzSmxyOXowUUJPY1E3Wmg1bU5SdkQ1QkN2OU1tT0poOTA4Yjk4UElqT0VZNWJzSzJiRWVranZZVS1YZU5SUXdGejFMOWJ3VTc0czFiTDRmSUhPeExycThnN1ZxQ3NKM1dRZ29XWFdwZVBXVjB4c3RhN3RhWUg4OUpQdkNGQU5GRGxPUkRnbktjaGVFMmI2Ri1qU2xnSFNTVmlNMElUQ3o4V0Z0QnlDR2hIMUh4VHBJbVlVY1pCUzBFM0phWHlCVzRZb1E?oc=5",
-          "published_at": "2026-11-18T11:35:08Z",
-          "title_zh": "欧盟ETS工业排放2025年下降3.3%；CBAM扩大至约180种下游钢铝制品仍属立法提案",
-          "evidence_url": "https://eurometal.net/eu-industrial-emissions-fall-as-commission-outlines-proposed-cbam-extension-to-180-downstream-steel-and-aluminium-products/"
-        }
-      ]
-    },
-    {
-      "id": "7fc3f43335454f3ee010",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeFoxVmhLZWstMlh5dHpJUUdtWEVGNWEwNExsek8za0VvY0JWRlhsQWxOOU1Gai10S0l4YUxpb2xNT1BWUTI2VWZORThyWWpPc3FpRjBBZjF3elJJRk80aFppazQwQjloZmtCWkdiMlE2bTJRZ1V3MG9GelVwV283QjZUZHhTckk2YkR1ZkhONA?oc=5",
-      "published_at": "2026-12-09T10:19:00Z",
-      "title_original": "CBAM拟扩围至下游产品，中国汽配、家电出口或受影响",
-      "first_seen": "2026-12-09T21:45:52Z",
-      "last_seen": "2026-12-10T03:45:41Z",
-      "source": {
-        "id": "rss",
-        "name": "21财经",
-        "kind": "news",
-        "official": false
-      },
-      "category": "碳与环保",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-09",
-      "source_excerpt": "CBAM拟扩围至下游产品，中国汽配、家电出口或受影响 21财经",
-      "needs_translation": false,
-      "title_zh": "CBAM拟扩围至下游产品，中国汽配、家电出口或受影响",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "c1ad1c3c9490d86a",
-      "related_reviews": []
-    },
-    {
-      "id": "1e035937533d4ca8b51f",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX1JiYTBQX2hIaHQwcXM3VDBYMWNOb0ZuQ3lja3lFeHQxVmF1OTVxanRDeG5GNE5leVkzWVo3OWhVZVo3SkM1dU5sYm11UUpaQjVNdkU0ek56QkhibFJJMWFkR0QyYmwzMVJNTjc4T1dOeS1uVHpRVE5XUFNUeTNmSWY2Vm9OMGV5VGEyQXd5M0tlNlBsUmFsQQ?oc=5",
-      "published_at": "2026-12-09T08:49:00Z",
-      "title_original": "Taiwan Launches Antidumping Probe Into Cold Rolled Steel Imports From China and South Korea",
-      "first_seen": "2026-12-09T21:45:52Z",
-      "last_seen": "2026-12-10T03:45:41Z",
-      "source": {
-        "id": "rss",
-        "name": "Wisevoter",
-        "kind": "news",
-        "official": false
-      },
-      "category": "贸易救济",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-09",
-      "source_excerpt": "Taiwan Launches Antidumping Probe Into Cold Rolled Steel Imports From China and South Korea Wisevoter",
-      "needs_translation": true,
-      "title_zh": "Taiwan Launches Antidumping Probe Into Cold Rolled Steel Imports From China and South Korea",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "8b0cf52656a54652",
-      "related_reviews": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOG5JcXhDSkRfalpNRjdrdk8xOGZrQS1SUUVFbk5kNTBKLWxhSEx6Y2pvSm14b1ZORmJDMDJDYWhZdnQ5TTRZWmt3Uk0wQldkSm5nOENaMnc4a2tYWnBzWGd3MUhpczZVRkdPSU9VbG1YSjJvWElEYWxZczZZbGxKckJTTVhhaEVjUjFtcWFrSFhCOUVaRThuVUpYcndoMkRVZzhHT2pzLTRFZHllQXFOUUdacGZyUGZyeGR1ZzE5eVN3OEpRR25fUklEd3hZSmM?oc=5",
-          "published_at": "2026-11-18T07:48:10Z",
-          "title_zh": "澳大利亚复审中韩中厚板反倾销决定，12月18日前可提交意见",
-          "evidence_url": "https://www.industry.gov.au/sites/default/files/adrp/2026-11/2026_184-notice-of-intention-to-conduct-a-review_1.pdf"
-        }
-      ]
-    },
-    {
-      "id": "a415edb874fec202b24a",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSTZOQ0xfdEVVcVdkaGIwZ1hDaDhZaWxGTUlIbWhhTmxDa3FjaGxYNFFHM1ExdlVvekhqYUN4dkdmYnRwNXVfcUZYb1pqZmNtY1c0V3BQdnV4cmI4YjlEbEh4U0EyOTh3enZwdFJhMWk3WTl1MXR6SkFWazMxUXB2LUtVT2dpTTRkMnlRV1BCZk9peHo5emhkOHJiTElzd29a?oc=5",
-      "published_at": "2026-12-08T22:16:14Z",
-      "title_original": "Baowu and MOL sign agreement to transport Simandou iron ore to China",
-      "first_seen": "2026-12-09T21:45:52Z",
-      "last_seen": "2026-12-10T03:45:41Z",
-      "source": {
-        "id": "rss",
-        "name": "SteelRadar",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-08",
-      "source_excerpt": "Baowu and MOL sign agreement to transport Simandou iron ore to China SteelRadar",
-      "needs_translation": false,
-      "title_zh": "Baowu和MOL签署将Simandou铁矿石运往中国的协议",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "735d283986007e8b",
-      "related_reviews": []
-    },
-    {
-      "id": "54a2fcb81326814d5835",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOU5mZ2F4OFZST0JvTUdabXBjVHhjSWQtbmtIM1VMc0tNYWpTS1lpSDVsRzQ4ZXY4emNxUmdOVjliSU8zZ2lQODFJdHoyVHlydDdXQWhlX190anlxUzVUYWZMbjlOVHFtYnFkRy1JRXZUNHpBQTM0bFJDMzN5NDFtQTdnMlp6WWdOVk1nZDJmOUdlNUlIallhbHpkVm1WSVVyM1VTQWVB?oc=5",
-      "published_at": "2026-12-07T16:46:29Z",
-      "title_original": "He initiated an anti-dumping investigation into certain coated steel products from Vietnam.",
-      "first_seen": "2026-12-09T21:45:52Z",
-      "last_seen": "2026-12-09T21:45:52Z",
-      "source": {
-        "id": "rss",
-        "name": "Vietnam.vn",
-        "kind": "news",
-        "official": false
-      },
-      "category": "贸易救济",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-07",
-      "source_excerpt": "He initiated an anti-dumping investigation into certain coated steel products from Vietnam. Vietnam.vn",
-      "needs_translation": false,
-      "title_zh": "他对来自越南的某些涂料钢制品进行了反倾销调查。",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "5160890e5f253e55",
-      "related_reviews": []
-    },
-    {
-      "id": "7eb0060e963ae8e50d53",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeEpfU0hIMVRtNFZtQVhfWTQydm9ubFBTTDFWVWJkcm4wdXhsRk9TQnVEQ3lEdVhmS0ZRaHZsd1p4MGl0Z2twdl9ENC1kRjBMQVhobWs2YmcxRVl0THZYa3NTVTlVaWo5N182cnFaTzBrYk5VVDVNeFE3VkRSdU1TaV9Edm42ZXhhVzBzZWUyVmtVUEZpSFE4NUdfakQyVXduLVJ2ZFBFRVg4Q2VnRVd6ZmxRWjZHc3l6MG5Ka2ZQdmlFb0p5a1pzc2hucWE3eGt3RURN?oc=5",
-      "published_at": "2026-12-02T22:07:00Z",
-      "title_original": "Algoma Steel loses bid to have Ontario court decide tariff-related dispute with U.S. Steel",
-      "first_seen": "2026-12-09T21:45:52Z",
-      "last_seen": "2026-12-09T21:45:52Z",
-      "source": {
-        "id": "rss",
-        "name": "CTV News",
-        "kind": "news",
-        "official": false
-      },
-      "category": "配额与关税",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-02",
-      "source_excerpt": "Algoma Steel loses bid to have Ontario court decide tariff-related dispute with U.S. Steel CTV News",
-      "needs_translation": false,
-      "title_zh": "Algoma Steel输了要求安大略法院裁决与美国的关税纠纷",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "53a7f70bd8f341bb",
-      "related_reviews": []
-    },
-    {
-      "id": "78283eeb6f95ca6b7727",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb2dKc25zeWVJYWd4ekp5MDlSS0REVHJwZUFOSWpoZWhJUHNJT2dUb0tSSEw0LVBZcDViSTlDVVBlZ1oxNV8xanRPamdndFJuT2lfaENoaVdtOU5FMi1sWkVYelhNZlh5SDcyXzRhUU9JaHhUZmI0SFJ5NkZyZnF4Wk9uTTU4QmdRaGh6VVBqLVhpSzdUZUVPbEhnLUtzaWRpQTJBeTFCSQ?oc=5",
-      "published_at": "2026-12-08T06:28:47Z",
-      "title_original": "Fears for Welsh steel plant after India handed expanded import quota",
-      "first_seen": "2026-11-27T16:59:48Z",
-      "last_seen": "2026-12-10T03:45:41Z",
-      "source": {
-        "id": "rss",
-        "name": "Herald.Wales",
-        "kind": "news",
-        "official": false
-      },
-      "category": "配额与关税",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-08",
-      "source_excerpt": "Fears for Welsh steel plant after India handed expanded import quota Herald.Wales",
-      "needs_translation": false,
-      "title_zh": "印度移交扩大进口配额后,威尔士钢铁厂的恐惧",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "3d46e8d4603cd5a8",
-      "related_reviews": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb2dKc25zeWVJYWd4ekp5MDlSS0REVHJwZUFOSWpoZWhJUHNJT2dUb0tSSEw0LVBZcDViSTlDVVBlZ1oxNV8xanRPamdndFJuT2lfaENoaVdtOU5FMi1sWkVYelhNZlh5SDcyXzRhUU9JaHhUZmI0SFJ5NkZyZnF4Wk9uTTU4QmdRaGh6VVBqLVhpSzdUZUVPbEhnLUtzaWRpQTJBeTFCSQ?oc=5",
-          "published_at": "2026-07-19T00:00:00Z",
-          "title_zh": "英国第4类金属涂镀板配额复核：印度年配额125,796吨",
-          "evidence_url": "https://www.gov.uk/government/publications/uks-steel-trade-measure-from-1-july-2026/uks-steel-trade-measure-from-1-july-2026"
-        }
-      ]
-    }
-  ],
-  "blocked_items": [
     {
       "id": "db3f0ab78de17277b1ec",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRkdhc3FUQ1F6RjFZTHlVdnRLUlBCOWFaTEhlby10VjNMcl9UZmFmRGV2ZHA3UXJBcE5SSmdvUm5JMk1DMWRORkV4cFRudnU3cE1uTThUNlZaN1loX1NBVmJYWWZYOVlxSV9QSmtKWjZMY0pZWWhBVHJhbXJORHlKbEZ1SW9maDNtd0M4Q1V4QXdLRWNxaHVTSlVQdDJBbVlKazhDdmFlMmRHQTZTWDhSaE96dUYwUEtqNGRXXzhHWFh0akxEUG4w?oc=5",
@@ -744,17 +263,17 @@
       "importance": "中",
       "translation_state": "pending",
       "review_disposition": "blocked",
-      "review_note_zh": "12月3日复查，Steel Market Update公开可读部分仍仅说明AISI希望USTR采取更强措施及11月25日调查决定，未见协会具体新增税率、产品或执行要求。AISI官网新闻稿目录已更新至12月1日，未找到其针对本次301决定的独立完整声明。USTR决定和拟议措施已有核验主条，本条仍待协会本次完整回应。",
+      "review_note_zh": "12月10日到期复查：可读SMU导语仍只有AISI希望采取更强的301措施；未发现协会针对11月25日决定的完整新声明，无新增具体诉求可以核实。",
       "review_evidence_url": "https://www.steelmarketupdate.com/2026/11/25/section-301-tariff-decisions-disappoint-aisi/",
-      "review_coverage": "复核11月25日SMU公开正文、AISI新闻稿目录（https://www.steel.org/all-press-releases/）、3月13日立案阶段声明（https://www.steel.org/2026/03/aisi-statement-on-ustr-section-301-investigations/）及USTR 11月25日公告（https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural）。3月声明针对立案阶段，协会对11月25日拟议措施的具体新诉求仍缺原文。",
+      "review_coverage": "复查SMU公开部分、AISI新闻稿目录 https://www.steel.org/all-press-releases/ 、USTR 11月25日拟议措施与12月3日正式公告；USTR正式主条已核验，不能将其等同协会观点。",
       "published_date": "2026-11-25",
       "source_excerpt": "Section 301 tariff decisions disappoint AISI Steel Market Update",
       "needs_translation": false,
       "title_zh": "美国钢铁协会对301关税提案力度表示失望",
-      "review_attempted_at": "2026-12-03T08:05:34Z",
+      "review_attempted_at": "2026-12-10T08:06:56Z",
       "evidence_fingerprint": "7363450055c069e9",
       "related_reviews": [],
-      "retry_after": "2026-12-10T08:05:34.000Z",
+      "retry_after": "2026-12-17T08:06:56.000Z",
       "retry_policy": "scheduled"
     },
     {
@@ -774,17 +293,17 @@
       "importance": "中",
       "translation_state": "pending",
       "review_disposition": "blocked",
-      "review_note_zh": "复查取得Global News正文，11月25日的新增信息是美国贸易代表格里尔谈及在北美钢铝及汽车关税安排中顾及加拿大。报道回溯8月关税威胁。路透12月2日引述加方首席谈判代表重申，涉及加拿大汽车及零部件的加税威胁仍无行政令。队列中文原报道正文及钢铁新税令待核。",
-      "review_evidence_url": "https://globalnews.ca/news/12165941/us-accommodate-canada-sectoral-tariffs-trump/",
-      "review_coverage": "复查Global News对11月25日CNBC访谈的报道及路透12月2日加方谈判代表消息，检索白宫、USTR和联邦公报。汽车和零部件的威胁日期未作为钢铁措施的适用日期。",
+      "review_note_zh": "12月10日到期复查：未找到原中文报道正文或新钢铁税令；路透12月2日报道的是汽车加税威胁而非生效决定，不将汽车50%威胁扩展至加拿大钢铁。",
+      "review_evidence_url": "https://www.reuters.com/legal/government/canada-taking-trumps-threat-new-tariffs-seriously-negotiator-says-2026-12-02/",
+      "review_coverage": "检索原题及白宫、USTR和联邦公报并复核路透12月2日、Global News 11月25日访谈报道；未发现可核实的新增钢铁征税法律文件。",
       "published_date": "2026-11-25",
       "source_excerpt": "特朗普威胁加拿大汽车钢铁加税关税或成谈判筹码 VanPeople",
       "needs_translation": false,
       "title_zh": "特朗普威胁提高加拿大汽车和钢铁关税，关税或成谈判筹码",
-      "review_attempted_at": "2026-12-02T20:35:41Z",
+      "review_attempted_at": "2026-12-10T08:06:56Z",
       "evidence_fingerprint": "f3c29a80682df76d",
       "related_reviews": [],
-      "retry_after": "2026-12-09T20:35:41Z",
+      "retry_after": "2026-12-17T08:06:56.000Z",
       "retry_policy": "scheduled"
     },
     {
@@ -834,17 +353,17 @@
       "importance": "中",
       "translation_state": "pending",
       "review_disposition": "blocked",
-      "review_note_zh": "Mysteel及西本资讯所载口径一致，10月中国钢铁板材出口574万吨、同比降3.9%，1至10月累计5620万吨、同比降7.0%。原始海关分项表仍待取得，现阶段按行业媒体转引保留。",
-      "review_evidence_url": "https://news.mysteel.com/a/26111811/4DE65EBC229F6BD9.html",
-      "review_coverage": "复查Mysteel、西本资讯及同口径海关统计页面。可读行业正文支持转引数值，未取得海关板材分类范围和明细原表。",
+      "review_note_zh": "12月10日到期复查：Mysteel与其他钢铁资讯转引一致，10月板材574万吨、同比降3.9%，前10月累计5620万吨、同比降7.0%；海关原始分项统计仍未取得，保留媒体转引口径。",
+      "review_evidence_url": "https://news.mysteel.com/a/26111811/A6E09BD52921F3F3.html",
+      "review_coverage": "检索海关分项出口表及Mysteel、中联钢 https://www.custeel.com/reform/view.mv?articleID=8490354&cat=&group= 等行业来源，尚未取得海关原表及分类细节。",
       "published_date": "2026-11-18",
       "source_excerpt": "海关总署：10月中国出口钢铁板材574万吨，同比降3.9% 钢铁网",
       "needs_translation": false,
       "title_zh": "海关总署：10月中国钢铁板材出口574万吨，同比下降3.9%",
-      "review_attempted_at": "2026-12-02T20:35:41Z",
+      "review_attempted_at": "2026-12-10T08:06:56Z",
       "evidence_fingerprint": "d7e1737dd52dc8dc",
       "related_reviews": [],
-      "retry_after": "2026-12-09T20:35:41Z",
+      "retry_after": "2026-12-17T08:06:56.000Z",
       "retry_policy": "scheduled"
     },
     {
@@ -1124,69 +643,8 @@
       "retry_policy": "manual"
     }
   ],
-  "retry_items": [
-    {
-      "id": "4f8d776c1b4a6b52fca4",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9fSFhOUUp3bE8wTkNwQzRiUHNrcl9yX3NnakxrbnlOZGdEM1VFeE9WZzdsNFpTOVMxVnFQdEFna0JycGRpbU42WUp1M1NFZFhs?oc=5",
-      "published_at": "2026-11-25T16:24:27Z",
-      "title_original": "特朗普威胁加拿大汽车钢铁加税关税或成谈判筹码",
-      "first_seen": "2026-11-25T17:38:41Z",
-      "last_seen": "2026-11-29T00:04:19Z",
-      "source": {
-        "id": "rss",
-        "name": "VanPeople",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "review_disposition": "blocked",
-      "review_note_zh": "复查取得Global News正文，11月25日的新增信息是美国贸易代表格里尔谈及在北美钢铝及汽车关税安排中顾及加拿大。报道回溯8月关税威胁。路透12月2日引述加方首席谈判代表重申，涉及加拿大汽车及零部件的加税威胁仍无行政令。队列中文原报道正文及钢铁新税令待核。",
-      "review_evidence_url": "https://globalnews.ca/news/12165941/us-accommodate-canada-sectoral-tariffs-trump/",
-      "review_coverage": "复查Global News对11月25日CNBC访谈的报道及路透12月2日加方谈判代表消息，检索白宫、USTR和联邦公报。汽车和零部件的威胁日期未作为钢铁措施的适用日期。",
-      "published_date": "2026-11-25",
-      "source_excerpt": "特朗普威胁加拿大汽车钢铁加税关税或成谈判筹码 VanPeople",
-      "needs_translation": false,
-      "title_zh": "特朗普威胁提高加拿大汽车和钢铁关税，关税或成谈判筹码",
-      "review_attempted_at": "2026-12-02T20:35:41Z",
-      "evidence_fingerprint": "f3c29a80682df76d",
-      "related_reviews": [],
-      "retry_after": "2026-12-09T20:35:41Z",
-      "retry_policy": "scheduled"
-    },
-    {
-      "id": "639422b18795ed6ef2c1",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zRVo5VUxjb3dvVUpJMllIQ1JTR1MxanR5aFA3enBfaTY4NElBZ2laQVAxc3l1THpIZW5QR3diSXRkRDI5SWpfMkE3ekRyRVdjTkRrd3BJYmRqRzd3RThfdkgzbk5fVE55?oc=5",
-      "published_at": "2026-11-18T03:03:00Z",
-      "title_original": "海关总署：10月中国出口钢铁板材574万吨，同比降3.9%",
-      "first_seen": "2026-11-18T15:59:14Z",
-      "last_seen": "2026-11-25T02:49:37Z",
-      "source": {
-        "id": "rss",
-        "name": "钢铁网",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "review_disposition": "blocked",
-      "review_note_zh": "Mysteel及西本资讯所载口径一致，10月中国钢铁板材出口574万吨、同比降3.9%，1至10月累计5620万吨、同比降7.0%。原始海关分项表仍待取得，现阶段按行业媒体转引保留。",
-      "review_evidence_url": "https://news.mysteel.com/a/26111811/4DE65EBC229F6BD9.html",
-      "review_coverage": "复查Mysteel、西本资讯及同口径海关统计页面。可读行业正文支持转引数值，未取得海关板材分类范围和明细原表。",
-      "published_date": "2026-11-18",
-      "source_excerpt": "海关总署：10月中国出口钢铁板材574万吨，同比降3.9% 钢铁网",
-      "needs_translation": false,
-      "title_zh": "海关总署：10月中国钢铁板材出口574万吨，同比下降3.9%",
-      "review_attempted_at": "2026-12-02T20:35:41Z",
-      "evidence_fingerprint": "d7e1737dd52dc8dc",
-      "related_reviews": [],
-      "retry_after": "2026-12-09T20:35:41Z",
-      "retry_policy": "scheduled"
-    }
-  ],
-  "retry_due_count": 2,
-  "next_retry_at": "2026-12-10T08:05:34Z",
-  "work_fingerprint": "009a4173a964f784c91f"
+  "retry_items": [],
+  "retry_due_count": 0,
+  "next_retry_at": "2026-12-10T15:29:44Z",
+  "work_fingerprint": "4f53cda18c2baa0c0354"
 }
