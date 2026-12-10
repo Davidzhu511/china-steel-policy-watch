@@ -9856,6 +9856,14 @@
       "priority_signal": {
         "zh": "贸易救济程序 · 待核对",
         "en": "Trade-remedy procedure · review needed"
+      },
+      "machine_translation": {
+        "title_zh": "中华人民共和国的某些钢架及其部件:初步结果和有意予以消除,载于反补贴税行政审查的一部分;2024",
+        "excerpt_zh": "美国商务部(商务部)初步确定,向中华人民共和国(中国)某些钢架及其部件(钢架)的出口商提供了可抵消的补贴,审查期为1月1、2024至12月31、2024。此外,商务部打算撤销对33公司的这一审查,请有关各方就这些初步结果提出意见。",
+        "fingerprint": "8436f8c5711c78b4a94c64b6a7cda1f08acc24f5129077bf8842a38c730bc1ee",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-10T07:58:21Z"
       }
     },
     {
@@ -9900,6 +9908,14 @@
       "priority_signal": {
         "zh": "贸易救济程序 · 待核对",
         "en": "Trade-remedy procedure · review needed"
+      },
+      "machine_translation": {
+        "title_zh": "中华人民共和国的某些制动鼓:最终确定反倾销税和反补贴税的规避令",
+        "excerpt_zh": "美国商务部(商务部)确定,从中华人民共和国(中国)进口压缩石墨(CGI) 制动鼓是后来开发的商品,绕过对中国某些制动鼓(制动鼓)的反倾销税(AD)和反补贴税(CVD)订单。",
+        "fingerprint": "31655f59a38fb84e7fcaf20cda766c063d6681d10295513b6fe6637fefabf2dd",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-10T07:58:23Z"
       }
     },
     {
@@ -9944,6 +9960,14 @@
       "priority_signal": {
         "zh": "贸易救济程序 · 待核对",
         "en": "Trade-remedy procedure · review needed"
+      },
+      "machine_translation": {
+        "title_zh": "大韩民国的某些冷轧钢平板产品:反倾销行政审查的初步结果和部分撤销;2024-2025",
+        "excerpt_zh": "美国商务部(商务部)初步确定,在审查所涉期间(POR),9月1,2024,8月到31,2025),受审查的生产商/出口商没有以低于正常价值(NV)出售标的商品。此外,商务部正在撤销对35公司的审查。请有关各方就这些审查的初步结果提出意见。",
+        "fingerprint": "be9a4cb9a4490dff03ed47ea82fce0ef26edef84861a9678ab4c4f47a7bcd45e",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-10T07:58:25Z"
       }
     },
     {
@@ -9988,6 +10012,14 @@
       "priority_signal": {
         "zh": "贸易救济程序 · 待核对",
         "en": "Trade-remedy procedure · review needed"
+      },
+      "machine_translation": {
+        "title_zh": "大韩民国的碳和合金钢切成龙板:反倾销税行政审查的最后结果;2024-2025",
+        "excerpt_zh": "美国商务部(商务部)确定,受本次行政审查的唯一出口商POSCO、POSCO国际公司、POSCO移动解决方案公司、Taechang钢铁有限公司和Winsteel有限公司(统称POSCO单一实体),在审查期内,从大韩民国(韩国)销售的某些碳和合金钢切成长度板(CTL板)的价值低于正常价值(POR),5月1,......。",
+        "fingerprint": "c1fa802340879b1d9d5830087107ba1c8ae017528265f497dcef1bb2aebaa528",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-10T07:58:28Z"
       }
     },
     {
@@ -10814,6 +10846,10 @@
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-11-30T00:53:29Z"
       },
+      "priority_signal": {
+        "zh": "贸易救济程序 · 待核对",
+        "en": "Trade-remedy procedure · review needed"
+      },
       "review_disposition": "duplicate",
       "review_note_zh": "同为美国A-533-810案第2026-24181号更正。将Meltroll列入终止复审名单并删除与Laxcon关联的误述，已核验主条逐项覆盖。",
       "review_note_en": "",
@@ -10824,10 +10860,6 @@
         "translated_at": "2026-11-30T08:05:04Z",
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
-      },
-      "priority_signal": {
-        "zh": "贸易救济程序 · 待核对",
-        "en": "Trade-remedy procedure · review needed"
       }
     },
     {
@@ -12684,7 +12716,15 @@
         "document": "92bd60e7dcaa5cd6b064e53d86ae455754ae41db8f899ff714941db172439dc2"
       },
       "source_revision_checked_at": "2026-12-10T07:56:47Z",
-      "source_revision": "97aedfca1c0ff04e"
+      "source_revision": "97aedfca1c0ff04e",
+      "machine_translation": {
+        "title_zh": "检查您是否需要注册 碳边境调节机制 (CBAM)",
+        "excerpt_zh": "在从1 1月2027进口铝、水泥、化肥、氢、铁和钢等部门选定的CBAM货物时,查明是否需要登记CBAM。",
+        "fingerprint": "62fbc6b037b530ce3e99ffa5d8ab44343782bc40a908b9d768fdae5c128ef676",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-10T07:58:33Z"
+      }
     },
     {
       "id": "5fbd48a691e402e03f8f",
@@ -12822,14 +12862,14 @@
       "first_seen": "2026-11-06T14:38:14Z",
       "last_seen": "2026-11-16T16:28:58Z",
       "source_excerpt": "News article 6 November 2026 Commission initiates safeguard investigation into imports of PET resin chemicals Today, the Commission initiated a safeguard investigation to assess whether safeguard measures are needed to protect EU industry from a significant increase in imports of polyethylene terephthalate (PET) resin chemicals. 1 min read",
-      "review_disposition": "excluded",
-      "review_note_zh": "欧委会11月6日正式启动对PET、PTA、MEG等树脂及上游化工原料的保障措施调查；并未对钢铁、钢板或钢管启动新措施。钢铁政策看板排除该化工专案，避免把“保障措施”关键词错误归类为钢铁配额。",
-      "review_note_en": "Outside the steel trade-policy editorial scope; not a new steel regulation.",
-      "review_attempted_at": "2026-11-07",
       "priority_signal": {
         "zh": "贸易救济程序 · 待核对",
         "en": "Trade-remedy procedure · review needed"
-      }
+      },
+      "review_disposition": "excluded",
+      "review_note_zh": "欧委会11月6日正式启动对PET、PTA、MEG等树脂及上游化工原料的保障措施调查；并未对钢铁、钢板或钢管启动新措施。钢铁政策看板排除该化工专案，避免把“保障措施”关键词错误归类为钢铁配额。",
+      "review_note_en": "Outside the steel trade-policy editorial scope; not a new steel regulation.",
+      "review_attempted_at": "2026-11-07"
     },
     {
       "id": "102690e3f2b920c6fae2",
