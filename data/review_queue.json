@@ -1,10 +1,394 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T07:56:47Z",
-  "pending_count": 21,
-  "actionable_count": 0,
+  "generated_at": "2026-12-10T23:35:10Z",
+  "pending_count": 35,
+  "actionable_count": 14,
   "blocked_count": 21,
-  "items": [],
+  "items": [
+    {
+      "id": "ec4b77c8dcf02a69ef08",
+      "url": "https://taxation-customs.ec.europa.eu/news/norway-and-iceland-sign-agreement-join-cbam-common-central-platform-procurement-arrangement-2026-12-10_en",
+      "published_at": "2026-12-07T00:00:00Z",
+      "title_original": "Norway and Iceland sign agreement to join CBAM Common Central Platform procurement arrangement",
+      "first_seen": "2026-12-10T23:35:10Z",
+      "last_seen": "2026-12-10T23:35:10Z",
+      "source": {
+        "id": "ec_watch_pages",
+        "name": "DG TAXUD · CBAM News",
+        "kind": "official-notice",
+        "official": true
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-07",
+      "source_excerpt": "Norway and Iceland sign agreement to join CBAM Common Central Platform procurement arrangement On Monday 7 December 2026, a signing ceremony marked an important step towards the extension of the Carbon Border Adjustment Mechanism (CBAM) to the European Economic Area (EEA).",
+      "needs_translation": true,
+      "title_zh": "Norway and Iceland sign agreement to join CBAM Common Central Platform procurement arrangement",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "175363e0c9ae1558",
+      "related_reviews": []
+    },
+    {
+      "id": "abbdbdf109875122fd81",
+      "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
+      "published_at": "2026-10-05T00:00:00Z",
+      "title_original": "Price of CBAM certificates",
+      "first_seen": "2026-12-10T23:35:10Z",
+      "last_seen": "2026-12-10T23:35:10Z",
+      "source": {
+        "id": "ec_watch_pages",
+        "name": "DG TAXUD · CBAM Certificate Price",
+        "kind": "official-notice",
+        "official": true
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "source_revision": "c3dd1fb1b2101010",
+      "published_date": "2026-10-05",
+      "source_excerpt": "Price of CBAM certificates - Taxation and Customs Union Skip to main content en Select your language Close bg български es español cs čeština da dansk de Deutsch et eesti el ελληνικά en English fr français ga Gaeilge hr hrvatski it italiano lv latviešu lt lietuvių hu magyar mt Malti nl Nederlands pl polski pt português ro română sk slovenčina sl slovenščina fi suomi sv svenska Search Search Taxation and Customs Union Menu Close Menu Back Previous items Next items Home About us Directorate-General for Taxation and Customs Union Application of EU Law EU funding for customs and tax Transparency…",
+      "needs_translation": true,
+      "title_zh": "Price of CBAM certificates",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "edd932ee3b495fe7",
+      "related_reviews": [
+        {
+          "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14132-Sale-and-repurchase-of-CBAM-certificates_en",
+          "published_at": "2026-11-25T11:51:00Z",
+          "title_zh": "欧委会通过CBAM证书购售和回购细则，平台每张收取0.05欧元",
+          "evidence_url": "https://data.consilium.europa.eu/doc/document/ST-16474-2026-INIT/en/pdf"
+        },
+        {
+          "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14132-Sale-and-repurchase-of-CBAM-certificates_en",
+          "published_at": "2026-07-09T11:08:21Z",
+          "title_zh": "CBAM证书销售与回购草案：咨询已于8月6日结束",
+          "evidence_url": "https://ec.europa.eu/info/law/better-regulation/brpapi/groupInitiatives/14132"
+        }
+      ]
+    },
+    {
+      "id": "53fed2510c2d19d615a9",
+      "url": "https://gov.uk/government/publications/taking-part-in-the-uk-emissions-trading-scheme-markets",
+      "published_at": "2026-12-10T00:00:00Z",
+      "title_original": "Taking part in the UK Emissions Trading Scheme markets",
+      "first_seen": "2026-10-13T08:02:09Z",
+      "last_seen": "2026-12-10T23:35:10Z",
+      "source": {
+        "id": "govuk",
+        "name": "GOV.UK / 英国政府",
+        "kind": "official-notice",
+        "official": true
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-10",
+      "source_excerpt": "This guidance explains the operation of the UK ETS markets and how to take part in auctions and in trading on the secondary market. This guidance explains the operation of the UK ETS markets and how to take part in auctions and in trading on the secondary market. For background information on the UK ETS markets, see the UK Emissions Trading Scheme markets policy page. For general guidance on participating in the scheme as an installation operator or aircraft operator, see Participating in the UK Emissions Trading Scheme . We use some essential cookies to make this website work. We’d like to s…",
+      "needs_translation": true,
+      "title_zh": "Taking part in the UK Emissions Trading Scheme markets",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "a39026904d53bf2a",
+      "related_reviews": [
+        {
+          "url": "https://gov.uk/government/publications/taking-part-in-the-uk-emissions-trading-scheme-markets",
+          "published_at": "2026-11-10T00:00:00Z",
+          "title_zh": "英国更新ETS成本控制机制月度数据，未调整CBAM税率",
+          "evidence_url": "https://www.gov.uk/government/publications/taking-part-in-the-uk-emissions-trading-scheme-markets"
+        }
+      ]
+    },
+    {
+      "id": "77aa03f6ff642f61f312",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNY3BfUHNLeDNIQ0hYanUtbUFhLV80TnBMLUtEVWNXWVBCVUl3d0tZUjlTcU8zUUgtNTNuY2NxY0VER0plR3U2NENobUc5bUJQMjlYYmh4ZHIyMmpGRGJTdVd6LXFXUEoxY1ZFMFdtenhFQ0p5VG1SR0tnX3pKenYyb1NkYkJQLUlPandEbmFTbmpCMjZrZ29MT3ZHU1lmUUxGb0tDaERuVFFzVUhSRkxId2lqdkpERGduQnlla2lWT2xDa042TWZLZDVWV2FLTlNjQVFJMVJLT2lQdmpwTHRTS0Z2U1hNSi1Xb1FfZWdUeGFRNDlxSjdTdURxTFNpVFhFajF3bw?oc=5",
+      "published_at": "2026-12-10T16:01:19Z",
+      "title_original": "Solar Steel's CEO warns the market: \"There are companies that are unaware of the impact CBAM could have next year.\"",
+      "first_seen": "2026-12-10T23:35:10Z",
+      "last_seen": "2026-12-10T23:35:10Z",
+      "source": {
+        "id": "rss",
+        "name": "Energía Estratégica",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-10",
+      "source_excerpt": "Solar Steel's CEO warns the market: \"There are companies that are unaware of the impact CBAM could have next year.\" Energía Estratégica",
+      "needs_translation": true,
+      "title_zh": "Solar Steel's CEO warns the market: \"There are companies that are unaware of the impact CBAM could have next year.\"",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "cebc4d4589cd2a6c",
+      "related_reviews": []
+    },
+    {
+      "id": "fb5a59c375f413a49f5b",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVzVFdVktQ0ZTRG50eVVMRzhZN2huY3dKWUI2QkkwUEItMTdXdWJBb2hiZDFwdjZveUtIODhXVG4tV1F2cWRydU9PckI1UG0xOG5rSGVRUE1nMEpiQVNaeC1YQjVvRWxJTkdmREVTWWdjeHowTHJCYzFlM2FZSXhUOHJIbjVFSVJWQVJfeHR4ak9yMTdSRmlFR3FSVzlWbW9LeFluTzBueER5RlkxTFotX3A5Y0lBMUpQMXNoaFUwYTFpclhRaFI2N1FiMXV1bHpzUXdKaGpvQWRVQVlsUmFxd05vMkYwX0dabF9Mbw?oc=5",
+      "published_at": "2026-12-10T14:37:07Z",
+      "title_original": "Ukrainian businesses expect EU decision on CBAM exemption as early as December, says Oleksandr Vodoviz at Forbes ESG Forum",
+      "first_seen": "2026-12-10T23:35:10Z",
+      "last_seen": "2026-12-10T23:35:10Z",
+      "source": {
+        "id": "rss",
+        "name": "Metinvest Holding",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-10",
+      "source_excerpt": "Ukrainian businesses expect EU decision on CBAM exemption as early as December, says Oleksandr Vodoviz at Forbes ESG Forum Metinvest Holding",
+      "needs_translation": true,
+      "title_zh": "Ukrainian businesses expect EU decision on CBAM exemption as early as December, says Oleksandr Vodoviz at Forbes ESG Forum",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "a2551ee9e4a15928",
+      "related_reviews": []
+    },
+    {
+      "id": "4091d16b9e6bc49d2919",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMk1MVmEyQXQzNjVMMmNfVk9PNEFHT05FRnA0SGhGYWo0NHZQNG1MREc4b3pydGxtYmx3MzVMLVMzVEhwX1F0U2ZwUVhUYU9rek5HdFVSTVVqWktCVWRtMlZQeDFyRE5yTkV6a21ZdW9NT014X2JZSHUxZTRlODJLVw?oc=5",
+      "published_at": "2026-12-10T13:33:23Z",
+      "title_original": "China Steel Corporation Earnings Call - December 10, 2026",
+      "first_seen": "2026-12-10T23:35:10Z",
+      "last_seen": "2026-12-10T23:35:10Z",
+      "source": {
+        "id": "rss",
+        "name": "finance.biggo.com",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-10",
+      "source_excerpt": "China Steel Corporation Earnings Call - December 10, 2026 finance.biggo.com",
+      "needs_translation": true,
+      "title_zh": "China Steel Corporation Earnings Call - December 10, 2026",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "fb4459cbc02e626d",
+      "related_reviews": []
+    },
+    {
+      "id": "6b40695dee74f46457f0",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdWllY2hvZzRGOVltYzBJQ0d6TXUybFJCazJVc0NCbEdXZ3FCcnA4X3VDajR4UmVmYUJLanpabFBTQmpmY0ZLSlZMM1FSNkozejR4M05vS2RWZGd5a0ZSajU4Y00wUktuUzdzWWVQcV91NzZGZHBJbnQ4R0hBMVgyT1A3a2xVRVV5UjFiaXlzM1lvOE9VOW8xdURMeUhmWEZRS0w1WHJBZi05a3UxblE1YWZGbkhHZ9IBuwFBVV95cUxQc3kwNnVhOVNGWFBFTFdDWEdKMHV4MTc1TjdsZlNoMkhBZVdBQTNvSEFlbGJBc19JVnlJbzVKMXR3UE1tcjBtcHdBTlVBSEZsdkJYdldQVnYxenVlMEVRbWI4d1c5WXpPZW1qRGpMeDBNUm9UWnJzeHJ1cml0RENQQXMzdHNadFVnNHhvZFdMN0syT2pxTUNMX05VQWgyQ1lEVnRKbmlzZWN3dy1ORG1zcEZ6WTVqUm1XNjdV?oc=5",
+      "published_at": "2026-12-10T13:23:14Z",
+      "title_original": "Ukrainian business expects EU decision on CBAM exemption as early as December – Metinvest",
+      "first_seen": "2026-12-10T23:35:10Z",
+      "last_seen": "2026-12-10T23:35:10Z",
+      "source": {
+        "id": "rss",
+        "name": "GMK Center",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-10",
+      "source_excerpt": "Ukrainian business expects EU decision on CBAM exemption as early as December – Metinvest GMK Center",
+      "needs_translation": true,
+      "title_zh": "Ukrainian business expects EU decision on CBAM exemption as early as December – Metinvest",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "712d4d1ab8919bf2",
+      "related_reviews": []
+    },
+    {
+      "id": "36362daafde904f515c0",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMUxPb3Z6N0NYelgwTHFrT1ZzTkZGUDRGeHliXzBfSGRrdGdhMlgyWkpvTjJIWDZsemgzWm84d3NmWG1xY2RySjBRTlZKTlZKUlVoRFY2R1BoUTBzM3BVUHJMdW5ZUHdYZTcwUTkyMEo4bjZmQmxUZ2hHQ1liWnlabDNaMmJGcUR5RmxOcnFmS1M0TWcxSUxqcldVSjV2bm5qNG5BVjdhNTNHam5HZGo4LVZMb0FneTJsamd2VVYtMlFfNnBSNm5KY1U2YTdQSzhwLXE5TjFjT3pLNUpG0gHjAUFVX3lxTE95NW41cl85RFVXczV6ZVpvanlnUHN4c241LUI0TW14d1U4LVdFaWtOUmh3eDRnMWVGczRLRGFFQURQVXFSemhMWXBFTVhmSU1JXzFDblViUjFXVGgzZHk3RmxHT2FTSC05eXJYVEhBX29ldnd5SVdRQVVqRXk5WGFpYWtsd3lWSnl0a05qem9TV2RuRVNzR1pManhrR0EyRDJaZmNQS0JXLXBBSlZzYUF2bGdrM2c2bDhYOWY1WkZ5QzNqX1RTS2Q0dGppUVE5bTRtR2llUGZRd19GQ0s0eWkyTHZn?oc=5",
+      "published_at": "2026-12-10T11:53:15Z",
+      "title_original": "Tata Steel to JSW Steel: Will safeguard duty hold amid rising steel supply from China",
+      "first_seen": "2026-12-10T23:35:10Z",
+      "last_seen": "2026-12-10T23:35:10Z",
+      "source": {
+        "id": "rss",
+        "name": "The Financial Express",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-10",
+      "source_excerpt": "Tata Steel to JSW Steel: Will safeguard duty hold amid rising steel supply from China The Financial Express",
+      "needs_translation": true,
+      "title_zh": "Tata Steel to JSW Steel: Will safeguard duty hold amid rising steel supply from China",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "ad622eba08db2d2d",
+      "related_reviews": []
+    },
+    {
+      "id": "8e9f60c3ef6c96eaa4b5",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ncGZXZ3NOUXM4WExWajdENVlCNjJWb2E2U1ZTdXQxZmJySGpwMVBBbXZ5eVp4aEgyVEJ3eHM5VVhtSFQ1T0c4VHpSYnNCczNDMVNHZ25UdlRLTV95X2RfTTRn?oc=5",
+      "published_at": "2026-12-10T09:14:00Z",
+      "title_original": "【China Steel FY2026 Q3 Earnings Call】Taiwan's China Steel Swings to Profit in First Three Quarters, EPS NT$0.05; Premium Steel Products Drive Over 90% of Gross Profit, Cautiously Optimistic for 2027",
+      "first_seen": "2026-12-10T23:35:10Z",
+      "last_seen": "2026-12-10T23:35:10Z",
+      "source": {
+        "id": "rss",
+        "name": "finance.biggo.com",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-10",
+      "source_excerpt": "【China Steel FY2026 Q3 Earnings Call】Taiwan's China Steel Swings to Profit in First Three Quarters, EPS NT$0.05; Premium Steel Products Drive Over 90% of Gross Profit, Cautiously Optimistic for 2027 finance.biggo.com",
+      "needs_translation": true,
+      "title_zh": "【China Steel FY2026 Q3 Earnings Call】Taiwan's China Steel Swings to Profit in First Three Quarters, EPS NT$0.05; Premium Steel Products Drive Over 90% of Gross Profit, Cautiously Optimistic for 2027",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "b1243aa3e937c7af",
+      "related_reviews": []
+    },
+    {
+      "id": "ee1ab0d71c161ccaea1c",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOekk3UERhWFJWMWVKZ3J6N2tSLVFjQU82UE5sVGc4UWNiVjItV3BqaXJua2ZPOWNtOWxlZF9TczVqems0eTlsdGhHanM0enNvTF9Qalk4X1RaX2RBd2F1OXMyRTJ0MW1CUzUzU05oYUpra0NOLXNudzRwRmRUYWZ3bDFyTQ?oc=5",
+      "published_at": "2026-12-10T04:52:33Z",
+      "title_original": "昆玉钢铁：畅通跨境物流 稳步扩大海外市场",
+      "first_seen": "2026-12-10T23:35:10Z",
+      "last_seen": "2026-12-10T23:35:10Z",
+      "source": {
+        "id": "rss",
+        "name": "中国新闻网",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-10",
+      "source_excerpt": "昆玉钢铁：畅通跨境物流 稳步扩大海外市场 中国新闻网",
+      "needs_translation": false,
+      "title_zh": "昆玉钢铁：畅通跨境物流 稳步扩大海外市场",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "cf367c1cc5864fa4",
+      "related_reviews": []
+    },
+    {
+      "id": "c78ba42912e130e904ae",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE03TWlha1Q3ZlNCcFNlNVQzUE9vOWJPSV84LUhEUWlPa2dVdzM5YjltOWRZWlo1aFk5ZDBtT0tnQ00yaU1NVG15UVg0TnA?oc=5",
+      "published_at": "2026-12-10T03:41:52Z",
+      "title_original": "POSCO Found to Have Sold Steel Plate Below Normal Value in U.S. Final Determination; Antidumping Duties Confirmed Despite Objection",
+      "first_seen": "2026-12-10T23:35:10Z",
+      "last_seen": "2026-12-10T23:35:10Z",
+      "source": {
+        "id": "rss",
+        "name": "뉴스필드",
+        "kind": "news",
+        "official": false
+      },
+      "category": "贸易救济",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-10",
+      "source_excerpt": "POSCO Found to Have Sold Steel Plate Below Normal Value in U.S. Final Determination; Antidumping Duties Confirmed Despite Objection 뉴스필드",
+      "needs_translation": true,
+      "title_zh": "POSCO Found to Have Sold Steel Plate Below Normal Value in U.S. Final Determination; Antidumping Duties Confirmed Despite Objection",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "71f90166c56c2d27",
+      "related_reviews": []
+    },
+    {
+      "id": "e4a3e7ca4e078961f572",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOemloN0I3SHNzWUFQc3VxT1J5eUoyeTV1TDdfejE1WHl0N21fM0tOd3B5UkF6SnNjVmM0VTR4OWZWWkczNmdtd2RBVDZVOEExeTJjc2FwVzRUZUZIdmg3UUZHbkJPUlE1b3k1YVBzOVdyN3BqUkNJZGdKeGt6MDNwSnRaa1JzS0JNbS1RLWRTdTZDbzdaQm84Y3N3czNHNy1zT2dsdVhpSUNqcnkyTUtGV0lEc09wLXM?oc=5",
+      "published_at": "2026-12-09T14:22:44Z",
+      "title_original": "Japan Final Anti-Dumping Duties on Galvanised Steel From South Korea, China",
+      "first_seen": "2026-12-10T23:35:10Z",
+      "last_seen": "2026-12-10T23:35:10Z",
+      "source": {
+        "id": "rss",
+        "name": "IndexBox",
+        "kind": "news",
+        "official": false
+      },
+      "category": "贸易救济",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-09",
+      "source_excerpt": "Japan Final Anti-Dumping Duties on Galvanised Steel From South Korea, China - News and Statistics IndexBox",
+      "needs_translation": true,
+      "title_zh": "Japan Final Anti-Dumping Duties on Galvanised Steel From South Korea, China",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "6edf384e2882354c",
+      "related_reviews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZFNCSWN2Ry1xV3dXRDFOcnZVOTVOMkUtYzBHSHhkdE9UQ0tUWlBwOVZqcEhxc1RKcnZGREZIa1RWUXVkdXhoVmxHSWhMZ1N3SlVEOERSOFA5U01EODJraVBLVS1qTHBuZmFSU3RBRnZiT1F2SC1ZYzU0QXR1OHNYd3l6NHd2TmZ0YjM0SVE0d3dCVHRpSFc2MEpDZUtHNWotamdQUjNQZ043Zlh6cWV0enBqbm1faFo0clNqSUxnSkpBYkJvLVdvZm1QQTVhcFZNTFEySmtoN1Z1Ukk0?oc=5",
+          "published_at": "2026-11-30T11:38:24Z",
+          "title_zh": "日本对中韩热镀锌钢板带作出终裁，12月3日起延续29.2%至55.3%反倾销税",
+          "evidence_url": "https://www.mof.go.jp/policy/customs_tariff/trade/plan/futou/ka20261127-1.html"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcmZpTlcxLUJPQTlGY2hTeDlvWC1MdFZSQ05nODJzRGg2T2pPZlk2THZKVGwyVWFVTFJBQngwZnBaRmpjM05tc1dXSFRON0JSNGdwb2p1VW5kRUpCc2FJX2J0QV93by1DVjhmMlpsUHZmbzUzUUNvTlRrRjktWDVfbVdHS1g1VHpU?oc=5",
+          "published_at": "2026-12-05T00:00:00Z",
+          "title_zh": "日本中韩热镀锌板带终裁已生效，并明确临时税转最终税及退税申报程序",
+          "evidence_url": "https://www.customs.go.jp/kaisei/seirei/2026seirei365/honbun.pdf"
+        }
+      ]
+    },
+    {
+      "id": "0359db989e45c2fa134c",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVFdvLUh4ZjZab3FRd1FIcVlvTklPYTR1WVowZWl3bE5ycTJkb1FheHhTUjY5LURmRTlqS3FTQTVJUGduYWsyUXpJaHRFUWRwa1BLb3Z5enRpMW9Pd3hwLUl2Y01xY1pxaDVFd2U4emZieWlHWWVoRnF1MXg0VjRWSmppUlNjZnNTeW1iNkZyV0g5TXBiV2l1M0hVdzN6SllXZFMwRS1TZ3BzLUZmdEI3N1FmOW12Q03SAbwBQVVfeXFMTUtSRWxkc1BfV3ZSc3pFMk05QmwydlhNSkV5c3VRc3pMaDE5NTlTaUtNSWxGcFRHQ2V0UnhJMHJRV0lJODJkUWo1NnhRREViN2ZtSjg2ZnB3eTBhWWQzc1BlQ1M2c2xqSGZNTXpQMVVHcWZsWDFVYk1IV19FV3cwdnBPdC1HZFEwY21nRjJ6aFRpeDBKZ24zeWM2c3B1ak5KTGJGdW92aXNORmVMaFVHTHdlUkNITzdSalFzODU?oc=5",
+      "published_at": "2026-12-09T14:01:02Z",
+      "title_original": "Japan imposes anti-dumping duties on hot-dip galvanised steel from China and South Korea",
+      "first_seen": "2026-12-10T23:35:10Z",
+      "last_seen": "2026-12-10T23:35:10Z",
+      "source": {
+        "id": "rss",
+        "name": "GMK Center",
+        "kind": "news",
+        "official": false
+      },
+      "category": "贸易救济",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-09",
+      "source_excerpt": "Japan imposes anti-dumping duties on hot-dip galvanised steel from China and South Korea GMK Center",
+      "needs_translation": true,
+      "title_zh": "Japan imposes anti-dumping duties on hot-dip galvanised steel from China and South Korea",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "8da191c41ba8ffc4",
+      "related_reviews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZFNCSWN2Ry1xV3dXRDFOcnZVOTVOMkUtYzBHSHhkdE9UQ0tUWlBwOVZqcEhxc1RKcnZGREZIa1RWUXVkdXhoVmxHSWhMZ1N3SlVEOERSOFA5U01EODJraVBLVS1qTHBuZmFSU3RBRnZiT1F2SC1ZYzU0QXR1OHNYd3l6NHd2TmZ0YjM0SVE0d3dCVHRpSFc2MEpDZUtHNWotamdQUjNQZ043Zlh6cWV0enBqbm1faFo0clNqSUxnSkpBYkJvLVdvZm1QQTVhcFZNTFEySmtoN1Z1Ukk0?oc=5",
+          "published_at": "2026-11-30T11:38:24Z",
+          "title_zh": "日本对中韩热镀锌钢板带作出终裁，12月3日起延续29.2%至55.3%反倾销税",
+          "evidence_url": "https://www.mof.go.jp/policy/customs_tariff/trade/plan/futou/ka20261127-1.html"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcmZpTlcxLUJPQTlGY2hTeDlvWC1MdFZSQ05nODJzRGg2T2pPZlk2THZKVGwyVWFVTFJBQngwZnBaRmpjM05tc1dXSFRON0JSNGdwb2p1VW5kRUpCc2FJX2J0QV93by1DVjhmMlpsUHZmbzUzUUNvTlRrRjktWDVfbVdHS1g1VHpU?oc=5",
+          "published_at": "2026-12-05T00:00:00Z",
+          "title_zh": "日本中韩热镀锌板带终裁已生效，并明确临时税转最终税及退税申报程序",
+          "evidence_url": "https://www.customs.go.jp/kaisei/seirei/2026seirei365/honbun.pdf"
+        }
+      ]
+    },
+    {
+      "id": "922d0bb2c0dc4952fa9e",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1uQnlQcGR0Y0Q3b0RZVDNmbmdtT1N6bVd1bkw1TnM3SmlXd0NMblBCUDRnWk5OMVlwdkduZ0RnaVNqOVJ5bzIwd1Z6TWk?oc=5",
+      "published_at": "2026-12-07T23:49:29Z",
+      "title_original": "ILJIN Steel seeks action against Chinese steel pipe dumping, faces preliminary 1.22% dumping finding in U.S.",
+      "first_seen": "2026-12-10T23:35:10Z",
+      "last_seen": "2026-12-10T23:35:10Z",
+      "source": {
+        "id": "rss",
+        "name": "뉴스필드",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-07",
+      "source_excerpt": "ILJIN Steel seeks action against Chinese steel pipe dumping, faces preliminary 1.22% dumping finding in U.S. 뉴스필드",
+      "needs_translation": true,
+      "title_zh": "ILJIN Steel seeks action against Chinese steel pipe dumping, faces preliminary 1.22% dumping finding in U.S.",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "56f5a67575c191bd",
+      "related_reviews": []
+    }
+  ],
   "blocked_items": [
     {
       "id": "aa2c3e056f7bb5dda5bc",
@@ -12,7 +396,7 @@
       "published_at": "2026-12-09T19:08:00Z",
       "title_original": "Think tank proposes steel, auto, tariff deals to end U.S.-Mexico impasse",
       "first_seen": "2026-12-09T21:45:52Z",
-      "last_seen": "2026-12-10T03:45:41Z",
+      "last_seen": "2026-12-10T23:35:10Z",
       "source": {
         "id": "rss",
         "name": "Automotive News",
@@ -42,7 +426,7 @@
       "published_at": "2026-12-07T12:06:22Z",
       "title_original": "CBAM 2027: who is accounting for the risks and rewards?",
       "first_seen": "2026-12-07T20:15:56Z",
-      "last_seen": "2026-12-10T03:45:41Z",
+      "last_seen": "2026-12-10T23:35:10Z",
       "source": {
         "id": "rss",
         "name": "Construction News",
@@ -643,8 +1027,39 @@
       "retry_policy": "manual"
     }
   ],
-  "retry_items": [],
-  "retry_due_count": 0,
-  "next_retry_at": "2026-12-10T20:38:00Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "retry_items": [
+    {
+      "id": "1277c42e36ec14cd056b",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc3dKTU5vLTdMc3lNNG5EN29NT1U1bDNjbzFudlZfa0Ywb2xRLTcxcl9ZeGItQUZKUTFHMmxyN2ZoRFRKYUI5bjZpeTNnV3JSYnJNUVhDdFZfakltRHdVYkRFbVdRQnc1el8zQzBuMHRER1VESEFsVV9QVTFfWnladDNta3J1c01nQmJqcG5wOGh5Y0haY2JtZzJLc1J0dWt0MmxXUGFva24?oc=5",
+      "published_at": "2026-11-26T11:22:04Z",
+      "title_original": "Trump tariff plan hits steel and wind",
+      "first_seen": "2026-11-26T17:20:43Z",
+      "last_seen": "2026-12-01T08:45:27Z",
+      "source": {
+        "id": "rss",
+        "name": "Heavy Lift & Project Forwarding International",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "review_disposition": "blocked",
+      "review_note_zh": "本轮从SeaSearch目录取得原媒体链接，原文仍无法打开，无法确认标题具体关联11月25日美国301关税提案、10月22日风电设备232总统公告或另有后续措施。已核验官方提案与既有措施分别按其原文为准。",
+      "review_evidence_url": "https://www.heavyliftpfi.com/news/2026/11/26/new-us-tariff-proposals-set-to-hit-industrial-supply-chains/",
+      "review_coverage": "复查原媒体链接、SeaSearch目录、USTR 11月25日公告及白宫10月22日风电设备232公告。原报道链接标题路径指向新关税提案与工业供应链，但具体产品、实施措施和日期仍待正文核验。",
+      "published_date": "2026-11-26",
+      "source_excerpt": "Trump tariff plan hits steel and wind Heavy Lift & Project Forwarding International",
+      "needs_translation": false,
+      "title_zh": "特朗普关税计划波及钢铁和风电",
+      "review_attempted_at": "2026-12-03T20:38:00Z",
+      "evidence_fingerprint": "d0566dda82d90d23",
+      "related_reviews": [],
+      "retry_after": "2026-12-10T20:38:00Z",
+      "retry_policy": "scheduled"
+    }
+  ],
+  "retry_due_count": 1,
+  "next_retry_at": "2026-12-11T20:36:49Z",
+  "work_fingerprint": "e0d6708ff88fbd65d877"
 }
