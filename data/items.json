@@ -17290,13 +17290,13 @@
       "last_seen": "2026-12-05T15:57:04Z",
       "source_excerpt": "从钢铁到制造业：欧盟碳关税规则正在改变中国企业的出口竞争逻辑 风闻",
       "review_disposition": "blocked",
-      "review_note_zh": "队列仅提供评论性标题，精确标题及来源检索未取得可读原文。可能涉及CBAM扩围及出口竞争，但无法判断是否含新可执行信息。",
+      "review_note_zh": "12月10日到期复查：仍未取得与该12月3日版本标题、发布来源一致的风闻正文或可核实的文章摘录。搜索所得其他新闻、论文及CBAM政策说明不能替代该文，不能确定是否包含新的可执行业务信息，维持待核验。",
       "review_note_en": "",
-      "review_attempted_at": "2026-12-03T15:29:44Z",
-      "retry_after": "2026-12-10T15:29:44.000Z",
+      "review_attempted_at": "2026-12-10T20:29:13Z",
+      "retry_after": "2026-12-17T20:29:13.000Z",
       "retry_policy": "scheduled",
       "review_evidence_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qMTZmZnpzQllqVU5ibjZueUl5VVMtbDBuLW5FZzJWTU1WRWg5V2xsQW9LbHVXcGwtUlFxNlJrb3JLTVFEakJzZEF3dnJKaXM3ZjB4VHpuMVhaQ3c?oc=5",
-      "review_coverage": "仅核对RSS标题与此前EU政治协议；未取得风闻全文，不判作已核验或重复。"
+      "review_coverage": "尝试队列原RSS链接、精确完整标题、标题关键短语、风闻/观察者网域名限定与两套公开检索；原RSS链接不可访问，检索未定位同题正文。已查到的其他一般性评论及官方政策信息不作为该文证据。保留12月3日版本身份，不合并12月1日同URL版本。"
     },
     {
       "id": "8b04cea176a6c4a1dfc9",
