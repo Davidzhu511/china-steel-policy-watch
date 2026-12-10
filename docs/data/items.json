@@ -10151,7 +10151,15 @@
         "govuk:title": "845f006bc2a08ae02e358ec9d8347f2cc3f13fc660dc71d5000b415afa48fb42",
         "govuk:excerpt": "32e7cd02c237c456d319349330b58cc2eb3023979a3c6733844378fb9489c2e8"
       },
-      "source_revision_checked_at": "2026-12-10T23:35:10Z"
+      "source_revision_checked_at": "2026-12-10T23:35:10Z",
+      "machine_translation": {
+        "title_zh": "参与联合王国排放交易计划市场",
+        "excerpt_zh": "本指南解释了UK ETS市场的运作以及如何参与拍卖和二级市场交易。本指南解释了UK ETS市场的运作以及如何参与二级市场拍卖和交易。关于UK ETS市场的背景资料,请参见英国排放交易计划市场政策页面。关于作为安装剧参与该计划的一般指南...",
+        "fingerprint": "884bfb177a028971917df5d30bedca9a483d17093634c2d4c8810ac99b6d120b",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-10T23:36:52Z"
+      }
     },
     {
       "id": "4acf5a533b3ed5758d2d",
@@ -10973,6 +10981,10 @@
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-11-30T00:53:29Z"
       },
+      "priority_signal": {
+        "zh": "贸易救济程序 · 待核对",
+        "en": "Trade-remedy procedure · review needed"
+      },
       "review_disposition": "duplicate",
       "review_note_zh": "同为美国A-533-810案第2026-24181号更正。将Meltroll列入终止复审名单并删除与Laxcon关联的误述，已核验主条逐项覆盖。",
       "review_note_en": "",
@@ -10983,10 +10995,6 @@
         "translated_at": "2026-11-30T08:05:04Z",
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
-      },
-      "priority_signal": {
-        "zh": "贸易救济程序 · 待核对",
-        "en": "Trade-remedy procedure · review needed"
       }
     },
     {
@@ -12999,14 +13007,14 @@
       "first_seen": "2026-11-06T14:38:14Z",
       "last_seen": "2026-11-16T16:28:58Z",
       "source_excerpt": "News article 6 November 2026 Commission initiates safeguard investigation into imports of PET resin chemicals Today, the Commission initiated a safeguard investigation to assess whether safeguard measures are needed to protect EU industry from a significant increase in imports of polyethylene terephthalate (PET) resin chemicals. 1 min read",
-      "review_disposition": "excluded",
-      "review_note_zh": "欧委会11月6日正式启动对PET、PTA、MEG等树脂及上游化工原料的保障措施调查；并未对钢铁、钢板或钢管启动新措施。钢铁政策看板排除该化工专案，避免把“保障措施”关键词错误归类为钢铁配额。",
-      "review_note_en": "Outside the steel trade-policy editorial scope; not a new steel regulation.",
-      "review_attempted_at": "2026-11-07",
       "priority_signal": {
         "zh": "贸易救济程序 · 待核对",
         "en": "Trade-remedy procedure · review needed"
-      }
+      },
+      "review_disposition": "excluded",
+      "review_note_zh": "欧委会11月6日正式启动对PET、PTA、MEG等树脂及上游化工原料的保障措施调查；并未对钢铁、钢板或钢管启动新措施。钢铁政策看板排除该化工专案，避免把“保障措施”关键词错误归类为钢铁配额。",
+      "review_note_en": "Outside the steel trade-policy editorial scope; not a new steel regulation.",
+      "review_attempted_at": "2026-11-07"
     },
     {
       "id": "102690e3f2b920c6fae2",
@@ -13885,7 +13893,15 @@
         "ec_watch_pages:excerpt": "26db8b1c48580f18bf8f25088b50cfd8b5691e54758559bbd774532ccee81d76",
         "document": "9cf8346071c4b4d105d16908efb092b6a15a6455680839bf7ee4bb10bad3247d"
       },
-      "source_revision": "c3dd1fb1b2101010"
+      "source_revision": "c3dd1fb1b2101010",
+      "machine_translation": {
+        "title_zh": "CBAM 证书的价格",
+        "excerpt_zh": "CBAM证书的价格 - 税和关税联盟跳到主要内容 选择您的语言 关闭bg español ces seština da danusk de danutsch et esti el éti el é é éfr Francais ga Gaeilge hr hrvatski 它的意大利语 lv latviešu lt liestuvi hu magyar mt Malti nl Nel Nederlands p polski pt porterugues ro pols spoln spončina slovenčina sl lovenína f suomia sv svenska搜索税和海关联盟 Quenu Close Menu Back Previou...",
+        "fingerprint": "297ca4bb27b44f43fbae5c51ed30043bfaf1729a65b3e1520e34e8752854a545",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-10T23:37:01Z"
+      }
     },
     {
       "id": "3a59a097f5616f2b8006",
@@ -14942,7 +14958,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-10T23:35:10Z",
       "last_seen": "2026-12-10T23:35:10Z",
-      "source_excerpt": "Solar Steel's CEO warns the market: \"There are companies that are unaware of the impact CBAM could have next year.\" Energía Estratégica"
+      "source_excerpt": "Solar Steel's CEO warns the market: \"There are companies that are unaware of the impact CBAM could have next year.\" Energía Estratégica",
+      "machine_translation": {
+        "title_zh": "太阳能钢公司的首席执行官警告市场: “有些公司不知道CBAM明年可能受到的影响。”",
+        "excerpt_zh": "太阳能钢公司的首席执行官警告市场:“有些公司不知道CBAM明年可能会受到的影响。”",
+        "fingerprint": "3aa21677ed4008a3c64176edbb36aa89fac748f63e4f316350e8c4a0b600edd1",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-10T23:36:45Z"
+      }
     },
     {
       "id": "fb5a59c375f413a49f5b",
@@ -14977,7 +15001,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-10T23:35:10Z",
       "last_seen": "2026-12-10T23:35:10Z",
-      "source_excerpt": "Ukrainian businesses expect EU decision on CBAM exemption as early as December, says Oleksandr Vodoviz at Forbes ESG Forum Metinvest Holding"
+      "source_excerpt": "Ukrainian businesses expect EU decision on CBAM exemption as early as December, says Oleksandr Vodoviz at Forbes ESG Forum Metinvest Holding",
+      "machine_translation": {
+        "title_zh": "乌克兰企业期待欧盟早在12月就对CBAM豁免作出决定,",
+        "excerpt_zh": "乌克兰企业期待欧盟早在12月就对CBAM豁免作出决定,",
+        "fingerprint": "0ea62c3cd283b7c733f1bd3491e782c2df10e2ba898ac34c44bc7df89799bae1",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-10T23:36:45Z"
+      }
     },
     {
       "id": "4091d16b9e6bc49d2919",
@@ -15012,7 +15044,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-10T23:35:10Z",
       "last_seen": "2026-12-10T23:35:10Z",
-      "source_excerpt": "China Steel Corporation Earnings Call - December 10, 2026 finance.biggo.com"
+      "source_excerpt": "China Steel Corporation Earnings Call - December 10, 2026 finance.biggo.com",
+      "machine_translation": {
+        "title_zh": "中国钢铁公司收入呼叫 - 12月 10, 2026",
+        "excerpt_zh": "中国钢铁公司收入呼叫 - 12月 10, 2026 金融.biggo.com",
+        "fingerprint": "d7ed369471157aa98df34a9f0dda8eb540765b101eced971e5c97b1b516eba4e",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-10T23:36:46Z"
+      }
     },
     {
       "id": "6b40695dee74f46457f0",
@@ -15047,7 +15087,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-10T23:35:10Z",
       "last_seen": "2026-12-10T23:35:10Z",
-      "source_excerpt": "Ukrainian business expects EU decision on CBAM exemption as early as December – Metinvest GMK Center"
+      "source_excerpt": "Ukrainian business expects EU decision on CBAM exemption as early as December – Metinvest GMK Center",
+      "machine_translation": {
+        "title_zh": "乌克兰企业期待欧盟早在12月就对CBAM豁免作出决定 — Metinvest",
+        "excerpt_zh": "乌克兰企业期待欧盟早在12月就对CBAM豁免作出决定 — Metinvest GMK中心",
+        "fingerprint": "41a8e87a6eb0461c5269e33c681e8ef099aee68499fdcfe6952aed2b0853c0fb",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-10T23:36:47Z"
+      }
     },
     {
       "id": "36362daafde904f515c0",
@@ -15082,7 +15130,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-10T23:35:10Z",
       "last_seen": "2026-12-10T23:35:10Z",
-      "source_excerpt": "Tata Steel to JSW Steel: Will safeguard duty hold amid rising steel supply from China The Financial Express"
+      "source_excerpt": "Tata Steel to JSW Steel: Will safeguard duty hold amid rising steel supply from China The Financial Express",
+      "machine_translation": {
+        "title_zh": "塔塔钢到JSW钢:在中国钢铁供应不断增长的情况下,将维持关税",
+        "excerpt_zh": "塔塔钢到JSW钢:在中国钢铁供应不断增长的情况下,将维持关税",
+        "fingerprint": "86c926f3e29b7d22b7a32baaf79b04e2ca3a4f8626a305c92310536508e5dce1",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-10T23:36:47Z"
+      }
     },
     {
       "id": "8e9f60c3ef6c96eaa4b5",
@@ -15117,7 +15173,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-10T23:35:10Z",
       "last_seen": "2026-12-10T23:35:10Z",
-      "source_excerpt": "【China Steel FY2026 Q3 Earnings Call】Taiwan's China Steel Swings to Profit in First Three Quarters, EPS NT$0.05; Premium Steel Products Drive Over 90% of Gross Profit, Cautiously Optimistic for 2027 finance.biggo.com"
+      "source_excerpt": "【China Steel FY2026 Q3 Earnings Call】Taiwan's China Steel Swings to Profit in First Three Quarters, EPS NT$0.05; Premium Steel Products Drive Over 90% of Gross Profit, Cautiously Optimistic for 2027 finance.biggo.com",
+      "machine_translation": {
+        "title_zh": "[中国钢 2026年中国钢 Q3 收入调 台湾的中国钢向前三个季度利润的摇摆, EPS NT$0.05; 超过毛利润的90%的钢铁产品车道,2027令人愉快的乐观",
+        "excerpt_zh": "台湾的中国钢向前三个季度利润的摇摆,EPS NT$0.05; 利润毛额90%的溢价钢产品驱动器,对2027金融的高度乐观。",
+        "fingerprint": "041eccd0ddd0de7f5b5eedf8c087f47de53472590027342b5f74fe353a4b5388",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-10T23:36:49Z"
+      }
     },
     {
       "id": "ee1ab0d71c161ccaea1c",
@@ -15187,7 +15251,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-10T23:35:10Z",
       "last_seen": "2026-12-10T23:35:10Z",
-      "source_excerpt": "POSCO Found to Have Sold Steel Plate Below Normal Value in U.S. Final Determination; Antidumping Duties Confirmed Despite Objection 뉴스필드"
+      "source_excerpt": "POSCO Found to Have Sold Steel Plate Below Normal Value in U.S. Final Determination; Antidumping Duties Confirmed Despite Objection 뉴스필드",
+      "machine_translation": {
+        "title_zh": "POSCO发现,美国最终判定的钢板售价低于正常值;尽管反对,仍确认反倾销税",
+        "excerpt_zh": "POSCO发现,美国最终判定的钢板售价低于正常值;尽管反对,仍确认反倾销税",
+        "fingerprint": "24e427b9481d682caf401d95439ba06e0a57403b8f7ea8f9dc7b3c9353fffddf",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-10T23:36:50Z"
+      }
     },
     {
       "id": "1dec7550fbd970c6427a",
@@ -15386,7 +15458,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-10T23:35:10Z",
       "last_seen": "2026-12-10T23:35:10Z",
-      "source_excerpt": "Japan Final Anti-Dumping Duties on Galvanised Steel From South Korea, China - News and Statistics IndexBox"
+      "source_excerpt": "Japan Final Anti-Dumping Duties on Galvanised Steel From South Korea, China - News and Statistics IndexBox",
+      "machine_translation": {
+        "title_zh": "日本对中国南朝鲜镀锌钢的最后反倾销税",
+        "excerpt_zh": "日本南朝鲜镀锌钢最终反倾销税,中国-新闻和统计索引Box",
+        "fingerprint": "9a822256a1485dd8f23e4989cc6ec94cc1571dd97c754a33a3ef2e468ceae913",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-10T23:36:52Z"
+      }
     },
     {
       "id": "0359db989e45c2fa134c",
@@ -15421,7 +15501,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-10T23:35:10Z",
       "last_seen": "2026-12-10T23:35:10Z",
-      "source_excerpt": "Japan imposes anti-dumping duties on hot-dip galvanised steel from China and South Korea GMK Center"
+      "source_excerpt": "Japan imposes anti-dumping duties on hot-dip galvanised steel from China and South Korea GMK Center",
+      "machine_translation": {
+        "title_zh": "日本对来自中国和韩国的热潮镀锌钢征收反倾销税",
+        "excerpt_zh": "日本对来自中国和韩国的热潮镀锌钢征收反倾销税",
+        "fingerprint": "7f1cd815af548e2ba918f9b407774e00d25bdc075242e24c8f58a2e5531536ae",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-10T23:36:53Z"
+      }
     },
     {
       "id": "7fc3f43335454f3ee010",
@@ -15807,7 +15895,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-10T23:35:10Z",
       "last_seen": "2026-12-10T23:35:10Z",
-      "source_excerpt": "ILJIN Steel seeks action against Chinese steel pipe dumping, faces preliminary 1.22% dumping finding in U.S. 뉴스필드"
+      "source_excerpt": "ILJIN Steel seeks action against Chinese steel pipe dumping, faces preliminary 1.22% dumping finding in U.S. 뉴스필드",
+      "machine_translation": {
+        "title_zh": "ILJIN钢铁公司寻求对中国钢管倾销采取行动,在美国面临1.22%倾销的初步发现。",
+        "excerpt_zh": "ILJIN钢铁公司寻求对中国钢管倾销采取行动,面临美国初步的1.22%倾销发现。",
+        "fingerprint": "900394780cb80e66fbf73d2f67be53ac327a3788ac34c7e8203b0664130ac80f",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-10T23:36:54Z"
+      }
     },
     {
       "id": "0a1961ddf5124da0d6dd",
@@ -37835,18 +37931,18 @@
       "evidence_url": "https://www.gov.uk/government/publications/uks-steel-trade-measure-from-1-july-2026/uks-steel-trade-measure-from-1-july-2026",
       "review_method": "source_checked",
       "reviewed_at": "2026-12-10T08:06:56Z",
-      "source_translation": {
-        "title_zh": "印度获扩大进口配额后，威尔士钢铁厂前景引发担忧",
-        "translated_at": "2026-12-10T08:06:56Z",
-        "method": "editor_translation",
-        "coverage": "标题翻译，不代表全文核验"
-      },
       "related_sources": [
         {
           "name": "Herald.Wales",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb2dKc25zeWVJYWd4ekp5MDlSS0REVHJwZUFOSWpoZWhJUHNJT2dUb0tSSEw0LVBZcDViSTlDVVBlZ1oxNV8xanRPamdndFJuT2lfaENoaVdtOU5FMi1sWkVYelhNZlh5SDcyXzRhUU9JaHhUZmI0SFJ5NkZyZnF4Wk9uTTU4QmdRaGh6VVBqLVhpSzdUZUVPbEhnLUtzaWRpQTJBeTFCSQ?oc=5"
         }
-      ]
+      ],
+      "source_translation": {
+        "title_zh": "印度获扩大进口配额后，威尔士钢铁厂前景引发担忧",
+        "translated_at": "2026-12-10T08:06:56Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "d548ff019bcac3361163",
