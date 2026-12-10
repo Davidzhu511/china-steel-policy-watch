@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T21:45:52Z",
-  "pending_count": 29,
-  "actionable_count": 9,
+  "generated_at": "2026-12-10T03:45:41Z",
+  "pending_count": 31,
+  "actionable_count": 11,
   "blocked_count": 20,
   "items": [
     {
@@ -11,7 +11,7 @@
       "published_at": "2026-12-09T00:00:00Z",
       "title_original": "Imported Carbon Border Adjustment (CBAM) goods that may not contribute towards the registration threshold",
       "first_seen": "2026-07-22T09:30:52Z",
-      "last_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source": {
         "id": "govuk",
         "name": "GOV.UK / 英国政府",
@@ -47,12 +47,66 @@
       ]
     },
     {
+      "id": "466cf7083d636a517a0d",
+      "url": "https://policy.trade.ec.europa.eu/consultations/monitoring-functioning-new-eu-steel-regulation_en",
+      "published_at": "2026-09-28T00:00:00Z",
+      "title_original": "Monitoring the functioning of the new EU Steel Regulation",
+      "first_seen": "2026-12-10T03:45:41Z",
+      "last_seen": "2026-12-10T03:45:41Z",
+      "source": {
+        "id": "ec_watch_pages",
+        "name": "DG TRADE · Steel consultations",
+        "kind": "official-notice",
+        "official": true
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "consultation": {
+        "status": "CLOSED",
+        "opens_at": "2026-09-28T00:00:00Z",
+        "closes_at": "2026-10-11T21:59:00Z"
+      },
+      "source_revision": "06ba9ca3cfc6e213",
+      "published_date": "2026-09-28",
+      "source_excerpt": "A targeted consultation seeking stakeholders' feedback on the implementation of the new EU Steel Regulation Steel producers (upstream), steel users (downstream), business associations, third country governments and exporters, and any other interested stakeholders. EU Regulation 2026/1384 establishes a tariff rate quota system to protect the Union steel market from negative trade-related effects of global overcapacity. Considering the end of the first quarter of application of the Regulation and in order to establish a strong and targeted monitoring mechanism enabling an ongoing assessment of…",
+      "needs_translation": true,
+      "title_zh": "Monitoring the functioning of the new EU Steel Regulation",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "7d85600235ea03e3",
+      "related_reviews": []
+    },
+    {
+      "id": "1dec7550fbd970c6427a",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVlNfS1piekMzSVNfa2JTaG9vWUdfQWFsekN3MmRyRXdwbmpNV2phTi1mV0lUQXRjVFpCZlJrRWE5QU9wUk9xcElpRUVGUkx2TC1ZTGxwUGw3eVIwN2ZLYVRoeGs5LWNMYlVaTUNtdmdocFpockV1ZFdPWEtYdDNqd1J0TkQwZUllZ0lvVzhPX0Y4S1JLd25SV2doMWJUS1hLY3c?oc=5",
+      "published_at": "2026-12-09T20:42:00Z",
+      "title_original": "U.S. Trade Agencies Announce Antidumping and Countervailing Duty Actions on Steel and Paper From India, China and Mexico",
+      "first_seen": "2026-12-10T03:45:41Z",
+      "last_seen": "2026-12-10T03:45:41Z",
+      "source": {
+        "id": "rss",
+        "name": "Wisevoter",
+        "kind": "news",
+        "official": false
+      },
+      "category": "贸易救济",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-09",
+      "source_excerpt": "U.S. Trade Agencies Announce Antidumping and Countervailing Duty Actions on Steel and Paper From India, China and Mexico Wisevoter",
+      "needs_translation": true,
+      "title_zh": "U.S. Trade Agencies Announce Antidumping and Countervailing Duty Actions on Steel and Paper From India, China and Mexico",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "e359c370fe26666b",
+      "related_reviews": []
+    },
+    {
       "id": "aa2c3e056f7bb5dda5bc",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBvUWdhRlp6ZjJ2R2I3b3Bta09YcHFublVXbWNRMHZ3b0J4QXIwYmp1VE01TmNtV0FHZmtuRGlzN3JGVkFQMkh0VlNYMG1Ic1U2eVFzWnJnSlplUkJidW1IYmtBZFdoSnpRQ0RSeXNTZzJ0SlJqdkEw?oc=5",
       "published_at": "2026-12-09T19:08:00Z",
       "title_original": "Think tank proposes steel, auto, tariff deals to end U.S.-Mexico impasse",
       "first_seen": "2026-12-09T21:45:52Z",
-      "last_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source": {
         "id": "rss",
         "name": "Automotive News",
@@ -76,7 +130,7 @@
       "published_at": "2026-12-09T16:55:47Z",
       "title_original": "EU Agrees to Extend CBAM to 417 Downstream Steel and Aluminium Products",
       "first_seen": "2026-12-09T21:45:52Z",
-      "last_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source": {
         "id": "rss",
         "name": "Akin Gump Strauss Hauer & Feld LLP",
@@ -107,7 +161,7 @@
       "published_at": "2026-12-09T10:19:00Z",
       "title_original": "CBAM拟扩围至下游产品，中国汽配、家电出口或受影响",
       "first_seen": "2026-12-09T21:45:52Z",
-      "last_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source": {
         "id": "rss",
         "name": "21财经",
@@ -131,7 +185,7 @@
       "published_at": "2026-12-09T08:49:00Z",
       "title_original": "Taiwan Launches Antidumping Probe Into Cold Rolled Steel Imports From China and South Korea",
       "first_seen": "2026-12-09T21:45:52Z",
-      "last_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source": {
         "id": "rss",
         "name": "Wisevoter",
@@ -162,7 +216,7 @@
       "published_at": "2026-12-08T22:16:14Z",
       "title_original": "Baowu and MOL sign agreement to transport Simandou iron ore to China",
       "first_seen": "2026-12-09T21:45:52Z",
-      "last_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source": {
         "id": "rss",
         "name": "SteelRadar",
@@ -234,7 +288,7 @@
       "published_at": "2026-12-08T06:28:47Z",
       "title_original": "Fears for Welsh steel plant after India handed expanded import quota",
       "first_seen": "2026-11-27T16:59:48Z",
-      "last_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source": {
         "id": "rss",
         "name": "Herald.Wales",
@@ -267,7 +321,7 @@
       "published_at": "2026-12-07T12:06:22Z",
       "title_original": "CBAM 2027: who is accounting for the risks and rewards?",
       "first_seen": "2026-12-07T20:15:56Z",
-      "last_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source": {
         "id": "rss",
         "name": "Construction News",
@@ -932,5 +986,5 @@
   ],
   "retry_due_count": 2,
   "next_retry_at": "2026-12-10T08:05:34Z",
-  "work_fingerprint": "fc42cf6299402c09b62a"
+  "work_fingerprint": "a56b9bd26b64c8670fdb"
 }

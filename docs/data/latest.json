@@ -1,6 +1,41 @@
 {
-  "generated_at": "2026-12-09T21:45:52Z",
+  "generated_at": "2026-12-10T03:45:41Z",
   "items": [
+    {
+      "id": "1dec7550fbd970c6427a",
+      "title_zh": "U.S. Trade Agencies Announce Antidumping and Countervailing Duty Actions on Steel and Paper From India, China and Mexico",
+      "title_en": "U.S. Trade Agencies Announce Antidumping and Countervailing Duty Actions on Steel and Paper From India, China and Mexico",
+      "title_original": "U.S. Trade Agencies Announce Antidumping and Countervailing Duty Actions on Steel and Paper From India, China and Mexico",
+      "summary_zh": "中文摘要暂未生成，请以原文为准。",
+      "summary_en": "The English brief is not available yet. Please review the original source.",
+      "impact_zh": "待自动分析；请先核对原文内容。",
+      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVlNfS1piekMzSVNfa2JTaG9vWUdfQWFsekN3MmRyRXdwbmpNV2phTi1mV0lUQXRjVFpCZlJrRWE5QU9wUk9xcElpRUVGUkx2TC1ZTGxwUGw3eVIwN2ZLYVRoeGs5LWNMYlVaTUNtdmdocFpockV1ZFdPWEtYdDNqd1J0TkQwZUllZ0lvVzhPX0Y4S1JLd25SV2doMWJUS1hLY3c?oc=5",
+      "published_at": "2026-12-09T20:42:00Z",
+      "source_published_date": "2026-12-09",
+      "source": {
+        "id": "rss",
+        "name": "Wisevoter",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "贸易救济",
+      "status": "新闻",
+      "importance": "中",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "pending",
+      "first_seen": "2026-12-10T03:45:41Z",
+      "last_seen": "2026-12-10T03:45:41Z",
+      "source_excerpt": "U.S. Trade Agencies Announce Antidumping and Countervailing Duty Actions on Steel and Paper From India, China and Mexico Wisevoter"
+    },
     {
       "id": "aa2c3e056f7bb5dda5bc",
       "title_zh": "Think tank proposes steel, auto, tariff deals to end U.S.-Mexico impasse",
@@ -33,7 +68,7 @@
       "confidence": 0.2,
       "translation_state": "pending",
       "first_seen": "2026-12-09T21:45:52Z",
-      "last_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source_excerpt": "Think tank proposes steel, auto, tariff deals to end U.S.-Mexico impasse Automotive News",
       "machine_translation": {
         "title_zh": "智囊团提出钢铁、汽车、关税交易,以结束美国-墨西哥的僵局",
@@ -76,7 +111,7 @@
       "confidence": 0.2,
       "translation_state": "pending",
       "first_seen": "2026-12-09T21:45:52Z",
-      "last_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source_excerpt": "EU Agrees to Extend CBAM to 417 Downstream Steel and Aluminium Products Akin Gump Strauss Hauer & Feld LLP",
       "machine_translation": {
         "title_zh": "欧盟同意将CBAM扩展至417下流钢和铝制品",
@@ -119,7 +154,7 @@
       "confidence": 0.2,
       "translation_state": "pending",
       "first_seen": "2026-12-09T21:45:52Z",
-      "last_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source_excerpt": "CBAM拟扩围至下游产品，中国汽配、家电出口或受影响 21财经"
     },
     {
@@ -154,7 +189,7 @@
       "confidence": 0.2,
       "translation_state": "pending",
       "first_seen": "2026-12-09T21:45:52Z",
-      "last_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source_excerpt": "Taiwan Launches Antidumping Probe Into Cold Rolled Steel Imports From China and South Korea Wisevoter"
     },
     {
@@ -189,7 +224,7 @@
       "confidence": 0.2,
       "translation_state": "pending",
       "first_seen": "2026-07-22T09:30:52Z",
-      "last_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source_excerpt": "Find out which imported CBAM goods may not contribute towards the registration threshold of £50,000. If you import CBAM goods of UK origin, they’re exempt from CBAM even when released into free circulation. You import aluminium wire (which is in scope of the CBAM ) from China. The aluminium wire was originally made in the UK. CBAM will be charged on goods which originate from outside of the UK according to the UK’s non-preferential rules of origin . CBAM tax will not apply to goods that originate in the EU , EEA or Switzerland and then are imported to the UK. Any goods originating from the EU , EEA or Switzerland being imported to the UK do not count towards the £50,000 CBAM registration threshold. This relief applies whether you or someone else originally imported the CBAM goods. If CBAM goods enter an inward processing procedure and are processed into non- CBAM goods that are imported to the UK (you pay any customs duties due, and they’re released into free circulation), only the va…",
       "source_observation": {
         "document": "2f95a0c9f7690c66b5596461e7611ad5b43091f9b84a14a7cc4b2982307246bb",
@@ -234,7 +269,7 @@
       "confidence": 0.2,
       "translation_state": "pending",
       "first_seen": "2026-12-09T21:45:52Z",
-      "last_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source_excerpt": "Baowu and MOL sign agreement to transport Simandou iron ore to China SteelRadar",
       "machine_translation": {
         "title_zh": "Baowu和MOL签署将Simandou铁矿石运往中国的协议",
@@ -277,7 +312,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-08T19:07:04Z",
-      "last_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source_excerpt": "ETS Reform: Council and EU Parliament Complicate CBAM Steel and Stainless Steel News",
       "evidence_url": "https://data.consilium.europa.eu/doc/document/ST-16578-2026-INIT/en/pdf",
       "coverage": "核对Steelnews 12月8日全文 https://steelnews.biz/ets-reform-council-and-eu-parliament-complicate-cbam/ ，理事会16578/26全文第5、10、13—15段，环境部长议程 https://www.consilium.europa.eu/en/meetings/env/2026/12/11/ ，欧洲议会立法程序2026/0212(COD) https://oeil.europarl.europa.eu/oeil/pt/procedure-file?reference=2026%2F0212%28COD%29 。未取得ENVI最终合并修正全文、理事会ADD 1/2具体条文，不把媒体细节写成确定结果。",
@@ -322,7 +357,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-08T19:07:04Z",
-      "last_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source_excerpt": "Baowu Steel eyes involvement in operations of Algerian state-owned steel mill Yieh Corp.",
       "machine_translation": {
         "title_zh": "Baowu钢铁公司参与阿尔及利亚国有钢铁厂的业务",
@@ -375,7 +410,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-08T19:07:04Z",
-      "last_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source_excerpt": "SMM Steel | Mexico Finalizes Anti-Dumping Duties on Vietnamese Coated Steel, Reaching Over 224 USD/Tonne Shanghai Metals Market",
       "machine_translation": {
         "title_zh": "墨西哥最终确定了越南涂层钢的反倾销税,达到224美元/吨",
@@ -481,7 +516,7 @@
       "confidence": 0.2,
       "translation_state": "pending",
       "first_seen": "2026-11-27T16:59:48Z",
-      "last_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source_excerpt": "Fears for Welsh steel plant after India handed expanded import quota Herald.Wales",
       "machine_translation": {
         "title_zh": "印度移交扩大进口配额后,威尔士钢铁厂的恐惧",
@@ -569,7 +604,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-08T19:07:04Z",
-      "last_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source_excerpt": "SMM Steel | UK launches anti-dumping probe into galvanized steel from Vietnam and others Shanghai Metals Market",
       "follow_up": "英国时间2026-12-17 23:59登记：https://public-file.trade-remedies.service.gov.uk/case/ad0098/registration-of-interest 。",
       "evidence_url": "https://public-file.trade-remedies.service.gov.uk/case/ad0098",
@@ -621,7 +656,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-07-21T21:54:23Z",
-      "last_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source_excerpt": "UK's steel trade measure from 1 July 2026 - GOV.UK Cookies on GOV.UK We use some essential cookies to make this website work. We’d like to set additional cookies to understand how you use GOV.UK, remember your settings and improve government services. We also use cookies set by other sites to help us deliver content from their services. You have accepted additional cookies. You can change your cookie settings at any time. You have rejected additional cookies. You can change your cookie settings at any time. Accept additional cookies Reject additional cookies View cookies Hide cookie message Skip to main content GOV.UK Navigation menu Menu Menu Services and information Benefits Births, death, marriages and care Business and self-employed Childcare and parenting Citizenship and living in the UK Crime, justice and the law Disabled people Driving and transport Education and learning Employing people Environment and countryside Housing and local services Money and tax Passports, travel and…",
       "source_observation": {
         "ec_watch_pages:title": "3271c6eee389d94a62c7187de47f8a228e5cee977af2825b3f47c0c48d913add",
@@ -680,13 +715,13 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-08T19:07:04Z",
-      "last_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source_excerpt": "The Commission hereby gives notice of the scheduling of expedited reviews pursuant to the Tariff Act of 1930 (\"the Act\") to determine whether revocation of the antidumping and countervailing duty orders on certain seamless carbon and alloy steel standard, line, and pressure pipe from China would be likely to lead to continuation or recurrence of material injury within a reasonably foreseeable time.",
       "source_observation": {
         "federal_register:title": "f9044a0e99a89cb04933ac5c52388f095e2eea28fa37cf048017974a6f066c1b",
         "federal_register:excerpt": "ec8f8a40c1f8105a59957850d1c9c679b0dbf6d54c1c0e7c495841e646d87f1a"
       },
-      "source_revision_checked_at": "2026-12-08T19:07:04Z",
+      "source_revision_checked_at": "2026-12-10T03:45:41Z",
       "machine_translation": {
         "title_zh": "来自中国的无缝碳合金钢标准、线和压力管;快速五年审查日程安排",
         "excerpt_zh": "委员会特此通知,根据《1930关税法》(“该法”)安排快速审查,以确定撤销关于某些无缝碳和合金钢标准、线和压力管的反倾销和反补贴税命令是否会在合理可预见的时间内导致物质伤害的继续或重复。",
@@ -782,7 +817,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-07T20:15:56Z",
-      "last_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source_excerpt": "MOL charters out capesize newbuilding for Chinese steel group’s Simandou exports TradeWinds News",
       "machine_translation": {
         "title_zh": "中国钢铁集团Simandou出口新建筑的租约",
@@ -857,7 +892,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-08T19:07:04Z",
-      "last_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source_excerpt": "Vietnamese steel industry grapples with tariff hikes. Vietnam.vn",
       "machine_translation": {
         "title_zh": "越南钢铁工业面临着关税提高的问题。",
@@ -910,7 +945,7 @@
       "confidence": 0.2,
       "translation_state": "pending",
       "first_seen": "2026-12-07T20:15:56Z",
-      "last_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source_excerpt": "CBAM 2027: who is accounting for the risks and rewards? Construction News",
       "machine_translation": {
         "title_zh": "CBAM 2027:谁负责风险和回报?",
@@ -967,7 +1002,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-07T20:15:56Z",
-      "last_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source_excerpt": "Taiwan's China Steel Wins Anti-Dumping Petition; Taiwan's Finance Ministry Opens Investigation into South Korean, Chinese Cold-Rolled Steel BigGo Finance",
       "machine_translation": {
         "title_zh": "台湾的中国钢赢得反倾销请愿;台湾财政部对韩国、中国冷轧钢开放调查",
@@ -1035,7 +1070,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-08T02:38:06Z",
-      "last_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source_excerpt": "European Commission allocates €5.2 billion from EU ETS for green transition investments GMK Center",
       "evidence_url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2668/IP_26_2668_EN.pdf",
       "coverage": "核对GMK Center 12月7日同题原文（https://gmk.center/en/news/european-commission-allocates-e5-2-billion-from-eu-ets-for-green-transition-investments/）、欧委会IP/26/2668新闻稿及项目入口（https://climate.ec.europa.eu/areas-action/eu-funding-climate-action/innovation-fund/calls-proposals_en）、IF26 Heat Auction项目页（https://climate.ec.europa.eu/areas-action/eu-funding-climate-action/innovation-fund/calls-proposals/if26-heat-auction_en?prefLang=ro）。项目入口将轮次起始列12月3日，新闻稿及热竞价页为12月4日公布/启动，故按公告日描述。未逐项核验投标截止时刻和单个企业资格。",
@@ -1086,7 +1121,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-07T20:15:56Z",
-      "last_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source_excerpt": "Uzbekistan signs memorandum with China's Shanghai Haitai Steel Tube Trend News Agency",
       "machine_translation": {
         "title_zh": "乌兹别克斯坦与中国上海钢管签署备忘录",
@@ -1157,7 +1192,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-08T02:38:06Z",
-      "last_seen": "2026-12-08T06:16:33Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source_excerpt": "Japan and South Korea Trade Steel Tariffs Amid China's Export Surge 조선일보",
       "machine_translation": {
         "title_zh": "日本和韩国在中国出口激增时的贸易钢关税",
@@ -1348,7 +1383,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-06T20:58:13Z",
-      "last_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source_excerpt": "Steel Still Faces 50% Duties as Washington's New Tariff Plan Tests the EU-US Deal Latin Times",
       "machine_translation": {
         "title_zh": "钢铁仍然面对50%税 作为华盛顿的新关税计划测试欧盟 - 美国交易",
@@ -1416,7 +1451,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-08T02:38:06Z",
-      "last_seen": "2026-12-09T03:56:15Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source_excerpt": "German steel associations diverge on CBAM extension Kallanish Commodities",
       "machine_translation": {
         "title_zh": "德国钢协会在 CBAM 扩展上的差异",
@@ -1570,7 +1605,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-04T15:24:05Z",
-      "last_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source_excerpt": "Steel Groups Urge Congress to Revive China Committee Wisevoter",
       "machine_translation": {
         "title_zh": "钢铁集团敦促国会振兴中国委员会",
@@ -1623,7 +1658,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-08T19:07:04Z",
-      "last_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source_excerpt": "WindEurope regrets the outcome of negotiations on extending the EU’s Carbon Border Adjustment Mechanism (CBAM) WindEurope",
       "machine_translation": {
         "title_zh": "风欧洲对延长欧盟碳边境调节机制(CBAM)的谈判结果感到遗憾",
@@ -1857,7 +1892,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-09T03:56:15Z",
-      "last_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source_excerpt": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
       "source_observation": {
         "rss:title": "6f193b145542b566965070531cd7a99194c1a1c46ab817317a673b1ca3556daa",
@@ -2059,7 +2094,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-04T15:24:05Z",
-      "last_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source_excerpt": "The U.S. Department of Commerce (Commerce) finds that revocation of the countervailing duty (CVD) order on seamless carbon and alloy steel standard, line and pressure pipe (seamless pipe) from the People's Republic of China (China) would be likely to lead to continuation or recurrence of countervailable subsidies at the levels indicated in the \"Final Results of Sunset Review\" section of this notice.",
       "source_observation": {
         "federal_register:title": "6726b3417b02ab8f374c881b17303122fd306c739f9cf34ac7dd6fd8529d7668",
@@ -2117,7 +2152,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-04T15:24:05Z",
-      "last_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source_excerpt": "The U.S. Department of Commerce (Commerce) finds that revocation of the antidumping duty (AD) order on seamless carbon and alloy steel standard, line, and pressure pipe (seamless pipe) from the People's Republic of China (China) would be likely to lead to continuation or recurrence of dumping, at the levels indicated in the \"Final Results of Sunset Review\" section of this notice.",
       "source_observation": {
         "federal_register:title": "68216b9b4737c6bd24f5d3fef56522613eb20b4bdaccf8d0d7aa66c2529e1a91",
@@ -2175,7 +2210,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-04T15:24:05Z",
-      "last_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source_excerpt": "The U.S. Department of Commerce (Commerce) preliminarily determines that producers/exporters subject to this review made sales of subject merchandise at less than normal value (NV) during the period of review (POR), December 1, 2024, through November 30, 2025. Interested parties are invited to comment on these preliminary results of review.",
       "source_observation": {
         "federal_register:title": "10b2ec0ba3560b19d271a4ab864ea96c8cec8cd0d1ec920edf09afa92dbdf55c",
@@ -2226,7 +2261,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-04T15:24:05Z",
-      "last_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source_excerpt": "The U.S. Department of Commerce (Commerce) preliminarily finds that certain hot-rolled steel flat products (hot-rolled steel) from the Republic of Korea (Korea) were sold in the United States at less than normal value during the period of review (POR) October 1, 2024, through September 30, 2025. In addition, Commerce is rescinding the review, in part, with respect to 45 companies that had no entries of subject merchandise during the POR. Interested parties are invited to comment on these preliminary results of review.",
       "source_observation": {
         "federal_register:title": "148ee91bbaa637d4d45c7ceb1b197afb77c06e9fc1647e209e73d4715ca0d7bb",
@@ -2276,7 +2311,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-04T15:24:05Z",
-      "last_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source_excerpt": "The U.S. Department of Commerce (Commerce) preliminarily finds that subject merchandise was not sold at less than normal value during the period of review (POR) September 1, 2024, through August 31, 2025. Interested parties are invited to comment on these preliminary results of review.",
       "source_observation": {
         "federal_register:title": "9ca7d0a43ead1cc112f63e0e190d464224ceb045bfaf158c8dcee97c29bd3d41",
@@ -2334,7 +2369,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-04T15:24:05Z",
-      "last_seen": "2026-12-09T21:45:52Z",
+      "last_seen": "2026-12-10T03:45:41Z",
       "source_excerpt": "The U.S. Department of Commerce (Commerce) preliminarily determines that producers and/or exporters subject to this review made sales of subject merchandise at less than normal value (NV) during the period of review (POR), October 1, 2024, through September 30, 2025. In addition, we are rescinding this review with respect to Cetus Engineering Private Limited (Cetus) and Jai Auto Pvt. Ltd. (Jai Auto). Interested parties are invited to comment on these preliminary results of review.",
       "source_observation": {
         "federal_register:title": "8cc377953b544d380e5e1f36963ea10777250bb7027c146ae23afa284776a299",
@@ -2644,79 +2679,6 @@
       "coverage": "核对长城网冀云通讯员转述河北省冶金行业协会发布数据及Mysteel PMI调查 https://gc.mysteel.com/a/26120117/105D87ED2D54A2FD.html 公开检索文本。未取得协会底层问卷；数据为协会调查。",
       "review_method": "source_checked",
       "reviewed_at": "2026-12-03T15:29:44Z"
-    },
-    {
-      "id": "12911580e0e1747d3263",
-      "title_zh": "美国启动10月周年复审：涉及中国无螺栓钢货架及日、韩、土热轧板材",
-      "title_en": "US initiates October anniversary reviews covering Chinese boltless steel shelving and hot-rolled steel from Japan, Korea and Türkiye",
-      "title_original": "Initiation of Antidumping and Countervailing Duty Administrative Reviews",
-      "summary_zh": "商务部12月3日批量启动行政复审。AD：中国产零售预包装无螺栓钢货架A-570-018，日A-588-874、韩A-580-883、土A-489-826热轧平板，墨西哥碳钢及部分合金钢盘条A-201-830，印度不锈钢法兰A-533-877（上述复审期2025-10-01至2026-09-30）；加拿大大口径焊管A-122-863补列Interpro（2025-05-01至2026-04-30）；印度高铬铸铁研磨球A-533-930更正复审期为2024-12-06至2026-05-31。CVD：印度不锈钢法兰C-533-878、韩热轧平板C-580-884（2025全年）。列名企业中，中国货架案18家，包括南京华德、苏州金塔、苏州远大等；韩热轧案含POSCO、Hyundai Steel等。中方有资格申请/认证独立税率的列名企业须在公告刊发后14个日历日内提交，即12月17日；符合条件的无销售声明30日内、撤回复审请求90日内。计划最迟2027-10-31公布复审终裁。",
-      "summary_en": "Commerce initiates October anniversary reviews on 3 December. AD: Chinese boltless steel shelving prepackaged for sale (A-570-018); hot-rolled flat products from Japan (A-588-874), Korea (A-580-883) and Türkiye (A-489-826); Mexican carbon and certain alloy wire rod (A-201-830); Indian stainless steel flanges (A-533-877), all for October 2025–September 2026. It adds omitted Canadian large diameter welded pipe exporter Interpro (A-122-863; May 2025–April 2026) and corrects the Indian high chrome cast iron grinding media review period (A-533-930; 6 December 2024–31 May 2026). CVD reviews cover Indian flanges and Korean hot-rolled flat steel for calendar 2025. The Chinese shelving list names 18 entities; Korean hot-rolled lists include POSCO and Hyundai Steel. Where applicable, Chinese named firms' separate-rate applications/certifications are due 14 calendar days after publication (17 December); no-sales notices within 30 days and withdrawal requests within 90 days. Final results targeted by 31 October 2027.",
-      "impact_zh": "目前仅启动或更正个别复审，并非普遍调高钢卷关税。列名中国货架供应商应立刻与美国进口商及代理确认是否申请或认证独立税率、数量金额问卷及ACCESS提交安排；核对采购商所用企业编码。竞争来源热轧、盘条、法兰采购继续按现行企业税率报价，跟踪复审结果。",
-      "impact_en": "Initiation and corrections do not broadly increase steel duties. Named Chinese shelving suppliers should promptly agree separate-rate and quantity/value questionnaire arrangements with US importers and counsel, checking supplier case numbers. Continue pricing competing hot-rolled steel, wire rod and flanges at applicable existing rates pending outcomes.",
-      "url": "https://federalregister.gov/documents/2026/12/03/2026-24453/initiation-of-antidumping-and-countervailing-duty-administrative-reviews",
-      "published_at": "2026-12-03T00:00:00Z",
-      "source_published_date": "2026-12-03",
-      "source": {
-        "id": "federal_register",
-        "name": "U.S. Federal Register / 美国联邦公报",
-        "kind": "official-notice",
-        "official": true
-      },
-      "country": "美国",
-      "region": "北美",
-      "category": "贸易救济",
-      "status": "官方公告核验／启动与更正",
-      "importance": "高",
-      "products": [],
-      "products_en": [],
-      "tags": [
-        "美国",
-        "无螺栓货架",
-        "热轧板材",
-        "盘条",
-        "独立税率",
-        "行政复审"
-      ],
-      "tags_en": [
-        "US",
-        "boltless steel shelving",
-        "hot-rolled flat steel",
-        "wire rod",
-        "separate rate",
-        "administrative review"
-      ],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "complete",
-      "first_seen": "2026-12-03T15:20:30Z",
-      "last_seen": "2026-12-09T21:45:52Z",
-      "source_excerpt": "The U.S. Department of Commerce (Commerce) has received requests to conduct administrative reviews of various antidumping duty (AD) and countervailing duty (CVD) orders with October anniversary dates. In accordance with Commerce's regulations, we are initiating those administrative reviews.",
-      "source_observation": {
-        "federal_register:title": "3b4f6cf498192e851a519a9b232306c3d22c505542965585c8bf19dc36c3d450",
-        "federal_register:excerpt": "aa8826fdf7e09f5ebbdd0cd0e72e4f18ac767d11db6ef59bdf6e3d8b5f93269e"
-      },
-      "source_revision_checked_at": "2026-12-08T19:07:04Z",
-      "machine_translation": {
-        "title_zh": "启动反倾销和反补贴税行政审查",
-        "excerpt_zh": "美国商务部(商务部)收到了对各种反倾销税(AD)和反补贴税(CVD)命令进行行政审查的请求,这些审查日期为10月。 根据商务部的条例,我们正在启动这些行政审查。",
-        "fingerprint": "9ecd3d43a7cb235502fbfdfce4b275dea782507f8bf42b04c5d6e26d9e744591",
-        "model": "Helsinki-NLP/opus-mt-en-zh",
-        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
-        "translated_at": "2026-12-03T15:21:54Z"
-      },
-      "follow_up": "中国列名企业应在12月17日前确认独立税率申请或认证，持续监测ACCESS问卷和名单。",
-      "evidence_url": "https://public-inspection.federalregister.gov/2026-24453.pdf",
-      "coverage": "核读商务部公示稿14页，含程序要求、附表完整列名、两个更正脚注与复审期。14日由12月3日计划刊发日计算；其他相对期限须按ACCESS实际送达及美国假日规则核对。公告未重列原令产品排除和税号或给出新税率。",
-      "review_method": "source_checked",
-      "reviewed_at": "2026-12-03T15:29:44Z",
-      "source_translation": {
-        "title_zh": "美国启动10月周年反倾销及反补贴税行政复审",
-        "translated_at": "2026-12-03T15:29:44Z",
-        "method": "editor_translation",
-        "coverage": "标题翻译，不代表全文核验"
-      }
     }
   ]
 }

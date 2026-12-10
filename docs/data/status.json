@@ -1,38 +1,33 @@
 {
-  "generated_at": "2026-12-09T21:45:52Z",
+  "generated_at": "2026-12-10T03:45:41Z",
   "run_ok": true,
   "model": "gpt-4.1-mini",
   "translation_available": false,
   "analysis_status": "unconfigured",
-  "active_items": 489,
-  "archived_items": 256,
-  "verified_items": 460,
-  "pending_analysis": 29,
-  "pending_translation": 2,
+  "active_items": 490,
+  "archived_items": 257,
+  "verified_items": 459,
+  "pending_analysis": 31,
+  "pending_translation": 4,
   "blocked_items": 20,
-  "actionable_count": 9,
+  "actionable_count": 11,
   "blocked_count": 20,
   "retry_due_count": 2,
   "next_retry_at": "2026-12-10T08:05:34Z",
-  "pending_machine_translation": 2,
-  "chinese_title_coverage": 99.6,
-  "oldest_actionable_hours": 3372.3,
+  "pending_machine_translation": 4,
+  "chinese_title_coverage": 99.2,
+  "oldest_actionable_hours": 3378.3,
   "offline_translation": {
-    "status": "partial",
-    "translated": 6,
-    "warnings": [
-      "2 条译文未通过完整性检查，保留原文待重试。"
-    ],
-    "remaining": 2,
-    "attempted_at": "2026-12-09T21:47:31Z",
-    "retry_after": "2026-12-10T03:47:31.021549+00:00"
+    "status": "queued",
+    "translated": 0,
+    "warnings": []
   },
   "machine_translated_items": 13,
-  "collected_items": 105,
-  "processed_items": 9,
+  "collected_items": 103,
+  "processed_items": 2,
   "deferred_items": 0,
-  "new_items": 7,
-  "total_items": 745,
+  "new_items": 2,
+  "total_items": 747,
   "source_success": 6,
   "source_total": 6,
   "sources": [
@@ -42,10 +37,10 @@
       "ok": true,
       "count": 17,
       "error": "",
-      "duration_ms": 8560,
+      "duration_ms": 9438,
       "warnings": [],
-      "last_success_at": "2026-12-09T21:45:52Z",
-      "last_observed_at": "2026-12-09T21:45:52Z",
+      "last_success_at": "2026-12-10T03:45:41Z",
+      "last_observed_at": "2026-12-10T03:45:41Z",
       "consecutive_failures": 0
     },
     {
@@ -54,10 +49,10 @@
       "ok": true,
       "count": 17,
       "error": "",
-      "duration_ms": 17105,
+      "duration_ms": 18025,
       "warnings": [],
-      "last_success_at": "2026-12-09T21:45:52Z",
-      "last_observed_at": "2026-12-09T21:45:52Z",
+      "last_success_at": "2026-12-10T03:45:41Z",
+      "last_observed_at": "2026-12-10T03:45:41Z",
       "consecutive_failures": 0
     },
     {
@@ -66,9 +61,9 @@
       "ok": true,
       "count": 0,
       "error": "",
-      "duration_ms": 312,
+      "duration_ms": 1071,
       "warnings": [],
-      "last_success_at": "2026-12-09T21:45:52Z",
+      "last_success_at": "2026-12-10T03:45:41Z",
       "last_observed_at": "2026-12-07T00:42:05Z",
       "consecutive_failures": 0
     },
@@ -76,12 +71,12 @@
       "id": "federal_register",
       "name": "U.S. Federal Register / 美国联邦公报",
       "ok": true,
-      "count": 21,
+      "count": 20,
       "error": "",
-      "duration_ms": 531,
+      "duration_ms": 806,
       "warnings": [],
-      "last_success_at": "2026-12-09T21:45:52Z",
-      "last_observed_at": "2026-12-09T21:45:52Z",
+      "last_success_at": "2026-12-10T03:45:41Z",
+      "last_observed_at": "2026-12-10T03:45:41Z",
       "consecutive_failures": 0
     },
     {
@@ -90,28 +85,26 @@
       "ok": true,
       "count": 15,
       "error": "",
-      "duration_ms": 4092,
+      "duration_ms": 4757,
       "warnings": [],
-      "last_success_at": "2026-12-09T21:45:52Z",
-      "last_observed_at": "2026-12-09T21:45:52Z",
+      "last_success_at": "2026-12-10T03:45:41Z",
+      "last_observed_at": "2026-12-10T03:45:41Z",
       "consecutive_failures": 0
     },
     {
       "id": "rss",
       "name": "RSS / Google News 新闻发现",
       "ok": true,
-      "count": 36,
+      "count": 35,
       "error": "",
-      "duration_ms": 3171,
+      "duration_ms": 2754,
       "warnings": [],
-      "last_success_at": "2026-12-09T21:45:52Z",
-      "last_observed_at": "2026-12-09T21:45:52Z",
+      "last_success_at": "2026-12-10T03:45:41Z",
+      "last_observed_at": "2026-12-10T03:45:41Z",
       "consecutive_failures": 0
     }
   ],
   "warnings": [
-    "官方版本检查 DG TAXUD · CBAM Verification: HTTPError: 429 Client Error: Too Many Requests for url: https://taxation-customs.ec.europa.eu/document/download",
-    "官方版本检查 DG TAXUD · CBAM News: HTTPError: 429 Client Error: Too Many Requests for url: https://taxation-customs.ec.europa.eu/document/download"
-  ],
-  "translation_updated_at": "2026-12-09T21:47:31Z"
+    "官方版本检查 DG TAXUD · CBAM News: HTTPError: 429 Client Error: Too Many Requests for url: https://taxation-customs.ec.europa.eu/news/new-guidance"
+  ]
 }
