@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-10T20:29:13Z",
+  "triage": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qMTZmZnpzQllqVU5ibjZueUl5VVMtbDBuLW5FZzJWTU1WRWg5V2xsQW9LbHVXcGwtUlFxNlJrb3JLTVFEakJzZEF3dnJKaXM3ZjB4VHpuMVhaQ3c?oc=5",
+      "published_date": "2026-12-03",
+      "decision": "blocked",
+      "reason_zh": "12月10日到期复查：仍未取得与该12月3日版本标题、发布来源一致的风闻正文或可核实的文章摘录。搜索所得其他新闻、论文及CBAM政策说明不能替代该文，不能确定是否包含新的可执行业务信息，维持待核验。",
+      "coverage": "尝试队列原RSS链接、精确完整标题、标题关键短语、风闻/观察者网域名限定与两套公开检索；原RSS链接不可访问，检索未定位同题正文。已查到的其他一般性评论及官方政策信息不作为该文证据。保留12月3日版本身份，不合并12月1日同URL版本。",
+      "evidence_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qMTZmZnpzQllqVU5ibjZueUl5VVMtbDBuLW5FZzJWTU1WRWg5V2xsQW9LbHVXcGwtUlFxNlJrb3JLTVFEakJzZEF3dnJKaXM3ZjB4VHpuMVhaQ3c?oc=5",
+      "attempted_at": "2026-12-10T20:29:13Z",
+      "retry_after": "2026-12-17T20:29:13.000Z",
+      "retry_policy": "scheduled"
+    }
+  ]
+}
