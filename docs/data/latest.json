@@ -34,7 +34,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-10T03:45:41Z",
       "last_seen": "2026-12-10T03:45:41Z",
-      "source_excerpt": "U.S. Trade Agencies Announce Antidumping and Countervailing Duty Actions on Steel and Paper From India, China and Mexico Wisevoter"
+      "source_excerpt": "U.S. Trade Agencies Announce Antidumping and Countervailing Duty Actions on Steel and Paper From India, China and Mexico Wisevoter",
+      "machine_translation": {
+        "title_zh": "美国贸易机构宣布印度、中国和墨西哥的反倾销和反补贴税钢铁和纸张行动",
+        "excerpt_zh": "美国贸易机构宣布印度、中国和墨西哥的反倾销和反补贴税钢铁和纸张行动",
+        "fingerprint": "eb74394c147572242bcb15cf2fc6a027785d00821deae4d69ccf65424f6c959e",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-10T03:46:56Z"
+      }
     },
     {
       "id": "aa2c3e056f7bb5dda5bc",
