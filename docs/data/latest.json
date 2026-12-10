@@ -1,6 +1,182 @@
 {
-  "generated_at": "2026-12-10T03:45:41Z",
+  "generated_at": "2026-12-10T07:56:47Z",
   "items": [
+    {
+      "id": "f5835c4212e9a08fa982",
+      "title_zh": "Certain Steel Racks and Parts Thereof From the People's Republic of China: Preliminary Results and Intent To Rescind, in Part, of Countervailing Duty Administrative Review; 2024",
+      "title_en": "Certain Steel Racks and Parts Thereof From the People's Republic of China: Preliminary Results and Intent To Rescind, in Part, of Countervailing Duty Administrative Review; 2024",
+      "title_original": "Certain Steel Racks and Parts Thereof From the People's Republic of China: Preliminary Results and Intent To Rescind, in Part, of Countervailing Duty Administrative Review; 2024",
+      "summary_zh": "中文摘要暂未生成，请以原文为准。",
+      "summary_en": "The English brief is not available yet. Please review the original source.",
+      "impact_zh": "待自动分析；请先核对原文内容。",
+      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "url": "https://federalregister.gov/documents/2026/12/10/2026-25119/certain-steel-racks-and-parts-thereof-from-the-peoples-republic-of-china-preliminary-results-and",
+      "published_at": "2026-12-10T00:00:00Z",
+      "source_published_date": "2026-12-10",
+      "source": {
+        "id": "federal_register",
+        "name": "U.S. Federal Register / 美国联邦公报",
+        "kind": "official-notice",
+        "official": true
+      },
+      "country": "美国",
+      "region": "北美",
+      "category": "贸易救济",
+      "status": "待核对",
+      "importance": "中",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "pending",
+      "first_seen": "2026-12-10T07:56:47Z",
+      "last_seen": "2026-12-10T07:56:47Z",
+      "source_excerpt": "The U.S. Department of Commerce (Commerce) preliminarily determines that countervailable subsidies were provided to exporters of certain steel racks and parts thereof (steel racks) from the People's Republic of China (China). The period of review (POR) is January 1, 2024, through December 31, 2024. Further, Commerce intends to rescind this review with respect to 33 companies. Interested parties are invited to comment on these preliminary results.",
+      "source_observation": {
+        "federal_register:title": "4d807b924bbb0e27fb4d1ea7a0cf2d53b1183197048a23e604f0fc149bbd4ab7",
+        "federal_register:excerpt": "232bb9c590721520d198f4dda1540cafcfa349fe684b898ac5b075782073ea60"
+      },
+      "source_revision_checked_at": "2026-12-10T07:56:47Z",
+      "priority_signal": {
+        "zh": "贸易救济程序 · 待核对",
+        "en": "Trade-remedy procedure · review needed"
+      }
+    },
+    {
+      "id": "a15228253c749228689c",
+      "title_zh": "Certain Brake Drums From the People's Republic of China: Final Affirmative Determination of Circumvention of the Antidumping Duty and Countervailing Duty Orders",
+      "title_en": "Certain Brake Drums From the People's Republic of China: Final Affirmative Determination of Circumvention of the Antidumping Duty and Countervailing Duty Orders",
+      "title_original": "Certain Brake Drums From the People's Republic of China: Final Affirmative Determination of Circumvention of the Antidumping Duty and Countervailing Duty Orders",
+      "summary_zh": "中文摘要暂未生成，请以原文为准。",
+      "summary_en": "The English brief is not available yet. Please review the original source.",
+      "impact_zh": "待自动分析；请先核对原文内容。",
+      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "url": "https://federalregister.gov/documents/2026/12/10/2026-25114/certain-brake-drums-from-the-peoples-republic-of-china-final-affirmative-determination-of",
+      "published_at": "2026-12-10T00:00:00Z",
+      "source_published_date": "2026-12-10",
+      "source": {
+        "id": "federal_register",
+        "name": "U.S. Federal Register / 美国联邦公报",
+        "kind": "official-notice",
+        "official": true
+      },
+      "country": "美国",
+      "region": "北美",
+      "category": "贸易救济",
+      "status": "待核对",
+      "importance": "中",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "pending",
+      "first_seen": "2026-12-10T07:56:47Z",
+      "last_seen": "2026-12-10T07:56:47Z",
+      "source_excerpt": "The U.S. Department of Commerce (Commerce) determines that imports of compacted graphite iron (CGI) brake drums from the People's Republic of China (China) constitute later-developed merchandise that is circumventing the antidumping duty (AD) and countervailing duty (CVD) orders on certain brake drums (brake drums) from China.",
+      "source_observation": {
+        "federal_register:title": "d92f1e8302961e3fd518c0caa9b1f75afa6d0acc7e891437ac4e6bb8a2944823",
+        "federal_register:excerpt": "99671f273775aa283e4c1fcf924041b7fbe95bb8df0ac12903ca969a649e2bc7"
+      },
+      "source_revision_checked_at": "2026-12-10T07:56:47Z",
+      "priority_signal": {
+        "zh": "贸易救济程序 · 待核对",
+        "en": "Trade-remedy procedure · review needed"
+      }
+    },
+    {
+      "id": "5d1df3625869cbc92aae",
+      "title_zh": "Certain Cold-Rolled Steel Flat Products From the Republic of Korea: Preliminary Results and Rescission, in Part, of Antidumping Administrative Review; 2024-2025",
+      "title_en": "Certain Cold-Rolled Steel Flat Products From the Republic of Korea: Preliminary Results and Rescission, in Part, of Antidumping Administrative Review; 2024-2025",
+      "title_original": "Certain Cold-Rolled Steel Flat Products From the Republic of Korea: Preliminary Results and Rescission, in Part, of Antidumping Administrative Review; 2024-2025",
+      "summary_zh": "中文摘要暂未生成，请以原文为准。",
+      "summary_en": "The English brief is not available yet. Please review the original source.",
+      "impact_zh": "待自动分析；请先核对原文内容。",
+      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "url": "https://federalregister.gov/documents/2026/12/10/2026-25113/certain-cold-rolled-steel-flat-products-from-the-republic-of-korea-preliminary-results-and",
+      "published_at": "2026-12-10T00:00:00Z",
+      "source_published_date": "2026-12-10",
+      "source": {
+        "id": "federal_register",
+        "name": "U.S. Federal Register / 美国联邦公报",
+        "kind": "official-notice",
+        "official": true
+      },
+      "country": "美国",
+      "region": "北美",
+      "category": "贸易救济",
+      "status": "待核对",
+      "importance": "中",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "pending",
+      "first_seen": "2026-12-10T07:56:47Z",
+      "last_seen": "2026-12-10T07:56:47Z",
+      "source_excerpt": "The U.S. Department of Commerce (Commerce) preliminarily determines that producers/exporters subject to this review did not make sales of subject merchandise at less than normal value (NV) during the period of review (POR), September 1, 2024, through August 31, 2025. In addition, Commerce is rescinding the review with respect to 35 companies. Interested parties are invited to comment on these preliminary results of review.",
+      "source_observation": {
+        "federal_register:title": "2c60f1b5c025debedf7af7119d156f8db36434fb77987ebc1aec514d76a93133",
+        "federal_register:excerpt": "849bbe244930e43d98460f09d42c94ca60ff5c5a842c23ec2981e9f16fbcbc55"
+      },
+      "source_revision_checked_at": "2026-12-10T07:56:47Z",
+      "priority_signal": {
+        "zh": "贸易救济程序 · 待核对",
+        "en": "Trade-remedy procedure · review needed"
+      }
+    },
+    {
+      "id": "a856339b0e4711a62011",
+      "title_zh": "Carbon and Alloy Steel Cut-to-Length Plate From the Republic of Korea: Final Results of Antidumping Duty Administrative Review; 2024-2025",
+      "title_en": "Carbon and Alloy Steel Cut-to-Length Plate From the Republic of Korea: Final Results of Antidumping Duty Administrative Review; 2024-2025",
+      "title_original": "Carbon and Alloy Steel Cut-to-Length Plate From the Republic of Korea: Final Results of Antidumping Duty Administrative Review; 2024-2025",
+      "summary_zh": "中文摘要暂未生成，请以原文为准。",
+      "summary_en": "The English brief is not available yet. Please review the original source.",
+      "impact_zh": "待自动分析；请先核对原文内容。",
+      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "url": "https://federalregister.gov/documents/2026/12/10/2026-25015/carbon-and-alloy-steel-cut-to-length-plate-from-the-republic-of-korea-final-results-of-antidumping",
+      "published_at": "2026-12-10T00:00:00Z",
+      "source_published_date": "2026-12-10",
+      "source": {
+        "id": "federal_register",
+        "name": "U.S. Federal Register / 美国联邦公报",
+        "kind": "official-notice",
+        "official": true
+      },
+      "country": "美国",
+      "region": "北美",
+      "category": "碳与环保",
+      "status": "待核对",
+      "importance": "中",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "pending",
+      "first_seen": "2026-12-10T07:56:47Z",
+      "last_seen": "2026-12-10T07:56:47Z",
+      "source_excerpt": "The U.S. Department of Commerce (Commerce) determines that POSCO, POSCO International Corporation, POSCO Mobility Solution, Taechang Steel Co., Ltd. and Winsteel Co., Ltd. (collectively, the POSCO single entity), the sole exporter subject to this administrative review, made sales of certain carbon and alloy steel cut-to-length plate (CTL plate) from the Republic of Korea (Korea) at less than normal value during the period of review (POR) May 1, 2024, through April 30, 2025.",
+      "source_observation": {
+        "federal_register:title": "6f45673c9ab566606c849983499ebc2c3d9471b39467e2d68426d2937049e17d",
+        "federal_register:excerpt": "f1aa8f8ac61f5f3d9a3ab2eb1bebd08f637b0e6d40198151fdb2dbfa15b31374"
+      },
+      "source_revision_checked_at": "2026-12-10T07:56:47Z",
+      "priority_signal": {
+        "zh": "贸易救济程序 · 待核对",
+        "en": "Trade-remedy procedure · review needed"
+      }
+    },
     {
       "id": "1dec7550fbd970c6427a",
       "title_zh": "U.S. Trade Agencies Announce Antidumping and Countervailing Duty Actions on Steel and Paper From India, China and Mexico",
@@ -232,7 +408,7 @@
       "confidence": 0.2,
       "translation_state": "pending",
       "first_seen": "2026-07-22T09:30:52Z",
-      "last_seen": "2026-12-10T03:45:41Z",
+      "last_seen": "2026-12-10T07:56:47Z",
       "source_excerpt": "Find out which imported CBAM goods may not contribute towards the registration threshold of £50,000. If you import CBAM goods of UK origin, they’re exempt from CBAM even when released into free circulation. You import aluminium wire (which is in scope of the CBAM ) from China. The aluminium wire was originally made in the UK. CBAM will be charged on goods which originate from outside of the UK according to the UK’s non-preferential rules of origin . CBAM tax will not apply to goods that originate in the EU , EEA or Switzerland and then are imported to the UK. Any goods originating from the EU , EEA or Switzerland being imported to the UK do not count towards the £50,000 CBAM registration threshold. This relief applies whether you or someone else originally imported the CBAM goods. If CBAM goods enter an inward processing procedure and are processed into non- CBAM goods that are imported to the UK (you pay any customs duties due, and they’re released into free circulation), only the va…",
       "source_observation": {
         "document": "2f95a0c9f7690c66b5596461e7611ad5b43091f9b84a14a7cc4b2982307246bb",
@@ -664,7 +840,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-07-21T21:54:23Z",
-      "last_seen": "2026-12-10T03:45:41Z",
+      "last_seen": "2026-12-10T07:56:47Z",
       "source_excerpt": "UK's steel trade measure from 1 July 2026 - GOV.UK Cookies on GOV.UK We use some essential cookies to make this website work. We’d like to set additional cookies to understand how you use GOV.UK, remember your settings and improve government services. We also use cookies set by other sites to help us deliver content from their services. You have accepted additional cookies. You can change your cookie settings at any time. You have rejected additional cookies. You can change your cookie settings at any time. Accept additional cookies Reject additional cookies View cookies Hide cookie message Skip to main content GOV.UK Navigation menu Menu Menu Services and information Benefits Births, death, marriages and care Business and self-employed Childcare and parenting Citizenship and living in the UK Crime, justice and the law Disabled people Driving and transport Education and learning Employing people Environment and countryside Housing and local services Money and tax Passports, travel and…",
       "source_observation": {
         "ec_watch_pages:title": "3271c6eee389d94a62c7187de47f8a228e5cee977af2825b3f47c0c48d913add",
@@ -723,7 +899,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-08T19:07:04Z",
-      "last_seen": "2026-12-10T03:45:41Z",
+      "last_seen": "2026-12-10T07:56:47Z",
       "source_excerpt": "The Commission hereby gives notice of the scheduling of expedited reviews pursuant to the Tariff Act of 1930 (\"the Act\") to determine whether revocation of the antidumping and countervailing duty orders on certain seamless carbon and alloy steel standard, line, and pressure pipe from China would be likely to lead to continuation or recurrence of material injury within a reasonably foreseeable time.",
       "source_observation": {
         "federal_register:title": "f9044a0e99a89cb04933ac5c52388f095e2eea28fa37cf048017974a6f066c1b",
@@ -2102,7 +2278,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-04T15:24:05Z",
-      "last_seen": "2026-12-10T03:45:41Z",
+      "last_seen": "2026-12-10T07:56:47Z",
       "source_excerpt": "The U.S. Department of Commerce (Commerce) finds that revocation of the countervailing duty (CVD) order on seamless carbon and alloy steel standard, line and pressure pipe (seamless pipe) from the People's Republic of China (China) would be likely to lead to continuation or recurrence of countervailable subsidies at the levels indicated in the \"Final Results of Sunset Review\" section of this notice.",
       "source_observation": {
         "federal_register:title": "6726b3417b02ab8f374c881b17303122fd306c739f9cf34ac7dd6fd8529d7668",
@@ -2160,7 +2336,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-04T15:24:05Z",
-      "last_seen": "2026-12-10T03:45:41Z",
+      "last_seen": "2026-12-10T07:56:47Z",
       "source_excerpt": "The U.S. Department of Commerce (Commerce) finds that revocation of the antidumping duty (AD) order on seamless carbon and alloy steel standard, line, and pressure pipe (seamless pipe) from the People's Republic of China (China) would be likely to lead to continuation or recurrence of dumping, at the levels indicated in the \"Final Results of Sunset Review\" section of this notice.",
       "source_observation": {
         "federal_register:title": "68216b9b4737c6bd24f5d3fef56522613eb20b4bdaccf8d0d7aa66c2529e1a91",
@@ -2218,7 +2394,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-04T15:24:05Z",
-      "last_seen": "2026-12-10T03:45:41Z",
+      "last_seen": "2026-12-10T07:56:47Z",
       "source_excerpt": "The U.S. Department of Commerce (Commerce) preliminarily determines that producers/exporters subject to this review made sales of subject merchandise at less than normal value (NV) during the period of review (POR), December 1, 2024, through November 30, 2025. Interested parties are invited to comment on these preliminary results of review.",
       "source_observation": {
         "federal_register:title": "10b2ec0ba3560b19d271a4ab864ea96c8cec8cd0d1ec920edf09afa92dbdf55c",
@@ -2269,7 +2445,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-04T15:24:05Z",
-      "last_seen": "2026-12-10T03:45:41Z",
+      "last_seen": "2026-12-10T07:56:47Z",
       "source_excerpt": "The U.S. Department of Commerce (Commerce) preliminarily finds that certain hot-rolled steel flat products (hot-rolled steel) from the Republic of Korea (Korea) were sold in the United States at less than normal value during the period of review (POR) October 1, 2024, through September 30, 2025. In addition, Commerce is rescinding the review, in part, with respect to 45 companies that had no entries of subject merchandise during the POR. Interested parties are invited to comment on these preliminary results of review.",
       "source_observation": {
         "federal_register:title": "148ee91bbaa637d4d45c7ceb1b197afb77c06e9fc1647e209e73d4715ca0d7bb",
@@ -2319,7 +2495,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-04T15:24:05Z",
-      "last_seen": "2026-12-10T03:45:41Z",
+      "last_seen": "2026-12-10T07:56:47Z",
       "source_excerpt": "The U.S. Department of Commerce (Commerce) preliminarily finds that subject merchandise was not sold at less than normal value during the period of review (POR) September 1, 2024, through August 31, 2025. Interested parties are invited to comment on these preliminary results of review.",
       "source_observation": {
         "federal_register:title": "9ca7d0a43ead1cc112f63e0e190d464224ceb045bfaf158c8dcee97c29bd3d41",
@@ -2377,7 +2553,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-04T15:24:05Z",
-      "last_seen": "2026-12-10T03:45:41Z",
+      "last_seen": "2026-12-10T07:56:47Z",
       "source_excerpt": "The U.S. Department of Commerce (Commerce) preliminarily determines that producers and/or exporters subject to this review made sales of subject merchandise at less than normal value (NV) during the period of review (POR), October 1, 2024, through September 30, 2025. In addition, we are rescinding this review with respect to Cetus Engineering Private Limited (Cetus) and Jai Auto Pvt. Ltd. (Jai Auto). Interested parties are invited to comment on these preliminary results of review.",
       "source_observation": {
         "federal_register:title": "8cc377953b544d380e5e1f36963ea10777250bb7027c146ae23afa284776a299",
@@ -2460,233 +2636,6 @@
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
       }
-    },
-    {
-      "id": "ac95d5ba13c7d09754fe-2026-12-03",
-      "title_zh": "从钢铁到制造业：欧盟碳关税规则正在改变中国企业的出口竞争逻辑",
-      "title_en": "从钢铁到制造业：欧盟碳关税规则正在改变中国企业的出口竞争逻辑",
-      "title_original": "从钢铁到制造业：欧盟碳关税规则正在改变中国企业的出口竞争逻辑",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qMTZmZnpzQllqVU5ibjZueUl5VVMtbDBuLW5FZzJWTU1WRWg5V2xsQW9LbHVXcGwtUlFxNlJrb3JLTVFEakJzZEF3dnJKaXM3ZjB4VHpuMVhaQ3c?oc=5",
-      "published_at": "2026-12-03T07:28:29Z",
-      "source_published_date": "2026-12-03",
-      "source": {
-        "id": "rss",
-        "name": "风闻",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "市场与产能",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "zh",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-03T08:19:24Z",
-      "last_seen": "2026-12-05T15:57:04Z",
-      "source_excerpt": "从钢铁到制造业：欧盟碳关税规则正在改变中国企业的出口竞争逻辑 风闻",
-      "review_disposition": "blocked",
-      "review_note_zh": "队列仅提供评论性标题，精确标题及来源检索未取得可读原文。可能涉及CBAM扩围及出口竞争，但无法判断是否含新可执行信息。",
-      "review_note_en": "",
-      "review_attempted_at": "2026-12-03T15:29:44Z",
-      "retry_after": "2026-12-10T15:29:44.000Z",
-      "retry_policy": "scheduled",
-      "review_evidence_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qMTZmZnpzQllqVU5ibjZueUl5VVMtbDBuLW5FZzJWTU1WRWg5V2xsQW9LbHVXcGwtUlFxNlJrb3JLTVFEakJzZEF3dnJKaXM3ZjB4VHpuMVhaQ3c?oc=5",
-      "review_coverage": "仅核对RSS标题与此前EU政治协议；未取得风闻全文，不判作已核验或重复。"
-    },
-    {
-      "id": "0a9e953f19d0359ee47f",
-      "title_zh": "韩国对华碳钢及合金钢棒材临时反倾销税已生效：25.08%—27.96%",
-      "title_en": "South Korea applies provisional antidumping duties of 25.08–27.96% on Chinese steel bars",
-      "title_original": "South Korea imposes four-month provisional AD duties on China’s steel bars",
-      "summary_zh": "韩国财政经济部2026-118号公告12月1日生效，计划征收至2027-03-31（4个月）。5月7日立案，10月6日贸易委员会提交预调查结论，11月13日行政预告征询意见（11月23日截止），此次由拟议转为实施。范围为轧制或锻造铁、碳钢及非不锈合金钢棒材，不论钢种、截面、尺寸、热处理、表面或冷热加工；排除肋纹/凹槽等轧后扭转品、钢筋、型钢、中空钻杆。HSK：7214.10.0000、7214.30.0000、7214.91.0000、7214.99.1000、7214.99.9000、7215.10.0000、7215.50.0000、7215.90.0000、7228.10.0000、7228.20.0000、7228.30.1000、7228.30.9000、7228.40.1000、7228.40.9000、7228.50.0000、7228.60.9000。最终公告原文税率表为图片、搜索文本未展开；政府预告及最终公告公开转录列江苏永钢集团及关联企业25.08%、大冶特钢及关联企业27.96%、其他27.33%，韩国行业媒体确认最终税率区间25.08%—27.96%。",
-      "summary_en": "Ministry of Finance and Economy Notice 2026-118 took effect 1 December for a planned four months through 31 March 2027. The investigation began 7 May, KTC submitted its preliminary findings 6 October and November's consultation closed 23 November; the proposed provisional measure is now in force. Scope covers rolled or forged iron, carbon and non-stainless alloy steel bars regardless of grade, cross-section, size, heat/surface treatment or hot/cold working. Exclusions include ribbed/grooved products twisted after rolling, rebar, structural sections and hollow drill rods. Sixteen HSK subheadings are listed under 7214, 7215 and 7228 (see Korean notice). The official final notice's rate table is not exposed as text; the official proposal and a published transcription of the final notice list Jiangsu Yonggang and affiliates 25.08%, Daye Special Steel and affiliates 27.96%, other suppliers 27.33%. Korean industry reporting confirms the final range 25.08–27.96%.",
-      "impact_zh": "12月1日起韩国客户即需按适用临时税核算到岸成本。查验在途及新订单实际进口日期、HSK、产品工艺、合同税费责任和生产/出口商；如为江苏永钢、大冶或关联贸易商请进口商依据公告原表及海关指令确认适用率。不要把螺纹钢、型钢及不锈钢自动列入本案，也不要仅凭税号作范围判断。已关单前后分别核对。",
-      "impact_en": "Korean buyers must account for applicable provisional duties on affected entries from 1 December. Check entry date, HSK, fabrication, contractual duty liability and producer/exporter for shipments and new offers. For Yonggang, Daye or affiliated traders, ask importers to verify rates against the official table and customs instructions. Do not automatically include rebar, structural sections or stainless steel; description controls alongside codes.",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWll3MWdUN2xzakJ6dEdacFhjUXllZldaZjRwRjF4SXIzcjV3bUlnU0ZKRXBwNWdnTmo0bk9rQlp4S0tjR2xzRFZfQl9jV0VDWWIxNXVnRHJTQWV5dmhiRzFkRS00dG9TTG9nM0FpYTROd0hMRXRJWXRJb3VySU52QjY5TGtUSHpGTmhsRktUdHE2N2hPZ2NEQjMwMk9iSDRtLUxhNjNyMnI?oc=5",
-      "published_at": "2026-12-03T03:53:52Z",
-      "source_published_date": "2026-12-03",
-      "source": {
-        "id": "rss",
-        "name": "Yieh Corp.",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "贸易救济",
-      "status": "官方生效公告核验／企业税率表待核",
-      "importance": "高",
-      "products": [],
-      "products_en": [],
-      "tags": [
-        "韩国",
-        "中国",
-        "棒材",
-        "合金钢",
-        "反倾销",
-        "临时措施"
-      ],
-      "tags_en": [
-        "South Korea",
-        "China",
-        "steel bars",
-        "alloy steel",
-        "anti-dumping",
-        "provisional duties"
-      ],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "complete",
-      "first_seen": "2026-12-03T08:19:24Z",
-      "last_seen": "2026-12-06T00:36:40Z",
-      "source_excerpt": "South Korea imposes four-month provisional AD duties on China’s steel bars Yieh Corp.",
-      "machine_translation": {
-        "title_zh": "韩国对中国钢条征收四个月的临时反倾销税",
-        "excerpt_zh": "韩国对中国的钢条Yieh公司征收四个月的临时反倾销税。",
-        "fingerprint": "76be04b11e48d753c1361520871afaec2fb5b9796e4bd4e2e451874faae3577a",
-        "model": "Helsinki-NLP/opus-mt-en-zh",
-        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
-        "translated_at": "2026-12-03T08:20:37Z"
-      },
-      "follow_up": "韩国在途及未锁价订单优先确认生产出口商税率，复查官方原表及附件。",
-      "evidence_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000288738&listShowYn=Y&lsCoDbY=N&menuId=5&subMenuId=45&tabMenuId=203&tabMenuIdx=1",
-      "coverage": "韩国国家法令信息中心第2026-118号公告检索原文确认范围、排除、16个税号和生效期间；财政经济部公示列表 https://mofe.go.kr/lw/denm/TbDenmList.do?bbsId=MOSFBBS_000000000120 确认发布。官方预告 https://www.mofe.go.kr/lw/lap/detailTbPrvntcView.do?bbsId=MOSFBBS_000000000056&menuNo=7050300&searchNttId1=MOSF_000000000079905 及正式公告转录 https://www.bidpro.co.kr/n3_doc/rulenew/proboard_view.asp?ggubun=00&keyfield=&keyword=&num=848870&pageno=1 支持企业税率；正式法律页面税率图片和预调查报告附件未能直接读出，逐企业及关联方适用仍待官方原表核对。",
-      "review_method": "source_checked",
-      "reviewed_at": "2026-12-03T15:29:44Z",
-      "related_sources": [
-        {
-          "name": "SteelRadar",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZmJmTHFER2FLNHQ4MDltd1pxSFBQSnYxanJ3aUxJVWh0Qzcwdk9hSGdISDkwczVEYi1LMUwtbXdpZkxvZllFYnFNeGRjMG1KZmJvSzVBR1hSNDhMcUVoSldEREdxMnNVc3FXN3ItWlpYVFpaYmJUQmxIWmhDWkdfcjAtR2pkSlBaYkNqN2RYeG03ZW9hZ3RuSUdWV0h0a2plWXVsa0NDUVVXcXZoVzJTazJYbw?oc=5"
-        }
-      ],
-      "source_translation": {
-        "title_zh": "韩国对中国棒材征收四个月临时反倾销税",
-        "translated_at": "2026-12-03T15:29:44Z",
-        "method": "editor_translation",
-        "coverage": "标题翻译，不代表全文核验"
-      }
-    },
-    {
-      "id": "76500fb0a9f95319ad7f",
-      "title_zh": "中钢协支持商务部CBAM征询：行业测算默认值显著高于部分实际排放",
-      "title_en": "CISA supports China's CBAM consultation, citing large gaps in default versus actual emissions",
-      "title_original": "中钢协：坚定支持商务部就欧盟CBAM及其扩围对华影响公开征求意见",
-      "summary_zh": "中钢协12月2日发布声明支持商务部第66号公告，拟动员会员提交实际影响。协会引述中国钢铁全产业链EPD平台测算，几类基础产品欧盟默认值约为企业实际值两倍，个别细分差距更大；并认为默认值附加递增及不区分工艺将抬升合规成本。其引用180个下游分类的估算口径称2025年对欧相关产品涉钢量约500万吨，按默认值对应约2000万吨排放；这属于机构估计，非欧盟逐票核定结果。12月1日欧盟理事会明确临时政治协议拟纳入417项下游商品，两个分类口径不可直接等同；正式范围以最终法规附件为准。",
-      "summary_en": "On 2 December CISA supported MOFCOM Announcement 66 and said it would mobilise members to submit evidence. CISA cited the steel industry's EPD platform's estimates that EU defaults for several basic products are approximately twice actual company emissions, with larger gaps in some segments. It argued mark-ups and insufficient production-route differentiation raise costs. Using an earlier 180 downstream-category basis, it estimates 2025 exports to the EU incorporated about 5 million tonnes of steel and would represent about 20 million tonnes of emissions under defaults. These are industry estimates, not assessed shipment emissions. The EU Council's 1 December provisional political agreement refers to 417 downstream goods; the classifications are not interchangeable and the final annex will govern.",
-      "impact_zh": "向钢厂和下游客户按CN税号、工艺路线、批次及核查条件收集可追溯排放数据，比较默认与可核查实际排放成本，并于12月31日前向商务部提交具体案例。既有欧盟进口仍依现行CBAM规则申报，不把协会测算作统一报价参数或已获豁免。",
-      "impact_en": "Collect traceable data by CN code, process route and batch, compare verified versus default emissions costs, and provide concrete cases to MOFCOM by 31 December. Continue existing EU CBAM declarations under applicable rules; do not use association estimates as universal quotation inputs or assume exemptions.",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UQjB5dWRvaWRHLXFTeHNmZ2lyRnA5cHU0M2k0cTRuQmpPUzU0MGRIYjNxWkZ6QkoxcUN5NFFRSHYtNDdCREVuQXd1NVNaQ09IOUsxNUozbUVMLWV3QklhTkpRWlQ?oc=5",
-      "published_at": "2026-12-03T02:50:45Z",
-      "source_published_date": "2026-12-03",
-      "source": {
-        "id": "rss",
-        "name": "中国煤炭资源网",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "碳与环保",
-      "status": "协会声明转载核验／机构测算",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [
-        "中钢协",
-        "欧盟",
-        "CBAM",
-        "默认值",
-        "EPD"
-      ],
-      "tags_en": [
-        "CISA",
-        "EU",
-        "CBAM",
-        "default values",
-        "EPD"
-      ],
-      "language": "zh",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "complete",
-      "first_seen": "2026-12-03T08:19:24Z",
-      "last_seen": "2026-12-05T15:57:04Z",
-      "source_excerpt": "中钢协：坚定支持商务部就欧盟CBAM及其扩围对华影响公开征求意见 中国煤炭资源网",
-      "follow_up": "对具体产品以可核查实际排放和正式法规税号、核算规则为准。",
-      "evidence_url": "https://news.mysteel.com/a/26120218/3F23B3E966E33F5F.html",
-      "coverage": "核对Mysteel明确标注来源为中国钢铁工业协会的12月2日声明全文检索文本及《中国日报》 https://www.chinadaily.com.cn/a/202612/02/WS6b103ebae4b03ebf8519ff17.html ，另核对商务部公告 https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_886fbbd244e54f75a330220a8dfb5a2e.html 与12月1日欧盟理事会临时协议主条；协会官网原文入口未找到，未核平台底表或180分类映射。",
-      "review_method": "source_checked",
-      "reviewed_at": "2026-12-03T15:29:44Z",
-      "related_sources": [
-        {
-          "name": "China Daily",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1IWXF0NERpZEx2cnRCaFF3WXdkRnRDTy1vRXRkUXA5LVdHajV2c3oyeDEwUmhKZVozUHNjMmlxWFRZVmEzRmJONVFySEZJTlVwWWhSVXRKeXFYUnVtYUZ2bmxHamtKRGZnU19qTFpHeXJhMHVCendXakpSV3dCZw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "4381d73754eab396fa33",
-      "title_zh": "河北11月钢铁PMI降至43.5%，出口订单指数54.8%持平",
-      "title_en": "Hebei November steel PMI falls to 43.5%; export order index unchanged at 54.8%",
-      "title_original": "11月河北省钢铁行业PMI继续处于荣枯线以下",
-      "summary_zh": "河北省冶金行业协会12月1日公布11月PMI 43.5%，环比降0.2个百分点；新订单36.6%（升2.4点），产出41.5%（降4.8点），成品库存48.7%（降1.3点），新出口订单54.8%（持平）。协会调查显示板材订单好于建材，出口以锁定原有订单、按需排产为主；PMI为扩散指数而非产量、订单吨位或出口增速。",
-      "summary_en": "Hebei's metallurgical industry association released November PMI of 43.5 on 1 December, down 0.2 points; new orders 36.6 (+2.4 points), output 41.5 (-4.8), finished stocks 48.7 (-1.3), export orders 54.8 (unchanged). Survey comments indicate flat steel orders outperform construction steel, with exporters focusing on booked orders and production to demand. PMIs are diffusion indices, not volumes or export growth rates.",
-      "impact_zh": "河北建筑钢材需求偏弱而出口订单相对稳定，报价应关注唐山及河北实际钢坯、板材出厂价、检修和可交货期；不能仅按PMI推定出口普遍降价。对海外锁价订单确认钢厂排产，关注板材与建材差异。",
-      "impact_en": "Weak construction demand and relatively stable export orders warrant monitoring actual Tangshan/Hebei mill prices, maintenance and delivery windows. Do not infer broad export price cuts from PMI alone. Confirm production schedules for booked export orders and differentiate flats from long construction steel.",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlT2VpNk5mb2UyaU1JT2V2bzZRVWNjaG0yYk1pWHBnR1Jta0xOMk5abVJ1U3EyY1hTekxuM0VEajRuZ003LTJEZHFTN1NTUWgzQVVSZFFsX3VSeGx3Qng2N1o1bFk?oc=5",
-      "published_at": "2026-12-03T00:58:34Z",
-      "source_published_date": "2026-12-03",
-      "source": {
-        "id": "rss",
-        "name": "中国煤炭资源网",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "市场与产能",
-      "status": "协会调查数据核验",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [
-        "河北",
-        "钢铁PMI",
-        "板材",
-        "建材",
-        "出口订单"
-      ],
-      "tags_en": [
-        "Hebei",
-        "steel PMI",
-        "flat steel",
-        "construction steel",
-        "export orders"
-      ],
-      "language": "zh",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "complete",
-      "first_seen": "2026-12-03T08:19:24Z",
-      "last_seen": "2026-12-03T20:00:09Z",
-      "source_excerpt": "11月河北省钢铁行业PMI继续处于荣枯线以下 中国煤炭资源网",
-      "follow_up": "跟踪下期PMI、出厂价和排产。",
-      "evidence_url": "https://economy.hebccw.cn/system/2026/12/01/102249513.shtml",
-      "coverage": "核对长城网冀云通讯员转述河北省冶金行业协会发布数据及Mysteel PMI调查 https://gc.mysteel.com/a/26120117/105D87ED2D54A2FD.html 公开检索文本。未取得协会底层问卷；数据为协会调查。",
-      "review_method": "source_checked",
-      "reviewed_at": "2026-12-03T15:29:44Z"
     }
   ]
 }

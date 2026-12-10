@@ -1,17 +1,181 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T03:45:41Z",
-  "pending_count": 31,
-  "actionable_count": 11,
+  "generated_at": "2026-12-10T07:56:47Z",
+  "pending_count": 36,
+  "actionable_count": 16,
   "blocked_count": 20,
   "items": [
+    {
+      "id": "f5835c4212e9a08fa982",
+      "url": "https://federalregister.gov/documents/2026/12/10/2026-25119/certain-steel-racks-and-parts-thereof-from-the-peoples-republic-of-china-preliminary-results-and",
+      "published_at": "2026-12-10T00:00:00Z",
+      "title_original": "Certain Steel Racks and Parts Thereof From the People's Republic of China: Preliminary Results and Intent To Rescind, in Part, of Countervailing Duty Administrative Review; 2024",
+      "first_seen": "2026-12-10T07:56:47Z",
+      "last_seen": "2026-12-10T07:56:47Z",
+      "source": {
+        "id": "federal_register",
+        "name": "U.S. Federal Register / 美国联邦公报",
+        "kind": "official-notice",
+        "official": true
+      },
+      "category": "贸易救济",
+      "importance": "中",
+      "priority_signal": {
+        "zh": "贸易救济程序 · 待核对",
+        "en": "Trade-remedy procedure · review needed"
+      },
+      "translation_state": "pending",
+      "published_date": "2026-12-10",
+      "source_excerpt": "The U.S. Department of Commerce (Commerce) preliminarily determines that countervailable subsidies were provided to exporters of certain steel racks and parts thereof (steel racks) from the People's Republic of China (China). The period of review (POR) is January 1, 2024, through December 31, 2024. Further, Commerce intends to rescind this review with respect to 33 companies. Interested parties are invited to comment on these preliminary results.",
+      "needs_translation": true,
+      "title_zh": "Certain Steel Racks and Parts Thereof From the People's Republic of China: Preliminary Results and Intent To Rescind, in Part, of Countervailing Duty Administrative Review; 2024",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "9f61a66fe7094d51",
+      "related_reviews": [
+        {
+          "url": "https://federalregister.gov/documents/2026/09/15/2026-18791/certain-steel-racks-and-parts-thereof-from-the-peoples-republic-of-china-final-results-and",
+          "published_at": "2026-09-15T00:00:00Z",
+          "title_zh": "美国钢制货架复审终裁：Nova及JISE为10.34%，Urgo适用全国实体税率",
+          "evidence_url": "https://federalregister.gov/documents/2026/09/15/2026-18791/certain-steel-racks-and-parts-thereof-from-the-peoples-republic-of-china-final-results-and"
+        },
+        {
+          "url": "https://federalregister.gov/documents/2026/11/04/2026-22526/certain-steel-nails-from-the-peoples-republic-of-china-preliminary-results-and-rescission-in-part-of",
+          "published_at": "2026-11-04T00:00:00Z",
+          "title_zh": "美国对华钢钉2024—2025年度反倾销复审初裁：悦达9.27%，9家企业终止复审",
+          "evidence_url": "https://public-inspection.federalregister.gov/2026-22526.pdf"
+        }
+      ]
+    },
+    {
+      "id": "a15228253c749228689c",
+      "url": "https://federalregister.gov/documents/2026/12/10/2026-25114/certain-brake-drums-from-the-peoples-republic-of-china-final-affirmative-determination-of",
+      "published_at": "2026-12-10T00:00:00Z",
+      "title_original": "Certain Brake Drums From the People's Republic of China: Final Affirmative Determination of Circumvention of the Antidumping Duty and Countervailing Duty Orders",
+      "first_seen": "2026-12-10T07:56:47Z",
+      "last_seen": "2026-12-10T07:56:47Z",
+      "source": {
+        "id": "federal_register",
+        "name": "U.S. Federal Register / 美国联邦公报",
+        "kind": "official-notice",
+        "official": true
+      },
+      "category": "贸易救济",
+      "importance": "中",
+      "priority_signal": {
+        "zh": "贸易救济程序 · 待核对",
+        "en": "Trade-remedy procedure · review needed"
+      },
+      "translation_state": "pending",
+      "published_date": "2026-12-10",
+      "source_excerpt": "The U.S. Department of Commerce (Commerce) determines that imports of compacted graphite iron (CGI) brake drums from the People's Republic of China (China) constitute later-developed merchandise that is circumventing the antidumping duty (AD) and countervailing duty (CVD) orders on certain brake drums (brake drums) from China.",
+      "needs_translation": true,
+      "title_zh": "Certain Brake Drums From the People's Republic of China: Final Affirmative Determination of Circumvention of the Antidumping Duty and Countervailing Duty Orders",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "2a7782b8fda838a9",
+      "related_reviews": [
+        {
+          "url": "https://federalregister.gov/documents/2026/09/22/2026-19372/certain-brake-drums-from-the-peoples-republic-of-china-preliminary-affirmative-determination-of",
+          "published_at": "2026-09-22T00:00:00Z",
+          "title_zh": "美国初裁中国球墨铸铁制动鼓规避双反令，追溯至2026年1月27日",
+          "evidence_url": null
+        },
+        {
+          "url": "https://federalregister.gov/documents/2026/12/02/2026-24377/certain-steel-wheels-from-the-peoples-republic-of-china-preliminary-affirmative-determination-of",
+          "published_at": "2026-12-02T00:00:00Z",
+          "title_zh": "美国初裁认定泰国使用中国热轧钢生产的涉案车轮构成规避，保证金追溯至3月19日",
+          "evidence_url": "https://public-inspection.federalregister.gov/2026-24377.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "id": "5d1df3625869cbc92aae",
+      "url": "https://federalregister.gov/documents/2026/12/10/2026-25113/certain-cold-rolled-steel-flat-products-from-the-republic-of-korea-preliminary-results-and",
+      "published_at": "2026-12-10T00:00:00Z",
+      "title_original": "Certain Cold-Rolled Steel Flat Products From the Republic of Korea: Preliminary Results and Rescission, in Part, of Antidumping Administrative Review; 2024-2025",
+      "first_seen": "2026-12-10T07:56:47Z",
+      "last_seen": "2026-12-10T07:56:47Z",
+      "source": {
+        "id": "federal_register",
+        "name": "U.S. Federal Register / 美国联邦公报",
+        "kind": "official-notice",
+        "official": true
+      },
+      "category": "贸易救济",
+      "importance": "中",
+      "priority_signal": {
+        "zh": "贸易救济程序 · 待核对",
+        "en": "Trade-remedy procedure · review needed"
+      },
+      "translation_state": "pending",
+      "published_date": "2026-12-10",
+      "source_excerpt": "The U.S. Department of Commerce (Commerce) preliminarily determines that producers/exporters subject to this review did not make sales of subject merchandise at less than normal value (NV) during the period of review (POR), September 1, 2024, through August 31, 2025. In addition, Commerce is rescinding the review with respect to 35 companies. Interested parties are invited to comment on these preliminary results of review.",
+      "needs_translation": true,
+      "title_zh": "Certain Cold-Rolled Steel Flat Products From the Republic of Korea: Preliminary Results and Rescission, in Part, of Antidumping Administrative Review; 2024-2025",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "9d9f2f5f6324a311",
+      "related_reviews": [
+        {
+          "url": "https://federalregister.gov/documents/2026/12/04/2026-24664/certain-hot-rolled-steel-flat-products-from-the-republic-of-korea-preliminary-results-and-rescission",
+          "published_at": "2026-12-04T00:00:00Z",
+          "title_zh": "美国韩国热轧扁平钢材复审初裁：现代制铁2.95%、浦项合并实体1.95%",
+          "evidence_url": "https://public-inspection.federalregister.gov/2026-24664.pdf"
+        },
+        {
+          "url": "https://federalregister.gov/documents/2026/11/23/2026-23802/certain-cold-rolled-steel-flat-products-from-the-republic-of-korea-preliminary-results-and",
+          "published_at": "2026-11-23T00:00:00Z",
+          "title_zh": "美国对韩国冷轧板2024年度反补贴复审初裁：现代制铁0.66%，浦项1.10%",
+          "evidence_url": "https://www.federalregister.gov/d/2026-23802"
+        }
+      ]
+    },
+    {
+      "id": "a856339b0e4711a62011",
+      "url": "https://federalregister.gov/documents/2026/12/10/2026-25015/carbon-and-alloy-steel-cut-to-length-plate-from-the-republic-of-korea-final-results-of-antidumping",
+      "published_at": "2026-12-10T00:00:00Z",
+      "title_original": "Carbon and Alloy Steel Cut-to-Length Plate From the Republic of Korea: Final Results of Antidumping Duty Administrative Review; 2024-2025",
+      "first_seen": "2026-12-10T07:56:47Z",
+      "last_seen": "2026-12-10T07:56:47Z",
+      "source": {
+        "id": "federal_register",
+        "name": "U.S. Federal Register / 美国联邦公报",
+        "kind": "official-notice",
+        "official": true
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "priority_signal": {
+        "zh": "贸易救济程序 · 待核对",
+        "en": "Trade-remedy procedure · review needed"
+      },
+      "translation_state": "pending",
+      "published_date": "2026-12-10",
+      "source_excerpt": "The U.S. Department of Commerce (Commerce) determines that POSCO, POSCO International Corporation, POSCO Mobility Solution, Taechang Steel Co., Ltd. and Winsteel Co., Ltd. (collectively, the POSCO single entity), the sole exporter subject to this administrative review, made sales of certain carbon and alloy steel cut-to-length plate (CTL plate) from the Republic of Korea (Korea) at less than normal value during the period of review (POR) May 1, 2024, through April 30, 2025.",
+      "needs_translation": true,
+      "title_zh": "Carbon and Alloy Steel Cut-to-Length Plate From the Republic of Korea: Final Results of Antidumping Duty Administrative Review; 2024-2025",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "0f1251609b1410ad",
+      "related_reviews": [
+        {
+          "url": "https://federalregister.gov/documents/2026/11/30/2026-24179/certain-carbon-and-alloy-steel-cut-to-length-plate-from-the-federal-republic-of-germany-final",
+          "published_at": "2026-11-30T00:00:00Z",
+          "title_zh": "美国德国定尺中厚板反倾销复审终裁，迪林根维持0.00%",
+          "evidence_url": "https://public-inspection.federalregister.gov/2026-24179.pdf"
+        },
+        {
+          "url": "https://federalregister.gov/documents/2026/11/20/2026-23623/certain-carbon-and-alloy-steel-cut-to-length-plate-from-france-final-results-of-antidumping-duty",
+          "published_at": "2026-11-20T00:00:00Z",
+          "title_zh": "美国对法国碳钢及合金钢定尺中厚板反倾销行政复审（2024—2025年）终裁结果",
+          "evidence_url": "https://federalregister.gov/documents/2026/11/20/2026-23623/certain-carbon-and-alloy-steel-cut-to-length-plate-from-france-final-results-of-antidumping-duty"
+        }
+      ]
+    },
     {
       "id": "073a77450327b18b41b2",
       "url": "https://gov.uk/guidance/imported-carbon-border-adjustment-cbam-goods-that-may-not-contribute-towards-the-registration-threshold",
       "published_at": "2026-12-09T00:00:00Z",
       "title_original": "Imported Carbon Border Adjustment (CBAM) goods that may not contribute towards the registration threshold",
       "first_seen": "2026-07-22T09:30:52Z",
-      "last_seen": "2026-12-10T03:45:41Z",
+      "last_seen": "2026-12-10T07:56:47Z",
       "source": {
         "id": "govuk",
         "name": "GOV.UK / 英国政府",
@@ -47,12 +211,50 @@
       ]
     },
     {
+      "id": "44116c2e9f27e21099d6",
+      "url": "https://gov.uk/government/collections/check-if-youll-need-to-register-for-carbon-border-adjustment-mechanism-cbam",
+      "published_at": "2026-11-10T00:00:00Z",
+      "title_original": "Check if you’ll need to register for Carbon Border Adjustment Mechanism (CBAM)",
+      "first_seen": "2026-12-10T07:56:47Z",
+      "last_seen": "2026-12-10T07:56:47Z",
+      "source": {
+        "id": "govuk",
+        "name": "GOV.UK / 英国政府",
+        "kind": "official-notice",
+        "official": true
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "source_revision": "97aedfca1c0ff04e",
+      "published_date": "2026-11-10",
+      "source_excerpt": "Find out if you need to register for CBAM when you import selected CBAM goods from the aluminium, cement, fertiliser, hydrogen, iron and steel sectors from 1 January 2027.",
+      "needs_translation": true,
+      "title_zh": "Check if you’ll need to register for Carbon Border Adjustment Mechanism (CBAM)",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "bf287af6385db4e1",
+      "related_reviews": [
+        {
+          "url": "https://gov.uk/guidance/responsibilities-if-you-accredit-verifiers-for-carbon-border-adjustment-mechanism-cbam-goods",
+          "published_at": "2026-10-16T00:00:00Z",
+          "title_zh": "英国公布CBAM认可机构条件，要求公开英文核查机构名单和证书",
+          "evidence_url": "https://gov.uk/guidance/responsibilities-if-you-accredit-verifiers-for-carbon-border-adjustment-mechanism-cbam-goods"
+        },
+        {
+          "url": "https://gov.uk/government/publications/check-the-default-values-for-the-carbon-border-adjustment-mechanism-cbam",
+          "published_at": "2026-10-16T00:00:00Z",
+          "title_zh": "英国钢铁CBAM默认值按8位编码适用，已用默认值申报后不能改填实际值",
+          "evidence_url": "https://www.gov.uk/government/publications/check-the-default-values-for-the-carbon-border-adjustment-mechanism-cbam/iron-and-steel-default-values"
+        }
+      ]
+    },
+    {
       "id": "466cf7083d636a517a0d",
       "url": "https://policy.trade.ec.europa.eu/consultations/monitoring-functioning-new-eu-steel-regulation_en",
       "published_at": "2026-09-28T00:00:00Z",
       "title_original": "Monitoring the functioning of the new EU Steel Regulation",
       "first_seen": "2026-12-10T03:45:41Z",
-      "last_seen": "2026-12-10T03:45:41Z",
+      "last_seen": "2026-12-10T07:56:47Z",
       "source": {
         "id": "ec_watch_pages",
         "name": "DG TRADE · Steel consultations",
@@ -986,5 +1188,5 @@
   ],
   "retry_due_count": 2,
   "next_retry_at": "2026-12-10T08:05:34Z",
-  "work_fingerprint": "a56b9bd26b64c8670fdb"
+  "work_fingerprint": "009a4173a964f784c91f"
 }
