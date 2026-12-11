@@ -1,144 +1,10 @@
 {
   "schema_version": 2,
   "generated_at": "2026-12-11T09:27:41Z",
-  "pending_count": 26,
-  "actionable_count": 5,
+  "pending_count": 21,
+  "actionable_count": 0,
   "blocked_count": 21,
-  "items": [
-    {
-      "id": "bca5f5d2cfe776248f9b",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94MXkzb0pqZ3UxU3AxVldmcHZqSUxsN3F1dlFNb3BvQ2ZOcXYxdVNZdnYwMlNJRXlVVHpUWHd1R2ZoWk5JbUVzem1MbHUtdmVQQjBPQ1Y1bXhRel8zdXp1RDN2bG4?oc=5",
-      "published_at": "2026-12-11T07:20:51Z",
-      "title_original": "一周钢铁业要闻回顾（2026.12.11）",
-      "first_seen": "2026-12-11T09:27:41Z",
-      "last_seen": "2026-12-11T09:27:41Z",
-      "source": {
-        "id": "rss",
-        "name": "中国煤炭资源网",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-11",
-      "source_excerpt": "一周钢铁业要闻回顾（2026.12.11） 中国煤炭资源网",
-      "needs_translation": false,
-      "title_zh": "一周钢铁业要闻回顾（2026.12.11）",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "af9c80a0042ec6a3",
-      "related_reviews": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UUzE0T2hYQ2thQU85QUcwNnJpWjVLc2hkbXdmTkhWUkdqb1JVNWNwZmVQeTh3eElJWkRyY3EtMnFKR2ZjcWw4LVFseFdvOEhxTVBWYnEzLTZTclNTZDRJTTNwZWU?oc=5",
-          "published_at": "2026-12-04T08:34:48Z",
-          "title_zh": "印度塔塔钢铁取消向APL Apollo转让管材和彩涂业务，维持1550万吨合计产能目标",
-          "evidence_url": "https://www.tatasteel.com/newsroom/press-releases/india/2026/tata-steel-revises-transaction-terms-for-apl-apollo-tubes-while-remaining-committed-to-building-an-indian-downstream-powerhouse/"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wMWotallSaEZNbmlsT3pOalBmSHg1dlhjWnFUYjBYQlVzcnpnWWRnV0JQb2pld0hrcHE5N1FUU1pINmhiOWthUDBCR1pZVGJNOXVxQzJobk03QVlYaVNDbGs0dkk?oc=5",
-          "published_at": "2026-11-27T08:18:55Z",
-          "title_zh": "钢铁周报补充核验：许昌新增铁矿资源，巴西矿业投资仍属计划",
-          "evidence_url": "https://xuchang.gov.cn/ywdt/001005/20261129/d9fb8157-7b7c-495e-a120-94b5ce23e109.html"
-        }
-      ]
-    },
-    {
-      "id": "95c34e4c54a3036b535c",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPMG1wSVJHQnVBWC0zUXRzX1lNUk9XVktkTS0ybmNfNEpWeURJTU5sdDFxOV9zeTJzS0dra00xeXp0M0pzTDhIMnhQemJIWjFWWnU5Z1M1WlQ5RUg4bmMya29HUEZKQ0lwOFFac3I1MjNrWjNpbVhBemdwR2tKQUNQTE1vbmJVQVdJMENzTEdrQ042REhxOHBkbGJZRjNNdm85bFJ4R21jZlQ0NGRoM255ejJaZGFvQ1dScmd4Z2daMHA3SXJNWFpNRWJaN3JKQzU5TDhnM3UxRWZicWtlbl9icWhlbFJpdVZvTHdaeHBMYTZobXc3NG1WOWxtdHNVbjNranpr?oc=5",
-      "published_at": "2026-12-11T07:09:00Z",
-      "title_original": "SMM Analysis | With the Hike and the Quota Both Priced In, Stainless Grinds Along a Dead-Season Floor",
-      "first_seen": "2026-12-11T09:27:41Z",
-      "last_seen": "2026-12-11T09:27:41Z",
-      "source": {
-        "id": "rss",
-        "name": "Shanghai Metals Market",
-        "kind": "news",
-        "official": false
-      },
-      "category": "配额与关税",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-11",
-      "source_excerpt": "SMM Analysis | With the Hike and the Quota Both Priced In, Stainless Grinds Along a Dead-Season Floor Shanghai Metals Market",
-      "needs_translation": false,
-      "title_zh": "SMM 分析 与 希克 和 配额 双价, 无味 磨在 死海之底",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "30b5eb4fac48e5fb",
-      "related_reviews": []
-    },
-    {
-      "id": "7426a65a71f750e5a59b",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbmlWbEFMUzBDeUNrWG43V2FnWnhQc2lLaGdjM2l3SXhIaWZFdmFieWowekhsOWJ5TnpmbW9UWkhiWnZINy1XaEw1SDdBY2M2VFZvX1FPN28xc2djakt6Qms2ekpReDYyRl9pVTFoemdfb2R5ZVFZM1p6Z0RjMlQxcHE0M0RXMHNMRUgzb2tJZjZNcy1QRVJ6WlpMS1RTeVhscGNQVGZyVjBvU2lJLThFYg?oc=5",
-      "published_at": "2026-12-11T06:23:10Z",
-      "title_original": "China’s Baosteel holds January 2027 steel prices steady for third straight month",
-      "first_seen": "2026-12-11T09:27:41Z",
-      "last_seen": "2026-12-11T09:27:41Z",
-      "source": {
-        "id": "rss",
-        "name": "Yieh Corp.",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-11",
-      "source_excerpt": "China’s Baosteel holds January 2027 steel prices steady for third straight month Yieh Corp.",
-      "needs_translation": false,
-      "title_zh": "中国的Baosteel持有1月2027钢铁价格连续3个月稳定",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "389f73cd7935a217",
-      "related_reviews": []
-    },
-    {
-      "id": "28bb0fcc3f866d376fc7",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd1p2OWtFZVB0ZURLanNCSDNzSlNBZ2FLUVlBRldJUERILU1YalFIb0xkcWhrUXNEcnIwUzZ6dHBvWXkxbkZIMVRkdlZkZENZaDE0WFJzVTdzdjdKVzNNZXNWWXBsOVNfcmkxSU9UOWpTQkhfUGtPa1JjcUktWTBMSm10R180UlB4Yk56bDFpM0xBQWhXMWVLcXJfcko?oc=5",
-      "published_at": "2026-12-10T09:13:07Z",
-      "title_original": "Japan’s MOL, China’s Baowu Strike Shipping Deal For Guinea’s Simandou Iron Ore",
-      "first_seen": "2026-12-11T09:27:41Z",
-      "last_seen": "2026-12-11T09:27:41Z",
-      "source": {
-        "id": "rss",
-        "name": "Arise News",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-10",
-      "source_excerpt": "Japan’s MOL, China’s Baowu Strike Shipping Deal For Guinea’s Simandou Iron Ore Arise News",
-      "needs_translation": false,
-      "title_zh": "日本的MOL,中国的保武打击船运对几内亚的Simandou铁矿石交易",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "dfec1f6388e8a64b",
-      "related_reviews": []
-    },
-    {
-      "id": "bf1d665d22eb4ab85e4e",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRGNvLWZiWWFjS3RpVGI4YWlPelhwcmlnaWNyVGtZYXZBTlRwZUxmYlFFeGlSc2dvbkFnWnlZMFdzandqVnJDQXpyVjJDaUhXNGpYa2NsU21lald6b3lpaXE4T3JmZmVVZzJhTk4wTFpGdnVLcVJ6Z3lzRmpzV09ZTV9mNlFPRDdtLWx1MDB3?oc=5",
-      "published_at": "2026-12-07T07:00:00Z",
-      "title_original": "CBAM: before and after the extension",
-      "first_seen": "2026-12-11T09:27:41Z",
-      "last_seen": "2026-12-11T09:27:41Z",
-      "source": {
-        "id": "rss",
-        "name": "Contexte",
-        "kind": "news",
-        "official": false
-      },
-      "category": "碳与环保",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-07",
-      "source_excerpt": "CBAM: before and after the extension Contexte",
-      "needs_translation": false,
-      "title_zh": "CBAM: 扩展之前和之后",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "d62f10c1a2f37656",
-      "related_reviews": []
-    }
-  ],
+  "items": [],
   "blocked_items": [
     {
       "id": "aa2c3e056f7bb5dda5bc",
@@ -780,5 +646,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-12-11T20:36:49Z",
-  "work_fingerprint": "7794919d6a7d30131fb8"
+  "work_fingerprint": "4f53cda18c2baa0c0354"
 }
