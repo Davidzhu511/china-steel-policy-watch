@@ -69,7 +69,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-11T23:57:13Z",
       "last_seen": "2026-12-11T23:57:13Z",
-      "source_excerpt": "US announces preliminary anti-dumping margins on imports of rectangular steel tubing from Mexico SteelRadar"
+      "source_excerpt": "US announces preliminary anti-dumping margins on imports of rectangular steel tubing from Mexico SteelRadar",
+      "machine_translation": {
+        "title_zh": "美国宣布从墨西哥进口长方形钢管的初步反倾销幅度",
+        "excerpt_zh": "美国宣布从墨西哥钢铁雷达进口长方形钢管的初步反倾销幅度",
+        "fingerprint": "1f3df7fb685646f4b0f28c2d05ccda71e476f07ddf513a0a4585d498c76ee6f2",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-11T23:58:33Z"
+      }
     },
     {
       "id": "c888e5476416e020cb83",
@@ -104,7 +112,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-11T23:57:13Z",
       "last_seen": "2026-12-11T23:57:13Z",
-      "source_excerpt": "China tightens steel export controls to combat «grey» schemes GMK Center"
+      "source_excerpt": "China tightens steel export controls to combat «grey» schemes GMK Center",
+      "machine_translation": {
+        "title_zh": "中国加强钢铁出口管制,打击“灰”计划",
+        "excerpt_zh": "中国加强钢铁出口管制,打击“灰色”计划",
+        "fingerprint": "9929f4755ee99da91d205a16dbf0da107128e087b4eaaab88750021d6d4d7f72",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-11T23:58:34Z"
+      }
     },
     {
       "id": "f6246341d5e7f85e1c70",
@@ -139,7 +155,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-11T23:57:13Z",
       "last_seen": "2026-12-11T23:57:13Z",
-      "source_excerpt": "Baosteel keeps HRC prices unchanged for January sales GMK Center"
+      "source_excerpt": "Baosteel keeps HRC prices unchanged for January sales GMK Center",
+      "machine_translation": {
+        "title_zh": "Baosteel 保持1月销售价格不变",
+        "excerpt_zh": "Baosteel 保持1月销售价格不变 GMK Center",
+        "fingerprint": "f858424b9af4821b4ea8335c1e4c3f56b4f94ad08b7db34e46a381fdaebf884a",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-11T23:58:34Z"
+      }
     },
     {
       "id": "e01b9548bf069e60c857",
@@ -174,7 +198,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-11T23:57:13Z",
       "last_seen": "2026-12-11T23:57:13Z",
-      "source_excerpt": "China to tighten customs declaration inspections on steel exports SteelRadar"
+      "source_excerpt": "China to tighten customs declaration inspections on steel exports SteelRadar",
+      "machine_translation": {
+        "title_zh": "中国加紧对钢出口的海关申报检查",
+        "excerpt_zh": "中国加紧对钢铁出口的海关申报检查",
+        "fingerprint": "0c53fb854b942490c6daaea09f7814a4fa73c05a99d2a3698d81e426cc681b17",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-11T23:58:35Z"
+      }
     },
     {
       "id": "bca5f5d2cfe776248f9b",
@@ -407,6 +439,14 @@
       "priority_signal": {
         "zh": "贸易救济程序 · 待核对",
         "en": "Trade-remedy procedure · review needed"
+      },
+      "machine_translation": {
+        "title_zh": "来自日本的某些 热轧钢 平板产品:初步结果和在 反倾销税 行政审查部分中进行切除的意图; 2024-2025",
+        "excerpt_zh": "美国商务部(商务部)初步确定,接受本审查的生产商/出口商在审查期间(10月(POR)1、2024,至9月(30,2025))以低于正常价值(NV)的价格销售标的商品。此外,商务正在撤销对两家公司的审查,请有关各方就这些初步审查结果提出意见。",
+        "fingerprint": "193c3ac30cc021d81bfbb3d855d0af7db998f824c636c87ba3a26fbbaf78b129",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-11T23:58:38Z"
       }
     },
     {
@@ -451,6 +491,14 @@
       "priority_signal": {
         "zh": "贸易救济程序 · 待核对",
         "en": "Trade-remedy procedure · review needed"
+      },
+      "machine_translation": {
+        "title_zh": "大韩民国、马来西亚、阿曼苏丹国、台湾和越南社会主义共和国的若干钢钉:继续执行反倾销税命令",
+        "excerpt_zh": "由于美国商务部(商务部)和美国国际贸易委员会(国际贸易委员会)认定,取消大韩民国(韩国)、马来西亚、阿曼苏丹国(阿曼)、台湾和越南社会主义共和国(越南)对某些钢钉(钉子)的反倾销税(AD)命令,可能会导致继续或重复倾倒,并给某一行业造成物质损害。",
+        "fingerprint": "1deb5691e468d229eccb21454199860e0bb3947a239c65e0fa6b677df4c0a911",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-11T23:58:40Z"
       }
     },
     {
@@ -598,7 +646,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-11T23:57:13Z",
       "last_seen": "2026-12-11T23:57:13Z",
-      "source_excerpt": "UK removes import duties on steel sections to be used in Type 26 and Type 31 frigates SteelRadar"
+      "source_excerpt": "UK removes import duties on steel sections to be used in Type 26 and Type 31 frigates SteelRadar",
+      "machine_translation": {
+        "title_zh": "联合王国取消了用于26型和31型护卫舰的钢管的进口税",
+        "excerpt_zh": "联合王国取消了用于26型和31型护卫舰的钢块进口税",
+        "fingerprint": "b40f51afc400efa901c18b1ad58d980c8599491b6ba6cf5b4e72a06e927eb5c7",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-11T23:58:41Z"
+      }
     },
     {
       "id": "36362daafde904f515c0",
