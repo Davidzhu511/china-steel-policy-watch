@@ -1,0 +1,329 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-11T08:07:16Z",
+  "translations": [
+    {
+      "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
+      "published_date": "2026-10-05",
+      "source_revision": "d50cd1233e52ff01",
+      "title_original": "Price of CBAM certificates",
+      "title_zh": "欧盟CBAM证书价格",
+      "translated_at": "2026-12-11T08:07:16Z"
+    },
+    {
+      "url": "https://taxation-customs.ec.europa.eu/news/norway-and-iceland-sign-agreement-join-cbam-common-central-platform-procurement-arrangement-2026-12-10_en",
+      "published_date": "2026-12-07",
+      "title_original": "Norway and Iceland sign agreement to join CBAM Common Central Platform procurement arrangement",
+      "title_zh": "挪威与冰岛签署协议，加入CBAM共同中央平台联合采购安排",
+      "translated_at": "2026-12-11T08:07:16Z"
+    },
+    {
+      "url": "https://gov.uk/government/publications/taking-part-in-the-uk-emissions-trading-scheme-markets",
+      "published_date": "2026-12-10",
+      "title_original": "Taking part in the UK Emissions Trading Scheme markets",
+      "title_zh": "参与英国排放交易体系（UK ETS）市场",
+      "translated_at": "2026-12-11T08:07:16Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNY3BfUHNLeDNIQ0hYanUtbUFhLV80TnBMLUtEVWNXWVBCVUl3d0tZUjlTcU8zUUgtNTNuY2NxY0VER0plR3U2NENobUc5bUJQMjlYYmh4ZHIyMmpGRGJTdVd6LXFXUEoxY1ZFMFdtenhFQ0p5VG1SR0tnX3pKenYyb1NkYkJQLUlPandEbmFTbmpCMjZrZ29MT3ZHU1lmUUxGb0tDaERuVFFzVUhSRkxId2lqdkpERGduQnlla2lWT2xDa042TWZLZDVWV2FLTlNjQVFJMVJLT2lQdmpwTHRTS0Z2U1hNSi1Xb1FfZWdUeGFRNDlxSjdTdURxTFNpVFhFajF3bw?oc=5",
+      "published_date": "2026-12-10",
+      "title_original": "Solar Steel's CEO warns the market: \"There are companies that are unaware of the impact CBAM could have next year.\"",
+      "title_zh": "Gonvarri Solar Steel首席执行官警示：部分企业尚未认识到CBAM明年的影响",
+      "translated_at": "2026-12-11T08:07:16Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVzVFdVktQ0ZTRG50eVVMRzhZN2huY3dKWUI2QkkwUEItMTdXdWJBb2hiZDFwdjZveUtIODhXVG4tV1F2cWRydU9PckI1UG0xOG5rSGVRUE1nMEpiQVNaeC1YQjVvRWxJTkdmREVTWWdjeHowTHJCYzFlM2FZSXhUOHJIbjVFSVJWQVJfeHR4ak9yMTdSRmlFR3FSVzlWbW9LeFluTzBueER5RlkxTFotX3A5Y0lBMUpQMXNoaFUwYTFpclhRaFI2N1FiMXV1bHpzUXdKaGpvQWRVQVlsUmFxd05vMkYwX0dabF9Mbw?oc=5",
+      "published_date": "2026-12-10",
+      "title_original": "Ukrainian businesses expect EU decision on CBAM exemption as early as December, says Oleksandr Vodoviz at Forbes ESG Forum",
+      "title_zh": "Metinvest高管：乌克兰企业期待欧盟最快12月决定是否给予CBAM豁免",
+      "translated_at": "2026-12-11T08:07:16Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMk1MVmEyQXQzNjVMMmNfVk9PNEFHT05FRnA0SGhGYWo0NHZQNG1MREc4b3pydGxtYmx3MzVMLVMzVEhwX1F0U2ZwUVhUYU9rek5HdFVSTVVqWktCVWRtMlZQeDFyRE5yTkV6a21ZdW9NT014X2JZSHUxZTRlODJLVw?oc=5",
+      "published_date": "2026-12-10",
+      "title_original": "China Steel Corporation Earnings Call - December 10, 2026",
+      "title_zh": "台湾中钢（CSC）2026年12月10日法人说明会",
+      "translated_at": "2026-12-11T08:07:16Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdWllY2hvZzRGOVltYzBJQ0d6TXUybFJCazJVc0NCbEdXZ3FCcnA4X3VDajR4UmVmYUJLanpabFBTQmpmY0ZLSlZMM1FSNkozejR4M05vS2RWZGd5a0ZSajU4Y00wUktuUzdzWWVQcV91NzZGZHBJbnQ4R0hBMVgyT1A3a2xVRVV5UjFiaXlzM1lvOE9VOW8xdURMeUhmWEZRS0w1WHJBZi05a3UxblE1YWZGbkhHZ9IBuwFBVV95cUxQc3kwNnVhOVNGWFBFTFdDWEdKMHV4MTc1TjdsZlNoMkhBZVdBQTNvSEFlbGJBc19JVnlJbzVKMXR3UE1tcjBtcHdBTlVBSEZsdkJYdldQVnYxenVlMEVRbWI4d1c5WXpPZW1qRGpMeDBNUm9UWnJzeHJ1cml0RENQQXMzdHNadFVnNHhvZFdMN0syT2pxTUNMX05VQWgyQ1lEVnRKbmlzZWN3dy1ORG1zcEZ6WTVqUm1XNjdV?oc=5",
+      "published_date": "2026-12-10",
+      "title_original": "Ukrainian business expects EU decision on CBAM exemption as early as December – Metinvest",
+      "title_zh": "Metinvest：乌克兰企业期待欧盟最快12月决定CBAM豁免",
+      "translated_at": "2026-12-11T08:07:16Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMUxPb3Z6N0NYelgwTHFrT1ZzTkZGUDRGeHliXzBfSGRrdGdhMlgyWkpvTjJIWDZsemgzWm84d3NmWG1xY2RySjBRTlZKTlZKUlVoRFY2R1BoUTBzM3BVUHJMdW5ZUHdYZTcwUTkyMEo4bjZmQmxUZ2hHQ1liWnlabDNaMmJGcUR5RmxOcnFmS1M0TWcxSUxqcldVSjV2bm5qNG5BVjdhNTNHam5HZGo4LVZMb0FneTJsamd2VVYtMlFfNnBSNm5KY1U2YTdQSzhwLXE5TjFjT3pLNUpG0gHjAUFVX3lxTE95NW41cl85RFVXczV6ZVpvanlnUHN4c241LUI0TW14d1U4LVdFaWtOUmh3eDRnMWVGczRLRGFFQURQVXFSemhMWXBFTVhmSU1JXzFDblViUjFXVGgzZHk3RmxHT2FTSC05eXJYVEhBX29ldnd5SVdRQVVqRXk5WGFpYWtsd3lWSnl0a05qem9TV2RuRVNzR1pManhrR0EyRDJaZmNQS0JXLXBBSlZzYUF2bGdrM2c2bDhYOWY1WkZ5QzNqX1RTS2Q0dGppUVE5bTRtR2llUGZRd19GQ0s0eWkyTHZn?oc=5",
+      "published_date": "2026-12-10",
+      "title_original": "Tata Steel to JSW Steel: Will safeguard duty hold amid rising steel supply from China",
+      "title_zh": "从塔塔钢铁到JSW钢铁：中国钢材供应增长下印度保障措施关税能否延续？",
+      "translated_at": "2026-12-11T08:07:16Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ncGZXZ3NOUXM4WExWajdENVlCNjJWb2E2U1ZTdXQxZmJySGpwMVBBbXZ5eVp4aEgyVEJ3eHM5VVhtSFQ1T0c4VHpSYnNCczNDMVNHZ25UdlRLTV95X2RfTTRn?oc=5",
+      "published_date": "2026-12-10",
+      "title_original": "【China Steel FY2026 Q3 Earnings Call】Taiwan's China Steel Swings to Profit in First Three Quarters, EPS NT$0.05; Premium Steel Products Drive Over 90% of Gross Profit, Cautiously Optimistic for 2027",
+      "title_zh": "台湾中钢2026年第三季度法说会：前三季转盈、每股收益0.05新台币，精致钢品贡献逾九成毛利，审慎看好2027年",
+      "translated_at": "2026-12-11T08:07:16Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOekk3UERhWFJWMWVKZ3J6N2tSLVFjQU82UE5sVGc4UWNiVjItV3BqaXJua2ZPOWNtOWxlZF9TczVqems0eTlsdGhHanM0enNvTF9Qalk4X1RaX2RBd2F1OXMyRTJ0MW1CUzUzU05oYUpra0NOLXNudzRwRmRUYWZ3bDFyTQ?oc=5",
+      "published_date": "2026-12-10",
+      "title_original": "昆玉钢铁：畅通跨境物流 稳步扩大海外市场",
+      "title_zh": "昆玉钢铁：畅通跨境物流，稳步扩大海外市场",
+      "translated_at": "2026-12-11T08:07:16Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE03TWlha1Q3ZlNCcFNlNVQzUE9vOWJPSV84LUhEUWlPa2dVdzM5YjltOWRZWlo1aFk5ZDBtT0tnQ00yaU1NVG15UVg0TnA?oc=5",
+      "published_date": "2026-12-10",
+      "title_original": "POSCO Found to Have Sold Steel Plate Below Normal Value in U.S. Final Determination; Antidumping Duties Confirmed Despite Objection",
+      "title_zh": "美国终裁认定浦项钢铁以低于正常价值销售中厚板，异议未改变反倾销税",
+      "translated_at": "2026-12-11T08:07:16Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOemloN0I3SHNzWUFQc3VxT1J5eUoyeTV1TDdfejE1WHl0N21fM0tOd3B5UkF6SnNjVmM0VTR4OWZWWkczNmdtd2RBVDZVOEExeTJjc2FwVzRUZUZIdmg3UUZHbkJPUlE1b3k1YVBzOVdyN3BqUkNJZGdKeGt6MDNwSnRaa1JzS0JNbS1RLWRTdTZDbzdaQm84Y3N3czNHNy1zT2dsdVhpSUNqcnkyTUtGV0lEc09wLXM?oc=5",
+      "published_date": "2026-12-09",
+      "title_original": "Japan Final Anti-Dumping Duties on Galvanised Steel From South Korea, China",
+      "title_zh": "日本对韩国和中国镀锌钢征收最终反倾销税",
+      "translated_at": "2026-12-11T08:07:16Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVFdvLUh4ZjZab3FRd1FIcVlvTklPYTR1WVowZWl3bE5ycTJkb1FheHhTUjY5LURmRTlqS3FTQTVJUGduYWsyUXpJaHRFUWRwa1BLb3Z5enRpMW9Pd3hwLUl2Y01xY1pxaDVFd2U4emZieWlHWWVoRnF1MXg0VjRWSmppUlNjZnNTeW1iNkZyV0g5TXBiV2l1M0hVdzN6SllXZFMwRS1TZ3BzLUZmdEI3N1FmOW12Q03SAbwBQVVfeXFMTUtSRWxkc1BfV3ZSc3pFMk05QmwydlhNSkV5c3VRc3pMaDE5NTlTaUtNSWxGcFRHQ2V0UnhJMHJRV0lJODJkUWo1NnhRREViN2ZtSjg2ZnB3eTBhWWQzc1BlQ1M2c2xqSGZNTXpQMVVHcWZsWDFVYk1IV19FV3cwdnBPdC1HZFEwY21nRjJ6aFRpeDBKZ24zeWM2c3B1ak5KTGJGdW92aXNORmVMaFVHTHdlUkNITzdSalFzODU?oc=5",
+      "published_date": "2026-12-09",
+      "title_original": "Japan imposes anti-dumping duties on hot-dip galvanised steel from China and South Korea",
+      "title_zh": "日本对中国和韩国热镀锌钢征收反倾销税",
+      "translated_at": "2026-12-11T08:07:16Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1uQnlQcGR0Y0Q3b0RZVDNmbmdtT1N6bVd1bkw1TnM3SmlXd0NMblBCUDRnWk5OMVlwdkduZ0RnaVNqOVJ5bzIwd1Z6TWk?oc=5",
+      "published_date": "2026-12-07",
+      "title_original": "ILJIN Steel seeks action against Chinese steel pipe dumping, faces preliminary 1.22% dumping finding in U.S.",
+      "title_zh": "韩国日进制钢请求调查中国钢管倾销，自身输美油井管复审初裁倾销幅度1.22%",
+      "translated_at": "2026-12-11T08:07:16Z"
+    }
+  ],
+  "editorial": [
+    {
+      "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
+      "published_date": "2026-10-05",
+      "source_revision": "d50cd1233e52ff01",
+      "reviewed_at": "2026-12-11T08:07:16Z",
+      "category": "碳与环保",
+      "importance": "中",
+      "title_zh": "欧盟CBAM证书官方价格表：2026年第三季度82.32欧元，第四季度价格计划2027年1月4日公布",
+      "title_en": "EU CBAM certificate price table: Q3 €82.32, Q4 publication planned 4 Jan 2027",
+      "summary_zh": "欧委会DG TAXUD官网价格表本轮出现新页面版本。现列2026年一季度75.36欧元（4月7日公布）、二季度75.28欧元（7月6日）、三季度82.32欧元（10月5日），四季度计划2027年1月4日公布、价格尚未发布。依据(EU) 2023/956和实施条例(EU) 2025/2548，以EU ETS拍卖成交价加权平均计算；2026年进口按进口季度对应价格购证，2027年起发布周度价格，统一购证平台从2027年2月起开放。本次核对未显示前三季度价格有修正。",
+      "summary_en": "The Commission's price page lists €75.36 (Q1), €75.28 (Q2), €82.32 (Q3) and a planned Q4 publication date of 4 January 2027, with no Q4 price yet. Under Regulations 2023/956 and 2025/2548, the methodology weights EU ETS auction prices; 2026 import certificates use the relevant quarterly price, weekly prices start in 2027 and sales open on the common platform in February 2027. No repricing of Q1–Q3 was identified.",
+      "impact_zh": "2026年底递延清关和2027年初到港的板坯、热轧、冷轧、涂镀等订单应按实际申报年度/日期分别管理购证价格风险，四季度现价只能使用估算值，1月4日再更新；合同约定的买方实际购证加权价不得与ETS现货报价混同。",
+      "impact_en": "For slabs and flat steel crossing year-end, separate the applicable import-period price and purchase rules; treat current Q4 estimates as provisional and update on 4 Jan. Do not equate a contractually weighted purchase price with ETS spot quotes.",
+      "evidence_url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
+      "coverage": "核对DG TAXUD价格表、计价方法和2027年支付窗口；页面未给本次明确更新日，保留10月5日队列日期及source_revision，未把12月11日采集日当作新价格发布日。",
+      "status": "官方核验／价格表版本"
+    },
+    {
+      "url": "https://taxation-customs.ec.europa.eu/news/norway-and-iceland-sign-agreement-join-cbam-common-central-platform-procurement-arrangement-2026-12-10_en",
+      "published_date": "2026-12-10",
+      "reviewed_at": "2026-12-11T08:07:16Z",
+      "category": "碳与环保",
+      "importance": "高",
+      "match_published_date": "2026-12-07",
+      "title_zh": "挪威、冰岛签署CBAM共同购证平台协议：2027年1月1日纳入同一CBAM区域",
+      "title_en": "Norway and Iceland sign common CBAM platform agreement; full CBAM applies from 1 January 2027",
+      "summary_zh": "欧委会12月10日正式新闻确认12月7日挪威、冰岛与欧委会签署加入统一中央平台（CCP）的联合采购协议，平台预计2027年2月1日启用。与11月18日生效的EEA联合委员会第283/2026号决定相比，此次新增的是购证/回购安排签署，而非改变既定生效日；第287/2026号决定覆盖平台和登记系统技术财务安排。2027年1月1日起挪威、冰岛进口适用CBAM，列支敦士登不在此区内；钢铁、铝、化肥、水泥50吨年度门槛在欧盟、挪威、冰岛累计计算。授权互认，挪冰进口商可于2027年3月31日前申请并在处理期间进口；欧盟EORI与挪冰TIN须正确关联（跨区域申报时TCUIN）。已在一区域自由流通且已适用CBAM的第三国货物再进入另一区域可避免重复，欧盟报关使用Y423并备证明；单纯过境不等于免征。",
+      "summary_en": "The Commission's 10 Dec notice confirms a 7 Dec signature joining the CCP joint procurement arrangement; the platform is scheduled for 1 Feb 2027. This implements the prior EEA Decision 283/2026 (in force 18 Nov), with technical/financial arrangements under Decision 287/2026. From 1 Jan 2027 Norway and Iceland join one CBAM area, not Liechtenstein. The 50-tonne annual threshold is cumulative across the three territories for the four mass-based sectors. Authorisations are mutually recognised; Norway/Iceland applicants filing by 31 Mar 2027 may import pending decision. Link EORI and TIN where required. Proof of earlier CBAM-covered release for free circulation supports non-duplication on subsequent import; EU TARIC Y423 applies.",
+      "impact_zh": "对2027年中国原产板坯、热轧卷、冷轧卷、镀锌板等现有附件I商品直接出口挪威、冰岛，按欧盟同口径核实CN、实际/默认排放、进口责任主体和碳费合同。跨挪冰及欧盟合并核算50吨门槛；经挪威/冰岛转入欧盟不能仅凭中转地改变原产地，若已依法清关适用CBAM，保留首次自由流通和相应证明，向清关方确认Y423，不重复计入但不等于免其他税费。",
+      "impact_en": "Apply EU-equivalent CBAM budgeting and emissions data to Annex I Chinese steel shipped to Norway/Iceland from 2027. Aggregate threshold by importer across the area, check identifiers and authorisation. For subsequent EU entry retain prior free-circulation/CBAM proof and confirm Y423 rather than treating transit as exemption or assuming relief from other duties.",
+      "evidence_url": "https://taxation-customs.ec.europa.eu/news/norway-and-iceland-sign-agreement-join-cbam-common-central-platform-procurement-arrangement-2026-12-10_en",
+      "coverage": "核读12月10日DG TAXUD全文（签署日12月7日，故以match_published_date保留原匹配日）、11月18日公告 https://taxation-customs.ec.europa.eu/news/extension-cbam-iceland-and-norway-2026-11-18_en 、第283/2026号决定 https://www.efta.int/sites/default/files/documents/legal-texts/eea/other-legal-documents/adopted-joint-committee-decisions/2026%20-%20English/283-2026.pdf 及12月4日欧委会实施指南 https://taxation-customs.ec.europa.eu/document/download/8d8c0277-4fcb-4148-a919-7e0ed5a18b68_en?filename=Notice+CBAM+implementation+following+EEA+agreement.pdf 。指南非替代法律正文，平台实际运营仍待开始。",
+      "status": "官方核验／实施准备",
+      "follow_up": "2027年1月1日前核对挪威/冰岛订单进口人及授权；跨境转运核对首次清关证明。"
+    },
+    {
+      "url": "https://gov.uk/government/publications/taking-part-in-the-uk-emissions-trading-scheme-markets",
+      "published_date": "2026-12-10",
+      "reviewed_at": "2026-12-11T08:07:16Z",
+      "category": "碳与环保",
+      "importance": "中",
+      "title_zh": "英国ETS成本控制机制12月数据更新：11月均价63.52英镑，未触发干预",
+      "title_en": "UK ETS December CCM update: November average £63.52, intervention not triggered",
+      "summary_zh": "英国能源安全与净零部12月10日仅更新成本控制机制（CCM）月表：2026年12月一行的触发价142.68英镑/吨CO2e，11月均价63.52英镑，低于10月63.94英镑；6月至11月均价均低于触发价，明确未触发CCM。此前11月20日更新记载英欧ETS链接协议成功谈妥，但本次非新链接生效公告，亦未改变英国CBAM税费。",
+      "summary_en": "The 10 Dec update refreshes the CCM table: December trigger £142.68/tCO2e; November average £63.52 versus October £63.94. No intervention triggered. The 20 Nov linkage agreement announcement is a previous update, not a new entry into force or UK CBAM tax rate.",
+      "impact_zh": "输英钢材成本模型可更新UKA市场参考数据，不把63.52或142.68英镑直接当作2027年CBAM官方税率；仍以HMRC公布的适用规则和税率核算。",
+      "impact_en": "Update UKA reference prices for UK shipments, but neither the monthly average nor the CCM intervention threshold is a UK CBAM tax rate.",
+      "evidence_url": "https://www.gov.uk/government/publications/taking-part-in-the-uk-emissions-trading-scheme-markets/cost-containment-mechanism-ccm-trigger-prices-and-average-monthly-prices-full-table",
+      "coverage": "核对英政府12月10日更新日志 https://www.gov.uk/government/publications/taking-part-in-the-uk-emissions-trading-scheme-markets 及CCM六个月监测表11月、12月行；与11月10日已核验旧版本区分。",
+      "status": "官方核验／月度碳价数据"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNY3BfUHNLeDNIQ0hYanUtbUFhLV80TnBMLUtEVWNXWVBCVUl3d0tZUjlTcU8zUUgtNTNuY2NxY0VER0plR3U2NENobUc5bUJQMjlYYmh4ZHIyMmpGRGJTdVd6LXFXUEoxY1ZFMFdtenhFQ0p5VG1SR0tnX3pKenYyb1NkYkJQLUlPandEbmFTbmpCMjZrZ29MT3ZHU1lmUUxGb0tDaERuVFFzVUhSRkxId2lqdkpERGduQnlla2lWT2xDa042TWZLZDVWV2FLTlNjQVFJMVJLT2lQdmpwTHRTS0Z2U1hNSi1Xb1FfZWdUeGFRNDlxSjdTdURxTFNpVFhFajF3bw?oc=5",
+      "published_date": "2026-12-10",
+      "reviewed_at": "2026-12-11T08:07:16Z",
+      "category": "碳与环保",
+      "importance": "中",
+      "title_zh": "Gonvarri Solar Steel警示光伏支架采购未充分计入2027年CBAM及钢材贸易成本",
+      "title_en": "Gonvarri Solar Steel CEO warns PV procurement may underbudget 2027 CBAM and trade costs",
+      "summary_zh": "Energía Estratégica 12月10日发布Gonvarri Solar Steel首席执行官Christopher Atassi访谈。其称光伏项目降CAPEX压力下，部分采购方未充分安排2026年进口对应的2027年CBAM履约成本及钢材措施风险；进口责任与预算应在谈判时透明。企业报告其曾向45个以上国家500多个项目供应逾32GW，并强调拥有欧洲制造和可调整供应链。预计西班牙市场收缩、意大利相对稳定，这是企业判断；受访者有关未来钢材保障措施的措辞不构成新法律。",
+      "summary_en": "In a 10 Dec Energía Estratégica interview, Gonvarri Solar Steel CEO Christopher Atassi said PV procurement may be underbudgeting CBAM settlement in 2027 and steel trade-policy exposure. He advocates transparency on import responsibility, citing European manufacturing and flexible supply chains; the company says it has supplied over 32 GW across more than 500 projects. His market outlook is management's opinion, not a new legal measure.",
+      "impact_zh": "对光伏支架用镀锌/镀铝锌镁板卷及加工件，分别核查税号、现有CBAM范围和拟于2028年扩围范围；向支架客户报价时将原料/加工品、进口商、最终配额/税费及2026年进口对应2027年购证现金流列清楚，不假设所有成品支架目前均纳入CBAM。",
+      "impact_en": "For PV support steel and fabricated components, confirm CN classification and current versus planned CBAM coverage, clarify importer and landed-duty allocation and certificate cash flow up front.",
+      "evidence_url": "https://www.energiaestrategica.com/energiaestrategica/en/notes/el-ceo-de-solar-steel-advierte-al-mercado-hay-empresas-que-no-son-conscientes-del-impacto-que-el-cbam-puede-tener-el-ano-que-viene",
+      "coverage": "核读署名访谈正文；区分企业市场判断和欧盟已生效法规，未将访谈描述的未来保障措施当作新措施。欧盟12月1日拟扩围的临时协议 https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules/ 仍待正式通过。",
+      "status": "原文核验／企业观点"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVzVFdVktQ0ZTRG50eVVMRzhZN2huY3dKWUI2QkkwUEItMTdXdWJBb2hiZDFwdjZveUtIODhXVG4tV1F2cWRydU9PckI1UG0xOG5rSGVRUE1nMEpiQVNaeC1YQjVvRWxJTkdmREVTWWdjeHowTHJCYzFlM2FZSXhUOHJIbjVFSVJWQVJfeHR4ak9yMTdSRmlFR3FSVzlWbW9LeFluTzBueER5RlkxTFotX3A5Y0lBMUpQMXNoaFUwYTFpclhRaFI2N1FiMXV1bHpzUXdKaGpvQWRVQVlsUmFxd05vMkYwX0dabF9Mbw?oc=5",
+      "published_date": "2026-12-10",
+      "reviewed_at": "2026-12-11T08:07:16Z",
+      "category": "碳与环保",
+      "importance": "中",
+      "title_zh": "Metinvest高管称乌克兰希望12月获CBAM豁免决定，尚非欧盟批准",
+      "title_en": "Metinvest expects a December decision on Ukraine CBAM exemption; no approval confirmed",
+      "summary_zh": "Metinvest 12月10日官网转述CEO办公室负责人Oleksandr Vodoviz在Forbes ESG论坛表示，乌克兰政府正与欧委会谈判争取CBAM豁免，企业期待12月有结果。他亦称钢材配额压缩约60%，为公司表述，不等同配额法规统计。欧委会COM(2025)783对乌克兰战争相关特殊情形的上一阶段评估认为当时无须按CBAM条例第30(7)条提出临时措施；欧盟理事会12月1日宣布的临时政治协议拟建立有条件的临时豁免流程，仍待正式采用，并未直接给予乌克兰豁免。此次未找到新的乌克兰特定豁免决定。",
+      "summary_en": "Metinvest's 10 Dec release quotes its CEO office head Oleksandr Vodoviz saying talks on a Ukraine CBAM exemption continue and businesses hope for a December decision. His 60% quota-cut figure is a company statement. The Commission's COM(2025)783 assessment previously found no temporary measures warranted under Article 30(7); the 1 Dec provisional CBAM deal proposes conditional temporary exemptions, not an adopted Ukraine-specific relief. No new approval was found.",
+      "impact_zh": "欧盟板坯、热轧等与乌克兰供应竞争的报价需留意是否出现正式、有限期限或产品范围的豁免，若获批可能改变相对到岸成本；现阶段按同一现行规则比较并跟踪官报，不提前下调中国报价或修改CBAM费用合同。",
+      "impact_en": "Monitor any Ukraine-specific enacted relief and product/sunset terms for competing slabs and HRC; do not assume an exemption or reprice Chinese offers before legal adoption.",
+      "evidence_url": "https://metinvestholding.com/en/media/pdf/bznes-ochku-na-rshennya-s-schodo-vinyatku-z-cbam-dlya-ukrani-vzhe-v-grudn-oleksandr-vodovz-na-forum-esg-vd-forbes",
+      "coverage": "核对Metinvest原始企业新闻、欧委会报告 https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52025DC0783 及12月1日欧盟理事会临时协议公告。企业预计决定时间和配额降幅未作法律确认。",
+      "status": "原文核验／企业诉求非裁定"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMUxPb3Z6N0NYelgwTHFrT1ZzTkZGUDRGeHliXzBfSGRrdGdhMlgyWkpvTjJIWDZsemgzWm84d3NmWG1xY2RySjBRTlZKTlZKUlVoRFY2R1BoUTBzM3BVUHJMdW5ZUHdYZTcwUTkyMEo4bjZmQmxUZ2hHQ1liWnlabDNaMmJGcUR5RmxOcnFmS1M0TWcxSUxqcldVSjV2bm5qNG5BVjdhNTNHam5HZGo4LVZMb0FneTJsamd2VVYtMlFfNnBSNm5KY1U2YTdQSzhwLXE5TjFjT3pLNUpG0gHjAUFVX3lxTE95NW41cl85RFVXczV6ZVpvanlnUHN4c241LUI0TW14d1U4LVdFaWtOUmh3eDRnMWVGczRLRGFFQURQVXFSemhMWXBFTVhmSU1JXzFDblViUjFXVGgzZHk3RmxHT2FTSC05eXJYVEhBX29ldnd5SVdRQVVqRXk5WGFpYWtsd3lWSnl0a05qem9TV2RuRVNzR1pManhrR0EyRDJaZmNQS0JXLXBBSlZzYUF2bGdrM2c2bDhYOWY1WkZ5QzNqX1RTS2Q0dGppUVE5bTRtR2llUGZRd19GQ0s0eWkyTHZn?oc=5",
+      "published_date": "2026-12-10",
+      "reviewed_at": "2026-12-11T08:07:16Z",
+      "category": "配额与关税",
+      "importance": "中",
+      "title_zh": "印度钢材保障税延长仍为券商预测，现行11.5%至2027年4月20日",
+      "title_en": "India steel safeguard extension remains a brokerage scenario; current 11.5% through 20 Apr 2027",
+      "summary_zh": "Financial Express 12月10日引述Jefferies研究报告：亚洲供给过剩及他国贸易壁垒可能促使印度续征保障税，报告讨论FY29降至10%等可能性及取消税后JSW、塔塔利润下行情景，而非政府已决定。财政部2025年12月30日第02/2025-Customs(SG)号决定：2026年4月21日至2027年4月20日11.5%，2027年4月21日至2028年4月20日11%；范围为7208/7209/7210/7211/7212/7225/7226项下特定非合金及合金扁平钢，CIF达到热轧卷板675、中厚板695、冷轧824、金属涂镀861、彩涂964美元/吨各门槛不征该税。中国原产五类不享受该通知发展中国家豁免。明确排除取向/无取向电工钢、电镀锌、镀锡板、不锈钢、铝硅镀层等列名特殊钢种。",
+      "summary_en": "The 10 Dec Financial Express report cites Jefferies scenarios for possible safeguard extension or tapering, not an enacted decision. Notification 02/2025-Customs(SG) imposes 11.5% 21 Apr 2026–20 Apr 2027 and 11% 21 Apr 2027–20 Apr 2028, on specified alloy/non-alloy flats under headings 7208–7212, 7225/7226. CIF thresholds: $675 HRC, $695 plate mill, $824 CRC, $861 metallic-coated, $964 colour-coated per tonne. China is excepted from developing-country relief for all five categories; GO/NO electrical steel, electrogalvanised, tinplate, stainless and listed specialty grades are excluded.",
+      "impact_zh": "印度市场五类中国扁平材报价应继续依现行CIF评估价格门槛、规格排除及实际清关日计税，未出现续期新公告前不可按2028年后10%做确定报价。与印度本地钢企及第三国竞争比较价格时，另行核查反倾销和BIS等要求。",
+      "impact_en": "Maintain current Indian safeguard pricing and scope assumptions on Chinese flats; treat the 2028+ extension as a scenario, not a contractual rate. Confirm customs valuation, exclusions and applicable other measures.",
+      "evidence_url": "https://egazette.gov.in/WriteReadData/2025/268941.pdf#page=4",
+      "coverage": "核读印度政府公报第02/2025-Customs(SG)号正文（含各类门槛、豁免原产地与排除项），及Financial Express报道 https://www.financialexpress.com/business/industry/tata-steel-to-jsw-steel-will-safeguard-duty-hold-amid-rising-steel-supply-from-china/4406575/ 。未取得Jefferies原研报，数字为媒体转述情景，不作法律结论。",
+      "status": "官方交叉核验／机构预测"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ncGZXZ3NOUXM4WExWajdENVlCNjJWb2E2U1ZTdXQxZmJySGpwMVBBbXZ5eVp4aEgyVEJ3eHM5VVhtSFQ1T0c4VHpSYnNCczNDMVNHZ25UdlRLTV95X2RfTTRn?oc=5",
+      "published_date": "2026-12-10",
+      "reviewed_at": "2026-12-11T08:07:16Z",
+      "category": "市场与产能",
+      "importance": "高",
+      "title_zh": "台湾中钢主动压缩产线并调整出口：销欧年量降至30万—40万吨，聚焦高值钢和新市场",
+      "title_en": "Taiwan CSC pivots to premium steel and market diversification as annual EU sales fall to 300–400kt",
+      "summary_zh": "台湾中钢12月10日法说会英文官方简报：2026年前三季精致钢品63.8万吨，占成品销量12.4%、收入18.6%、毛利逾90%，2026、2027全年目标94.4、98万吨；6条产线/设备已停，拟最迟2029年一季度除役1号高炉，铁水产能937→815万吨，之后粗钢产能867万吨。中央社现场报道及法说会第三方逐字稿引述董事长称，受欧盟配额压缩、冷轧反倾销影响，过去销欧80万—90万吨/年，目前约30万—40万吨/年，并转向同等碳排下毛利更高的产品；南美、非洲为市场分散方向。据11月6日财报公告转引，前三季每股收益0.05新台币。法说简报第6页列EU/UK冷轧、涂镀、电工钢，墨西哥/巴西热冷轧及汽车钢，土耳其/中东热轧及东南亚热冷轧涂镀等市场。",
+      "summary_en": "CSC's 10 Dec investor presentation reports 638kt advanced premium steel sold in Q1–Q3 (12.4% volume, 18.6% revenue, >90% gross profit), targeting 944kt in 2026 and 980kt in 2027. Six lines/equipment have shut; BF1 retirement by Q1 2029 would reduce hot-metal capacity 9.37→8.15Mt, leaving crude steel capacity 8.67Mt. CNA and the conference transcript quote management's annual EU sales decline from 800–900kt to 300–400kt, focus on higher-margin steel and diversification toward South America/Africa. November financial disclosure as carried by media reported NT$0.05 YTD EPS. The issuer's slide 6 identifies markets/product mixes.",
+      "impact_zh": "业务推断：台湾中钢普通冷轧、镀层供应在欧盟可能收缩，但面向汽车、高强成形和电工钢仍会优先争夺高毛利订单；土耳其、中东热轧、巴西/墨西哥热冷轧和汽车钢以及非洲市场可能更直接面对其竞争与转移供给。按到岸税费和碳排、认证等级分品种监测中钢报价及客户替代需求，不能将其销欧减少直接视为中国配额增加。",
+      "impact_en": "Expect possible pressure on commodity EU shipments but stronger competition in premium automotive, forming and electrical steel; watch redirected HRC/CRC and automotive supply into Türkiye, Middle East, Brazil/Mexico and Africa. Compare grade-specific landed costs, emissions and qualifications; a reduction in CSC sales does not create extra Chinese quota.",
+      "evidence_url": "https://mopsov.twse.com.tw/nas/STR/200220261209E001.pdf",
+      "coverage": "取得发行人在台湾证券交易所公开资讯观测站的12月10日英文法说PDF（第6、11–13页等），核对中钢官网法说日期 https://www.csc.com.tw/csc/ss/ss.html 、中央社现场报道 https://www.cna.com.tw/news/afe/202612100205.aspx 及第三方逐字稿 https://statementdog.com/analysis/2002/earnings-calls/597 。EPS据11月6日公告转载 https://m.moneydj.com/f1a.aspx?a=D01687F0-13B0-4086-B6E6-A424F08BDD05 ，未直接取得完整财报；BigGo文章原页未检索到。本条优先采用发行人及现场可读证据，不将市场预测作已实现销量。",
+      "status": "公司原件交叉核验／市场及产线计划"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOekk3UERhWFJWMWVKZ3J6N2tSLVFjQU82UE5sVGc4UWNiVjItV3BqaXJua2ZPOWNtOWxlZF9TczVqems0eTlsdGhHanM0enNvTF9Qalk4X1RaX2RBd2F1OXMyRTJ0MW1CUzUzU05oYUpra0NOLXNudzRwRmRUYWZ3bDFyTQ?oc=5",
+      "published_date": "2026-12-10",
+      "reviewed_at": "2026-12-11T08:07:16Z",
+      "category": "市场与产能",
+      "importance": "中",
+      "title_zh": "新疆昆玉钢铁预计2026年产钢材98万吨，继续拓展中亚跨境铁路销售",
+      "title_en": "Xinjiang Kunyu Steel projects 980kt 2026 steel output and expands Central Asian rail sales",
+      "summary_zh": "12月10日奎屯融媒体中心发布当地采访，称昆玉钢铁预计全年钢材产量98万吨、产值29亿元，扩大中亚出口渠道，现场待发货物面向中亚。7月29日中新网新疆转载同一融媒来源记录7月27日首批3000吨俄标螺纹钢经国际联运发往哈萨克斯坦阿拉木图，企业表示拓展哈萨克斯坦、吉尔吉斯斯坦及带钢、螺纹钢渠道。98万吨为生产预计而非出口量，未披露12月待发货物吨数或全年实际出口。",
+      "summary_en": "The local Kuitun media centre's 10 Dec interview reports Kunyu expects 980kt steel output and RMB2.9bn output value in 2026 and is expanding Central Asian shipments. A 29 Jul Chinanews report based on the same local source documented the 27 Jul first 3kt of rebar for Almaty, Kazakhstan and outreach for strip/rebar to Kazakhstan and Kyrgyzstan. The 980kt is projected output, not export volume.",
+      "impact_zh": "中亚螺纹钢和带钢报价应比较新疆钢厂铁路交货、俄标规格、运费和口岸时效优势；无新的全国贸易政策，无需调整其他市场清关。",
+      "impact_en": "For rebar and strip into Central Asia, compare Xinjiang mills' rail logistics, GOST specifications and border lead times; no change to other market clearance follows.",
+      "evidence_url": "https://weibo.com/2/detail/5374555809647341",
+      "coverage": "核读奎屯市融媒体中心官方账号12月10日报道及7月29日同源转载 https://www.xj.chinanews.com.cn/dizhou/2026-07-29/detail-ihfhupmv6603896.shtml 。12月10日队列中新网原页未找到，但取得发布采访的地方融媒完整正文；产量/产值预计及出口历史分开。",
+      "status": "原始采访核验／企业市场拓展"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1uQnlQcGR0Y0Q3b0RZVDNmbmdtT1N6bVd1bkw1TnM3SmlXd0NMblBCUDRnWk5OMVlwdkduZ0RnaVNqOVJ5bzIwd1Z6TWk?oc=5",
+      "published_date": "2026-12-08",
+      "reviewed_at": "2026-12-11T08:07:16Z",
+      "category": "贸易救济",
+      "importance": "中",
+      "match_published_date": "2026-12-07",
+      "title_zh": "美国韩国油井管反倾销复审初裁降至0—1.22%；韩国对华无缝管另案仍在调查",
+      "title_en": "US Korean OCTG preliminary review falls to 0–1.22%; separate Korea-China seamless pipe investigation ongoing",
+      "summary_zh": "美国商务部A-580-870 2024年9月1日至2025年8月31日复审初裁12月8日刊登：日进制钢ILJIN 1.22%、世亚SeAH 0%，AJU Besteel、Husteel、Hyundai Steel Pipe、Keonwoo Steel、Kumkang Kind、NEXTEEL各1.22%；9家因无可复审暂停清算报关终止。与2023–24年终裁（9月24日、11月16日更正）相比，SeAH 9.80→0、NEXTEEL 29.18→1.22、未单独审查组19.49→1.22；ILJIN本次改为单独审查。初裁不改变现行保证金。商务部拟核查ILJIN资料；最后一份核查报告发布后7日内提交书面意见、其后5日反驳，听证申请刊登后30日（按1月7日推算），ACCESS美东17时截止。韩国KTC另案23-2026-9为2026年10月8日对华无缝管原始反倾销调查，10月12日发布参与、CCN范围及问卷，尚无初裁；媒体称申请人为日进并提出2027年2月/5月/7月计划，官方进度未确认这些日期。",
+      "summary_en": "Commerce A-580-870 review for Sep 2024–Aug 2025, published 8 Dec, assigns ILJIN 1.22%, SeAH 0% and six non-examined firms 1.22%; nine rescinded. Prior corrected final NEXTEEL 29.18%, SeAH 9.80%, non-examined 19.49%, now far lower preliminarily. Current deposits remain until final. Case briefs seven days after last verification report, rebuttals five days later and hearing requests within 30 days of publication (indicatively 7 Jan), 5 p.m. ET via ACCESS. Separately KTC case 23-2026-9 on Chinese seamless pipes began 8 Oct; participation/scope/questionnaires posted 12 Oct, no preliminary result; domestic filing/schedule statements are attributed to media, not confirmed deadlines.",
+      "impact_zh": "美国油井管竞争来源韩国若终裁维持低幅度，将降低相应AD负担；中国油井管仍须单独核查对华双反及232，不能套用韩国率。出口韩国无缝管（尤其7304相关）联系客户/进口商核对调查产品定义、CCN及应诉材料，不能将韩国立案等同征税。与美案产品相交但并非同案或范围完全相同。",
+      "impact_en": "Korean OCTG could gain AD cost competitiveness if final rates hold; Chinese OCTG remains subject to its own measures. For Chinese seamless pipes into Korea, coordinate scope/CCN and response with importer; investigation initiation is not duty imposition.",
+      "evidence_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-08/pdf/2026-24848.pdf",
+      "coverage": "核读12月8日美国原公告、附件II/III、9月24日终裁 https://www.govinfo.gov/content/pkg/FR-2026-09-24/pdf/2026-19529.pdf 及11月16日更正 https://www.govinfo.gov/content/pkg/FR-2026-11-16/pdf/2026-23258.pdf 、2014年原令 https://www.govinfo.gov/content/pkg/FR-2014-09-10/pdf/2014-21596.pdf#page=1 （特定套管、油管、接箍料，无缝/焊接；排除铬≥10.5%的套/油管、钻杆、独立接箍及独立护丝；7304.29、7305.20、7306.29等细分号，以书面定义为准）。韩国官方案件页 https://www.ktc.go.kr/viewInvest.do?invstg_type_code=10100001&masterId=00000875&menuId=11 未取得CCN附件；第三方税号检索列7304.19、.31、.39、.51、.59、.90，待官方附件确认。韩文Newsfield 12月8日当地发布，与队列UTC日期差一天，保留match_published_date。美国本次未取得ACCESS备忘录。",
+      "status": "部分核验／美国初裁已核、韩国调查附件待核"
+    }
+  ],
+  "triage": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMk1MVmEyQXQzNjVMMmNfVk9PNEFHT05FRnA0SGhGYWo0NHZQNG1MREc4b3pydGxtYmx3MzVMLVMzVEhwX1F0U2ZwUVhUYU9rek5HdFVSTVVqWktCVWRtMlZQeDFyRE5yTkV6a21ZdW9NT014X2JZSHUxZTRlODJLVw?oc=5",
+      "published_date": "2026-12-10",
+      "attempted_at": "2026-12-11T08:07:16Z",
+      "decision": "duplicate",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ncGZXZ3NOUXM4WExWajdENVlCNjJWb2E2U1ZTdXQxZmJySGpwMVBBbXZ5eVp4aEgyVEJ3eHM5VVhtSFQ1T0c4VHpSYnNCczNDMVNHZ25UdlRLTV95X2RfTTRn?oc=5",
+      "evidence_url": "https://mopsov.twse.com.tw/nas/STR/200220261209E001.pdf",
+      "reason_zh": "同一台湾中钢12月10日法人说明会。官方法说文档和本轮较详尽的同源主条已经核验产能、产品结构及销欧变化，本条标题本身无其他独立事件。",
+      "coverage": "BigGo原文未检索到，通过发行人官方12月10日英文简报、官网法说日期及第三方逐字稿核实同一会议；已在同批主条记录，不将标题译文作事实。"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdWllY2hvZzRGOVltYzBJQ0d6TXUybFJCazJVc0NCbEdXZ3FCcnA4X3VDajR4UmVmYUJLanpabFBTQmpmY0ZLSlZMM1FSNkozejR4M05vS2RWZGd5a0ZSajU4Y00wUktuUzdzWWVQcV91NzZGZHBJbnQ4R0hBMVgyT1A3a2xVRVV5UjFiaXlzM1lvOE9VOW8xdURMeUhmWEZRS0w1WHJBZi05a3UxblE1YWZGbkhHZ9IBuwFBVV95cUxQc3kwNnVhOVNGWFBFTFdDWEdKMHV4MTc1TjdsZlNoMkhBZVdBQTNvSEFlbGJBc19JVnlJbzVKMXR3UE1tcjBtcHdBTlVBSEZsdkJYdldQVnYxenVlMEVRbWI4d1c5WXpPZW1qRGpMeDBNUm9UWnJzeHJ1cml0RENQQXMzdHNadFVnNHhvZFdMN0syT2pxTUNMX05VQWgyQ1lEVnRKbmlzZWN3dy1ORG1zcEZ6WTVqUm1XNjdV?oc=5",
+      "published_date": "2026-12-10",
+      "attempted_at": "2026-12-11T08:07:16Z",
+      "decision": "duplicate",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVzVFdVktQ0ZTRG50eVVMRzhZN2huY3dKWUI2QkkwUEItMTdXdWJBb2hiZDFwdjZveUtIODhXVG4tV1F2cWRydU9PckI1UG0xOG5rSGVRUE1nMEpiQVNaeC1YQjVvRWxJTkdmREVTWWdjeHowTHJCYzFlM2FZSXhUOHJIbjVFSVJWQVJfeHR4ak9yMTdSRmlFR3FSVzlWbW9LeFluTzBueER5RlkxTFotX3A5Y0lBMUpQMXNoaFUwYTFpclhRaFI2N1FiMXV1bHpzUXdKaGpvQWRVQVlsUmFxd05vMkYwX0dabF9Mbw?oc=5",
+      "evidence_url": "https://metinvestholding.com/en/media/pdf/bznes-ochku-na-rshennya-s-schodo-vinyatku-z-cbam-dlya-ukrani-vzhe-v-grudn-oleksandr-vodovz-na-forum-esg-vd-forbes",
+      "reason_zh": "GMK Center转述同一12月10日Metinvest高管在Forbes ESG论坛关于争取乌克兰CBAM豁免的发言，企业期待12月决定不代表新欧盟法规。",
+      "coverage": "核对GMK Center 12月10日新闻目录 https://gmk.center/en/news/ 所列同题与Metinvest完整英文企业公告（本批主条）。"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE03TWlha1Q3ZlNCcFNlNVQzUE9vOWJPSV84LUhEUWlPa2dVdzM5YjltOWRZWlo1aFk5ZDBtT0tnQ00yaU1NVG15UVg0TnA?oc=5",
+      "published_date": "2026-12-10",
+      "attempted_at": "2026-12-11T08:07:16Z",
+      "decision": "duplicate",
+      "duplicate_of": "https://federalregister.gov/documents/2026/12/10/2026-25015/carbon-and-alloy-steel-cut-to-length-plate-from-the-republic-of-korea-final-results-of-antidumping",
+      "evidence_url": "https://public-inspection.federalregister.gov/2026-25015.pdf",
+      "reason_zh": "Newsfield报道为已核验A-580-887韩国定尺中厚板2024–25年行政复审终裁，浦项合并实体0.60%且特定交易7.10%均已在12月10日主条记录。无新裁定。",
+      "coverage": "核对 https://newsfield.net/english-47896/ 英文原文以及此前已核验终裁预公开PDF。浦项异议被驳回是同次终裁理由，不是追加税。"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOemloN0I3SHNzWUFQc3VxT1J5eUoyeTV1TDdfejE1WHl0N21fM0tOd3B5UkF6SnNjVmM0VTR4OWZWWkczNmdtd2RBVDZVOEExeTJjc2FwVzRUZUZIdmg3UUZHbkJPUlE1b3k1YVBzOVdyN3BqUkNJZGdKeGt6MDNwSnRaa1JzS0JNbS1RLWRTdTZDbzdaQm84Y3N3czNHNy1zT2dsdVhpSUNqcnkyTUtGV0lEc09wLXM?oc=5",
+      "published_date": "2026-12-09",
+      "attempted_at": "2026-12-11T08:07:16Z",
+      "decision": "duplicate",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZFNCSWN2Ry1xV3dXRDFOcnZVOTVOMkUtYzBHSHhkdE9UQ0tUWlBwOVZqcEhxc1RKcnZGREZIa1RWUXVkdXhoVmxHSWhMZ1N3SlVEOERSOFA5U01EODJraVBLVS1qTHBuZmFSU3RBRnZiT1F2SC1ZYzU0QXR1OHNYd3l6NHd2TmZ0YjM0SVE0d3dCVHRpSFc2MEpDZUtHNWotamdQUjNQZ043Zlh6cWV0enBqbm1faFo0clNqSUxnSkpBYkJvLVdvZm1QQTVhcFZNTFEySmtoN1Z1Ukk0?oc=5",
+      "evidence_url": "https://www.mof.go.jp/policy/customs_tariff/trade/plan/futou/ka20261127-1.html",
+      "reason_zh": "IndexBox复述日本12月3日起对中韩热镀锌板带五年最终反倾销税，29.2%—55.3%和企业差异无新增。",
+      "coverage": "核读 https://www.indexbox.io/blog/japan-imposes-final-anti-dumping-duties-on-galvanised-steel-from-south-korea-and-china/ 与已核验11月30日主条；税号范围、临时税转最终税及退款依日本财务省和海关原件。"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVFdvLUh4ZjZab3FRd1FIcVlvTklPYTR1WVowZWl3bE5ycTJkb1FheHhTUjY5LURmRTlqS3FTQTVJUGduYWsyUXpJaHRFUWRwa1BLb3Z5enRpMW9Pd3hwLUl2Y01xY1pxaDVFd2U4emZieWlHWWVoRnF1MXg0VjRWSmppUlNjZnNTeW1iNkZyV0g5TXBiV2l1M0hVdzN6SllXZFMwRS1TZ3BzLUZmdEI3N1FmOW12Q03SAbwBQVVfeXFMTUtSRWxkc1BfV3ZSc3pFMk05QmwydlhNSkV5c3VRc3pMaDE5NTlTaUtNSWxGcFRHQ2V0UnhJMHJRV0lJODJkUWo1NnhRREViN2ZtSjg2ZnB3eTBhWWQzc1BlQ1M2c2xqSGZNTXpQMVVHcWZsWDFVYk1IV19FV3cwdnBPdC1HZFEwY21nRjJ6aFRpeDBKZ24zeWM2c3B1ak5KTGJGdW92aXNORmVMaFVHTHdlUkNITzdSalFzODU?oc=5",
+      "published_date": "2026-12-09",
+      "attempted_at": "2026-12-11T08:07:16Z",
+      "decision": "duplicate",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZFNCSWN2Ry1xV3dXRDFOcnZVOTVOMkUtYzBHSHhkdE9UQ0tUWlBwOVZqcEhxc1RKcnZGREZIa1RWUXVkdXhoVmxHSWhMZ1N3SlVEOERSOFA5U01EODJraVBLVS1qTHBuZmFSU3RBRnZiT1F2SC1ZYzU0QXR1OHNYd3l6NHd2TmZ0YjM0SVE0d3dCVHRpSFc2MEpDZUtHNWotamdQUjNQZ043Zlh6cWV0enBqbm1faFo0clNqSUxnSkpBYkJvLVdvZm1QQTVhcFZNTFEySmtoN1Z1Ukk0?oc=5",
+      "evidence_url": "https://www.mof.go.jp/policy/customs_tariff/trade/plan/futou/ka20261127-1.html",
+      "reason_zh": "GMK Center复述同一日本对中国、韩国热镀锌板带五年终裁，12月3日起实施；无新增税率或适用品种。",
+      "coverage": "核读 https://gmk.center/en/news/japan-imposes-anti-dumping-duties-on-hot-dip-galvanised-steel-from-china-and-south-korea/ ，比对财政省原件及12月5日既有海关执行主条 https://www.customs.go.jp/kaisei/seirei/2026seirei365/honbun.pdf 。"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc3dKTU5vLTdMc3lNNG5EN29NT1U1bDNjbzFudlZfa0Ywb2xRLTcxcl9ZeGItQUZKUTFHMmxyN2ZoRFRKYUI5bjZpeTNnV3JSYnJNUVhDdFZfakltRHdVYkRFbVdRQnc1el8zQzBuMHRER1VESEFsVV9QVTFfWnladDNta3J1c01nQmJqcG5wOGh5Y0haY2JtZzJLc1J0dWt0MmxXUGFva24?oc=5",
+      "published_date": "2026-11-26",
+      "attempted_at": "2026-12-11T08:07:16Z",
+      "decision": "blocked",
+      "reason_zh": "12月11日到期复查，Heavy Lift原文仍不可访问；同题聚合报道只笼统列举钢铁、电力设备、风电部件及船舶材料潜在风险，无法确认其对应哪项具体提案或措施。保留待核，不将标题标成新税率。",
+      "coverage": "尝试原链接、原题及副标题检索；同题聚合 https://www.geopoliticsalpha.com/news/new-us-tariff-proposals-set-to-hit-industrial-supply-chains-ecf0b031-2793-40d8-8fe8-437aa201b6ee 仅列潜在对象。比对USTR 11月25日301提案 https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural 与白宫10月22日232风电公告 https://www.whitehouse.gov/presidential-actions/2026/10/adjusting-imports-of-wind-turbines-and-their-parts-and-components-into-the-united-states/ ；两者属不同程序，既有官方主条仍适用。",
+      "evidence_url": "https://www.heavyliftpfi.com/news/2026/11/26/new-us-tariff-proposals-set-to-hit-industrial-supply-chains/",
+      "retry_policy": "scheduled",
+      "retry_after": "2026-12-18T08:07:16.000Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1uQnlQcGR0Y0Q3b0RZVDNmbmdtT1N6bVd1bkw1TnM3SmlXd0NMblBCUDRnWk5OMVlwdkduZ0RnaVNqOVJ5bzIwd1Z6TWk?oc=5",
+      "published_date": "2026-12-07",
+      "attempted_at": "2026-12-11T08:07:16Z",
+      "decision": "blocked",
+      "reason_zh": "美国OCTG本期初裁及此前终裁已完整核对；韩国另案对华无缝管立案可确认，但CCN范围、排除及应诉具体日期附件未取得，保留韩国部分待核。",
+      "coverage": "韩国KTC官方案件页列10月8日立案、10月12日问卷及CCN范围入口，尚无初裁日期或结果；检索6项第三方税号，未取得官方附件，不能作为法律范围。美国公告2026-24848及历次税率已收录本批研判。",
+      "evidence_url": "https://www.ktc.go.kr/viewInvest.do?invstg_type_code=10100001&masterId=00000875&menuId=11",
+      "retry_policy": "scheduled",
+      "retry_after": "2026-12-14T08:07:16.000Z"
+    }
+  ]
+}
