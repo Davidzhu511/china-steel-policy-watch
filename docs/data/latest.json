@@ -69,7 +69,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-11T09:27:41Z",
       "last_seen": "2026-12-11T09:27:41Z",
-      "source_excerpt": "SMM Analysis | With the Hike and the Quota Both Priced In, Stainless Grinds Along a Dead-Season Floor Shanghai Metals Market"
+      "source_excerpt": "SMM Analysis | With the Hike and the Quota Both Priced In, Stainless Grinds Along a Dead-Season Floor Shanghai Metals Market",
+      "machine_translation": {
+        "title_zh": "SMM 分析 与 希克 和 配额 双价, 无味 磨在 死海之底",
+        "excerpt_zh": "SMM 分析 上海金属市场 与两股价格的定额,无锈铁在死海平面上",
+        "fingerprint": "19ab328ad6fd27ad1671348f59f7831daecfff602788876c2c9a69bf8df819ad",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-11T09:29:09Z"
+      }
     },
     {
       "id": "7426a65a71f750e5a59b",
@@ -104,7 +112,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-11T09:27:41Z",
       "last_seen": "2026-12-11T09:27:41Z",
-      "source_excerpt": "China’s Baosteel holds January 2027 steel prices steady for third straight month Yieh Corp."
+      "source_excerpt": "China’s Baosteel holds January 2027 steel prices steady for third straight month Yieh Corp.",
+      "machine_translation": {
+        "title_zh": "中国的Baosteel持有1月2027钢铁价格连续3个月稳定",
+        "excerpt_zh": "中国的Baosteel持有1月2027钢铁价格稳定在连续三个月的Yieh公司。",
+        "fingerprint": "ebe1b26c7fad6e8d735ebbe1e28f1121fb286d30955d975f6dc505348cc7e341",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-11T09:29:11Z"
+      }
     },
     {
       "id": "77aa03f6ff642f61f312",
@@ -363,7 +379,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-11T09:27:41Z",
       "last_seen": "2026-12-11T09:27:41Z",
-      "source_excerpt": "Japan’s MOL, China’s Baowu Strike Shipping Deal For Guinea’s Simandou Iron Ore Arise News"
+      "source_excerpt": "Japan’s MOL, China’s Baowu Strike Shipping Deal For Guinea’s Simandou Iron Ore Arise News",
+      "machine_translation": {
+        "title_zh": "日本的MOL,中国的保武打击船运对几内亚的Simandou铁矿石交易",
+        "excerpt_zh": "日本的MOL,中国的保武罢工船运交易 几内亚的Simandou铁矿石崛起新闻",
+        "fingerprint": "927f5cef5aee8e0010d6fd071a26203621fc4857f08b360fb1cfc3c22993e7bb",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-11T09:29:12Z"
+      }
     },
     {
       "id": "ee1ab0d71c161ccaea1c",
@@ -1842,7 +1866,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-11T09:27:41Z",
       "last_seen": "2026-12-11T09:27:41Z",
-      "source_excerpt": "CBAM: before and after the extension Contexte"
+      "source_excerpt": "CBAM: before and after the extension Contexte",
+      "machine_translation": {
+        "title_zh": "CBAM: 扩展之前和之后",
+        "excerpt_zh": "CBAM: 扩展背景前后e",
+        "fingerprint": "66db5eff65b037df75437db3b88f20b302c4fcf4b5517d052b92f34f8bdecdcf",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-11T09:29:12Z"
+      }
     },
     {
       "id": "1966cef0ae09c08e1bd6",
