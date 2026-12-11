@@ -1,17 +1,55 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T23:35:10Z",
+  "generated_at": "2026-12-11T06:13:14Z",
   "pending_count": 35,
   "actionable_count": 14,
   "blocked_count": 21,
   "items": [
+    {
+      "id": "abbdbdf109875122fd81",
+      "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
+      "published_at": "2026-10-05T00:00:00Z",
+      "title_original": "Price of CBAM certificates",
+      "first_seen": "2026-12-11T06:13:14Z",
+      "last_seen": "2026-12-11T06:13:14Z",
+      "source": {
+        "id": "ec_watch_pages",
+        "name": "DG TAXUD · CBAM Certificate Price",
+        "kind": "official-notice",
+        "official": true
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "source_revision": "d50cd1233e52ff01",
+      "published_date": "2026-10-05",
+      "source_excerpt": "Price of CBAM certificates - Taxation and Customs Union Skip to main content en Select your language Close bg български es español cs čeština da dansk de Deutsch et eesti el ελληνικά en English fr français ga Gaeilge hr hrvatski it italiano lv latviešu lt lietuvių hu magyar mt Malti nl Nederlands pl polski pt português ro română sk slovenčina sl slovenščina fi suomi sv svenska Search Search Taxation and Customs Union Menu Close Menu Back Previous items Next items Home About us Directorate-General for Taxation and Customs Union Application of EU Law EU funding for customs and tax Transparency…",
+      "needs_translation": true,
+      "title_zh": "Price of CBAM certificates",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "a53ab990ac5956a9",
+      "related_reviews": [
+        {
+          "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14132-Sale-and-repurchase-of-CBAM-certificates_en",
+          "published_at": "2026-11-25T11:51:00Z",
+          "title_zh": "欧委会通过CBAM证书购售和回购细则，平台每张收取0.05欧元",
+          "evidence_url": "https://data.consilium.europa.eu/doc/document/ST-16474-2026-INIT/en/pdf"
+        },
+        {
+          "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14132-Sale-and-repurchase-of-CBAM-certificates_en",
+          "published_at": "2026-07-09T11:08:21Z",
+          "title_zh": "CBAM证书销售与回购草案：咨询已于8月6日结束",
+          "evidence_url": "https://ec.europa.eu/info/law/better-regulation/brpapi/groupInitiatives/14132"
+        }
+      ]
+    },
     {
       "id": "ec4b77c8dcf02a69ef08",
       "url": "https://taxation-customs.ec.europa.eu/news/norway-and-iceland-sign-agreement-join-cbam-common-central-platform-procurement-arrangement-2026-12-10_en",
       "published_at": "2026-12-07T00:00:00Z",
       "title_original": "Norway and Iceland sign agreement to join CBAM Common Central Platform procurement arrangement",
       "first_seen": "2026-12-10T23:35:10Z",
-      "last_seen": "2026-12-10T23:35:10Z",
+      "last_seen": "2026-12-11T06:13:14Z",
       "source": {
         "id": "ec_watch_pages",
         "name": "DG TAXUD · CBAM News",
@@ -30,50 +68,12 @@
       "related_reviews": []
     },
     {
-      "id": "abbdbdf109875122fd81",
-      "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
-      "published_at": "2026-10-05T00:00:00Z",
-      "title_original": "Price of CBAM certificates",
-      "first_seen": "2026-12-10T23:35:10Z",
-      "last_seen": "2026-12-10T23:35:10Z",
-      "source": {
-        "id": "ec_watch_pages",
-        "name": "DG TAXUD · CBAM Certificate Price",
-        "kind": "official-notice",
-        "official": true
-      },
-      "category": "碳与环保",
-      "importance": "中",
-      "translation_state": "pending",
-      "source_revision": "c3dd1fb1b2101010",
-      "published_date": "2026-10-05",
-      "source_excerpt": "Price of CBAM certificates - Taxation and Customs Union Skip to main content en Select your language Close bg български es español cs čeština da dansk de Deutsch et eesti el ελληνικά en English fr français ga Gaeilge hr hrvatski it italiano lv latviešu lt lietuvių hu magyar mt Malti nl Nederlands pl polski pt português ro română sk slovenčina sl slovenščina fi suomi sv svenska Search Search Taxation and Customs Union Menu Close Menu Back Previous items Next items Home About us Directorate-General for Taxation and Customs Union Application of EU Law EU funding for customs and tax Transparency…",
-      "needs_translation": false,
-      "title_zh": "CBAM 证书的价格",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "edd932ee3b495fe7",
-      "related_reviews": [
-        {
-          "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14132-Sale-and-repurchase-of-CBAM-certificates_en",
-          "published_at": "2026-11-25T11:51:00Z",
-          "title_zh": "欧委会通过CBAM证书购售和回购细则，平台每张收取0.05欧元",
-          "evidence_url": "https://data.consilium.europa.eu/doc/document/ST-16474-2026-INIT/en/pdf"
-        },
-        {
-          "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14132-Sale-and-repurchase-of-CBAM-certificates_en",
-          "published_at": "2026-07-09T11:08:21Z",
-          "title_zh": "CBAM证书销售与回购草案：咨询已于8月6日结束",
-          "evidence_url": "https://ec.europa.eu/info/law/better-regulation/brpapi/groupInitiatives/14132"
-        }
-      ]
-    },
-    {
       "id": "53fed2510c2d19d615a9",
       "url": "https://gov.uk/government/publications/taking-part-in-the-uk-emissions-trading-scheme-markets",
       "published_at": "2026-12-10T00:00:00Z",
       "title_original": "Taking part in the UK Emissions Trading Scheme markets",
       "first_seen": "2026-10-13T08:02:09Z",
-      "last_seen": "2026-12-10T23:35:10Z",
+      "last_seen": "2026-12-11T06:13:14Z",
       "source": {
         "id": "govuk",
         "name": "GOV.UK / 英国政府",
@@ -104,7 +104,7 @@
       "published_at": "2026-12-10T16:01:19Z",
       "title_original": "Solar Steel's CEO warns the market: \"There are companies that are unaware of the impact CBAM could have next year.\"",
       "first_seen": "2026-12-10T23:35:10Z",
-      "last_seen": "2026-12-10T23:35:10Z",
+      "last_seen": "2026-12-11T06:13:14Z",
       "source": {
         "id": "rss",
         "name": "Energía Estratégica",
@@ -128,7 +128,7 @@
       "published_at": "2026-12-10T14:37:07Z",
       "title_original": "Ukrainian businesses expect EU decision on CBAM exemption as early as December, says Oleksandr Vodoviz at Forbes ESG Forum",
       "first_seen": "2026-12-10T23:35:10Z",
-      "last_seen": "2026-12-10T23:35:10Z",
+      "last_seen": "2026-12-11T06:13:14Z",
       "source": {
         "id": "rss",
         "name": "Metinvest Holding",
@@ -152,7 +152,7 @@
       "published_at": "2026-12-10T13:33:23Z",
       "title_original": "China Steel Corporation Earnings Call - December 10, 2026",
       "first_seen": "2026-12-10T23:35:10Z",
-      "last_seen": "2026-12-10T23:35:10Z",
+      "last_seen": "2026-12-11T06:13:14Z",
       "source": {
         "id": "rss",
         "name": "finance.biggo.com",
@@ -176,7 +176,7 @@
       "published_at": "2026-12-10T13:23:14Z",
       "title_original": "Ukrainian business expects EU decision on CBAM exemption as early as December – Metinvest",
       "first_seen": "2026-12-10T23:35:10Z",
-      "last_seen": "2026-12-10T23:35:10Z",
+      "last_seen": "2026-12-11T06:13:14Z",
       "source": {
         "id": "rss",
         "name": "GMK Center",
@@ -200,7 +200,7 @@
       "published_at": "2026-12-10T11:53:15Z",
       "title_original": "Tata Steel to JSW Steel: Will safeguard duty hold amid rising steel supply from China",
       "first_seen": "2026-12-10T23:35:10Z",
-      "last_seen": "2026-12-10T23:35:10Z",
+      "last_seen": "2026-12-11T06:13:14Z",
       "source": {
         "id": "rss",
         "name": "The Financial Express",
@@ -224,7 +224,7 @@
       "published_at": "2026-12-10T09:14:00Z",
       "title_original": "【China Steel FY2026 Q3 Earnings Call】Taiwan's China Steel Swings to Profit in First Three Quarters, EPS NT$0.05; Premium Steel Products Drive Over 90% of Gross Profit, Cautiously Optimistic for 2027",
       "first_seen": "2026-12-10T23:35:10Z",
-      "last_seen": "2026-12-10T23:35:10Z",
+      "last_seen": "2026-12-11T06:13:14Z",
       "source": {
         "id": "rss",
         "name": "finance.biggo.com",
@@ -248,7 +248,7 @@
       "published_at": "2026-12-10T04:52:33Z",
       "title_original": "昆玉钢铁：畅通跨境物流 稳步扩大海外市场",
       "first_seen": "2026-12-10T23:35:10Z",
-      "last_seen": "2026-12-10T23:35:10Z",
+      "last_seen": "2026-12-11T06:13:14Z",
       "source": {
         "id": "rss",
         "name": "中国新闻网",
@@ -296,7 +296,7 @@
       "published_at": "2026-12-09T14:22:44Z",
       "title_original": "Japan Final Anti-Dumping Duties on Galvanised Steel From South Korea, China",
       "first_seen": "2026-12-10T23:35:10Z",
-      "last_seen": "2026-12-10T23:35:10Z",
+      "last_seen": "2026-12-11T06:13:14Z",
       "source": {
         "id": "rss",
         "name": "IndexBox",
@@ -333,7 +333,7 @@
       "published_at": "2026-12-09T14:01:02Z",
       "title_original": "Japan imposes anti-dumping duties on hot-dip galvanised steel from China and South Korea",
       "first_seen": "2026-12-10T23:35:10Z",
-      "last_seen": "2026-12-10T23:35:10Z",
+      "last_seen": "2026-12-11T06:13:14Z",
       "source": {
         "id": "rss",
         "name": "GMK Center",
@@ -370,7 +370,7 @@
       "published_at": "2026-12-07T23:49:29Z",
       "title_original": "ILJIN Steel seeks action against Chinese steel pipe dumping, faces preliminary 1.22% dumping finding in U.S.",
       "first_seen": "2026-12-10T23:35:10Z",
-      "last_seen": "2026-12-10T23:35:10Z",
+      "last_seen": "2026-12-11T06:13:14Z",
       "source": {
         "id": "rss",
         "name": "뉴스필드",
@@ -396,7 +396,7 @@
       "published_at": "2026-12-09T19:08:00Z",
       "title_original": "Think tank proposes steel, auto, tariff deals to end U.S.-Mexico impasse",
       "first_seen": "2026-12-09T21:45:52Z",
-      "last_seen": "2026-12-10T23:35:10Z",
+      "last_seen": "2026-12-11T06:13:14Z",
       "source": {
         "id": "rss",
         "name": "Automotive News",
@@ -426,7 +426,7 @@
       "published_at": "2026-12-07T12:06:22Z",
       "title_original": "CBAM 2027: who is accounting for the risks and rewards?",
       "first_seen": "2026-12-07T20:15:56Z",
-      "last_seen": "2026-12-10T23:35:10Z",
+      "last_seen": "2026-12-11T06:13:14Z",
       "source": {
         "id": "rss",
         "name": "Construction News",
@@ -1061,5 +1061,5 @@
   ],
   "retry_due_count": 1,
   "next_retry_at": "2026-12-11T20:36:49Z",
-  "work_fingerprint": "e0d6708ff88fbd65d877"
+  "work_fingerprint": "fceb3a7535992eb16be8"
 }
