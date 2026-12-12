@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-12T06:11:45Z",
-  "pending_count": 30,
-  "actionable_count": 9,
+  "generated_at": "2026-12-12T09:56:55Z",
+  "pending_count": 34,
+  "actionable_count": 13,
   "blocked_count": 21,
   "items": [
     {
@@ -11,7 +11,7 @@
       "published_at": "2026-12-11T00:00:00Z",
       "title_original": "Certain Hot-Rolled Steel Flat Products From Japan: Preliminary Results and Intent To Rescind, in Part, of Antidumping Duty Administrative Review; 2024-2025",
       "first_seen": "2026-12-11T23:57:13Z",
-      "last_seen": "2026-12-12T06:11:45Z",
+      "last_seen": "2026-12-12T09:56:55Z",
       "source": {
         "id": "federal_register",
         "name": "U.S. Federal Register / 美国联邦公报",
@@ -52,7 +52,7 @@
       "published_at": "2026-12-11T00:00:00Z",
       "title_original": "Certain Steel Nails From the Republic of Korea, Malaysia, the Sultanate of Oman, Taiwan, and the Socialist Republic of Vietnam: Continuation of Antidumping Duty Orders",
       "first_seen": "2026-12-11T23:57:13Z",
-      "last_seen": "2026-12-12T06:11:45Z",
+      "last_seen": "2026-12-12T09:56:55Z",
       "source": {
         "id": "federal_register",
         "name": "U.S. Federal Register / 美国联邦公报",
@@ -87,7 +87,7 @@
       "published_at": "2026-11-23T00:00:00Z",
       "title_original": "Prepare for the Carbon Border Adjustment Mechanism (CBAM)",
       "first_seen": "2026-12-11T23:57:13Z",
-      "last_seen": "2026-12-12T06:11:45Z",
+      "last_seen": "2026-12-12T09:56:55Z",
       "source": {
         "id": "govuk",
         "name": "GOV.UK / 英国政府",
@@ -120,6 +120,109 @@
       ]
     },
     {
+      "id": "1b762573cc7f78cb7f78",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdklTcHhDakdEQ0hVbmE3UC1CdFd6eHUxUHNaR0lHcThILWFUVThjYXJfR3pBRmFKRVpOQ0N4X3N0RlNQNFhFVGlDX05mRU1VNGVKcndCSzJMV1FTM1lzOEdmMTRWYmZSS3F2QV9mUTYzLWt4a1BaTlVjeFRGSTZuZUFreU16V3hJcGRaQm4tS1dRYUlyMVBLbzVsY3QtSUhYQ0t2ejhhdXdMczV6YWdqVjU5WXQ1OEpMT3lJNy1RMA?oc=5",
+      "published_at": "2026-12-11T21:31:43Z",
+      "title_original": "Baosteel Engineering wins USD 213 million EPC contract for HBIS Laoting steelmaking project",
+      "first_seen": "2026-12-12T09:56:55Z",
+      "last_seen": "2026-12-12T09:56:55Z",
+      "source": {
+        "id": "rss",
+        "name": "SteelRadar",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-11",
+      "source_excerpt": "Baosteel Engineering wins USD 213 million EPC contract for HBIS Laoting steelmaking project SteelRadar",
+      "needs_translation": true,
+      "title_zh": "Baosteel Engineering wins USD 213 million EPC contract for HBIS Laoting steelmaking project",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "408dfa973b535b0d",
+      "related_reviews": []
+    },
+    {
+      "id": "4cc66f5d2673a464f165",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbU9jTnNXVW9KZ3hKYmtwVmVmNVNGZnQ0eUttb0FKY0hIbHRSZElaem9LMG9tQ1NlNFpVQUxseXZVclN5WFBPZUJNM0pOT1VUQzhfUG1ib01aQ0lueU00WWxfTGlVeW5nSU9sMnNVQkxkSkhHWFZIeTFwcVM0VVJTT3JtUUM1bHRBRU9Qci1jTXRKM3V3d3NR?oc=5",
+      "published_at": "2026-12-11T13:14:00Z",
+      "title_original": "3 Steel Stocks for 2027 as Tariffs and U.S. Demand Shape the Outlook",
+      "first_seen": "2026-12-12T09:56:55Z",
+      "last_seen": "2026-12-12T09:56:55Z",
+      "source": {
+        "id": "rss",
+        "name": "Yahoo Finance",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-11",
+      "source_excerpt": "3 Steel Stocks for 2027 as Tariffs and U.S. Demand Shape the Outlook Yahoo Finance",
+      "needs_translation": true,
+      "title_zh": "3 Steel Stocks for 2027 as Tariffs and U.S. Demand Shape the Outlook",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "2c558b737572316a",
+      "related_reviews": []
+    },
+    {
+      "id": "97e7bc7d71ffe0bf8cb7",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMHhaaDRJdnlRTEZOUDl2cmdDM0IwMXZVbVdFZS01cnJQSFBnRDlhRHJYMDlSQ0tEbW9VVVgyeno0bzZualhTQTZqaFBoUUhrX013R3NLb0lzMTBrRFI4Y0tsemVHM1NiSDJHMV90THcwZjF2ZHQwQTFScUtrN3hjd0NiTlVtQi1TZ2JFQm9ZcURQMy12Y3hMNHlnLWJURFBFNnc?oc=5",
+      "published_at": "2026-12-11T10:35:07Z",
+      "title_original": "Baosteel Keeps Flat Steel Prices Flat for January 2027 Deliveries",
+      "first_seen": "2026-12-12T09:56:55Z",
+      "last_seen": "2026-12-12T09:56:55Z",
+      "source": {
+        "id": "rss",
+        "name": "IndexBox",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-11",
+      "source_excerpt": "Baosteel Keeps Flat Steel Prices Flat for January 2027 Deliveries - News and Statistics IndexBox",
+      "needs_translation": true,
+      "title_zh": "Baosteel Keeps Flat Steel Prices Flat for January 2027 Deliveries",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "f44e7866b1350a91",
+      "related_reviews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbmlWbEFMUzBDeUNrWG43V2FnWnhQc2lLaGdjM2l3SXhIaWZFdmFieWowekhsOWJ5TnpmbW9UWkhiWnZINy1XaEw1SDdBY2M2VFZvX1FPN28xc2djakt6Qms2ekpReDYyRl9pVTFoemdfb2R5ZVFZM1p6Z0RjMlQxcHE0M0RXMHNMRUgzb2tJZjZNcy1QRVJ6WlpMS1RTeVhscGNQVGZyVjBvU2lJLThFYg?oc=5",
+          "published_at": "2026-12-11T06:23:10Z",
+          "title_zh": "宝钢股份2027年1月国内期货销售16类钢材基价连续第三个月不变",
+          "evidence_url": "https://factory.mysteel.com/a/26121016/3AA0C13ED77FD3C5.html"
+        }
+      ]
+    },
+    {
+      "id": "39e7b94b4534ff17f5b2",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jRW9mU2Q4YlFXT2dDX0s2dmhjSmVlaTVXZ1JTRGZubTFKSlRRRDVhUmZ2VTB0V0EwYTFXZTV5SGwxV2JwdkZNRjlWeVBQczZNXzM4?oc=5",
+      "published_at": "2026-12-11T07:19:01Z",
+      "title_original": "印度宣布对东大钢铁加征关税，国外网友：这就是不听话的后果",
+      "first_seen": "2026-12-12T09:56:55Z",
+      "last_seen": "2026-12-12T09:56:55Z",
+      "source": {
+        "id": "rss",
+        "name": "网易新闻客户端",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-11",
+      "source_excerpt": "印度宣布对东大钢铁加征关税，国外网友：这就是不听话的后果 网易新闻客户端",
+      "needs_translation": false,
+      "title_zh": "印度宣布对东大钢铁加征关税，国外网友：这就是不听话的后果",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "9d3c89f7f6caf2c9",
+      "related_reviews": []
+    },
+    {
       "id": "76cfb0b9e4721402687f",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11dVZyMU03MXZNWTkweUlpSGpxSEE5Y0tnT19HblZJT3NhSGlFVXJ3LUl2MWlNbEdSWnVad1YzU2F0ZDFZMHoySUk4NG8zOC1HODkxRzZPa3BkMkZTc1V6ZmZMcTFxU2cwQlJmN3ZB?oc=5",
       "published_at": "2026-12-11T14:00:06Z",
@@ -149,7 +252,7 @@
       "published_at": "2026-12-11T13:52:30Z",
       "title_original": "US announces preliminary anti-dumping margins on imports of rectangular steel tubing from Mexico",
       "first_seen": "2026-12-11T23:57:13Z",
-      "last_seen": "2026-12-11T23:57:13Z",
+      "last_seen": "2026-12-12T09:56:55Z",
       "source": {
         "id": "rss",
         "name": "SteelRadar",
@@ -173,7 +276,7 @@
       "published_at": "2026-12-11T12:05:52Z",
       "title_original": "China tightens steel export controls to combat «grey» schemes",
       "first_seen": "2026-12-11T23:57:13Z",
-      "last_seen": "2026-12-11T23:57:13Z",
+      "last_seen": "2026-12-12T09:56:55Z",
       "source": {
         "id": "rss",
         "name": "GMK Center",
@@ -197,7 +300,7 @@
       "published_at": "2026-12-11T09:09:22Z",
       "title_original": "Baosteel keeps HRC prices unchanged for January sales",
       "first_seen": "2026-12-11T23:57:13Z",
-      "last_seen": "2026-12-11T23:57:13Z",
+      "last_seen": "2026-12-12T09:56:55Z",
       "source": {
         "id": "rss",
         "name": "GMK Center",
@@ -221,7 +324,7 @@
       "published_at": "2026-12-11T08:58:21Z",
       "title_original": "China to tighten customs declaration inspections on steel exports",
       "first_seen": "2026-12-11T23:57:13Z",
-      "last_seen": "2026-12-11T23:57:13Z",
+      "last_seen": "2026-12-12T09:56:55Z",
       "source": {
         "id": "rss",
         "name": "SteelRadar",
@@ -245,7 +348,7 @@
       "published_at": "2026-12-10T12:34:05Z",
       "title_original": "UK removes import duties on steel sections to be used in Type 26 and Type 31 frigates",
       "first_seen": "2026-12-11T23:57:13Z",
-      "last_seen": "2026-12-11T23:57:13Z",
+      "last_seen": "2026-12-12T09:56:55Z",
       "source": {
         "id": "rss",
         "name": "SteelRadar",
@@ -271,7 +374,7 @@
       "published_at": "2026-12-09T19:08:00Z",
       "title_original": "Think tank proposes steel, auto, tariff deals to end U.S.-Mexico impasse",
       "first_seen": "2026-12-09T21:45:52Z",
-      "last_seen": "2026-12-11T23:57:13Z",
+      "last_seen": "2026-12-12T09:56:55Z",
       "source": {
         "id": "rss",
         "name": "Automotive News",
@@ -301,7 +404,7 @@
       "published_at": "2026-12-07T12:06:22Z",
       "title_original": "CBAM 2027: who is accounting for the risks and rewards?",
       "first_seen": "2026-12-07T20:15:56Z",
-      "last_seen": "2026-12-11T23:57:13Z",
+      "last_seen": "2026-12-12T09:56:55Z",
       "source": {
         "id": "rss",
         "name": "Construction News",
@@ -966,5 +1069,5 @@
   ],
   "retry_due_count": 2,
   "next_retry_at": "2026-12-12T20:37:58Z",
-  "work_fingerprint": "b96bdd470505b8bfda8c"
+  "work_fingerprint": "2d4eef251c7fcc6ca19c"
 }
