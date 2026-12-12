@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T23:57:13Z",
+  "generated_at": "2026-12-12T06:11:45Z",
   "items": [
     {
       "id": "76cfb0b9e4721402687f",
@@ -429,17 +429,13 @@
       "confidence": 0.2,
       "translation_state": "pending",
       "first_seen": "2026-12-11T23:57:13Z",
-      "last_seen": "2026-12-11T23:57:13Z",
+      "last_seen": "2026-12-12T06:11:45Z",
       "source_excerpt": "The U.S. Department of Commerce (Commerce) preliminarily determines that producers/exporters subject to this review made sales of subject merchandise at less than normal value (NV) during the period of review (POR) October 1, 2024, through September 30, 2025. In addition, Commerce is rescinding the review with respect to two companies. Interested parties are invited to comment on these preliminary results of review.",
       "source_observation": {
         "federal_register:title": "95daddc9cd1d7145056c7ff41abefbb4970534a749dc5c688bdeaa056ade2ba6",
         "federal_register:excerpt": "5918a1c46539f030c12f04186d057e6adae624d981599fa6d984e9d97220b7ae"
       },
       "source_revision_checked_at": "2026-12-11T23:57:13Z",
-      "priority_signal": {
-        "zh": "贸易救济程序 · 待核对",
-        "en": "Trade-remedy procedure · review needed"
-      },
       "machine_translation": {
         "title_zh": "来自日本的某些 热轧钢 平板产品:初步结果和在 反倾销税 行政审查部分中进行切除的意图; 2024-2025",
         "excerpt_zh": "美国商务部(商务部)初步确定,接受本审查的生产商/出口商在审查期间(10月(POR)1、2024,至9月(30,2025))以低于正常价值(NV)的价格销售标的商品。此外,商务正在撤销对两家公司的审查,请有关各方就这些初步审查结果提出意见。",
@@ -447,6 +443,10 @@
         "model": "Helsinki-NLP/opus-mt-en-zh",
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-12-11T23:58:38Z"
+      },
+      "priority_signal": {
+        "zh": "贸易救济程序 · 待核对",
+        "en": "Trade-remedy procedure · review needed"
       }
     },
     {
@@ -481,17 +481,13 @@
       "confidence": 0.2,
       "translation_state": "pending",
       "first_seen": "2026-12-11T23:57:13Z",
-      "last_seen": "2026-12-11T23:57:13Z",
+      "last_seen": "2026-12-12T06:11:45Z",
       "source_excerpt": "As a result of the determinations by the U.S. Department of Commerce (Commerce) and the U.S. International Trade Commission (ITC) that revocation of the antidumping duty (AD) orders on certain steel nails (nails) from the Republic of Korea (Korea), Malaysia, the Sultanate of Oman (Oman), Taiwan, and the Socialist Republic of Vietnam (Vietnam) would likely lead to the continuation or recurrence of dumping, and material injury to an industry in the United States, Commerce is publishing a notice of continuation of these AD orders.",
       "source_observation": {
         "federal_register:title": "e6c335e7445d98f3eadc6e430671d7798c5902e593e3619a4384496cef944b8e",
         "federal_register:excerpt": "003df744a42a6ad96959b13960bc4119a97ff84a5994b1dc21e666452ab6639d"
       },
       "source_revision_checked_at": "2026-12-11T23:57:13Z",
-      "priority_signal": {
-        "zh": "贸易救济程序 · 待核对",
-        "en": "Trade-remedy procedure · review needed"
-      },
       "machine_translation": {
         "title_zh": "大韩民国、马来西亚、阿曼苏丹国、台湾和越南社会主义共和国的若干钢钉:继续执行反倾销税命令",
         "excerpt_zh": "由于美国商务部(商务部)和美国国际贸易委员会(国际贸易委员会)认定,取消大韩民国(韩国)、马来西亚、阿曼苏丹国(阿曼)、台湾和越南社会主义共和国(越南)对某些钢钉(钉子)的反倾销税(AD)命令,可能会导致继续或重复倾倒,并给某一行业造成物质损害。",
@@ -499,6 +495,10 @@
         "model": "Helsinki-NLP/opus-mt-en-zh",
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-12-11T23:58:40Z"
+      },
+      "priority_signal": {
+        "zh": "贸易救济程序 · 待核对",
+        "en": "Trade-remedy procedure · review needed"
       }
     },
     {
@@ -845,13 +845,13 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-10T07:56:47Z",
-      "last_seen": "2026-12-11T23:57:13Z",
+      "last_seen": "2026-12-12T06:11:45Z",
       "source_excerpt": "The U.S. Department of Commerce (Commerce) preliminarily determines that countervailable subsidies were provided to exporters of certain steel racks and parts thereof (steel racks) from the People's Republic of China (China). The period of review (POR) is January 1, 2024, through December 31, 2024. Further, Commerce intends to rescind this review with respect to 33 companies. Interested parties are invited to comment on these preliminary results.",
       "source_observation": {
         "federal_register:title": "4d807b924bbb0e27fb4d1ea7a0cf2d53b1183197048a23e604f0fc149bbd4ab7",
         "federal_register:excerpt": "232bb9c590721520d198f4dda1540cafcfa349fe684b898ac5b075782073ea60"
       },
-      "source_revision_checked_at": "2026-12-10T07:56:47Z",
+      "source_revision_checked_at": "2026-12-12T06:11:45Z",
       "machine_translation": {
         "title_zh": "中华人民共和国的某些钢架及其部件:初步结果和有意予以消除,载于反补贴税行政审查的一部分;2024",
         "excerpt_zh": "美国商务部(商务部)初步确定,向中华人民共和国(中国)某些钢架及其部件(钢架)的出口商提供了可抵消的补贴,审查期为1月1、2024至12月31、2024。此外,商务部打算撤销对33公司的这一审查,请有关各方就这些初步结果提出意见。",
@@ -903,13 +903,13 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-10T07:56:47Z",
-      "last_seen": "2026-12-11T23:57:13Z",
+      "last_seen": "2026-12-12T06:11:45Z",
       "source_excerpt": "The U.S. Department of Commerce (Commerce) determines that imports of compacted graphite iron (CGI) brake drums from the People's Republic of China (China) constitute later-developed merchandise that is circumventing the antidumping duty (AD) and countervailing duty (CVD) orders on certain brake drums (brake drums) from China.",
       "source_observation": {
         "federal_register:title": "d92f1e8302961e3fd518c0caa9b1f75afa6d0acc7e891437ac4e6bb8a2944823",
         "federal_register:excerpt": "99671f273775aa283e4c1fcf924041b7fbe95bb8df0ac12903ca969a649e2bc7"
       },
-      "source_revision_checked_at": "2026-12-10T07:56:47Z",
+      "source_revision_checked_at": "2026-12-12T06:11:45Z",
       "machine_translation": {
         "title_zh": "中华人民共和国的某些制动鼓:最终确定反倾销税和反补贴税的规避令",
         "excerpt_zh": "美国商务部(商务部)确定,从中华人民共和国(中国)进口压缩石墨(CGI) 制动鼓是后来开发的商品,绕过对中国某些制动鼓(制动鼓)的反倾销税(AD)和反补贴税(CVD)订单。",
@@ -961,7 +961,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-10T23:35:10Z",
-      "last_seen": "2026-12-11T23:57:13Z",
+      "last_seen": "2026-12-12T06:11:45Z",
       "source_excerpt": "Norway and Iceland sign agreement to join CBAM Common Central Platform procurement arrangement On Monday 7 December 2026, a signing ceremony marked an important step towards the extension of the Carbon Border Adjustment Mechanism (CBAM) to the European Economic Area (EEA).",
       "source_observation": {
         "document": "0bc7d3d3416a1b33608e318f8a23374cbf92f27fb91aec8d7a337323873ad313",
@@ -1013,13 +1013,13 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-10T07:56:47Z",
-      "last_seen": "2026-12-11T23:57:13Z",
+      "last_seen": "2026-12-12T06:11:45Z",
       "source_excerpt": "The U.S. Department of Commerce (Commerce) preliminarily determines that producers/exporters subject to this review did not make sales of subject merchandise at less than normal value (NV) during the period of review (POR), September 1, 2024, through August 31, 2025. In addition, Commerce is rescinding the review with respect to 35 companies. Interested parties are invited to comment on these preliminary results of review.",
       "source_observation": {
         "federal_register:title": "2c60f1b5c025debedf7af7119d156f8db36434fb77987ebc1aec514d76a93133",
         "federal_register:excerpt": "849bbe244930e43d98460f09d42c94ca60ff5c5a842c23ec2981e9f16fbcbc55"
       },
-      "source_revision_checked_at": "2026-12-10T07:56:47Z",
+      "source_revision_checked_at": "2026-12-12T06:11:45Z",
       "machine_translation": {
         "title_zh": "大韩民国的某些冷轧钢平板产品:反倾销行政审查的初步结果和部分撤销;2024-2025",
         "excerpt_zh": "美国商务部(商务部)初步确定,在审查所涉期间(POR),9月1,2024,8月到31,2025),受审查的生产商/出口商没有以低于正常价值(NV)出售标的商品。此外,商务部正在撤销对35公司的审查。请有关各方就这些审查的初步结果提出意见。",
@@ -1071,13 +1071,13 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-10T07:56:47Z",
-      "last_seen": "2026-12-11T23:57:13Z",
+      "last_seen": "2026-12-12T06:11:45Z",
       "source_excerpt": "The U.S. Department of Commerce (Commerce) determines that POSCO, POSCO International Corporation, POSCO Mobility Solution, Taechang Steel Co., Ltd. and Winsteel Co., Ltd. (collectively, the POSCO single entity), the sole exporter subject to this administrative review, made sales of certain carbon and alloy steel cut-to-length plate (CTL plate) from the Republic of Korea (Korea) at less than normal value during the period of review (POR) May 1, 2024, through April 30, 2025.",
       "source_observation": {
         "federal_register:title": "6f45673c9ab566606c849983499ebc2c3d9471b39467e2d68426d2937049e17d",
         "federal_register:excerpt": "f1aa8f8ac61f5f3d9a3ab2eb1bebd08f637b0e6d40198151fdb2dbfa15b31374"
       },
-      "source_revision_checked_at": "2026-12-10T07:56:47Z",
+      "source_revision_checked_at": "2026-12-12T06:11:45Z",
       "machine_translation": {
         "title_zh": "大韩民国的碳和合金钢切成龙板:反倾销税行政审查的最后结果;2024-2025",
         "excerpt_zh": "美国商务部(商务部)确定,受本次行政审查的唯一出口商POSCO、POSCO国际公司、POSCO移动解决方案公司、Taechang钢铁有限公司和Winsteel有限公司(统称POSCO单一实体),在审查期内,从大韩民国(韩国)销售的某些碳和合金钢切成长度板(CTL板)的价值低于正常价值(POR),5月1,......。",
@@ -1349,7 +1349,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-07-22T09:30:52Z",
-      "last_seen": "2026-12-11T23:57:13Z",
+      "last_seen": "2026-12-12T06:11:45Z",
       "source_excerpt": "Find out which imported CBAM goods may not contribute towards the registration threshold of £50,000. If you import CBAM goods of UK origin, they’re exempt from CBAM even when released into free circulation. You import aluminium wire (which is in scope of the CBAM ) from China. The aluminium wire was originally made in the UK. CBAM will be charged on goods which originate from outside of the UK according to the UK’s non-preferential rules of origin . CBAM tax will not apply to goods that originate in the EU , EEA or Switzerland and then are imported to the UK. Any goods originating from the EU , EEA or Switzerland being imported to the UK do not count towards the £50,000 CBAM registration threshold. This relief applies whether you or someone else originally imported the CBAM goods. If CBAM goods enter an inward processing procedure and are processed into non- CBAM goods that are imported to the UK (you pay any customs duties due, and they’re released into free circulation), only the va…",
       "source_observation": {
         "document": "2f95a0c9f7690c66b5596461e7611ad5b43091f9b84a14a7cc4b2982307246bb",
@@ -1706,7 +1706,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-07-21T21:54:23Z",
-      "last_seen": "2026-12-11T23:57:13Z",
+      "last_seen": "2026-12-12T06:11:45Z",
       "source_excerpt": "UK's steel trade measure from 1 July 2026 - GOV.UK Cookies on GOV.UK We use some essential cookies to make this website work. We’d like to set additional cookies to understand how you use GOV.UK, remember your settings and improve government services. We also use cookies set by other sites to help us deliver content from their services. You have accepted additional cookies. You can change your cookie settings at any time. You have rejected additional cookies. You can change your cookie settings at any time. Accept additional cookies Reject additional cookies View cookies Hide cookie message Skip to main content GOV.UK Navigation menu Menu Menu Services and information Benefits Births, death, marriages and care Business and self-employed Childcare and parenting Citizenship and living in the UK Crime, justice and the law Disabled people Driving and transport Education and learning Employing people Environment and countryside Housing and local services Money and tax Passports, travel and…",
       "source_observation": {
         "ec_watch_pages:title": "3271c6eee389d94a62c7187de47f8a228e5cee977af2825b3f47c0c48d913add",
@@ -1725,7 +1725,7 @@
       "coverage": "核对GOV.UK 12月8日最新发布页 https://www.gov.uk/government/publications/uks-steel-trade-measure-from-1-july-2026 的更新日志、执行通知（第10节）、现行措施正文 https://gov.uk/government/publications/uks-steel-trade-measure-from-1-july-2026/uks-steel-trade-measure-from-1-july-2026 以及11月16日公布的申报指引 https://www.gov.uk/government/publications/reporting-the-country-of-melt-and-pour-for-certain-steel-imports/reporting-the-country-of-melt-and-pour-for-certain-steel-imports 。12月8日的实质新增是拟设护卫舰授权用途方案，申报信息是12月3日网页更新；未把拟议豁免提前说成已生效。",
       "review_method": "source_checked",
       "reviewed_at": "2026-12-08T20:33:43Z",
-      "source_revision_checked_at": "2026-12-10T23:35:10Z",
+      "source_revision_checked_at": "2026-12-12T06:11:45Z",
       "source_translation": {
         "title_zh": "英国自2026年7月1日起实施的钢材贸易措施",
         "translated_at": "2026-12-08T20:33:43Z",
@@ -1765,7 +1765,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-08T19:07:04Z",
-      "last_seen": "2026-12-11T23:57:13Z",
+      "last_seen": "2026-12-12T06:11:45Z",
       "source_excerpt": "The Commission hereby gives notice of the scheduling of expedited reviews pursuant to the Tariff Act of 1930 (\"the Act\") to determine whether revocation of the antidumping and countervailing duty orders on certain seamless carbon and alloy steel standard, line, and pressure pipe from China would be likely to lead to continuation or recurrence of material injury within a reasonably foreseeable time.",
       "source_observation": {
         "federal_register:title": "f9044a0e99a89cb04933ac5c52388f095e2eea28fa37cf048017974a6f066c1b",
