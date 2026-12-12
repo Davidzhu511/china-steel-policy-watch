@@ -1,38 +1,33 @@
 {
-  "generated_at": "2026-12-12T09:56:55Z",
+  "generated_at": "2026-12-12T22:45:40Z",
   "run_ok": true,
   "model": "gpt-4.1-mini",
   "translation_available": false,
   "analysis_status": "unconfigured",
-  "active_items": 514,
+  "active_items": 518,
   "archived_items": 270,
   "verified_items": 480,
-  "pending_analysis": 34,
-  "pending_translation": 4,
+  "pending_analysis": 38,
+  "pending_translation": 7,
   "blocked_items": 21,
-  "actionable_count": 13,
+  "actionable_count": 17,
   "blocked_count": 21,
-  "retry_due_count": 2,
-  "next_retry_at": "2026-12-12T20:37:58Z",
-  "pending_machine_translation": 4,
-  "chinese_title_coverage": 99.2,
-  "oldest_actionable_hours": 10.0,
+  "retry_due_count": 3,
+  "next_retry_at": "2026-12-15T08:01:26Z",
+  "pending_machine_translation": 7,
+  "chinese_title_coverage": 98.6,
+  "oldest_actionable_hours": 22.8,
   "offline_translation": {
-    "status": "partial",
+    "status": "queued",
     "translated": 0,
-    "warnings": [
-      "4 条译文未通过完整性检查，保留原文待重试。"
-    ],
-    "remaining": 4,
-    "attempted_at": "2026-12-12T09:58:25Z",
-    "retry_after": "2026-12-12T15:58:25.286456+00:00"
+    "warnings": []
   },
   "machine_translated_items": 16,
   "collected_items": 108,
   "processed_items": 4,
   "deferred_items": 0,
   "new_items": 4,
-  "total_items": 784,
+  "total_items": 788,
   "source_success": 6,
   "source_total": 6,
   "sources": [
@@ -42,10 +37,10 @@
       "ok": true,
       "count": 17,
       "error": "",
-      "duration_ms": 8244,
+      "duration_ms": 9611,
       "warnings": [],
-      "last_success_at": "2026-12-12T09:56:55Z",
-      "last_observed_at": "2026-12-12T09:56:55Z",
+      "last_success_at": "2026-12-12T22:45:40Z",
+      "last_observed_at": "2026-12-12T22:45:40Z",
       "consecutive_failures": 0
     },
     {
@@ -54,10 +49,10 @@
       "ok": true,
       "count": 17,
       "error": "",
-      "duration_ms": 15035,
+      "duration_ms": 13229,
       "warnings": [],
-      "last_success_at": "2026-12-12T09:56:55Z",
-      "last_observed_at": "2026-12-12T09:56:55Z",
+      "last_success_at": "2026-12-12T22:45:40Z",
+      "last_observed_at": "2026-12-12T22:45:40Z",
       "consecutive_failures": 0
     },
     {
@@ -66,9 +61,9 @@
       "ok": true,
       "count": 0,
       "error": "",
-      "duration_ms": 1024,
+      "duration_ms": 620,
       "warnings": [],
-      "last_success_at": "2026-12-12T09:56:55Z",
+      "last_success_at": "2026-12-12T22:45:40Z",
       "last_observed_at": "2026-12-07T00:42:05Z",
       "consecutive_failures": 0
     },
@@ -78,10 +73,10 @@
       "ok": true,
       "count": 25,
       "error": "",
-      "duration_ms": 832,
+      "duration_ms": 785,
       "warnings": [],
-      "last_success_at": "2026-12-12T09:56:55Z",
-      "last_observed_at": "2026-12-12T09:56:55Z",
+      "last_success_at": "2026-12-12T22:45:40Z",
+      "last_observed_at": "2026-12-12T22:45:40Z",
       "consecutive_failures": 0
     },
     {
@@ -90,10 +85,10 @@
       "ok": true,
       "count": 13,
       "error": "",
-      "duration_ms": 6862,
+      "duration_ms": 3246,
       "warnings": [],
-      "last_success_at": "2026-12-12T09:56:55Z",
-      "last_observed_at": "2026-12-12T09:56:55Z",
+      "last_success_at": "2026-12-12T22:45:40Z",
+      "last_observed_at": "2026-12-12T22:45:40Z",
       "consecutive_failures": 0
     },
     {
@@ -102,16 +97,12 @@
       "ok": true,
       "count": 37,
       "error": "",
-      "duration_ms": 2583,
+      "duration_ms": 2144,
       "warnings": [],
-      "last_success_at": "2026-12-12T09:56:55Z",
-      "last_observed_at": "2026-12-12T09:56:55Z",
+      "last_success_at": "2026-12-12T22:45:40Z",
+      "last_observed_at": "2026-12-12T22:45:40Z",
       "consecutive_failures": 0
     }
   ],
-  "warnings": [
-    "官方版本检查 上海国际能源交易中心 · LME上海热轧卷板合约: ValueError: Refusing a non-public URL",
-    "官方版本检查 哥伦比亚官方法规汇总 · L/U型钢铁型材反倾销: ValueError: Refusing a non-public URL"
-  ],
-  "translation_updated_at": "2026-12-12T09:58:25Z"
+  "warnings": []
 }
