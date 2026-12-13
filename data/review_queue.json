@@ -1,10 +1,83 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-13T07:46:17Z",
-  "pending_count": 21,
-  "actionable_count": 0,
+  "generated_at": "2026-12-13T22:19:33Z",
+  "pending_count": 24,
+  "actionable_count": 3,
   "blocked_count": 21,
-  "items": [],
+  "items": [
+    {
+      "id": "07f028c971b45c86ea20",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZ2Fld09GSHFzRXU1TDFneGJYNlZMQVoxXzJsdWEwbXh4eDdOX2VLOUVsb0RLZGRaQzFuakhVMFY3R0ppUlBIVFJIU25qNF9ramlDSXQ0MVhiX0pTZFFxX3g5WTJsV2hjRWhhcEgwNVRKTlkySWc0Wml4OVFmaDNybk1ZVWNpemZzRXNKa180dVhsbC1MX3BpeG1pVzJ0RS1JWDd2WVU1MmEwVHlyd3BzSXJvNUYtcWxxcWtDeDBYQ3ZJLXZISHM0bnlBbHNXbTcxdmfSAdcBQVVfeXFMTmUtYWlxNXc0ZlJoMzBzdDlyb1RnQkE5WVlSRXVqUXl6ZEJHMkZyRXVXX3NCODhWaE9CTElkOWctcm01MGU4R0htQndQMzYtUVFFck5TbHpqSWJ6NTRaRHk0TVVIOUdUNy0tYUdOWUNfbmk0clVWTUFvS0U5STZDaTBqMHpxaUF1ZUZldXFWV0t3SHphM05yVlF5RjJMbmdsSzRpcFJlUkhTaTlVd0x0akJ5VjVOamlTQXh5RDRaWG4xSFk3anZMV0hJelNkWUU1QXNMSGZRZlk?oc=5",
+      "published_at": "2026-12-13T21:38:00Z",
+      "title_original": "India gets duty relief via tariff quotas for steel",
+      "first_seen": "2026-12-13T22:19:33Z",
+      "last_seen": "2026-12-13T22:19:33Z",
+      "source": {
+        "id": "rss",
+        "name": "The Times of India",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-13",
+      "source_excerpt": "India gets duty relief via tariff quotas for steel The Times of India",
+      "needs_translation": true,
+      "title_zh": "India gets duty relief via tariff quotas for steel",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "34638f97e6b4b05b",
+      "related_reviews": []
+    },
+    {
+      "id": "dfa1cc371ef04d558b36",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORmdMT3ZIWlFHU294SGdvcWNzcEw0V1FpS2lpTE80ZUZ4UnpHamswbWVVa0J1dlQ5UXc2UUNYYkQ3WDJpQ20wZTduODBoZm50YURjU2hsUU05eUUyWnl1emQtOGpTTXRBbnQxWEVQN2sxZi1COG80YTd3em5ERXhFV2pqcXE0T2pmamlCY2JtZDZsbTBJem8tX3A3NWJ6c2JpQnBnTm1RcGhmZ1RibUlsZ3lkRlV6RnBsZzRJ?oc=5",
+      "published_at": "2026-12-13T07:56:18Z",
+      "title_original": "Canada-U.S. Trade Deal Unlikely at G20 in Miami as Steel and Auto Tariffs Divide Sides",
+      "first_seen": "2026-12-13T22:19:33Z",
+      "last_seen": "2026-12-13T22:19:33Z",
+      "source": {
+        "id": "rss",
+        "name": "Around Prague",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-13",
+      "source_excerpt": "Canada-U.S. Trade Deal Unlikely at G20 in Miami as Steel and Auto Tariffs Divide Sides Around Prague",
+      "needs_translation": true,
+      "title_zh": "Canada-U.S. Trade Deal Unlikely at G20 in Miami as Steel and Auto Tariffs Divide Sides",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "42fbffb812425a69",
+      "related_reviews": []
+    },
+    {
+      "id": "ad786bc94a44ace41cbb",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPQ3ppa3pvTV96aWtvdTdRcVJFa2hMWmJFeFpfM1N3ZnFWbjd4eWM1VkJ2Z0lONGxjNG81VzVsamowQjJyOWhLMjh6LXpfUEpXWllOUnp6cXlDRGRqUXp0SmRyUmd1aUxrVF9RckNDVmhkRzEtYUR2QXMwYkN5RXNvYU9NOGxrUXZsWkN4b3lnZC1ZRUQ2TVk3UTNaX19Ud3BjNXpqRWQtczg0SXNWVDB3ZDJ6RkdRVkRBMjdUUUdka1lPcVJ5WFZCa3k3b0UzeWJTY0xLRkVuR2k1OG9JQXJyR3BXOEhUYzBfcThaVkQwVm56N1BoWnhzQmUzdXdaTEhnVlE5dzZ0SWQwUGc3R3lmT21B?oc=5",
+      "published_at": "2026-12-10T16:00:00Z",
+      "title_original": "Europe’s carbon border adjustment mechanism extends to finished products and poses a challenge to supply chains",
+      "first_seen": "2026-12-13T22:19:33Z",
+      "last_seen": "2026-12-13T22:19:33Z",
+      "source": {
+        "id": "rss",
+        "name": "Atalayar",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-10",
+      "source_excerpt": "Europe’s carbon border adjustment mechanism extends to finished products and poses a challenge to supply chains Atalayar",
+      "needs_translation": true,
+      "title_zh": "Europe’s carbon border adjustment mechanism extends to finished products and poses a challenge to supply chains",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "581f595854a1fc29",
+      "related_reviews": []
+    }
+  ],
   "blocked_items": [
     {
       "id": "39e7b94b4534ff17f5b2",
@@ -12,7 +85,7 @@
       "published_at": "2026-12-11T07:19:01Z",
       "title_original": "印度宣布对东大钢铁加征关税，国外网友：这就是不听话的后果",
       "first_seen": "2026-12-12T09:56:55Z",
-      "last_seen": "2026-12-13T07:46:17Z",
+      "last_seen": "2026-12-13T22:19:33Z",
       "source": {
         "id": "rss",
         "name": "网易新闻客户端",
@@ -42,7 +115,7 @@
       "published_at": "2026-12-09T19:08:00Z",
       "title_original": "Think tank proposes steel, auto, tariff deals to end U.S.-Mexico impasse",
       "first_seen": "2026-12-09T21:45:52Z",
-      "last_seen": "2026-12-13T07:46:17Z",
+      "last_seen": "2026-12-13T22:19:33Z",
       "source": {
         "id": "rss",
         "name": "Automotive News",
@@ -72,7 +145,7 @@
       "published_at": "2026-12-07T12:06:22Z",
       "title_original": "CBAM 2027: who is accounting for the risks and rewards?",
       "first_seen": "2026-12-07T20:15:56Z",
-      "last_seen": "2026-12-13T07:46:17Z",
+      "last_seen": "2026-12-13T22:19:33Z",
       "source": {
         "id": "rss",
         "name": "Construction News",
@@ -646,5 +719,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-12-15T08:01:26Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "work_fingerprint": "1fca2bd03b4d3103493a"
 }
