@@ -11439,6 +11439,10 @@
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-11-30T00:53:29Z"
       },
+      "priority_signal": {
+        "zh": "贸易救济程序 · 待核对",
+        "en": "Trade-remedy procedure · review needed"
+      },
       "review_disposition": "duplicate",
       "review_note_zh": "同为美国A-533-810案第2026-24181号更正。将Meltroll列入终止复审名单并删除与Laxcon关联的误述，已核验主条逐项覆盖。",
       "review_note_en": "",
@@ -11449,10 +11453,6 @@
         "translated_at": "2026-11-30T08:05:04Z",
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
-      },
-      "priority_signal": {
-        "zh": "贸易救济程序 · 待核对",
-        "en": "Trade-remedy procedure · review needed"
       }
     },
     {
@@ -13526,14 +13526,14 @@
       "first_seen": "2026-11-06T14:38:14Z",
       "last_seen": "2026-11-16T16:28:58Z",
       "source_excerpt": "News article 6 November 2026 Commission initiates safeguard investigation into imports of PET resin chemicals Today, the Commission initiated a safeguard investigation to assess whether safeguard measures are needed to protect EU industry from a significant increase in imports of polyethylene terephthalate (PET) resin chemicals. 1 min read",
-      "review_disposition": "excluded",
-      "review_note_zh": "欧委会11月6日正式启动对PET、PTA、MEG等树脂及上游化工原料的保障措施调查；并未对钢铁、钢板或钢管启动新措施。钢铁政策看板排除该化工专案，避免把“保障措施”关键词错误归类为钢铁配额。",
-      "review_note_en": "Outside the steel trade-policy editorial scope; not a new steel regulation.",
-      "review_attempted_at": "2026-11-07",
       "priority_signal": {
         "zh": "贸易救济程序 · 待核对",
         "en": "Trade-remedy procedure · review needed"
-      }
+      },
+      "review_disposition": "excluded",
+      "review_note_zh": "欧委会11月6日正式启动对PET、PTA、MEG等树脂及上游化工原料的保障措施调查；并未对钢铁、钢板或钢管启动新措施。钢铁政策看板排除该化工专案，避免把“保障措施”关键词错误归类为钢铁配额。",
+      "review_note_en": "Outside the steel trade-policy editorial scope; not a new steel regulation.",
+      "review_attempted_at": "2026-11-07"
     },
     {
       "id": "102690e3f2b920c6fae2",
@@ -15568,7 +15568,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-13T22:19:33Z",
       "last_seen": "2026-12-13T22:19:33Z",
-      "source_excerpt": "India gets duty relief via tariff quotas for steel The Times of India"
+      "source_excerpt": "India gets duty relief via tariff quotas for steel The Times of India",
+      "machine_translation": {
+        "title_zh": "印度通过钢的关税配额获得关税减免",
+        "excerpt_zh": "印度通过钢铁关税配额获得关税减免",
+        "fingerprint": "ba70c90243c181ec408efca1da39d16e2c13e6ac6605565a0754c15a1f69be0d",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-13T22:20:38Z"
+      }
     },
     {
       "id": "dfa1cc371ef04d558b36",
@@ -15603,7 +15611,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-13T22:19:33Z",
       "last_seen": "2026-12-13T22:19:33Z",
-      "source_excerpt": "Canada-U.S. Trade Deal Unlikely at G20 in Miami as Steel and Auto Tariffs Divide Sides Around Prague"
+      "source_excerpt": "Canada-U.S. Trade Deal Unlikely at G20 in Miami as Steel and Auto Tariffs Divide Sides Around Prague",
+      "machine_translation": {
+        "title_zh": "加拿大-美国贸易交易",
+        "excerpt_zh": "加拿大-美国贸易交易在迈阿密20国集团不可能成为布拉格周边的钢铁和汽车关税鸿沟",
+        "fingerprint": "226eb42cbf44fffbd0b07797f2889bca6766ee1c08ed6a6beb5acba03263d2ce",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-13T22:20:38Z"
+      }
     },
     {
       "id": "effa9e93a8e9f164fd65",
@@ -16335,7 +16351,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-13T22:19:33Z",
       "last_seen": "2026-12-13T22:19:33Z",
-      "source_excerpt": "Europe’s carbon border adjustment mechanism extends to finished products and poses a challenge to supply chains Atalayar"
+      "source_excerpt": "Europe’s carbon border adjustment mechanism extends to finished products and poses a challenge to supply chains Atalayar",
+      "machine_translation": {
+        "title_zh": "欧洲的碳边境调节机制延伸至制成品,对供应链构成挑战",
+        "excerpt_zh": "欧洲的碳边境调节机制延伸至制成品,对供应链构成挑战",
+        "fingerprint": "be0dfa1924a8276d937418f8f32d177e2485526ea7124c6b110d9a18d7b2ec40",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-13T22:20:39Z"
+      }
     },
     {
       "id": "fb5a59c375f413a49f5b",

@@ -34,7 +34,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-13T22:19:33Z",
       "last_seen": "2026-12-13T22:19:33Z",
-      "source_excerpt": "India gets duty relief via tariff quotas for steel The Times of India"
+      "source_excerpt": "India gets duty relief via tariff quotas for steel The Times of India",
+      "machine_translation": {
+        "title_zh": "印度通过钢的关税配额获得关税减免",
+        "excerpt_zh": "印度通过钢铁关税配额获得关税减免",
+        "fingerprint": "ba70c90243c181ec408efca1da39d16e2c13e6ac6605565a0754c15a1f69be0d",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-13T22:20:38Z"
+      }
     },
     {
       "id": "dfa1cc371ef04d558b36",
@@ -69,7 +77,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-13T22:19:33Z",
       "last_seen": "2026-12-13T22:19:33Z",
-      "source_excerpt": "Canada-U.S. Trade Deal Unlikely at G20 in Miami as Steel and Auto Tariffs Divide Sides Around Prague"
+      "source_excerpt": "Canada-U.S. Trade Deal Unlikely at G20 in Miami as Steel and Auto Tariffs Divide Sides Around Prague",
+      "machine_translation": {
+        "title_zh": "加拿大-美国贸易交易",
+        "excerpt_zh": "加拿大-美国贸易交易在迈阿密20国集团不可能成为布拉格周边的钢铁和汽车关税鸿沟",
+        "fingerprint": "226eb42cbf44fffbd0b07797f2889bca6766ee1c08ed6a6beb5acba03263d2ce",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-13T22:20:38Z"
+      }
     },
     {
       "id": "3848693feeef858e3428",
@@ -829,7 +845,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-13T22:19:33Z",
       "last_seen": "2026-12-13T22:19:33Z",
-      "source_excerpt": "Europe’s carbon border adjustment mechanism extends to finished products and poses a challenge to supply chains Atalayar"
+      "source_excerpt": "Europe’s carbon border adjustment mechanism extends to finished products and poses a challenge to supply chains Atalayar",
+      "machine_translation": {
+        "title_zh": "欧洲的碳边境调节机制延伸至制成品,对供应链构成挑战",
+        "excerpt_zh": "欧洲的碳边境调节机制延伸至制成品,对供应链构成挑战",
+        "fingerprint": "be0dfa1924a8276d937418f8f32d177e2485526ea7124c6b110d9a18d7b2ec40",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-13T22:20:39Z"
+      }
     },
     {
       "id": "fb5a59c375f413a49f5b",
