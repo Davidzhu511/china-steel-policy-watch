@@ -1,34 +1,11 @@
 {
   "schema_version": 2,
   "generated_at": "2026-12-14T08:19:19Z",
-  "pending_count": 23,
-  "actionable_count": 2,
-  "blocked_count": 21,
-  "items": [
-    {
-      "id": "6f2103e2a4bafe123285",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVTRnN21vWUZTdzZLd1k3eGh1VGNlakdjSVA5RVFzSXFFUWQtSnJsN2lmT3p1R0RLSGdXZGRpVjBUQlNPVmtoRnZqNEJpQlEyRk5GM0xrS3VCZU5rbWNfVTdrcktyVTlYZWJjNzhsbUhJc3N2eUlpOC1VWnJFZ0p4Y2xFODh2QmN5cm1rTklWNXNJZnN3TEY1S2ZNVWo5aEk4TWV0SzNfX1doLUZSZE10dVdlS1I1ZXVKcEtwRjA3cVlMSklwWVRzN3lvdUJ4dmNzSTl1d2pULWFfcFVQZklJS1plU19vUTkxbzk4YTlCYjJvcmJ1Y3RFdWx6U2IwdEE2OGdJelhzNE8?oc=5",
-      "published_at": "2026-12-14T04:13:00Z",
-      "title_original": "SMM Steel | Indonesia's KADI Recommends Extending Anti-Dumping Duties on Chinese Alloy HRC for Five Years",
-      "first_seen": "2026-12-14T08:19:19Z",
-      "last_seen": "2026-12-14T08:19:19Z",
-      "source": {
-        "id": "rss",
-        "name": "Shanghai Metals Market",
-        "kind": "news",
-        "official": false
-      },
-      "category": "贸易救济",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-14",
-      "source_excerpt": "SMM Steel | Indonesia's KADI Recommends Extending Anti-Dumping Duties on Chinese Alloy HRC for Five Years Shanghai Metals Market",
-      "needs_translation": false,
-      "title_zh": "印度尼西亚KADI建议将中国合金税延长五年",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "f2c100418504fd92",
-      "related_reviews": []
-    },
+  "pending_count": 22,
+  "actionable_count": 0,
+  "blocked_count": 22,
+  "items": [],
+  "blocked_items": [
     {
       "id": "7eecb5981a600964a556",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HV2VudWphWUZ0QWpGckF0T2dOUXkwNUpUZEtPQ2t4bEhDM3BIYTNBbjhvYzNLcUExaGZONGI2WVNrOVBvaXJ3SlppcmtvQlZaU0dSa1AwMmtITVFNaEx2WDdkaUp6cHN0MnM2d0VFQQ?oc=5",
@@ -45,16 +22,20 @@
       "category": "市场与产能",
       "importance": "中",
       "translation_state": "pending",
+      "review_disposition": "blocked",
+      "review_note_zh": "中国网原文未能读取。标题中的“钢铁驼队”可能指中欧（亚）班列，现有证据不足以确认报道涉及钢材货物、运输条件或其他出口业务变化，保留待核。",
+      "review_evidence_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HV2VudWphWUZ0QWpGckF0T2dOUXkwNUpUZEtPQ2t4bEhDM3BIYTNBbjhvYzNLcUExaGZONGI2WVNrOVBvaXJ3SlppcmtvQlZaU0dSa1AwMmtITVFNaEx2WDdkaUp6cHN0MnM2d0VFQQ?oc=5",
+      "review_coverage": "尝试队列聚合链接，并按完整标题、关键词及中国网铁路频道检索，未取得同版正文。另有长三角班列报道可确认该词常用于铁路运输，无法据此核对本条具体内容。本轮仅取得队列标题。",
       "published_date": "2026-12-10",
       "source_excerpt": "“钢铁驼队”助长三角织就对外开放新纽带 中国网",
       "needs_translation": false,
       "title_zh": "“钢铁驼队”助长三角织就对外开放新纽带",
-      "review_attempted_at": "",
+      "review_attempted_at": "2026-12-14T20:35:03Z",
       "evidence_fingerprint": "e93199910b7cdc06",
-      "related_reviews": []
-    }
-  ],
-  "blocked_items": [
+      "related_reviews": [],
+      "retry_after": "2026-12-21T20:35:03.000Z",
+      "retry_policy": "scheduled"
+    },
     {
       "id": "39e7b94b4534ff17f5b2",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jRW9mU2Q4YlFXT2dDX0s2dmhjSmVlaTVXZ1JTRGZubTFKSlRRRDVhUmZ2VTB0V0EwYTFXZTV5SGwxV2JwdkZNRjlWeVBQczZNXzM4?oc=5",
@@ -695,5 +676,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-12-15T08:01:26Z",
-  "work_fingerprint": "b67ef479a663e3b015e0"
+  "work_fingerprint": "4f53cda18c2baa0c0354"
 }
