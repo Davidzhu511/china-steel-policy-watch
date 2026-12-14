@@ -1,10 +1,59 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T04:00:04Z",
-  "pending_count": 21,
-  "actionable_count": 0,
+  "generated_at": "2026-12-14T08:19:19Z",
+  "pending_count": 23,
+  "actionable_count": 2,
   "blocked_count": 21,
-  "items": [],
+  "items": [
+    {
+      "id": "6f2103e2a4bafe123285",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVTRnN21vWUZTdzZLd1k3eGh1VGNlakdjSVA5RVFzSXFFUWQtSnJsN2lmT3p1R0RLSGdXZGRpVjBUQlNPVmtoRnZqNEJpQlEyRk5GM0xrS3VCZU5rbWNfVTdrcktyVTlYZWJjNzhsbUhJc3N2eUlpOC1VWnJFZ0p4Y2xFODh2QmN5cm1rTklWNXNJZnN3TEY1S2ZNVWo5aEk4TWV0SzNfX1doLUZSZE10dVdlS1I1ZXVKcEtwRjA3cVlMSklwWVRzN3lvdUJ4dmNzSTl1d2pULWFfcFVQZklJS1plU19vUTkxbzk4YTlCYjJvcmJ1Y3RFdWx6U2IwdEE2OGdJelhzNE8?oc=5",
+      "published_at": "2026-12-14T04:13:00Z",
+      "title_original": "SMM Steel | Indonesia's KADI Recommends Extending Anti-Dumping Duties on Chinese Alloy HRC for Five Years",
+      "first_seen": "2026-12-14T08:19:19Z",
+      "last_seen": "2026-12-14T08:19:19Z",
+      "source": {
+        "id": "rss",
+        "name": "Shanghai Metals Market",
+        "kind": "news",
+        "official": false
+      },
+      "category": "贸易救济",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-14",
+      "source_excerpt": "SMM Steel | Indonesia's KADI Recommends Extending Anti-Dumping Duties on Chinese Alloy HRC for Five Years Shanghai Metals Market",
+      "needs_translation": true,
+      "title_zh": "SMM Steel | Indonesia's KADI Recommends Extending Anti-Dumping Duties on Chinese Alloy HRC for Five Years",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "f2c100418504fd92",
+      "related_reviews": []
+    },
+    {
+      "id": "7eecb5981a600964a556",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HV2VudWphWUZ0QWpGckF0T2dOUXkwNUpUZEtPQ2t4bEhDM3BIYTNBbjhvYzNLcUExaGZONGI2WVNrOVBvaXJ3SlppcmtvQlZaU0dSa1AwMmtITVFNaEx2WDdkaUp6cHN0MnM2d0VFQQ?oc=5",
+      "published_at": "2026-12-10T07:55:00Z",
+      "title_original": "“钢铁驼队”助长三角织就对外开放新纽带",
+      "first_seen": "2026-12-14T08:19:19Z",
+      "last_seen": "2026-12-14T08:19:19Z",
+      "source": {
+        "id": "rss",
+        "name": "中国网",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-10",
+      "source_excerpt": "“钢铁驼队”助长三角织就对外开放新纽带 中国网",
+      "needs_translation": false,
+      "title_zh": "“钢铁驼队”助长三角织就对外开放新纽带",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "e93199910b7cdc06",
+      "related_reviews": []
+    }
+  ],
   "blocked_items": [
     {
       "id": "39e7b94b4534ff17f5b2",
@@ -12,7 +61,7 @@
       "published_at": "2026-12-11T07:19:01Z",
       "title_original": "印度宣布对东大钢铁加征关税，国外网友：这就是不听话的后果",
       "first_seen": "2026-12-12T09:56:55Z",
-      "last_seen": "2026-12-14T04:00:04Z",
+      "last_seen": "2026-12-14T08:19:19Z",
       "source": {
         "id": "rss",
         "name": "网易新闻客户端",
@@ -42,7 +91,7 @@
       "published_at": "2026-12-09T19:08:00Z",
       "title_original": "Think tank proposes steel, auto, tariff deals to end U.S.-Mexico impasse",
       "first_seen": "2026-12-09T21:45:52Z",
-      "last_seen": "2026-12-14T04:00:04Z",
+      "last_seen": "2026-12-14T08:19:19Z",
       "source": {
         "id": "rss",
         "name": "Automotive News",
@@ -72,7 +121,7 @@
       "published_at": "2026-12-07T12:06:22Z",
       "title_original": "CBAM 2027: who is accounting for the risks and rewards?",
       "first_seen": "2026-12-07T20:15:56Z",
-      "last_seen": "2026-12-14T04:00:04Z",
+      "last_seen": "2026-12-14T08:19:19Z",
       "source": {
         "id": "rss",
         "name": "Construction News",
@@ -646,5 +695,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-12-15T08:01:26Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "work_fingerprint": "b67ef479a663e3b015e0"
 }
