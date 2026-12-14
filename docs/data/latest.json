@@ -34,7 +34,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-14T08:19:19Z",
       "last_seen": "2026-12-14T08:19:19Z",
-      "source_excerpt": "SMM Steel | Indonesia's KADI Recommends Extending Anti-Dumping Duties on Chinese Alloy HRC for Five Years Shanghai Metals Market"
+      "source_excerpt": "SMM Steel | Indonesia's KADI Recommends Extending Anti-Dumping Duties on Chinese Alloy HRC for Five Years Shanghai Metals Market",
+      "machine_translation": {
+        "title_zh": "印度尼西亚KADI建议将中国合金税延长五年",
+        "excerpt_zh": "印度尼西亚的KADI建议将中国合金公司反倾销税延长五年,",
+        "fingerprint": "01f1b3669d2a0e425d40d2b4e6d11efbfb8a509e3b9695b5c8097f9272573905",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-14T08:20:28Z"
+      }
     },
     {
       "id": "c6229ccd2a45b3f91d4d",
