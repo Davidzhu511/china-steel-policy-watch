@@ -148,6 +148,14 @@
       "priority_signal": {
         "zh": "贸易救济程序 · 待核对",
         "en": "Trade-remedy procedure · review needed"
+      },
+      "machine_translation": {
+        "title_zh": "大韩民国产的石油国土产品:反补贴税行政审查部分的初步结果和撤销;2024",
+        "excerpt_zh": "美国商务部(商务部)初步确定,没有向SEAH钢铁公司(SEAH Steel)提供可抵消的补贴,该公司是大韩民国(韩国)石油国家管状产品的生产商和出口商,审查期为1月1、2024至12月31、2024。此外,商务部正在撤销对三家公司的部分审查。",
+        "fingerprint": "f8611fba92fdadf8d6f62e0265c5005387c024e46b31cfff910442636684f89b",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-14T04:01:34Z"
       }
     },
     {
@@ -188,7 +196,15 @@
         "federal_register:title": "ac9c547905442de1a957f4f2c436c669bc39e85e960978fdcb08ba5c4d8cc4b7",
         "federal_register:excerpt": "0a8f96adf85e7d9cce5ce38d8bb5c574f8515efc0c9e56a066e664b1cac1c346"
       },
-      "source_revision_checked_at": "2026-12-14T04:00:04Z"
+      "source_revision_checked_at": "2026-12-14T04:00:04Z",
+      "machine_translation": {
+        "title_zh": "来自加拿大的大直径焊接管道:消除变化情况审查",
+        "excerpt_zh": "美国商务部(商务部)正在撤销加拿大大直径焊接管(LDWP)的反倾销税(AD)订单的变更情况审查,以确定Interpro管道和钢铁公司(Interpro)是否是Evraz Inc. NA Canada(Evraz)的权益继承人。",
+        "fingerprint": "7126781a586301f3bbb934fd803b55c96fdecb583aa743284871d945e5a9327c",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-14T04:01:37Z"
+      }
     },
     {
       "id": "536f3b212f765439a809",
@@ -320,6 +336,14 @@
       "priority_signal": {
         "zh": "贸易救济程序 · 待核对",
         "en": "Trade-remedy procedure · review needed"
+      },
+      "machine_translation": {
+        "title_zh": "墨西哥的碳和某些合金钢盘条:反倾销税行政审查的初步结果和部分撤销;2024-2025",
+        "excerpt_zh": "美国商务部(商务部)初步确定,在审查所涉期间,墨西哥的碳和某些合金钢盘条(盘条)的销售价值低于正常值(NV),10月,1、2024,至9月,30、2025。此外,我们撤销对6家公司的审查,请有关各方就这些初步审查结果提出意见。",
+        "fingerprint": "6d8aae18c101af86bf5c950d380890d2c7a3a85120eadbccab389052b2ae437b",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-14T04:01:48Z"
       }
     },
     {
@@ -398,7 +422,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-14T04:00:04Z",
       "last_seen": "2026-12-14T04:00:04Z",
-      "source_excerpt": "US announces preliminary countervailing duty rates on hot-rolled flat steel imports from South Korea SteelRadar"
+      "source_excerpt": "US announces preliminary countervailing duty rates on hot-rolled flat steel imports from South Korea SteelRadar",
+      "machine_translation": {
+        "title_zh": "美国宣布从韩国进口的热滚钢的初步反补贴税税率",
+        "excerpt_zh": "美国宣布从韩国钢铁拉达尔进口的滚烫钢材的初步反补贴税税率",
+        "fingerprint": "0634d5c64519e461cc47a9393c9efedd78b8fdb2d0c1ec1e6623c68960dc5aab",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-14T04:01:49Z"
+      }
     },
     {
       "id": "dfa1cc371ef04d558b36",
