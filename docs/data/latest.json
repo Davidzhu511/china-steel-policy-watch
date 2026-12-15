@@ -34,7 +34,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-15T10:21:05Z",
       "last_seen": "2026-12-15T10:21:05Z",
-      "source_excerpt": "WSM Wants Tariffs on Steel Products: Why It Backfires steelnews.biz"
+      "source_excerpt": "WSM Wants Tariffs on Steel Products: Why It Backfires steelnews.biz",
+      "machine_translation": {
+        "title_zh": "萨摩亚希望对钢产品征收关税:为什么是反火",
+        "excerpt_zh": "WSM想对钢铁产品征收关税:为什么它会反射钢铁新闻。",
+        "fingerprint": "dcd66080f071fa9956d8b1adc5bd3d1bcd828600ba78c69e2a45d87ba4ebdd1c",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-15T10:22:29Z"
+      }
     },
     {
       "id": "d2a53d4e04b5f1246486",
@@ -69,7 +77,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-15T10:21:05Z",
       "last_seen": "2026-12-15T10:21:05Z",
-      "source_excerpt": "Chinese steel rides into Korea inside electric vehicles 헤럴드경제"
+      "source_excerpt": "Chinese steel rides into Korea inside electric vehicles 헤럴드경제",
+      "machine_translation": {
+        "title_zh": "中国钢铁乘电动车进入韩国",
+        "excerpt_zh": "中国钢铁在电动车内进入韩国",
+        "fingerprint": "5ace1f9c9e00d3acf2510721ddf347d7a54c21789afd7656b1b316f2fb52a8ce",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-15T10:22:29Z"
+      }
     },
     {
       "id": "ffb02f1b8f2273c35d98",
@@ -139,7 +155,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-15T10:21:05Z",
       "last_seen": "2026-12-15T10:21:05Z",
-      "source_excerpt": "EU CBAM expansion to 417 downstream products reshapes Taiwan’s steel procurement Yieh Corp."
+      "source_excerpt": "EU CBAM expansion to 417 downstream products reshapes Taiwan’s steel procurement Yieh Corp.",
+      "machine_translation": {
+        "title_zh": "欧盟CBAM扩大为417下游产品,重塑了台湾的钢采购",
+        "excerpt_zh": "欧盟CBAM向417下游产品扩张,重塑台湾的钢铁采购Yieh公司。",
+        "fingerprint": "157db8712c16d17b524d71805ffb1e6c72cc9be59cea540182ff0453b7fb4c89",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-15T10:22:30Z"
+      }
     },
     {
       "id": "42ce6b0d90f459fd2a6b",
@@ -252,7 +276,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-15T10:21:05Z",
       "last_seen": "2026-12-15T10:21:05Z",
-      "source_excerpt": "SMM Steel | Market Speculation Emerges Over Potential Vietnamese Anti-Dumping Probe into Indonesian HRC Shanghai Metals Market"
+      "source_excerpt": "SMM Steel | Market Speculation Emerges Over Potential Vietnamese Anti-Dumping Probe into Indonesian HRC Shanghai Metals Market",
+      "machine_translation": {
+        "title_zh": "SMM 钢铁 市场投机 潜在越南反倾销勘探 进入印度尼西亚人权委员会",
+        "excerpt_zh": "SMM 钢铁 市场投机 潜在越南反倾销勘探 进入印度尼西亚人权委员会上海金属市场",
+        "fingerprint": "b73d6cf80b89937b97e9a2cfc22288b8b6f16405f59f1d7610011c99e5845609",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-15T10:22:30Z"
+      }
     },
     {
       "id": "1bb19475f06270ddb4bf",
@@ -334,6 +366,14 @@
       "source_observation": {
         "govuk:title": "6ee2e08a15d5df50a4439f944e1d3633eca11c4b334820120e04dc39ce9a54f6",
         "govuk:excerpt": "862af2be519418616cded0dfdd4728de86d20c7247b06623986639e93900fe1b"
+      },
+      "machine_translation": {
+        "title_zh": "想办法减低碳价",
+        "excerpt_zh": "找出如何为 碳边境调节机制 (CBAM) 开发碳价格减让。 我们使用一些必备的 cookie 使这个网站发挥作用。 我们想要设置更多的 cookie 来理解您如何使用 GOV. UK, 记住您的设置并改进政府服务 。 我们还使用其他网站设置的 cookie 来帮助我们从它们的服务中交付内容 。 您已经接受了额外的 cookie 。 您可以在...",
+        "fingerprint": "d4d6cf5f9a8845501745c64c288f75d247ac03180a5a54309468f46815114c98",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-15T10:22:32Z"
       }
     },
     {
@@ -375,7 +415,15 @@
         "govuk:title": "2d5995c6547d9699faa1030ecc8904f146172ed3c829c033852bb17c0e3f68bf",
         "govuk:excerpt": "a2f277323950412fe51ec45582153a84eaa8525c62c36e62828cccd130b41415"
       },
-      "source_revision_checked_at": "2026-12-15T10:21:05Z"
+      "source_revision_checked_at": "2026-12-15T10:21:05Z",
+      "machine_translation": {
+        "title_zh": "碳边境调节机制:法律通知和参考文件的效力",
+        "excerpt_zh": "了解碳边境调节机制和参考文件的法律通知的效力。 这些文件是草稿, 尚未启动。 当它们于1 Appar 2027生效时, 它们将具有法律效力 。 `碳边境调节机制(行政规定和碳减价决定)法律通知的力量(草案) 已经公布在 14 7月 2026 上 。",
+        "fingerprint": "f6e6e961c4414fb816bd483edbe7f40b19d91b28acfd2812fcdb119367e92d51",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-15T10:22:34Z"
+      }
     },
     {
       "id": "67d29e52764928af15b2",
@@ -416,7 +464,15 @@
         "govuk:title": "1b00b029dfd38c0d6b82773fa4d0583fada3b658116750bdf9370a2adbf51825",
         "govuk:excerpt": "850b7c058b9b0d4b3756721eaaabc4b8b7f670d1657b698a8e8934fa1876763f"
       },
-      "source_revision_checked_at": "2026-12-15T10:21:05Z"
+      "source_revision_checked_at": "2026-12-15T10:21:05Z",
+      "machine_translation": {
+        "title_zh": "检查您的货物是否受到生产收费的影响",
+        "excerpt_zh": "查找您的 碳边境调节机制 (CBAM) 货物中的内含排放是否受到基于生产的限制。 我们使用一些必需的曲奇来使这个网站发挥作用。 我们想要设置更多的曲奇来理解您如何使用 GOV. UK, 记住您的设置并改进政府服务。 我们还使用其他网站设置的曲奇来帮助我们从它们的服务中传递内容。 您已经接受了额外的 cookies。 您就是...",
+        "fingerprint": "487bedc858c9e81123a4e37213c4f78094d7ddc68cd11946b821f1a05c9f9d45",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-15T10:22:36Z"
+      }
     },
     {
       "id": "73d2eace524bdaf9e1ff",
@@ -496,6 +552,14 @@
       "source_observation": {
         "govuk:title": "e7c71f9e088dbbd2a8a87a54673f48463407d64568b9608d7cdc53897eb1a1f1",
         "govuk:excerpt": "d6a2231e173f0452d3ab50f00865f5700623c0279c47cd65bb482dbe417ffa21"
+      },
+      "machine_translation": {
+        "title_zh": "保存 碳边境调节机制(CBAM)的记录",
+        "excerpt_zh": "找出您是否是 CBAM 货物的进口商必须保存哪些记录。 英国原产材料的证据,这些原产于欧盟、欧洲经济区(EEA)或瑞士的再进口货物在被转移到联合王国之前已经征税的碳,这些货物通过欧盟、欧洲经济区或瑞士运往联合王国的,不能豁免保存您(根据非优惠原产地规则)进口的任何CBAM 货物的原产地记录。",
+        "fingerprint": "b37674abb21879444f069879f7b61c89f66c849d5241c1ac782f2965bfc01f1e",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-15T10:22:40Z"
       }
     },
     {
@@ -535,6 +599,14 @@
       "source_observation": {
         "govuk:title": "f0f1dd84b01acb043c113a3ac3c67b5a87d999073be0533a59c0575958cbbfd2",
         "govuk:excerpt": "cb27a02faba4a6addca22e5a75c8a5c5acbf5942774e965baf5ed43c23b7b22b"
+      },
+      "machine_translation": {
+        "title_zh": "准备进入碳边境调节机制(CBAM)",
+        "excerpt_zh": "找出从铝、水泥、化肥、氢、钢和钢部门从11月2027进口到联合王国的具体货物。 碳边境调节机制(CBAM)于11月2027生效。这将对进口到英国的特定碳密集货物的排放量征税。如果从铝、水泥、化肥、氢、铁和钢部门进口到联合王国的CBAM货物:您将...",
+        "fingerprint": "c69949d0320b763c0583a5f6b7912ee4d7c5e24640bb29e38ec5f9e0b40dd73f",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-15T10:22:43Z"
       }
     },
     {
@@ -618,6 +690,14 @@
       "priority_signal": {
         "zh": "贸易救济程序 · 待核对",
         "en": "Trade-remedy procedure · review needed"
+      },
+      "machine_translation": {
+        "title_zh": "阿曼苏丹国圆形焊接碳质量钢管:反倾销税行政审查的初步结果;2024-2025",
+        "excerpt_zh": "美国商务部(商务部)初步认定,在审查所涉期间,Al Jazeera Steel Products Co. SAOG(半岛电视台)在12月1、2024,至11月30,2025, 以低于正常价值(NV)的价格销售标的商品。 请有关各方就这些初步审查结果发表意见。",
+        "fingerprint": "f82d1b72d690f3c5521723bf72d2df025da5362ac20dc6778852f646977fa32f",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-15T10:22:46Z"
       }
     },
     {
@@ -661,6 +741,14 @@
       "priority_signal": {
         "zh": "贸易救济程序 · 待核对",
         "en": "Trade-remedy procedure · review needed"
+      },
+      "machine_translation": {
+        "title_zh": "来自印度的无缝碳和合金钢标准、线和压力管:反补贴税调查中推迟初步确定",
+        "excerpt_zh": "",
+        "fingerprint": "469f097e8b1c2c3363ed98e0f3d5a7a5939f8cc6187e931ebf9ce8f6406767aa",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-15T10:22:46Z"
       }
     },
     {
@@ -702,7 +790,15 @@
         "govuk:title": "0b9b02241fdf33e8724ab41dc2154b7fc45f1a2ea0bdc83e11841121ab5f4b23",
         "govuk:excerpt": "e6a722f6e774f91eb2a6dc752df6e455878f43d4b676eae37d594fea0b54b7f9"
       },
-      "source_revision_checked_at": "2026-12-15T10:21:05Z"
+      "source_revision_checked_at": "2026-12-15T10:21:05Z",
+      "machine_translation": {
+        "title_zh": "要求削减碳边境调节机制(CBAM)货物的碳价格时的货币兑换率",
+        "excerpt_zh": "查找 CBAM 货物的汇率以及如何适用于您的进口。 碳价格减免必须用英镑对 CBAM 货物进行索赔。 如果任何碳价格减免都以以任何其他货币计算的数额为基础, 您必须使用相关的碳价格减免汇率将该数额转换成英镑。 您必须在进口日期之前使用日历季度的汇率。 例如,...",
+        "fingerprint": "1d11611597227a08cfc612920d2a0ea360615f180f555e58656b88571489b230",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-15T10:22:48Z"
+      }
     },
     {
       "id": "c4cdc2c3f68427a93d8a",
@@ -743,7 +839,15 @@
         "govuk:title": "f234ae39219842072f510fffbf28ce35e8dfedf579bfd856f5abab81859d01ef",
         "govuk:excerpt": "d68fdb47d6764b21382fd5375a099562db7193a9be6e035282f26de8aa04bd1b"
       },
-      "source_revision_checked_at": "2026-12-15T10:21:05Z"
+      "source_revision_checked_at": "2026-12-15T10:21:05Z",
+      "machine_translation": {
+        "title_zh": "检查您的货物是否受到基于进口的收费",
+        "excerpt_zh": "查找您的 碳边境调节机制 (CBAM) 货物中的内含排放是否受到公认的基于进口的收费。 我们使用一些必需的 cookie 使该网站发挥作用。 我们想要设置更多的 cookie 来理解您如何使用 GOV. UK, 记住您的设置并改进政府服务 。 我们还使用其他网站设置的 cookie 来帮助我们从它们的服务中交付内容 。 您已经接受了额外的 cookie 。",
+        "fingerprint": "ddfc9ac0fca18cb23c42193d3e4c54a5dc7f356f1028dd3ece09b285b8c41117",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-15T10:22:51Z"
+      }
     },
     {
       "id": "72ff555a02c513bde540",
@@ -825,7 +929,15 @@
         "govuk:title": "b1de059b62e8d2ff3923b1cc77d4291315c6d3b255dfd484e1c77aed5a7e64f4",
         "govuk:excerpt": "08ce90837020e8f2ee401395c044b81a3c57d3df43124cea19309564c7b2999d"
       },
-      "source_revision_checked_at": "2026-12-15T10:21:05Z"
+      "source_revision_checked_at": "2026-12-15T10:21:05Z",
+      "machine_translation": {
+        "title_zh": "获得碳定价 核查 表格",
+        "excerpt_zh": "找出如何获得一份完整的碳定价核查表格,以对碳边境调节机制(CBAM)产品进行基于生产的碳价格减免,但须符合一个符合资格的碳定价办法。",
+        "fingerprint": "7fad37f1ef22006ce34c99d54f11ec4f90e770bb9c1a1b43d335da3a0cc0a107",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-15T10:22:53Z"
+      }
     },
     {
       "id": "4b42494616ed14136fc1",
@@ -866,7 +978,15 @@
         "govuk:title": "b14e0fb29afb0215f9a1c37098219a9835c29f32fc983418c159c54ddb63fd62",
         "govuk:excerpt": "044f477bc71b43305681f307374c779ce35f2181ee09e58dfabd6d7e8f20e074"
       },
-      "source_revision_checked_at": "2026-12-15T10:21:05Z"
+      "source_revision_checked_at": "2026-12-15T10:21:05Z",
+      "machine_translation": {
+        "title_zh": "碳边境调节机制(CBAM)碳价格减免",
+        "excerpt_zh": "找出您可能要求的救济。 如果您的 CBAM 货物已经受到一个符合资格的碳定价方案的约束, 请检查您是否有资格获得碳价格减免。 如果您进口了 CBAM 货物, 您也许可以对这些货物所含排放的碳价格提出减免要求。 有2 类型的碳价格减免。 这些是: 基于进口的碳价格减免 — 如果您的货物是受限的, 这可能是可用的。",
+        "fingerprint": "399e8e769f28c5fc2157ddca528756ff096a938eafa0c1db79be9530e56242d0",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-15T10:22:55Z"
+      }
     },
     {
       "id": "9289afa41e7d19fbc94d",
@@ -1861,7 +1981,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-15T10:21:05Z",
       "last_seen": "2026-12-15T10:21:05Z",
-      "source_excerpt": "【China Steel Chemical FY2026 Q3 Earnings Call】Oil Price Surge Drives 40% Jump in First Three Quarters' Profit, EPS NT$3; President Tseng Wen-liang: \"It's Just That Simple\" finance.biggo.com"
+      "source_excerpt": "【China Steel Chemical FY2026 Q3 Earnings Call】Oil Price Surge Drives 40% Jump in First Three Quarters' Profit, EPS NT$3; President Tseng Wen-liang: \"It's Just That Simple\" finance.biggo.com",
+      "machine_translation": {
+        "title_zh": "(中国钢铁化学公司) 2026年中国钢铁化学公司 Q3 收入电话 ) Oil Price Surge 驱动器 40% 在前三个季度的利润中跳跃, EPS NT$3; 钟文良总统 : “就这么简单”",
+        "excerpt_zh": "(中国钢铁化学公司) 2026年中国钢铁化学公司 Q3 收入电话 ) Oil Price Surge 驱动器 40% 跳跃在前三个季度的利润, EPS NT$3; 成文朗总统 : “ 就这么简单” 金融。 biggo.com.",
+        "fingerprint": "54ca0dd8fc6060775f629d0da75b1cba53f96c0f7e2c59f82e5097e44f2ec8d3",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-15T10:22:57Z"
+      }
     },
     {
       "id": "bca5f5d2cfe776248f9b",
