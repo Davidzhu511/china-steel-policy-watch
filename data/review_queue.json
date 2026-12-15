@@ -546,8 +546,8 @@
       "translation_state": "pending",
       "published_date": "2026-12-14",
       "source_excerpt": "The EU imposes new antidumping duties on Cold-Rolled Coils PricePedia",
-      "needs_translation": true,
-      "title_zh": "The EU imposes new antidumping duties on Cold-Rolled Coils",
+      "needs_translation": false,
+      "title_zh": "欧盟对冷轧油类征收新的反倾销税",
       "review_attempted_at": "",
       "evidence_fingerprint": "2fb4aa8a81002eb9",
       "related_reviews": []
