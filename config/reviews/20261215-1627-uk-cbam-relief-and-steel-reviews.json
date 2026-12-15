@@ -512,7 +512,7 @@
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1GZ2hpTXhjdEFhZTZ1Q1JQMFFBZU1FeUFUU01ISHVobmh2YVAxaVd6VXBQa3N4LXRER293RXVjZWFqcFZQdVlmcDlqZlo?oc=5",
       "published_date": "2026-12-10",
       "attempted_at": "2026-12-15T15:23:37Z",
-      "decision": "exclude",
+      "decision": "excluded",
       "reason_zh": "凤凰网原文为电影宣传和演员互动，归为娱乐新闻。",
       "coverage": "核对凤凰网同题正文。",
       "evidence_url": "https://feng.ifeng.com/c/8yjqxQUXPY1"
