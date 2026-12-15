@@ -34,7 +34,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-15T02:49:50Z",
       "last_seen": "2026-12-15T02:49:50Z",
-      "source_excerpt": "Baosteel stock faces RMB 50,000 fine over port operations AD HOC NEWS"
+      "source_excerpt": "Baosteel stock faces RMB 50,000 fine over port operations AD HOC NEWS",
+      "machine_translation": {
+        "title_zh": "Baosteel公司库存因港口业务而面临RMB 50,000罚款",
+        "excerpt_zh": "Baosteel公司库存面临RMB 50,000罚款,超过港口业务AD HOC新闻",
+        "fingerprint": "186151613387c2ee8624c0675e1d5a6a18f4c2e4f565cf25b3eab2021761173a",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-15T02:51:25Z"
+      }
     },
     {
       "id": "1bb19475f06270ddb4bf",
@@ -69,7 +77,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-15T02:49:50Z",
       "last_seen": "2026-12-15T02:49:50Z",
-      "source_excerpt": "CBAM extension compromise mitigates compliance burdens EUROMETAL"
+      "source_excerpt": "CBAM extension compromise mitigates compliance burdens EUROMETAL",
+      "machine_translation": {
+        "title_zh": "CBAM扩展妥协减轻了遵约负担",
+        "excerpt_zh": "CBAM扩展妥协减轻了遵约负担",
+        "fingerprint": "7a548621c42dc95ccd94206e366f61181951b91502ae43d016716efd2c3a1ae9",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-15T02:51:25Z"
+      }
     },
     {
       "id": "9289afa41e7d19fbc94d",
@@ -112,6 +128,14 @@
       "priority_signal": {
         "zh": "贸易救济程序 · 待核对",
         "en": "Trade-remedy procedure · review needed"
+      },
+      "machine_translation": {
+        "title_zh": "延长目前对进口某些以谷物为导向的平板钢制品进行保障调查的时限的通知",
+        "excerpt_zh": "",
+        "fingerprint": "47cfb92ba3b5e6bbb005970757672f27bc5d6cdff8edd2c25dde7e1550cf6c1a",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-15T02:51:26Z"
       }
     },
     {
@@ -182,7 +206,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-15T02:49:50Z",
       "last_seen": "2026-12-15T02:49:50Z",
-      "source_excerpt": "Platts clarifies CBAM cost inclusion in the UK hot-rolled coil assessment S&P Global"
+      "source_excerpt": "Platts clarifies CBAM cost inclusion in the UK hot-rolled coil assessment S&P Global",
+      "machine_translation": {
+        "title_zh": "Platts 澄清了将CBAM成本纳入联合王国热卷评估",
+        "excerpt_zh": "Platts澄清了将CBAM成本纳入联合王国滚烫的螺旋评估S&P Global",
+        "fingerprint": "27b582998286e2c04ab6ea45c278e2a733d922b105262dd7cbe3164127c74ff2",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-15T02:51:27Z"
+      }
     },
     {
       "id": "f7ad47638d1f85cb0c62",
@@ -217,7 +249,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-15T02:49:50Z",
       "last_seen": "2026-12-15T02:49:50Z",
-      "source_excerpt": "How Investors Are Reacting To Steel Dynamics (STLD) U.S. Steel Tariff Focus Simply Wall St"
+      "source_excerpt": "How Investors Are Reacting To Steel Dynamics (STLD) U.S. Steel Tariff Focus Simply Wall St",
+      "machine_translation": {
+        "title_zh": "投资者如何对钢动力进行反应(STLD) 美国钢关税焦点",
+        "excerpt_zh": "投资者如何对钢动态作出反应(STLD) 美国钢关税焦点",
+        "fingerprint": "ca23a49ac8884eb81751063023a8c3adfed7e780c53b3589aff495e24d984c44",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-15T02:51:28Z"
+      }
     },
     {
       "id": "6f2103e2a4bafe123285",
@@ -938,7 +978,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-15T02:49:50Z",
       "last_seen": "2026-12-15T02:49:50Z",
-      "source_excerpt": "China's New Steel Export Decrees 167 and 168: Full-Chain Compliance from 2027 - News and Statistics IndexBox"
+      "source_excerpt": "China's New Steel Export Decrees 167 and 168: Full-Chain Compliance from 2027 - News and Statistics IndexBox",
+      "machine_translation": {
+        "title_zh": "中国新钢出口法令167和168:来自2027的全清合规",
+        "excerpt_zh": "中国新钢出口法令167和168:来自2027的全清合规 - 新闻和统计索引Box",
+        "fingerprint": "16855ac7fabe237394eb0689e7d73934464a717276f3695dab627435c465c621",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-15T02:51:30Z"
+      }
     },
     {
       "id": "c888e5476416e020cb83",
@@ -2452,7 +2500,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-15T02:49:50Z",
       "last_seen": "2026-12-15T02:49:50Z",
-      "source_excerpt": "Iron Ore Falls Near US$90 as Chinese Steel Demand Weakens cwibc.co.id"
+      "source_excerpt": "Iron Ore Falls Near US$90 as Chinese Steel Demand Weakens cwibc.co.id",
+      "machine_translation": {
+        "title_zh": "铁矿石以中国钢需求疲软的形式流落近90美元",
+        "excerpt_zh": "铁矿石下跌接近90美元,作为中国钢需求疲软 cwibc.co.id",
+        "fingerprint": "57b7ffdaa64383ed70c7971cc9f1e682f705db7784d022a9c7e167e12855cf34",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-15T02:51:32Z"
+      }
     },
     {
       "id": "7bf8dcc0c1228a9d82fd",
