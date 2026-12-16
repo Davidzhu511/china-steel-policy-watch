@@ -1,10 +1,319 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T08:50:56Z",
-  "pending_count": 25,
-  "actionable_count": 0,
+  "generated_at": "2026-12-16T17:37:36Z",
+  "pending_count": 36,
+  "actionable_count": 11,
   "blocked_count": 25,
-  "items": [],
+  "items": [
+    {
+      "id": "db5d7f33c1b54afccfcd",
+      "url": "https://climate.ec.europa.eu/news-other-reads/news/revised-2027-eu-ets2-auction-calendars-published-2026-12-16_en",
+      "published_at": "2026-12-16T00:00:00Z",
+      "title_original": "Revised 2027 EU ETS2 auction calendars published",
+      "first_seen": "2026-12-16T17:37:36Z",
+      "last_seen": "2026-12-16T17:37:36Z",
+      "source": {
+        "id": "ec_watch_pages",
+        "name": "DG CLIMA · EU ETS",
+        "kind": "official-notice",
+        "official": true
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-16",
+      "source_excerpt": "News article 16 December 2026 Revised 2027 EU ETS2 auction calendars published Today, the European Energy Exchange (EEX) published the revised 2027 EU ETS2 auction calendars. 1 min read",
+      "needs_translation": true,
+      "title_zh": "Revised 2027 EU ETS2 auction calendars published",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "0716be5b448abe92",
+      "related_reviews": [
+        {
+          "url": "https://climate.ec.europa.eu/news-other-reads/news/revised-2027-eu-ets1-and-initial-2027-eu-ets2-auction-calendars-published-2026-10-01_en",
+          "published_at": "2026-10-01T07:41:48Z",
+          "title_zh": "欧盟发布2027年ETS1修订拍卖日历及首份ETS2拍卖日历",
+          "evidence_url": null
+        },
+        {
+          "url": "https://climate.ec.europa.eu/news-other-reads/news/revised-2026-and-2027-eu-ets1-auction-calendars-published-2026-07-30_en",
+          "published_at": "2026-07-30T00:00:00Z",
+          "title_zh": "EU ETS：修订2026及发布2027拍卖日历，MSR继续收紧供给",
+          "evidence_url": "https://climate.ec.europa.eu/news-other-reads/news/revised-2026-and-2027-eu-ets1-auction-calendars-published-2026-07-30_en"
+        }
+      ]
+    },
+    {
+      "id": "380459a4f8d3970b32c6",
+      "url": "https://gov.uk/government/publications/uk-emissions-trading-scheme-and-carbon-price-support-apply-for-compensation",
+      "published_at": "2026-12-16T00:00:00Z",
+      "title_original": "UK Emissions Trading Scheme and Carbon Price Support: apply for compensation",
+      "first_seen": "2026-12-16T17:37:36Z",
+      "last_seen": "2026-12-16T17:37:36Z",
+      "source": {
+        "id": "govuk",
+        "name": "GOV.UK / 英国政府",
+        "kind": "official-notice",
+        "official": true
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-16",
+      "source_excerpt": "How to apply for compensation for the indirect costs of the UK Emissions Trading Scheme (UK ETS) and the Carbon Price Support (CPS) mechanism. The UK Emissions Trading Scheme ( UK ETS ) and Carbon Price Support ( CPS ) mechanism are designed to reduce emissions. The government recognises that the costs of these schemes have a particular impact on some Energy Intensive Industries ( EIIs ). You may be able to apply for compensation for the indirect costs of the UK ETS and CPS . How to apply for compensation Read the guidance document. This includes information on who can apply, how to apply, th…",
+      "needs_translation": true,
+      "title_zh": "UK Emissions Trading Scheme and Carbon Price Support: apply for compensation",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "ddc98a1c9acc0567",
+      "related_reviews": []
+    },
+    {
+      "id": "6d316a962be2f85188c3",
+      "url": "https://gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-communications-resources",
+      "published_at": "2026-12-16T00:00:00Z",
+      "title_original": "Carbon Border Adjustment Mechanism (CBAM) — communications resources",
+      "first_seen": "2026-12-16T17:37:36Z",
+      "last_seen": "2026-12-16T17:37:36Z",
+      "source": {
+        "id": "govuk",
+        "name": "GOV.UK / 英国政府",
+        "kind": "official-notice",
+        "official": true
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-16",
+      "source_excerpt": "These resources are designed to enable you to cascade accurate, timely information about the upcoming Carbon Border Adjustment Mechanism (CBAM) to your members, customers and supply chains importing goods to the UK from the following 5 sectors: aluminium, cement, fertiliser, hydrogen, iron and steel",
+      "needs_translation": true,
+      "title_zh": "Carbon Border Adjustment Mechanism (CBAM) — communications resources",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "fdc000f4e91fa7db",
+      "related_reviews": [
+        {
+          "url": "https://gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary",
+          "published_at": "2026-12-15T00:00:00Z",
+          "title_zh": "英国CBAM政策概要更新：纳入进口环节抵扣、合并条件及核算规则",
+          "evidence_url": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary"
+        },
+        {
+          "url": "https://gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary",
+          "published_at": "2026-11-02T00:00:00Z",
+          "title_zh": "英国CBAM政策汇总11月2日更新已付碳价抵扣示意，非新增征税范围或税率",
+          "evidence_url": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary"
+        }
+      ]
+    },
+    {
+      "id": "436a6ca135110a04ae40",
+      "url": "https://gov.uk/government/collections/uk-emissions-trading-scheme-uk-ets-reports-and-scheme-reviews",
+      "published_at": "2026-12-16T00:00:00Z",
+      "title_original": "UK Emissions Trading Scheme (UK ETS): reports and scheme reviews",
+      "first_seen": "2026-12-16T17:37:36Z",
+      "last_seen": "2026-12-16T17:37:36Z",
+      "source": {
+        "id": "govuk",
+        "name": "GOV.UK / 英国政府",
+        "kind": "official-notice",
+        "official": true
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-16",
+      "source_excerpt": "Scheme or compliance data and other reporting by the UK ETS Authority. This page contains scheme or compliance data and other reporting relating to the functioning of the UK ETS Authority. See also: Participating in the UK ETS for an overview of the scheme and first steps for new participants Policy aims of the UK ETS for an overview of existing policy and next steps for developing the scheme Technical guidance and other tools for current scheme participants Operation of the UK ETS markets for how to take part in auctions and trade on the secondary market We use some essential cookies to make…",
+      "needs_translation": true,
+      "title_zh": "UK Emissions Trading Scheme (UK ETS): reports and scheme reviews",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "9db51b8def27537d",
+      "related_reviews": [
+        {
+          "url": "https://gov.uk/government/publications/uk-emissions-trading-scheme-uk-ets-policy-overview",
+          "published_at": "2026-11-30T00:00:00Z",
+          "title_zh": "英国ETS政策总览更新四份公开咨询反馈，跨境碳捕集管道仍待完整答复",
+          "evidence_url": "https://www.gov.uk/government/publications/uk-emissions-trading-scheme-uk-ets-policy-overview/uk-emissions-trading-scheme-uk-ets-a-policy-overview"
+        },
+        {
+          "url": "https://gov.uk/government/publications/uk-emissions-trading-scheme-uk-ets-policy-overview",
+          "published_at": "2026-11-23T00:00:00Z",
+          "title_zh": "英国ETS总览更新欧英互联后的五项征询安排",
+          "evidence_url": "https://www.gov.uk/government/publications/uk-emissions-trading-scheme-uk-ets-policy-overview/uk-emissions-trading-scheme-uk-ets-a-policy-overview"
+        }
+      ]
+    },
+    {
+      "id": "bfbddce9a303487810b2",
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14722-Revision-of-the-Rescue-and-Restructuring-Guidelines_en",
+      "published_at": "2026-12-16T15:51:21Z",
+      "title_original": "Revision of the Rescue and Restructuring Guidelines",
+      "first_seen": "2026-07-22T09:30:52Z",
+      "last_seen": "2026-12-16T17:37:36Z",
+      "source": {
+        "id": "ec_have_your_say",
+        "name": "EC Have Your Say / 欧盟公众咨询",
+        "kind": "official-notice",
+        "official": true
+      },
+      "category": "法规与正式文件",
+      "importance": "中",
+      "translation_state": "pending",
+      "consultation": {
+        "status": "DISABLED",
+        "stage": "ADOPTION_WORKFLOW",
+        "opens_at": "2026-12-16T15:51:21Z"
+      },
+      "published_date": "2026-12-16",
+      "source_excerpt": "The European Commission is currently revising the Rescue and Restructuring (R&R) Guidelines. The initiative seeks to revise the definition of Undertaking in Difficulty (UiD) by eliminating the obstacles for certain companies, such as startups and scale ups, meeting the criteria of UiD, but not at risk of bankruptcy, to benefit from other types of State aid; to include the steel sector in the material scope of the Guidelines and to align the Guidelines with recent EU case law. Feedback status: DISABLED. Feedback period: 2026-12-16T15:51:21Z to not stated. Topics: Competition. Type of act: COMM…",
+      "needs_translation": true,
+      "title_zh": "Revision of the Rescue and Restructuring Guidelines",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "660f6835d8ed8617",
+      "related_reviews": []
+    },
+    {
+      "id": "aa27ea128abbe9d4f171",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORWFDbnhxN21xWTRLWEg3Szk2a1NBQkZ5bE5aNG81ODlXekM4dS1GdHRwTEhOQ1h3Ym5PNFpoS2k4XzE0UFdkeUg3S3ppR0tFM295WTlHbGRCTkFKNDB4MEdPdVhzcTBoMXJRUk1VZGVlSF9YMUo0TW9XQlFlYkNRMy1zVWNRZFY4c1hLb1pUTGFkMFktamNGUjFLOGZmak1qb2dvRmFCWmdmY1Q4OW4yaEpNa1JJVUdKV1UyMNIBxAFBVV95cUxNRnM3eVlETGdZdEY1VDdrOWpqWE9mdXVnWWhuVkZGVkxwNFl0ampfS1VfcVJsWTlGVW9CTDNxaGpNYkZGcG1SRnJVaFlsdThuRTJ4SUlsUmhwbWVIaGNwUmFwX3RGQWZibUZPTlNuQzdRXzM2UTdkQzJSN3VCZlFyV2ZYOWlXd1ZOU21ZTktVR1BqY2dITEZIWmRlZ3J1cUo4aXlrTTZuYW5JZmNOSFZZemU2S2pXMWU3WVBWWGczR3Zza0JR?oc=5",
+      "published_at": "2026-12-16T15:16:53Z",
+      "title_original": "India Secures Highest Country-Specific Steel Quota Under New EU Import Rules",
+      "first_seen": "2026-12-16T17:37:36Z",
+      "last_seen": "2026-12-16T17:37:36Z",
+      "source": {
+        "id": "rss",
+        "name": "NDTV Profit",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-16",
+      "source_excerpt": "India Secures Highest Country-Specific Steel Quota Under New EU Import Rules NDTV Profit",
+      "needs_translation": true,
+      "title_zh": "India Secures Highest Country-Specific Steel Quota Under New EU Import Rules",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "1297287a9ec3357b",
+      "related_reviews": []
+    },
+    {
+      "id": "b6e4dc9fcdb54b06d0fe",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPcHJOX0Q0SjlBSmlJb0pZR2RudWFGOTAxUnFzWmZrVlFJMS10b0RqcXZJTGktRDRBNVdKQmM3T2puYlo0U09mNnJPeWJVSG5zSWg0c2Y3LW1pTjVwX2J1UXhXdFZoQURpTngxY1hxbkNMTk9ucU56WjZjSWd2elpXOEV5ZWEwU1lPMktiSWZBcjY2NW9lWWowTnVRNl94Yk5iVzlSeXd3ZEJDVlZLU1NHNlNWS2lDRHJLSERyZXdPZjc2cnBtUk94RndoVVNPWXpPRThWUm5DZW8wOEVMVHBnSTdaZWx4UUxnR3NONWZkZjYyclk0U1BxQUFGQ1dXWUk?oc=5",
+      "published_at": "2026-12-16T10:40:00Z",
+      "title_original": "中国钢铁产量预计将创八年新低",
+      "first_seen": "2026-12-16T17:37:36Z",
+      "last_seen": "2026-12-16T17:37:36Z",
+      "source": {
+        "id": "rss",
+        "name": "IDNFinancials",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-16",
+      "source_excerpt": "中国钢铁产量预计将创八年新低 IDNFinancials",
+      "needs_translation": false,
+      "title_zh": "中国钢铁产量预计将创八年新低",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "fd882032b1eb1fc7",
+      "related_reviews": []
+    },
+    {
+      "id": "bcb462a6c419413dfe19",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12Y0czUGJmM1h2SW9zLVJ4Y3Y1VWUwQ2hNTFljS2gtX1FBVV8xb3Uza0RscW1tN0ZTTndZemdCdnhBRVc3Q2duVzZ6MmR0d1dSRVBwaHBCSVAyYzhUUjNUQlU5QlJnV0I5OWNHZTYwa1NvWTN2Unc?oc=5",
+      "published_at": "2026-12-16T06:55:00Z",
+      "title_original": "European Union and United Kingdom Steel Tariff Talks Enter Final Stretch as Sefcovic Aims for Year-End Deal",
+      "first_seen": "2026-12-16T17:37:36Z",
+      "last_seen": "2026-12-16T17:37:36Z",
+      "source": {
+        "id": "rss",
+        "name": "BigGo Finance",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-16",
+      "source_excerpt": "European Union and United Kingdom Steel Tariff Talks Enter Final Stretch as Sefcovic Aims for Year-End Deal BigGo Finance",
+      "needs_translation": true,
+      "title_zh": "European Union and United Kingdom Steel Tariff Talks Enter Final Stretch as Sefcovic Aims for Year-End Deal",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "68d0e48955171bc0",
+      "related_reviews": []
+    },
+    {
+      "id": "36f5071a5ed21731e7a1",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPMGl5QXVpam96UlJVNkRRWHhCaW9ZWVRpS0JDZVBpNlU3aXFBWUJsTG1FTG53UnNuS3kwS2JTMTF2UzBOSUdsYnI5Tmt3T0t3d3hDUldqMXFRTFRIZVBzYTRwZGVuOFEtc1dDNUtLLXRQT0ZvRkh0U3pHV2I1M25XME1pdFFWTXFqQm1tSy1oUFpPNnNEeE9GYUdfeWR3dWNCZHVVRUtFVlVaS3RBRDljdUttME5IbllXcS1DUXRDcy13czQzeUdjMkxnODRXRmM0bWk4b3NSZGo4dFo3T21sUHlzMzJFQjNsUWlXM0Z5Ykc0NWx5MzRoM0VSSXJ2dkQxV3c?oc=5",
+      "published_at": "2026-12-15T16:05:45Z",
+      "title_original": "Platts clarifies the specifications of its Calculated CBAM Premium for clinker",
+      "first_seen": "2026-12-16T17:37:36Z",
+      "last_seen": "2026-12-16T17:37:36Z",
+      "source": {
+        "id": "rss",
+        "name": "S&P Global",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-15",
+      "source_excerpt": "Platts clarifies the specifications of its Calculated CBAM Premium for clinker S&P Global",
+      "needs_translation": true,
+      "title_zh": "Platts clarifies the specifications of its Calculated CBAM Premium for clinker",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "136eb11dbf2c5648",
+      "related_reviews": []
+    },
+    {
+      "id": "fa946367d7dcd74c9edf",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTlh2X0NKc2lTVU9BQ0dmVWt0Y1hyUm02cnBST2IwTm5SR29DanB2aFE4SmNoOG8zUGZRc1VjTDhBYTRMQnJQRnRJd3IteUFrbGctTUthRzQ3UldSS1NYeWViRWdfY2dYSG5Oc2VXS2tHa0FFVVpfdHJhWUNqTG1yWkJtQk5WbzBkSlgzTWxyYmRiVVJZMGR3?oc=5",
+      "published_at": "2026-12-14T13:51:01Z",
+      "title_original": "China Iron Ore Imports Up 3.92% in November 2026, December Outlook",
+      "first_seen": "2026-12-16T17:37:36Z",
+      "last_seen": "2026-12-16T17:37:36Z",
+      "source": {
+        "id": "rss",
+        "name": "IndexBox",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-14",
+      "source_excerpt": "China Iron Ore Imports Up 3.92% in November 2026, December Outlook - News and Statistics IndexBox",
+      "needs_translation": true,
+      "title_zh": "China Iron Ore Imports Up 3.92% in November 2026, December Outlook",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "a90d636f23efac25",
+      "related_reviews": []
+    },
+    {
+      "id": "173a8cfd135d781c41e0",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNcWl1Vm4xYVlpU1FTUFJ2bjF2NFI2T29qMjNRblJINXpfZVpLWFQ2UVdEaEtYUnFHUW1UUmRSOUoxUUwxazV3cGZjQ1paNWQwRWxFTDNNdkw5b0RhSXY2OU45Mm45U1NBa2pkaGNQVU93RjVwZEFDdWtWUXdjZFBRd09fd2QzcWhWMVdGRDRsczhELW9Qd0twM0t5b19iN1ZmanVnbjhmUzY3VTNmb2hwTUdpbVFZUFJfSUZwZ1hMdzNmRVRONkNJTWRHYW9pck5zeEFFYlBWWFhDVXdsejBFa1h4ZGQ5ZmZkaEVPX3laUzI3dDYyTlVEdjZ0NUZKNHFxZ2JXWk1ENng2SlFudVZoTXdhTE9CZ2FaTEtTNERxLVJnM2VWV3hzb2pXaF80ZDdOajhYM1ZiTG9UZw?oc=5",
+      "published_at": "2026-12-14T03:38:06Z",
+      "title_original": "MOL signs Comprehensive Collaboration MOU and Charter Deal with China's Baowu Resources-Supporting Transport of High-grade Iron Ore from Guinea's Simandou Project",
+      "first_seen": "2026-12-16T17:37:36Z",
+      "last_seen": "2026-12-16T17:37:36Z",
+      "source": {
+        "id": "rss",
+        "name": "India Shipping News",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-14",
+      "source_excerpt": "MOL signs Comprehensive Collaboration MOU and Charter Deal with China's Baowu Resources-Supporting Transport of High-grade Iron Ore from Guinea's Simandou Project India Shipping News",
+      "needs_translation": true,
+      "title_zh": "MOL signs Comprehensive Collaboration MOU and Charter Deal with China's Baowu Resources-Supporting Transport of High-grade Iron Ore from Guinea's Simandou Project",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "7644439a1bdb6ca5",
+      "related_reviews": []
+    }
+  ],
   "blocked_items": [
     {
       "id": "ab7c3c870c7b95c40960",
@@ -12,7 +321,7 @@
       "published_at": "2026-12-15T10:08:50Z",
       "title_original": "WSM Wants Tariffs on Steel Products: Why It Backfires",
       "first_seen": "2026-12-15T10:21:05Z",
-      "last_seen": "2026-12-16T08:50:56Z",
+      "last_seen": "2026-12-16T17:37:36Z",
       "source": {
         "id": "rss",
         "name": "steelnews.biz",
@@ -42,7 +351,7 @@
       "published_at": "2026-12-15T03:46:17Z",
       "title_original": "德国之声｜行业协会：2019年来德国钢铁行业 已流失5万工作岗位",
       "first_seen": "2026-12-15T10:21:05Z",
-      "last_seen": "2026-12-16T08:50:56Z",
+      "last_seen": "2026-12-16T17:37:36Z",
       "source": {
         "id": "rss",
         "name": "China Press",
@@ -72,7 +381,7 @@
       "published_at": "2026-12-11T07:54:00Z",
       "title_original": "【China Steel Chemical FY2026 Q3 Earnings Call】Oil Price Surge Drives 40% Jump in First Three Quarters' Profit, EPS NT$3; President Tseng Wen-liang: \"It's Just That Simple\"",
       "first_seen": "2026-12-15T10:21:05Z",
-      "last_seen": "2026-12-16T08:50:56Z",
+      "last_seen": "2026-12-16T17:37:36Z",
       "source": {
         "id": "rss",
         "name": "finance.biggo.com",
@@ -192,7 +501,7 @@
       "published_at": "2026-12-09T19:08:00Z",
       "title_original": "Think tank proposes steel, auto, tariff deals to end U.S.-Mexico impasse",
       "first_seen": "2026-12-09T21:45:52Z",
-      "last_seen": "2026-12-16T08:50:56Z",
+      "last_seen": "2026-12-16T17:37:36Z",
       "source": {
         "id": "rss",
         "name": "Automotive News",
@@ -766,5 +1075,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-12-17T08:06:56Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "work_fingerprint": "c1871a14088baee1a98e"
 }
