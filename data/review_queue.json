@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T17:37:36Z",
+  "generated_at": "2026-12-16T21:25:46Z",
   "pending_count": 25,
   "actionable_count": 0,
   "blocked_count": 25,
@@ -12,7 +12,7 @@
       "published_at": "2026-12-15T10:08:50Z",
       "title_original": "WSM Wants Tariffs on Steel Products: Why It Backfires",
       "first_seen": "2026-12-15T10:21:05Z",
-      "last_seen": "2026-12-16T17:37:36Z",
+      "last_seen": "2026-12-16T21:25:46Z",
       "source": {
         "id": "rss",
         "name": "steelnews.biz",
@@ -42,7 +42,7 @@
       "published_at": "2026-12-15T03:46:17Z",
       "title_original": "德国之声｜行业协会：2019年来德国钢铁行业 已流失5万工作岗位",
       "first_seen": "2026-12-15T10:21:05Z",
-      "last_seen": "2026-12-16T17:37:36Z",
+      "last_seen": "2026-12-16T21:25:46Z",
       "source": {
         "id": "rss",
         "name": "China Press",
@@ -72,7 +72,7 @@
       "published_at": "2026-12-11T07:54:00Z",
       "title_original": "【China Steel Chemical FY2026 Q3 Earnings Call】Oil Price Surge Drives 40% Jump in First Three Quarters' Profit, EPS NT$3; President Tseng Wen-liang: \"It's Just That Simple\"",
       "first_seen": "2026-12-15T10:21:05Z",
-      "last_seen": "2026-12-16T17:37:36Z",
+      "last_seen": "2026-12-16T21:25:46Z",
       "source": {
         "id": "rss",
         "name": "finance.biggo.com",
