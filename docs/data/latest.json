@@ -104,7 +104,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-16T06:09:01Z",
       "last_seen": "2026-12-16T06:09:01Z",
-      "source_excerpt": "Brussels trade commissioner says EU, UK close to steel tariff deal, FT reports marketscreener.com"
+      "source_excerpt": "Brussels trade commissioner says EU, UK close to steel tariff deal, FT reports marketscreener.com",
+      "machine_translation": {
+        "title_zh": "布鲁塞尔贸易专员说,欧盟,英国 接近钢铁关税交易,FT报告",
+        "excerpt_zh": "布鲁塞尔贸易专员说,欧盟,英国接近钢铁关税交易,FT报告市场筛选员。",
+        "fingerprint": "f2a9d689bdb1b54a89dd3e73438d30a025846ecb736b637d577adeb4482d7221",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-16T06:10:17Z"
+      }
     },
     {
       "id": "00748f5ecdb6653e6d26",
