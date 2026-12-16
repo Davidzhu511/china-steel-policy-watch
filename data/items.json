@@ -12978,6 +12978,10 @@
         "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
         "translated_at": "2026-11-30T00:53:29Z"
       },
+      "priority_signal": {
+        "zh": "贸易救济程序 · 待核对",
+        "en": "Trade-remedy procedure · review needed"
+      },
       "review_disposition": "duplicate",
       "review_note_zh": "同为美国A-533-810案第2026-24181号更正。将Meltroll列入终止复审名单并删除与Laxcon关联的误述，已核验主条逐项覆盖。",
       "review_note_en": "",
@@ -12988,10 +12992,6 @@
         "translated_at": "2026-11-30T08:05:04Z",
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
-      },
-      "priority_signal": {
-        "zh": "贸易救济程序 · 待核对",
-        "en": "Trade-remedy procedure · review needed"
       }
     },
     {
@@ -15065,14 +15065,14 @@
       "first_seen": "2026-11-06T14:38:14Z",
       "last_seen": "2026-11-16T16:28:58Z",
       "source_excerpt": "News article 6 November 2026 Commission initiates safeguard investigation into imports of PET resin chemicals Today, the Commission initiated a safeguard investigation to assess whether safeguard measures are needed to protect EU industry from a significant increase in imports of polyethylene terephthalate (PET) resin chemicals. 1 min read",
-      "review_disposition": "excluded",
-      "review_note_zh": "欧委会11月6日正式启动对PET、PTA、MEG等树脂及上游化工原料的保障措施调查；并未对钢铁、钢板或钢管启动新措施。钢铁政策看板排除该化工专案，避免把“保障措施”关键词错误归类为钢铁配额。",
-      "review_note_en": "Outside the steel trade-policy editorial scope; not a new steel regulation.",
-      "review_attempted_at": "2026-11-07",
       "priority_signal": {
         "zh": "贸易救济程序 · 待核对",
         "en": "Trade-remedy procedure · review needed"
-      }
+      },
+      "review_disposition": "excluded",
+      "review_note_zh": "欧委会11月6日正式启动对PET、PTA、MEG等树脂及上游化工原料的保障措施调查；并未对钢铁、钢板或钢管启动新措施。钢铁政策看板排除该化工专案，避免把“保障措施”关键词错误归类为钢铁配额。",
+      "review_note_en": "Outside the steel trade-policy editorial scope; not a new steel regulation.",
+      "review_attempted_at": "2026-11-07"
     },
     {
       "id": "102690e3f2b920c6fae2",
@@ -17153,7 +17153,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-16T08:50:56Z",
       "last_seen": "2026-12-16T08:50:56Z",
-      "source_excerpt": "EEPC expects India-Canada CEPA to ease steel quota disadvantage for Indian exporters Yieh Corp."
+      "source_excerpt": "EEPC expects India-Canada CEPA to ease steel quota disadvantage for Indian exporters Yieh Corp.",
+      "machine_translation": {
+        "title_zh": "EPEC期望印度-加拿大铜矿公司减轻印度出口商的钢配额劣势",
+        "excerpt_zh": "EPEC期望印度-加拿大中央环境保护局减轻印度出口商Yieh公司的钢配额劣势。",
+        "fingerprint": "19b8d0789f51b4edf9030d06100cddeb6dd222aa6b73cb59682cb9082a465280",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-16T08:52:13Z"
+      }
     },
     {
       "id": "e86b1b787590864a9f04",
@@ -17459,7 +17467,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-16T08:50:56Z",
       "last_seen": "2026-12-16T08:50:56Z",
-      "source_excerpt": "South Korea's President Lee Jae-myung Seeks Expanded Steel Tariff Exemption from Canada, EU Recognition of South Korean Goods as Regionally Produced at G20 BigGo Finance"
+      "source_excerpt": "South Korea's President Lee Jae-myung Seeks Expanded Steel Tariff Exemption from Canada, EU Recognition of South Korean Goods as Regionally Produced at G20 BigGo Finance",
+      "machine_translation": {
+        "title_zh": "韩国总统李载明寻求加拿大扩大钢关税豁免,欧盟承认韩国产品是20国集团生产的区域性产品",
+        "excerpt_zh": "韩国总统李载明寻求加拿大扩大钢铁关税豁免,欧盟承认韩国产品是20国集团大戈金融集团生产的区域性产品",
+        "fingerprint": "220e4874b3c552e46568c56ab682bcbe88880ed2186131a856d3589708ba09c3",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-16T08:52:13Z"
+      }
     },
     {
       "id": "4392b26e4b5b870c6e20",
@@ -17545,7 +17561,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-16T08:50:56Z",
       "last_seen": "2026-12-16T08:50:56Z",
-      "source_excerpt": "China Shortened a Freight Route by 560 Kilometres. CBAM Can’t Match That. Medium"
+      "source_excerpt": "China Shortened a Freight Route by 560 Kilometres. CBAM Can’t Match That. Medium",
+      "machine_translation": {
+        "title_zh": "中国用560公里缩短了一条货运路线。 CBAM无法匹配。",
+        "excerpt_zh": "中国用560公里缩短了一条货运路线。 CBAM 无法匹配。",
+        "fingerprint": "3aa1bb973a33ccfabc6b3e4d971e486b9feb26222d4c9548ce9607dabf145fcc",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-16T08:52:14Z"
+      }
     },
     {
       "id": "b9fba4ffb6f3a3ccfac1",
@@ -18551,7 +18575,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-16T08:50:56Z",
       "last_seen": "2026-12-16T08:50:56Z",
-      "source_excerpt": "Effective carbon price deductions could wipe out CBAM bills for some exporters Fastmarkets"
+      "source_excerpt": "Effective carbon price deductions could wipe out CBAM bills for some exporters Fastmarkets",
+      "machine_translation": {
+        "title_zh": "有效的碳价格扣减可消除某些出口商的CBAM账单",
+        "excerpt_zh": "有效的碳价格扣减可以消除一些出口商的CBAM账单",
+        "fingerprint": "cb59867d5bfff2bb24ad5eb24e6e50ff299a4d23f08056a28d724e1358f014ca",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-16T08:52:14Z"
+      }
     },
     {
       "id": "76cfb0b9e4721402687f",
