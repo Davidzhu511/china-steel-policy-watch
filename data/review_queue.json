@@ -1,10 +1,209 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T14:28:07Z",
-  "pending_count": 25,
-  "actionable_count": 0,
+  "generated_at": "2026-12-16T02:40:21Z",
+  "pending_count": 32,
+  "actionable_count": 7,
   "blocked_count": 25,
-  "items": [],
+  "items": [
+    {
+      "id": "7a20002a63e9fb3615c0",
+      "url": "https://eur-lex.europa.eu/./legal-content/AUTO?uri=OJ%3AC_202606570",
+      "published_at": "2026-12-15T23:00:00Z",
+      "title_original": "Notice of initiation of an expiry review of the anti-dumping measures applicable to imports of certain utility scale steel wind towers originating in the People’s Republic of China",
+      "first_seen": "2026-12-16T02:40:21Z",
+      "last_seen": "2026-12-16T02:40:21Z",
+      "source": {
+        "id": "eurlex",
+        "name": "EUR-Lex / 欧盟官方公报",
+        "kind": "official-law",
+        "official": true
+      },
+      "category": "贸易救济",
+      "importance": "中",
+      "priority_signal": {
+        "zh": "贸易救济程序 · 待核对",
+        "en": "Trade-remedy procedure · review needed"
+      },
+      "translation_state": "pending",
+      "published_date": "2026-12-15",
+      "source_excerpt": "",
+      "needs_translation": true,
+      "title_zh": "Notice of initiation of an expiry review of the anti-dumping measures applicable to imports of certain utility scale steel wind towers originating in the People’s Republic of China",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "050acfb1ebed177c",
+      "related_reviews": [
+        {
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT?uri=CELEX%3A52026XC05244",
+          "published_at": "2026-10-12T00:00:00Z",
+          "title_zh": "欧盟对中国盘条启动反倾销日落复审：生产商抽样登记窗口仅7日（C/2026/5244）",
+          "evidence_url": "https://op.europa.eu/o/opportal-service/download-handler?format=PDF&identifier=011e27b8-c5d7-11f1-bfcb-01aa75ed71a1&language=en&productionSystem=cellar"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT?uri=OJ%3AC_202604830",
+          "published_at": "2026-09-15T00:00:00Z",
+          "title_zh": "欧盟启动中国与台湾冷轧不锈钢板卷反倾销到期复审",
+          "evidence_url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A52026XC04830"
+        }
+      ]
+    },
+    {
+      "id": "00748f5ecdb6653e6d26",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yelVPZFUzLS1sYTVmLTNlMEtlSTBEcm9aOFREVEJMTGQ1aFNFOEpnQmVQTmo4S2t5dloyWHU5Y0taMjlRUTJQRnVEdHFGSGVqdmdXOWhmaE1GbnlQMHg5SmpMcWM?oc=5",
+      "published_at": "2026-12-16T02:01:00Z",
+      "title_original": "Lee Jaemyung总统忙完G20紧凑行程……向习近平谈半岛和平，向加拿大争取钢铁关税豁免- 阿视亚经济",
+      "first_seen": "2026-12-16T02:40:21Z",
+      "last_seen": "2026-12-16T02:40:21Z",
+      "source": {
+        "id": "rss",
+        "name": "아시아경제",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-16",
+      "source_excerpt": "Lee Jaemyung总统忙完G20紧凑行程……向习近平谈半岛和平，向加拿大争取钢铁关税豁免- 阿视亚经济 아시아경제",
+      "needs_translation": false,
+      "title_zh": "Lee Jaemyung总统忙完G20紧凑行程……向习近平谈半岛和平，向加拿大争取钢铁关税豁免- 阿视亚经济",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "5a50f82203c3090b",
+      "related_reviews": []
+    },
+    {
+      "id": "4392b26e4b5b870c6e20",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xamhnbXVCTUR1SnFaU1QwVkJUUE11X1Q4cEdoNzBqeTVSVE1UdE1SQ1lIZFczN1VrNkJtT3pzV3JIclg1UGpzbi1kVUxORUZxM0kxZnQwUkJMZ1hiX3lkRjFtY2U?oc=5",
+      "published_at": "2026-12-15T21:41:29Z",
+      "title_original": "Lee总统请求Carney总理扩大韩国钢铁关税配额豁免范围：“将推动撤销配额措施”",
+      "first_seen": "2026-12-16T02:40:21Z",
+      "last_seen": "2026-12-16T02:40:21Z",
+      "source": {
+        "id": "rss",
+        "name": "아시아경제",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-15",
+      "source_excerpt": "Lee总统请求Carney总理扩大韩国钢铁关税配额豁免范围：“将推动撤销配额措施” 아시아경제",
+      "needs_translation": false,
+      "title_zh": "Lee总统请求Carney总理扩大韩国钢铁关税配额豁免范围：“将推动撤销配额措施”",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "201db52b9309c296",
+      "related_reviews": []
+    },
+    {
+      "id": "8fb482188674fac13128",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYS1uWFZDbWpsQ2FuSTEyYmNocGtNZk9BUjRLWVEtb2J6RFozVE5xUzhQdXkyWjdsdnFIS3paZWc5UExHSWo2NlpiZ2prMjA0eHU3QzFWZ0FwaXFJbnBUdWhPVnFsRFplMTJ5b0kxejh0QWlTRmVhWERJZWdsLXB4enV1TlB4MXgxYmJKS3RfOGItc2Fub3UwMFpCRWs1MXE5d2N3LV96cXNIYTZ4SG5jRGZnaUNNLW9seEpfUFFVTUlteTVZdlpGbWctcFV5NGVTT0R3NVBR?oc=5",
+      "published_at": "2026-12-15T20:56:00Z",
+      "title_original": "Brazil opens anti-dumping case on South Korean cold-rolled steel",
+      "first_seen": "2026-12-16T02:40:21Z",
+      "last_seen": "2026-12-16T02:40:21Z",
+      "source": {
+        "id": "rss",
+        "name": "Shanghai Metals Market",
+        "kind": "news",
+        "official": false
+      },
+      "category": "贸易救济",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-15",
+      "source_excerpt": "Brazil opens anti-dumping case on South Korean cold-rolled steel Shanghai Metals Market",
+      "needs_translation": true,
+      "title_zh": "Brazil opens anti-dumping case on South Korean cold-rolled steel",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "d85ebd8f4df74a1c",
+      "related_reviews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xWVVNWXRILS1kNFBlRDFqTDRNU0IzX056M2pESVI5MEYwZ01nYlUxOFRzTy03UmhtWS1vNjZqVEtZRzNHOFBFVEtpWEUzVXEyejBEQW5qMUZMNWsteTBWVG9ZN1dQb0hTU09kcXdBcXQ4SUR4Wmc?oc=5",
+          "published_at": "2026-12-07T11:55:00Z",
+          "title_zh": "台湾地区对中国大陆及韩国特定冷轧钢材启动反倾销调查，首钢等列名，应诉期20日",
+          "evidence_url": "https://web.customs.gov.tw/singlehtml/698?cntId=e06ffe992c7e4c358a1430ce6882fe92"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcmZpTlcxLUJPQTlGY2hTeDlvWC1MdFZSQ05nODJzRGg2T2pPZlk2THZKVGwyVWFVTFJBQngwZnBaRmpjM05tc1dXSFRON0JSNGdwb2p1VW5kRUpCc2FJX2J0QV93by1DVjhmMlpsUHZmbzUzUUNvTlRrRjktWDVfbVdHS1g1VHpU?oc=5",
+          "published_at": "2026-12-05T00:00:00Z",
+          "title_zh": "日本中韩热镀锌板带终裁已生效，并明确临时税转最终税及退税申报程序",
+          "evidence_url": "https://www.customs.go.jp/kaisei/seirei/2026seirei365/honbun.pdf"
+        }
+      ]
+    },
+    {
+      "id": "b9fba4ffb6f3a3ccfac1",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSUpCUkNCelkzblU5NVh6UVpSeEYyejNJY1lGcGg5YUY0b2doU1lNRXZ4cktoblJzUi1VajlZckVqQ1hJMk5obUEzMjRoVmRzZWw5VTdYQmxidzRDc3RTS2lqckIyc2tiaFFHVWFNV1E2aDZBVm9Uc01YNUxUWXQwdUJ3?oc=5",
+      "published_at": "2026-12-15T12:35:13Z",
+      "title_original": "Steel rebar futures hit a two-year low as China data weakens",
+      "first_seen": "2026-12-16T02:40:21Z",
+      "last_seen": "2026-12-16T02:40:21Z",
+      "source": {
+        "id": "rss",
+        "name": "IndexBox",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-15",
+      "source_excerpt": "Steel rebar futures hit a two-year low as China data weakens - News and Statistics IndexBox",
+      "needs_translation": true,
+      "title_zh": "Steel rebar futures hit a two-year low as China data weakens",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "f84b1837a714fe70",
+      "related_reviews": []
+    },
+    {
+      "id": "82f1456ef2f59a7eaeb2",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZnJ2aDNRaWRTX3J6SnhyUFh2VHlBR00tU29TM2FWVjNYdnBKZzU3MzhJckhNdE16YTMzWVpLWnEweThTd3h5YUhsZnB1bGhiQ1pfZ3dPRUtEZHpYdF9INnpjY3NhaEtXYjhqb0N3MjlScmlMUHAzUnFxMkNfU1VLLWxhOFNfLXNZNG12RnBhMzJFT3A3RTlpZ19VTldKdw?oc=5",
+      "published_at": "2026-12-15T12:31:40Z",
+      "title_original": "EU ETS draft proposes additional free allowances for steel exports",
+      "first_seen": "2026-12-16T02:40:21Z",
+      "last_seen": "2026-12-16T02:40:21Z",
+      "source": {
+        "id": "rss",
+        "name": "SteelRadar",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-15",
+      "source_excerpt": "EU ETS draft proposes additional free allowances for steel exports SteelRadar",
+      "needs_translation": true,
+      "title_zh": "EU ETS draft proposes additional free allowances for steel exports",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "8fcaab08195f697b",
+      "related_reviews": []
+    },
+    {
+      "id": "29953b7b2beaecd37f98",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmNmVob0ZIdThWNldqUnFwODcxRWhsQm0xekJLbGxPeTdPZjB6UlVJYU0waU1rbDgyUkpCNFhnNVpaWWVNcFk4RWloelZweTZxYUViUzhtTFd4Z2ZZUlFOX2JuckdoV2dreTZPSUJmT2NCSG0tUUE?oc=5",
+      "published_at": "2026-12-15T09:36:00Z",
+      "title_original": "Taiwan's Ministry of Finance Finalizes Anti-Dumping Duties on Korean, Chinese Electrical Steel: Korean Mills Face Up to 59.35%, Chinese 26.44%, Retroactive to June",
+      "first_seen": "2026-12-16T02:40:21Z",
+      "last_seen": "2026-12-16T02:40:21Z",
+      "source": {
+        "id": "rss",
+        "name": "BigGo Finance",
+        "kind": "news",
+        "official": false
+      },
+      "category": "贸易救济",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-15",
+      "source_excerpt": "Taiwan's Ministry of Finance Finalizes Anti-Dumping Duties on Korean, Chinese Electrical Steel: Korean Mills Face Up to 59.35%, Chinese 26.44%, Retroactive to June BigGo Finance",
+      "needs_translation": true,
+      "title_zh": "Taiwan's Ministry of Finance Finalizes Anti-Dumping Duties on Korean, Chinese Electrical Steel: Korean Mills Face Up to 59.35%, Chinese 26.44%, Retroactive to June",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "15bc1027de72989a",
+      "related_reviews": []
+    }
+  ],
   "blocked_items": [
     {
       "id": "ab7c3c870c7b95c40960",
@@ -12,7 +211,7 @@
       "published_at": "2026-12-15T10:08:50Z",
       "title_original": "WSM Wants Tariffs on Steel Products: Why It Backfires",
       "first_seen": "2026-12-15T10:21:05Z",
-      "last_seen": "2026-12-15T14:28:07Z",
+      "last_seen": "2026-12-16T02:40:21Z",
       "source": {
         "id": "rss",
         "name": "steelnews.biz",
@@ -42,7 +241,7 @@
       "published_at": "2026-12-15T03:46:17Z",
       "title_original": "德国之声｜行业协会：2019年来德国钢铁行业 已流失5万工作岗位",
       "first_seen": "2026-12-15T10:21:05Z",
-      "last_seen": "2026-12-15T14:28:07Z",
+      "last_seen": "2026-12-16T02:40:21Z",
       "source": {
         "id": "rss",
         "name": "China Press",
@@ -72,7 +271,7 @@
       "published_at": "2026-12-11T07:54:00Z",
       "title_original": "【China Steel Chemical FY2026 Q3 Earnings Call】Oil Price Surge Drives 40% Jump in First Three Quarters' Profit, EPS NT$3; President Tseng Wen-liang: \"It's Just That Simple\"",
       "first_seen": "2026-12-15T10:21:05Z",
-      "last_seen": "2026-12-15T10:21:05Z",
+      "last_seen": "2026-12-16T02:40:21Z",
       "source": {
         "id": "rss",
         "name": "finance.biggo.com",
@@ -132,7 +331,7 @@
       "published_at": "2026-12-10T07:55:00Z",
       "title_original": "“钢铁驼队”助长三角织就对外开放新纽带",
       "first_seen": "2026-12-14T08:19:19Z",
-      "last_seen": "2026-12-15T14:28:07Z",
+      "last_seen": "2026-12-16T02:40:21Z",
       "source": {
         "id": "rss",
         "name": "中国网",
@@ -192,7 +391,7 @@
       "published_at": "2026-12-09T19:08:00Z",
       "title_original": "Think tank proposes steel, auto, tariff deals to end U.S.-Mexico impasse",
       "first_seen": "2026-12-09T21:45:52Z",
-      "last_seen": "2026-12-15T14:28:07Z",
+      "last_seen": "2026-12-16T02:40:21Z",
       "source": {
         "id": "rss",
         "name": "Automotive News",
@@ -766,5 +965,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-12-17T08:06:56Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "work_fingerprint": "46fc98a71d9d3839220e"
 }
