@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T02:40:21Z",
-  "pending_count": 32,
-  "actionable_count": 7,
+  "generated_at": "2026-12-16T06:09:01Z",
+  "pending_count": 35,
+  "actionable_count": 10,
   "blocked_count": 25,
   "items": [
     {
@@ -11,7 +11,7 @@
       "published_at": "2026-12-15T23:00:00Z",
       "title_original": "Notice of initiation of an expiry review of the anti-dumping measures applicable to imports of certain utility scale steel wind towers originating in the People’s Republic of China",
       "first_seen": "2026-12-16T02:40:21Z",
-      "last_seen": "2026-12-16T02:40:21Z",
+      "last_seen": "2026-12-16T06:09:01Z",
       "source": {
         "id": "eurlex",
         "name": "EUR-Lex / 欧盟官方公报",
@@ -47,12 +47,84 @@
       ]
     },
     {
+      "id": "d5ef57bfe6974e0191f5",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rV3RMOTZvaF94bkthUjNHWFZqd1R2YkVEVXF1WUZ5Nkh1RDdTTVBqUjNycTJfbThQb2pTMnZIUnlOZWFxdkZkSWJxZmVxMG10X3RyZ0RGMWlJSjByLTNlZGlEU21QNnJadTVtYUR3?oc=5",
+      "published_at": "2026-12-16T05:58:00Z",
+      "title_original": "欧盟与英国接近达成协议，拟削减钢铁关税并避免电动车贸易壁垒 提供者 Investing.com",
+      "first_seen": "2026-12-16T06:09:01Z",
+      "last_seen": "2026-12-16T06:09:01Z",
+      "source": {
+        "id": "rss",
+        "name": "英为财情 Investing.com",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-16",
+      "source_excerpt": "欧盟与英国接近达成协议，拟削减钢铁关税并避免电动车贸易壁垒 提供者 Investing.com 英为财情 Investing.com",
+      "needs_translation": false,
+      "title_zh": "欧盟与英国接近达成协议，拟削减钢铁关税并避免电动车贸易壁垒 提供者 Investing.com",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "265e0f055df8a571",
+      "related_reviews": []
+    },
+    {
+      "id": "da06d560d4deb01b6748",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rd09UT21xbVB6cjk1UTkzRG1NV0ZtTEdlb2lSZjV3bHBYMnNoa25qbXdGbHJIbVdzS0lHT2tjVFdveEY4Sm5DWjB1RXNfeHlBaEhiOUJiQ1dYbDRuVGc?oc=5",
+      "published_at": "2026-12-16T05:35:05Z",
+      "title_original": "欧盟贸易专员：欧盟与英国接近达成钢铁关税协议",
+      "first_seen": "2026-12-16T06:09:01Z",
+      "last_seen": "2026-12-16T06:09:01Z",
+      "source": {
+        "id": "rss",
+        "name": "36Kr",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-16",
+      "source_excerpt": "欧盟贸易专员：欧盟与英国接近达成钢铁关税协议 36Kr",
+      "needs_translation": false,
+      "title_zh": "欧盟贸易专员：欧盟与英国接近达成钢铁关税协议",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "ee8a03cdf88947fb",
+      "related_reviews": []
+    },
+    {
+      "id": "ced470ca36b9e16d2c71",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa2dKZ0NsdkppTEpnUWU0ZkxYaTdkZmRKMmJJdTk0aWZfM29laEZBOWR4QWwySWprMi16SmVWc0FDSXRPd1Y1YWFFWm5KcXRCbkEzTFRtaTlnSzUwQm9yZ1ctaFdMdDFXUG1CLTNoaGlENnBQYVZqU0xIekktTUY3YjRVMDVvMTgyMTlBb0hueHFRY1F3TkNCcmRibnVuTmFCWGlZRnlESzhBVDg0NlBvTmlxZGxsalBIWFFScG1aRUlJNWdvQS1haQ?oc=5",
+      "published_at": "2026-12-16T05:32:14Z",
+      "title_original": "Brussels trade commissioner says EU, UK close to steel tariff deal, FT reports",
+      "first_seen": "2026-12-16T06:09:01Z",
+      "last_seen": "2026-12-16T06:09:01Z",
+      "source": {
+        "id": "rss",
+        "name": "marketscreener.com",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-16",
+      "source_excerpt": "Brussels trade commissioner says EU, UK close to steel tariff deal, FT reports marketscreener.com",
+      "needs_translation": true,
+      "title_zh": "Brussels trade commissioner says EU, UK close to steel tariff deal, FT reports",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "bd0156e54499c8c6",
+      "related_reviews": []
+    },
+    {
       "id": "00748f5ecdb6653e6d26",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yelVPZFUzLS1sYTVmLTNlMEtlSTBEcm9aOFREVEJMTGQ1aFNFOEpnQmVQTmo4S2t5dloyWHU5Y0taMjlRUTJQRnVEdHFGSGVqdmdXOWhmaE1GbnlQMHg5SmpMcWM?oc=5",
       "published_at": "2026-12-16T02:01:00Z",
       "title_original": "Lee Jaemyung总统忙完G20紧凑行程……向习近平谈半岛和平，向加拿大争取钢铁关税豁免- 阿视亚经济",
       "first_seen": "2026-12-16T02:40:21Z",
-      "last_seen": "2026-12-16T02:40:21Z",
+      "last_seen": "2026-12-16T06:09:01Z",
       "source": {
         "id": "rss",
         "name": "아시아경제",
@@ -76,7 +148,7 @@
       "published_at": "2026-12-15T21:41:29Z",
       "title_original": "Lee总统请求Carney总理扩大韩国钢铁关税配额豁免范围：“将推动撤销配额措施”",
       "first_seen": "2026-12-16T02:40:21Z",
-      "last_seen": "2026-12-16T02:40:21Z",
+      "last_seen": "2026-12-16T06:09:01Z",
       "source": {
         "id": "rss",
         "name": "아시아경제",
@@ -100,7 +172,7 @@
       "published_at": "2026-12-15T20:56:00Z",
       "title_original": "Brazil opens anti-dumping case on South Korean cold-rolled steel",
       "first_seen": "2026-12-16T02:40:21Z",
-      "last_seen": "2026-12-16T02:40:21Z",
+      "last_seen": "2026-12-16T06:09:01Z",
       "source": {
         "id": "rss",
         "name": "Shanghai Metals Market",
@@ -137,7 +209,7 @@
       "published_at": "2026-12-15T12:35:13Z",
       "title_original": "Steel rebar futures hit a two-year low as China data weakens",
       "first_seen": "2026-12-16T02:40:21Z",
-      "last_seen": "2026-12-16T02:40:21Z",
+      "last_seen": "2026-12-16T06:09:01Z",
       "source": {
         "id": "rss",
         "name": "IndexBox",
@@ -161,7 +233,7 @@
       "published_at": "2026-12-15T12:31:40Z",
       "title_original": "EU ETS draft proposes additional free allowances for steel exports",
       "first_seen": "2026-12-16T02:40:21Z",
-      "last_seen": "2026-12-16T02:40:21Z",
+      "last_seen": "2026-12-16T06:09:01Z",
       "source": {
         "id": "rss",
         "name": "SteelRadar",
@@ -185,7 +257,7 @@
       "published_at": "2026-12-15T09:36:00Z",
       "title_original": "Taiwan's Ministry of Finance Finalizes Anti-Dumping Duties on Korean, Chinese Electrical Steel: Korean Mills Face Up to 59.35%, Chinese 26.44%, Retroactive to June",
       "first_seen": "2026-12-16T02:40:21Z",
-      "last_seen": "2026-12-16T02:40:21Z",
+      "last_seen": "2026-12-16T06:09:01Z",
       "source": {
         "id": "rss",
         "name": "BigGo Finance",
@@ -211,7 +283,7 @@
       "published_at": "2026-12-15T10:08:50Z",
       "title_original": "WSM Wants Tariffs on Steel Products: Why It Backfires",
       "first_seen": "2026-12-15T10:21:05Z",
-      "last_seen": "2026-12-16T02:40:21Z",
+      "last_seen": "2026-12-16T06:09:01Z",
       "source": {
         "id": "rss",
         "name": "steelnews.biz",
@@ -241,7 +313,7 @@
       "published_at": "2026-12-15T03:46:17Z",
       "title_original": "德国之声｜行业协会：2019年来德国钢铁行业 已流失5万工作岗位",
       "first_seen": "2026-12-15T10:21:05Z",
-      "last_seen": "2026-12-16T02:40:21Z",
+      "last_seen": "2026-12-16T06:09:01Z",
       "source": {
         "id": "rss",
         "name": "China Press",
@@ -271,7 +343,7 @@
       "published_at": "2026-12-11T07:54:00Z",
       "title_original": "【China Steel Chemical FY2026 Q3 Earnings Call】Oil Price Surge Drives 40% Jump in First Three Quarters' Profit, EPS NT$3; President Tseng Wen-liang: \"It's Just That Simple\"",
       "first_seen": "2026-12-15T10:21:05Z",
-      "last_seen": "2026-12-16T02:40:21Z",
+      "last_seen": "2026-12-16T06:09:01Z",
       "source": {
         "id": "rss",
         "name": "finance.biggo.com",
@@ -391,7 +463,7 @@
       "published_at": "2026-12-09T19:08:00Z",
       "title_original": "Think tank proposes steel, auto, tariff deals to end U.S.-Mexico impasse",
       "first_seen": "2026-12-09T21:45:52Z",
-      "last_seen": "2026-12-16T02:40:21Z",
+      "last_seen": "2026-12-16T06:09:01Z",
       "source": {
         "id": "rss",
         "name": "Automotive News",
@@ -965,5 +1037,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-12-17T08:06:56Z",
-  "work_fingerprint": "46fc98a71d9d3839220e"
+  "work_fingerprint": "765760d5583e71537b34"
 }
