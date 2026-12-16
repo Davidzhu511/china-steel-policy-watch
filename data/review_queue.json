@@ -1,10 +1,155 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T06:09:01Z",
-  "pending_count": 25,
-  "actionable_count": 0,
+  "generated_at": "2026-12-16T08:50:56Z",
+  "pending_count": 31,
+  "actionable_count": 6,
   "blocked_count": 25,
-  "items": [],
+  "items": [
+    {
+      "id": "b8ddf9d887e97aa3c5df",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMFlfOVJTTFpBUmViQ0ZVbG9uTk9sUlFOcjJsVFNuMWl2bndJeXc5RHNNS1ExRVlpWkM0b1RiR3BxdndDUkdhX21wWkFZNEt5YXpxbVNhNzk3N3BiNXpUTkY0TUhKazJyb3ktVW1yZTlRUjcta1k1QUdpVW55ZFpGeUNhQm55YlczazI3cTFJYnRPR1ljZl8yRUM3cmJvME95c0RnOTltYUR6SkUzeWozT1FGWV8ySUU?oc=5",
+      "published_at": "2026-12-16T06:51:41Z",
+      "title_original": "EEPC expects India-Canada CEPA to ease steel quota disadvantage for Indian exporters",
+      "first_seen": "2026-12-16T08:50:56Z",
+      "last_seen": "2026-12-16T08:50:56Z",
+      "source": {
+        "id": "rss",
+        "name": "Yieh Corp.",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-16",
+      "source_excerpt": "EEPC expects India-Canada CEPA to ease steel quota disadvantage for Indian exporters Yieh Corp.",
+      "needs_translation": true,
+      "title_zh": "EEPC expects India-Canada CEPA to ease steel quota disadvantage for Indian exporters",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "7e09b37d905ab095",
+      "related_reviews": []
+    },
+    {
+      "id": "e86b1b787590864a9f04",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9td1FJMlVqVmlQeFNMVlpsSjF3cEhpTUtUaC1rOXBqX0dZZVZTeGQwQmVyMko1dC0teW1yUG96NWh4aS1uU3ZNU3k5YXB4NjQzemc3YzBCMWV3ZzNOTnc?oc=5",
+      "published_at": "2026-12-16T06:33:18Z",
+      "title_original": "欧盟与英国接近达成钢铁关税协议，有望避免电动汽车关税生效",
+      "first_seen": "2026-12-16T08:50:56Z",
+      "last_seen": "2026-12-16T08:50:56Z",
+      "source": {
+        "id": "rss",
+        "name": "36Kr",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-16",
+      "source_excerpt": "欧盟与英国接近达成钢铁关税协议，有望避免电动汽车关税生效 36Kr",
+      "needs_translation": false,
+      "title_zh": "欧盟与英国接近达成钢铁关税协议，有望避免电动汽车关税生效",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "99c67a64d1ef49a1",
+      "related_reviews": []
+    },
+    {
+      "id": "394383b4628585f20630",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EZFRpREpBVDN0T3oydzNiQzFnRzFBZkRULV9RMWdsblFpWjlFa0tDX1F2eVNFdHJaWDJmZURGaXRfeTkwMFBCekd6RG9NUTdTenlkSmkzOVZwT0ZCQjNDdUU2YW4?oc=5",
+      "published_at": "2026-12-16T06:12:09Z",
+      "title_original": "中钢协刘安栋：钢铁行业“企业转型不盈利、品种高端不高效” 现象突出",
+      "first_seen": "2026-12-16T08:50:56Z",
+      "last_seen": "2026-12-16T08:50:56Z",
+      "source": {
+        "id": "rss",
+        "name": "中国煤炭资源网",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-16",
+      "source_excerpt": "中钢协刘安栋：钢铁行业“企业转型不盈利、品种高端不高效” 现象突出 中国煤炭资源网",
+      "needs_translation": false,
+      "title_zh": "中钢协刘安栋：钢铁行业“企业转型不盈利、品种高端不高效” 现象突出",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "10b7d54f45371203",
+      "related_reviews": []
+    },
+    {
+      "id": "e009f52bbbdeb398baa9",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZajhYdHVxSjlDdUNSdXhETlZoZklIUGVrd0xJaDlmNVBkazlFd012enhKWVlwODNUTjN3Ty1EaHBzcFFWMFJtTTRQQk5TSWp2S3hqSnJvaVZVeXpOdnZBMUtTX2h4QVk3bFdxWGpkRFZNYVZqaHc?oc=5",
+      "published_at": "2026-12-16T01:07:00Z",
+      "title_original": "South Korea's President Lee Jae-myung Seeks Expanded Steel Tariff Exemption from Canada, EU Recognition of South Korean Goods as Regionally Produced at G20",
+      "first_seen": "2026-12-16T08:50:56Z",
+      "last_seen": "2026-12-16T08:50:56Z",
+      "source": {
+        "id": "rss",
+        "name": "BigGo Finance",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-16",
+      "source_excerpt": "South Korea's President Lee Jae-myung Seeks Expanded Steel Tariff Exemption from Canada, EU Recognition of South Korean Goods as Regionally Produced at G20 BigGo Finance",
+      "needs_translation": true,
+      "title_zh": "South Korea's President Lee Jae-myung Seeks Expanded Steel Tariff Exemption from Canada, EU Recognition of South Korean Goods as Regionally Produced at G20",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "d3dc0469d7eb873c",
+      "related_reviews": []
+    },
+    {
+      "id": "9b5bc16c0f8fb2654aac",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVmU5V21oZTNIeklzaFRZaTNNdWZFTEpmYUhyUkxvdjBXaW5XdU1Hc3lyUmJ2QkhIOHNZcElWcmp1aV9xZlo1UzdqZkFlclJvWHRuVmFPcWdfWWEtM29wcjlXV0ZzelYzQVp0TGpNeXlxZUhsQ0JwM3Y2TnAya3pQRW8yZVNaN1A2SlhTTUNEbjlicmNseDYxeFFyR01WWXRuV0hrZldfdjhGZmZrckFZMUZGaVk5Uk1MN3pHMTFxYjg4NVk?oc=5",
+      "published_at": "2026-12-15T15:51:36Z",
+      "title_original": "China Shortened a Freight Route by 560 Kilometres. CBAM Can’t Match That.",
+      "first_seen": "2026-12-16T08:50:56Z",
+      "last_seen": "2026-12-16T08:50:56Z",
+      "source": {
+        "id": "rss",
+        "name": "Medium",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-15",
+      "source_excerpt": "China Shortened a Freight Route by 560 Kilometres. CBAM Can’t Match That. Medium",
+      "needs_translation": true,
+      "title_zh": "China Shortened a Freight Route by 560 Kilometres. CBAM Can’t Match That.",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "256643e7fd5003e9",
+      "related_reviews": []
+    },
+    {
+      "id": "ee29a7e180a91e657c33",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdGxKYVkxYUxhZ0p6R21JTnp0QlRtQU9nWWswQ0pWMXMwNFNYLXdBNkhPQXNzanNXS1IzTS1DbXpEXzMtNDI4N2haRTJhcUNnZDhjSFdWblh6R01aelc0SzREVUMteUs0a25RdVRnNlFOZ29fZXYzSjJ5MGk5YXVLYmx6TDBIbWFfTkZDcFlPZmxWajZnT3h0c0xNTzNENGdPR3cwUEh3UTg5d3RDVUZmSG1VRzdZQ1U?oc=5",
+      "published_at": "2026-12-11T18:37:33Z",
+      "title_original": "Effective carbon price deductions could wipe out CBAM bills for some exporters",
+      "first_seen": "2026-12-16T08:50:56Z",
+      "last_seen": "2026-12-16T08:50:56Z",
+      "source": {
+        "id": "rss",
+        "name": "Fastmarkets",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-11",
+      "source_excerpt": "Effective carbon price deductions could wipe out CBAM bills for some exporters Fastmarkets",
+      "needs_translation": true,
+      "title_zh": "Effective carbon price deductions could wipe out CBAM bills for some exporters",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "cd66fffb617440e4",
+      "related_reviews": []
+    }
+  ],
   "blocked_items": [
     {
       "id": "ab7c3c870c7b95c40960",
@@ -12,7 +157,7 @@
       "published_at": "2026-12-15T10:08:50Z",
       "title_original": "WSM Wants Tariffs on Steel Products: Why It Backfires",
       "first_seen": "2026-12-15T10:21:05Z",
-      "last_seen": "2026-12-16T06:09:01Z",
+      "last_seen": "2026-12-16T08:50:56Z",
       "source": {
         "id": "rss",
         "name": "steelnews.biz",
@@ -42,7 +187,7 @@
       "published_at": "2026-12-15T03:46:17Z",
       "title_original": "德国之声｜行业协会：2019年来德国钢铁行业 已流失5万工作岗位",
       "first_seen": "2026-12-15T10:21:05Z",
-      "last_seen": "2026-12-16T06:09:01Z",
+      "last_seen": "2026-12-16T08:50:56Z",
       "source": {
         "id": "rss",
         "name": "China Press",
@@ -72,7 +217,7 @@
       "published_at": "2026-12-11T07:54:00Z",
       "title_original": "【China Steel Chemical FY2026 Q3 Earnings Call】Oil Price Surge Drives 40% Jump in First Three Quarters' Profit, EPS NT$3; President Tseng Wen-liang: \"It's Just That Simple\"",
       "first_seen": "2026-12-15T10:21:05Z",
-      "last_seen": "2026-12-16T06:09:01Z",
+      "last_seen": "2026-12-16T08:50:56Z",
       "source": {
         "id": "rss",
         "name": "finance.biggo.com",
@@ -192,7 +337,7 @@
       "published_at": "2026-12-09T19:08:00Z",
       "title_original": "Think tank proposes steel, auto, tariff deals to end U.S.-Mexico impasse",
       "first_seen": "2026-12-09T21:45:52Z",
-      "last_seen": "2026-12-16T06:09:01Z",
+      "last_seen": "2026-12-16T08:50:56Z",
       "source": {
         "id": "rss",
         "name": "Automotive News",
@@ -766,5 +911,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-12-17T08:06:56Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "work_fingerprint": "2703bb4ac45e9ce1e2ed"
 }
