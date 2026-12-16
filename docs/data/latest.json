@@ -77,6 +77,14 @@
       "priority_signal": {
         "zh": "贸易救济程序 · 待核对",
         "en": "Trade-remedy procedure · review needed"
+      },
+      "machine_translation": {
+        "title_zh": "启动期满复审反倾销措施的通知,适用于原产于中华人民共和国的某些通用规模钢风塔的进口",
+        "excerpt_zh": "",
+        "fingerprint": "49efc1a358603599438a7de7342d113f88faf3c51e3e3336798aa91f9edfe6d6",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-16T02:41:55Z"
       }
     },
     {
@@ -147,7 +155,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-16T02:40:21Z",
       "last_seen": "2026-12-16T02:40:21Z",
-      "source_excerpt": "Brazil opens anti-dumping case on South Korean cold-rolled steel Shanghai Metals Market"
+      "source_excerpt": "Brazil opens anti-dumping case on South Korean cold-rolled steel Shanghai Metals Market",
+      "machine_translation": {
+        "title_zh": "巴西在南朝鲜冷轧钢上开始反倾销案",
+        "excerpt_zh": "巴西在韩国冷轧钢上海金属市场上开始反倾销案件",
+        "fingerprint": "38c1a26cd55f36c4268a01560d11dd88fb2b50882d24ab83405a7debba5362d8",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-16T02:41:55Z"
+      }
     },
     {
       "id": "b9fba4ffb6f3a3ccfac1",
@@ -182,7 +198,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-16T02:40:21Z",
       "last_seen": "2026-12-16T02:40:21Z",
-      "source_excerpt": "Steel rebar futures hit a two-year low as China data weakens - News and Statistics IndexBox"
+      "source_excerpt": "Steel rebar futures hit a two-year low as China data weakens - News and Statistics IndexBox",
+      "machine_translation": {
+        "title_zh": "随着中国数据衰弱,钢铁回压期货跌了两年之久",
+        "excerpt_zh": "随着中国数据疲软,钢铁回压期货跌了两年之低 - 新闻和统计索引Box",
+        "fingerprint": "1f8b52aab7ad02c49b24044bf886a5ecebb8a98f3850aee8c12b28e3e4856787",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-16T02:41:56Z"
+      }
     },
     {
       "id": "82f1456ef2f59a7eaeb2",
@@ -217,7 +241,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-16T02:40:21Z",
       "last_seen": "2026-12-16T02:40:21Z",
-      "source_excerpt": "EU ETS draft proposes additional free allowances for steel exports SteelRadar"
+      "source_excerpt": "EU ETS draft proposes additional free allowances for steel exports SteelRadar",
+      "machine_translation": {
+        "title_zh": "EU ETS草案提议为钢出口提供额外的免税优惠",
+        "excerpt_zh": "EU ETS草案提议为钢铁出口提供额外的免费补贴",
+        "fingerprint": "07e1ee2f1d2bca538ac30e462b5d6988f23731aae0961dba758b3abdb48c128c",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-16T02:41:56Z"
+      }
     },
     {
       "id": "ab7c3c870c7b95c40960",
@@ -309,7 +341,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-16T02:40:21Z",
       "last_seen": "2026-12-16T02:40:21Z",
-      "source_excerpt": "Taiwan's Ministry of Finance Finalizes Anti-Dumping Duties on Korean, Chinese Electrical Steel: Korean Mills Face Up to 59.35%, Chinese 26.44%, Retroactive to June BigGo Finance"
+      "source_excerpt": "Taiwan's Ministry of Finance Finalizes Anti-Dumping Duties on Korean, Chinese Electrical Steel: Korean Mills Face Up to 59.35%, Chinese 26.44%, Retroactive to June BigGo Finance",
+      "machine_translation": {
+        "title_zh": "台湾财政部最终确定了对朝鲜、中国电钢的反倾销义务:朝鲜钢厂面朝59.35%,中国26.44%,追溯至6月",
+        "excerpt_zh": "台湾财政部最终确定了对朝鲜、中国电钢的反倾销义务:韩国钢厂面朝59.35%,中国26.44%,追溯至6月BigGo金融公司",
+        "fingerprint": "e33427909db44fc6c27849903e1da936533b60481766d88edd407a2d25c766b4",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-16T02:41:57Z"
+      }
     },
     {
       "id": "d2a53d4e04b5f1246486",
