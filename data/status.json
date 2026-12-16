@@ -4,19 +4,19 @@
   "model": "gpt-4.1-mini",
   "translation_available": false,
   "analysis_status": "unconfigured",
-  "active_items": 573,
-  "archived_items": 291,
-  "verified_items": 537,
-  "pending_analysis": 36,
-  "pending_translation": 10,
+  "active_items": 571,
+  "archived_items": 293,
+  "verified_items": 546,
+  "pending_analysis": 25,
+  "pending_translation": 0,
   "blocked_items": 25,
-  "actionable_count": 11,
+  "actionable_count": 0,
   "blocked_count": 25,
   "retry_due_count": 0,
   "next_retry_at": "2026-12-17T08:06:56Z",
-  "pending_machine_translation": 10,
-  "chinese_title_coverage": 98.3,
-  "oldest_actionable_hours": 3536.1,
+  "pending_machine_translation": 0,
+  "chinese_title_coverage": 100.0,
+  "oldest_actionable_hours": 0,
   "offline_translation": {
     "status": "unavailable",
     "translated": 0,
@@ -111,5 +111,6 @@
   "warnings": [
     "官方版本检查 哥伦比亚官方法规汇总 · L/U型钢铁型材反倾销: ValueError: Refusing a non-public URL"
   ],
-  "translation_updated_at": "2026-12-16T17:39:04Z"
+  "translation_updated_at": "2026-12-16T17:39:04Z",
+  "editorial_updated_at": "2026-12-16T20:37:11Z"
 }
