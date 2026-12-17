@@ -1,6 +1,41 @@
 {
-  "generated_at": "2026-12-16T21:25:46Z",
+  "generated_at": "2026-12-17T00:38:20Z",
   "items": [
+    {
+      "id": "e66611f883f9f7aea669",
+      "title_zh": "Buyers weigh rising prices, lean inventories, and tariff uncertainty",
+      "title_en": "Buyers weigh rising prices, lean inventories, and tariff uncertainty",
+      "title_original": "Buyers weigh rising prices, lean inventories, and tariff uncertainty",
+      "summary_zh": "中文摘要暂未生成，请以原文为准。",
+      "summary_en": "The English brief is not available yet. Please review the original source.",
+      "impact_zh": "待自动分析；请先核对原文内容。",
+      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaGpsSXdtZGU2ZWdST2ZPdE5QLWE2WTRCU0VmU1NrclFCc3doaDdKR25JVXNKZXNNRkY2UERBamhCOWR3NXowQ1pxdVZLNUNrZkUwZnNUNDlpU0NDTVpFZmt0MjA4ank2NEdzdWdQTk9Jc25ENlhoZVdEbF93RnZ0Zms2aXp4UWxwSmV2VjFBelA5Tk1TZmI2dlJxeFMwVGV5RFFZM2x1MXk2WmQ2R3ZNVjZib2ZMeWEwVENnWWZmNGIwZmNtS0wzcUtiek5XUQ?oc=5",
+      "published_at": "2026-12-16T21:12:54Z",
+      "source_published_date": "2026-12-16",
+      "source": {
+        "id": "rss",
+        "name": "Steel Market Update",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "配额与关税",
+      "status": "新闻",
+      "importance": "中",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "pending",
+      "first_seen": "2026-12-17T00:38:20Z",
+      "last_seen": "2026-12-17T00:38:20Z",
+      "source_excerpt": "Buyers weigh rising prices, lean inventories, and tariff uncertainty Steel Market Update"
+    },
     {
       "id": "bfbddce9a303487810b2",
       "title_zh": "欧委会通过救助和重组援助指南修订，将困难钢企纳入评估范围",
@@ -33,7 +68,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-07-22T09:30:52Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "The European Commission is currently revising the Rescue and Restructuring (R&R) Guidelines. The initiative seeks to revise the definition of Undertaking in Difficulty (UiD) by eliminating the obstacles for certain companies, such as startups and scale ups, meeting the criteria of UiD, but not at risk of bankruptcy, to benefit from other types of State aid; to include the steel sector in the material scope of the Guidelines and to align the Guidelines with recent EU case law. Feedback status: DISABLED. Feedback period: 2026-12-16T15:51:21Z to not stated. Topics: Competition. Type of act: COMMUNIC. Reference: Ares(2025)4512225.",
       "consultation": {
         "status": "DISABLED",
@@ -55,6 +90,41 @@
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
       }
+    },
+    {
+      "id": "eaf3242d9337681b0c65",
+      "title_zh": "A new era in EU-India steel trade: 1.6 million-tonne quota and scrap export approval",
+      "title_en": "A new era in EU-India steel trade: 1.6 million-tonne quota and scrap export approval",
+      "title_original": "A new era in EU-India steel trade: 1.6 million-tonne quota and scrap export approval",
+      "summary_zh": "中文摘要暂未生成，请以原文为准。",
+      "summary_en": "The English brief is not available yet. Please review the original source.",
+      "impact_zh": "待自动分析；请先核对原文内容。",
+      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTFY2MVNRcmNpNFpORF9kb3lXaGtYeVRzMk4tQ2dkeVd2TUF3dmlYVzZIekhwNTBvam84V2VjcFVJT1A2SVB0Mlp4RVlyWFpTbEtmaUUzRHZCb1QtV2hQR3htVjh5bnpwX0VMaEduQ0gxNnFEM0ZVWVFpQnc0dksxUlBpNjUycXlRNlF5SUtkTlUzVUdiWWtJVzlXRm1xSXN3LUZEQ3F0akJYZnVNQ0Y2Slpwb2xMX21GVDZV?oc=5",
+      "published_at": "2026-12-16T15:31:38Z",
+      "source_published_date": "2026-12-16",
+      "source": {
+        "id": "rss",
+        "name": "SteelRadar",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "配额与关税",
+      "status": "新闻",
+      "importance": "中",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "pending",
+      "first_seen": "2026-12-17T00:38:20Z",
+      "last_seen": "2026-12-17T00:38:20Z",
+      "source_excerpt": "A new era in EU-India steel trade: 1.6 million-tonne quota and scrap export approval SteelRadar"
     },
     {
       "id": "aa27ea128abbe9d4f171",
@@ -88,7 +158,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-16T17:37:36Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "India Secures Highest Country-Specific Steel Quota Under New EU Import Rules NDTV Profit",
       "evidence_url": "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/india_en",
       "coverage": "对照欧委会关系页及欧印联合通报签署措辞，欧盟理事会的程序说明 https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/ ，以及现行欧盟实施条例附件 https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AL_202601457 的印度1A、2、5类分项。已核对NDTV Profit正文 https://www.ndtvprofit.com/economy/india-secures-highest-country-specific-steel-quota-under-new-eu-import-rules-12473897 及Business Standard对12月16日印方简报的转述，另核对SMM关于年化和协定分项的测算 https://news.metal.com/newscontent/RGYALZMN733HH7NPKNYLBLIPTZOQQQGJNMRX2WQ-smm-analysis-indias-proposed-eu-steel-quota-mirrors-export-mix-but-covers-only-half-of-historical-trade 。在欧委会文本目录 https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/india/eu-india-agreements/text-agreements_en 定位钢材配额附件2-B和碳边境附件14-A，未取得签署版两份附件PDF全文或印方简报原件。签署与现行品类配额为一手核实，两组总数和协定拆分按来源归因。",
@@ -133,7 +203,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-16T17:37:36Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "中国钢铁产量预计将创八年新低 IDNFinancials",
       "evidence_url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966083.html",
       "coverage": "核对国家统计局11月工业生产表及IDNFinancials英文同版 https://www.idnfinancials.com/news/73322/chinas-steel-output-forecast-to-hit-eight-year-low ，区分实绩和路透评论外推。",
@@ -178,7 +248,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-16T08:50:56Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "EEPC expects India-Canada CEPA to ease steel quota disadvantage for Indian exporters Yieh Corp.",
       "machine_translation": {
         "title_zh": "EPEC期望印度-加拿大铜矿公司减轻印度出口商的钢配额劣势",
@@ -231,7 +301,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-16T08:50:56Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "中钢协刘安栋：钢铁行业“企业转型不盈利、品种高端不高效” 现象突出 中国煤炭资源网",
       "coverage": "核对《中国冶金报》完整会议报道（12月15日刊出，会议为12月11日，队列转载日期为12月16日）。中国煤炭资源网原网页经原RSS及检索仍未取得。保留队列发布版本及待核状态。",
       "evidence_url": "https://news.metal.net.cn/content-338-8032871-1.html",
@@ -276,7 +346,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-16T06:09:01Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "欧盟与英国接近达成协议，拟削减钢铁关税并避免电动车贸易壁垒 提供者 Investing.com 英为财情 Investing.com",
       "evidence_url": "https://www.ft.com/content/eda016ec-f37c-49dc-9dff-201f8d81d844",
       "coverage": "核对采访的公开原文摘录、Investing中文转述 https://cn.investing.com/news/world-news/article-93CH-3716208 与路透转述 https://uk.marketscreener.com/news/brussels-trade-commissioner-says-eu-uk-close-to-steel-tariff-deal-ft-reports-ce7850dfdf88f523 。现行制度参见欧盟 https://eur-lex.europa.eu/eli/reg/2026/1384/oj 、英国 https://www.gov.uk/government/publications/uks-steel-trade-measure-from-1-july-2026/uks-steel-trade-measure-from-1-july-2026 及电动车决定 https://www.gov.uk/government/publications/trade-and-cooperation-agreement-partnership-council-decision-number-1-2023-electric-vehicle-rules-of-origin/trade-and-cooperation-agreement-partnership-council-decision-1-for-2023-21-december-2023 。谈判进度按受访者归因，具体安排待正式文本。",
@@ -306,6 +376,41 @@
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
       }
+    },
+    {
+      "id": "6834832e06dba1b2bf84",
+      "title_zh": "European Commission recognizes Albania’s domestic carbon tax under CBAM rules",
+      "title_en": "European Commission recognizes Albania’s domestic carbon tax under CBAM rules",
+      "title_original": "European Commission recognizes Albania’s domestic carbon tax under CBAM rules",
+      "summary_zh": "中文摘要暂未生成，请以原文为准。",
+      "summary_en": "The English brief is not available yet. Please review the original source.",
+      "impact_zh": "待自动分析；请先核对原文内容。",
+      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTVRMc0lJTEJYNW1Wd25aSWdGcGhRTS11SzVfSTBLRVZMbVJoR3Y5Wng5bktMVmpaUkhmZXpGQnB1VnZwY1lzanBXbFNYb1hwM1Nrc3RjOFNsSTdUdEhDSnlQY3pLRS1IZUM1M0FqNE9XclB5RzBGSUNfM1VCLUtiSXpjM0hHQmlEZ1dWUVd5SnF3U1h6aUxLSWVQWF9xY1paWG5LNzVPTTVCWkVR?oc=5",
+      "published_at": "2026-12-16T05:56:01Z",
+      "source_published_date": "2026-12-16",
+      "source": {
+        "id": "rss",
+        "name": "Yieh Corp.",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "碳与环保",
+      "status": "新闻",
+      "importance": "中",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "pending",
+      "first_seen": "2026-12-17T00:38:20Z",
+      "last_seen": "2026-12-17T00:38:20Z",
+      "source_excerpt": "European Commission recognizes Albania’s domestic carbon tax under CBAM rules Yieh Corp."
     },
     {
       "id": "e009f52bbbdeb398baa9",
@@ -339,7 +444,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-16T08:50:56Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "South Korea's President Lee Jae-myung Seeks Expanded Steel Tariff Exemption from Canada, EU Recognition of South Korean Goods as Regionally Produced at G20 BigGo Finance",
       "machine_translation": {
         "title_zh": "韩国总统李载明寻求加拿大扩大钢关税豁免,欧盟承认韩国产品是20国集团生产的区域性产品",
@@ -392,7 +497,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-16T02:40:21Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "",
       "source_observation": {
         "eurlex:title": "bd712f5a734fd89b7d5e0233d661fecd4c9821154a927445d0af8c758e75b54c"
@@ -449,7 +554,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-16T17:37:36Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "News article 16 December 2026 Revised 2027 EU ETS2 auction calendars published Today, the European Energy Exchange (EEX) published the revised 2027 EU ETS2 auction calendars. 1 min read",
       "source_observation": {
         "document": "3aa1530f2b3884cbd624927bfa883380e4b8d64f4f746a9f6568b3e2720b63de",
@@ -500,7 +605,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-16T17:37:36Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "Scheme or compliance data and other reporting by the UK ETS Authority. This page contains scheme or compliance data and other reporting relating to the functioning of the UK ETS Authority. See also: Participating in the UK ETS for an overview of the scheme and first steps for new participants Policy aims of the UK ETS for an overview of existing policy and next steps for developing the scheme Technical guidance and other tools for current scheme participants Operation of the UK ETS markets for how to take part in auctions and trade on the secondary market We use some essential cookies to make this website work. We’d like to set additional cookies to understand how you use GOV.UK, remember your settings and improve government services. We also use cookies set by other sites to help us deliver content from their services. You have accepted additional cookies. You can change your cookie settings at any time. You have rejected additional cookies. You can change your cookie settings at any…",
       "source_observation": {
         "document": "e89c6741197ecf16253ba33d91ed8141db050958f8cf29bdf6731733427ccca8",
@@ -551,7 +656,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-16T02:40:21Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "Lee总统请求Carney总理扩大韩国钢铁关税配额豁免范围：“将推动撤销配额措施” 아시아경제",
       "evidence_url": "https://www.president.go.kr/briefings/1Tkbf4zQ",
       "coverage": "核对韩国总统办公室书面通报、加拿大总理官邸 https://www.pm.gc.ca/en/news/readouts/2026/12/15/prime-minister-carney-meets-president-republic-korea-lee-jae-myung 和加拿大财政部 https://www.canada.ca/en/department-finance/programs/international-trade-finance-policy/canadas-tariff-responses/tariff-relief-canadian-importing-steel-products-trq.html 。《亚洲经济》原题索引 https://www.asiae.co.kr/article/bluehouse/2026121606412960888 ；撤销配额表述按韩方目标归因。队列15日为UTC匹配日，原报道韩国当地为16日，会议当地为15日。",
@@ -602,7 +707,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-16T17:37:36Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "How to apply for compensation for the indirect costs of the UK Emissions Trading Scheme (UK ETS) and the Carbon Price Support (CPS) mechanism. The UK Emissions Trading Scheme ( UK ETS ) and Carbon Price Support ( CPS ) mechanism are designed to reduce emissions. The government recognises that the costs of these schemes have a particular impact on some Energy Intensive Industries ( EIIs ). You may be able to apply for compensation for the indirect costs of the UK ETS and CPS . How to apply for compensation Read the guidance document. This includes information on who can apply, how to apply, the data required and the formula used to calculate compensation. Complete an application form, declaration form and the compensation calculation spreadsheets. Send your completed documents to energyintensiveindustries@businessandtrade.gov.uk . After you have applied Your application will be assessed by the Department for Business, Innovation, Science and Trade ( BIST ). You will receive a letter te…",
       "source_observation": {
         "document": "37eb70a09f8a72670c9a6e3e82755f95bd073ff9e64333da21301506a85d0ab5",
@@ -653,7 +758,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-16T17:37:36Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "These resources are designed to enable you to cascade accurate, timely information about the upcoming Carbon Border Adjustment Mechanism (CBAM) to your members, customers and supply chains importing goods to the UK from the following 5 sectors: aluminium, cement, fertiliser, hydrogen, iron and steel",
       "source_observation": {
         "document": "a3f375bec345b5f75d203da4bba3d9f5f1da7671bbfc4eb92ba8dec8168e4b5e",
@@ -704,7 +809,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-16T02:40:21Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "Brazil opens anti-dumping case on South Korean cold-rolled steel Shanghai Metals Market",
       "machine_translation": {
         "title_zh": "巴西在南朝鲜冷轧钢上开始反倾销案",
@@ -757,7 +862,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-16T08:50:56Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "China Shortened a Freight Route by 560 Kilometres. CBAM Can’t Match That. Medium",
       "machine_translation": {
         "title_zh": "中国用560公里缩短了一条货运路线。 CBAM无法匹配。",
@@ -863,7 +968,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-16T02:40:21Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "EU ETS draft proposes additional free allowances for steel exports SteelRadar",
       "machine_translation": {
         "title_zh": "EU ETS草案提议为钢出口提供额外的免税优惠",
@@ -916,7 +1021,7 @@
       "confidence": 0.2,
       "translation_state": "pending",
       "first_seen": "2026-12-15T10:21:05Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "WSM Wants Tariffs on Steel Products: Why It Backfires steelnews.biz",
       "machine_translation": {
         "title_zh": "萨摩亚希望对钢产品征收关税:为什么是反火",
@@ -973,7 +1078,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-16T02:40:21Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "Taiwan's Ministry of Finance Finalizes Anti-Dumping Duties on Korean, Chinese Electrical Steel: Korean Mills Face Up to 59.35%, Chinese 26.44%, Retroactive to June BigGo Finance",
       "machine_translation": {
         "title_zh": "台湾财政部最终确定了对朝鲜、中国电钢的反倾销义务:朝鲜钢厂面朝59.35%,中国26.44%,追溯至6月",
@@ -1079,7 +1184,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-15T10:21:05Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "TÜV莱茵获得CBAM 核查机构资质 美通社",
       "evidence_url": "https://www.prnasia.com/story/560591-1.shtml",
       "coverage": "核对署名TÜV莱茵的发布全文及欧委会核查指引 https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-verification_en 。DAkkS机构证书附件和登记未独立核验。",
@@ -1177,7 +1282,7 @@
       "confidence": 0.2,
       "translation_state": "pending",
       "first_seen": "2026-12-15T10:21:05Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "德国之声｜行业协会：2019年来德国钢铁行业 已流失5万工作岗位 China Press",
       "review_disposition": "blocked",
       "review_note_zh": "题名与同轮DW关于WSM的报道高度吻合。暂未取得China Press该版正文，先保留该版本待核，避免把行业岗位数据误解为炼钢厂统计。",
@@ -1226,7 +1331,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-15T02:49:50Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "Baosteel stock faces RMB 50,000 fine over port operations AD HOC NEWS",
       "machine_translation": {
         "title_zh": "Baosteel公司库存因港口业务而面临RMB 50,000罚款",
@@ -1332,7 +1437,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-15T02:49:50Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "CBAM extension compromise mitigates compliance burdens EUROMETAL",
       "machine_translation": {
         "title_zh": "CBAM扩展妥协减轻了遵约负担",
@@ -1385,7 +1490,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-15T02:49:50Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "",
       "source_observation": {
         "eurlex:title": "9ef79fb73b76e57a4647b920cb9bdff5a0af4a42de76816eca6dfd1ef8acc45e"
@@ -1442,7 +1547,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-11-02T15:10:56Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "Find out how to work out your Carbon Price Relief for the Carbon Border Adjustment Mechanism (CBAM). We use some essential cookies to make this website work. We’d like to set additional cookies to understand how you use GOV.UK, remember your settings and improve government services. We also use cookies set by other sites to help us deliver content from their services. You have accepted additional cookies. You can change your cookie settings at any time. You have rejected additional cookies. You can change your cookie settings at any time. Data, Freedom of Information releases and corporate reports To work out your import-based Carbon Price Relief, you’ll need to calculate the gross recognised import-based charge. This needs to be based on the rules of the import-based scheme that the goods have been subject to. To work out your production-based Carbon Price Relief, you’ll need to: You’ll also need to convert any Carbon Price Relief figure into pound sterling (GBP), where applicable. Y…",
       "source_observation": {
         "govuk:title": "6ee2e08a15d5df50a4439f944e1d3633eca11c4b334820120e04dc39ce9a54f6",
@@ -1501,14 +1606,14 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-08-27T16:49:50Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "A list intended to help importers prepare for the introduction of the Carbon Border Adjustment Mechanism (CBAM). This list is intended to help importers prepare for the introduction of the Carbon Border Adjustment Mechanism ( CBAM ) by providing clarity on overseas carbon pricing schemes that currently meet the qualifying criteria. The qualifying criteria are set out in the Carbon Border Adjustment Mechanism (Calculation of CBAM Rate and Determination of Carbon Price Relief) Regulations 2026. We use some essential cookies to make this website work. We’d like to set additional cookies to understand how you use GOV.UK, remember your settings and improve government services. We also use cookies set by other sites to help us deliver content from their services. You have accepted additional cookies. You can change your cookie settings at any time. You have rejected additional cookies. You can change your cookie settings at any time. Data, Freedom of Information releases and corporate repor…",
       "source_observation": {
         "document": "57500d5dc20d8e423cff670969f192426e6762e6ac66a7e35efa5d3fac75deab",
         "govuk:title": "46a689b03ec1f51ca936e68244bca53c398371d271fec2f7420492582e6cd757",
         "govuk:excerpt": "e0b4f6030d5516753d7e42fae84740dae586a67351d4c49562c5cdcccb3bd406"
       },
-      "source_revision_checked_at": "2026-12-15T10:21:05Z",
+      "source_revision_checked_at": "2026-12-17T00:38:20Z",
       "evidence_url": "https://www.gov.uk/government/publications/uk-cbam-current-qualifying-carbon-pricing-schemes/carbon-border-adjustment-mechanism-list-of-current-qualifying-carbon-pricing-schemes",
       "coverage": "核对12月15日更新日志 https://www.gov.uk/government/publications/uk-cbam-current-qualifying-carbon-pricing-schemes 及名单全文。",
       "review_method": "source_checked",
@@ -1552,14 +1657,14 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-15T10:21:05Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "Find out about exchange rates for CBAM goods and how they apply to your imports. Carbon Price Relief must be claimed on CBAM goods in sterling (GBP). Where any Carbon Price Relief being claimed is based on an amount calculated in any other currency, you must use the relevant Carbon Price Relief exchange rate to convert that amount into sterling. You must use the exchange rate for the calendar quarter prior to the date of import. For example, if your good was imported into the UK on 1 June 2030, you must use the exchange rate published for the period January to March 2030. Read about converting your Carbon Price Relief figure using published exchange rates when working out your Carbon Price Relief . We use some essential cookies to make this website work. We’d like to set additional cookies to understand how you use GOV.UK, remember your settings and improve government services. We also use cookies set by other sites to help us deliver content from their services. You have accepted add…",
       "source_observation": {
         "document": "26f201d03a763334ba56fbee233d8e9683288982d9df6c872efd1b002ea46c65",
         "govuk:title": "0b9b02241fdf33e8724ab41dc2154b7fc45f1a2ea0bdc83e11841121ab5f4b23",
         "govuk:excerpt": "e6a722f6e774f91eb2a6dc752df6e455878f43d4b676eae37d594fea0b54b7f9"
       },
-      "source_revision_checked_at": "2026-12-15T10:21:05Z",
+      "source_revision_checked_at": "2026-12-17T00:38:20Z",
       "machine_translation": {
         "title_zh": "要求削减碳边境调节机制(CBAM)货物的碳价格时的货币兑换率",
         "excerpt_zh": "查找 CBAM 货物的汇率以及如何适用于您的进口。 碳价格减免必须用英镑对 CBAM 货物进行索赔。 如果任何碳价格减免都以以任何其他货币计算的数额为基础, 您必须使用相关的碳价格减免汇率将该数额转换成英镑。 您必须在进口日期之前使用日历季度的汇率。 例如,...",
@@ -1611,14 +1716,14 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-15T10:21:05Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "Find out how to get a completed carbon pricing verification form to claim production-based Carbon Price Relief on Carbon Border Adjustment Mechanism (CBAM) goods subject to a qualifying carbon pricing scheme.",
       "source_observation": {
         "document": "daf987f75128d6748911e385abf48ae9d8df1edce3d91e70e2218983c4350fbc",
         "govuk:title": "b1de059b62e8d2ff3923b1cc77d4291315c6d3b255dfd484e1c77aed5a7e64f4",
         "govuk:excerpt": "08ce90837020e8f2ee401395c044b81a3c57d3df43124cea19309564c7b2999d"
       },
-      "source_revision_checked_at": "2026-12-15T10:21:05Z",
+      "source_revision_checked_at": "2026-12-17T00:38:20Z",
       "machine_translation": {
         "title_zh": "获得碳定价 核查 表格",
         "excerpt_zh": "找出如何获得一份完整的碳定价核查表格,以对碳边境调节机制(CBAM)产品进行基于生产的碳价格减免,但须符合一个符合资格的碳定价办法。",
@@ -1670,14 +1775,14 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-15T10:21:05Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "Find out about relief you might be able to claim if your CBAM goods have been subject to a qualifying carbon pricing scheme. Check your eligibility for Carbon Price Relief If you import CBAM goods, you may be able to claim relief for carbon prices that the embodied emissions in these goods have been subject to. There are 2 types of Carbon Price Relief. These are: import-based Carbon Price Relief — this may be available if your goods were subject to a recognised import-based charge before they were imported into the UK production-based Carbon Price Relief — this may be available if your goods were manufactured or processed by an installation participating in a qualifying carbon pricing scheme We use some essential cookies to make this website work. We’d like to set additional cookies to understand how you use GOV.UK, remember your settings and improve government services. We also use cookies set by other sites to help us deliver content from their services. You have accepted additional…",
       "source_observation": {
         "document": "5d4e80868be96b198b68a617f44a364853d86137fe1b56db25402abc49fb2012",
         "govuk:title": "b14e0fb29afb0215f9a1c37098219a9835c29f32fc983418c159c54ddb63fd62",
         "govuk:excerpt": "044f477bc71b43305681f307374c779ce35f2181ee09e58dfabd6d7e8f20e074"
       },
-      "source_revision_checked_at": "2026-12-15T10:21:05Z",
+      "source_revision_checked_at": "2026-12-17T00:38:20Z",
       "machine_translation": {
         "title_zh": "碳边境调节机制(CBAM)碳价格减免",
         "excerpt_zh": "找出您可能要求的救济。 如果您的 CBAM 货物已经受到一个符合资格的碳定价方案的约束, 请检查您是否有资格获得碳价格减免。 如果您进口了 CBAM 货物, 您也许可以对这些货物所含排放的碳价格提出减免要求。 有2 类型的碳价格减免。 这些是: 基于进口的碳价格减免 — 如果您的货物是受限的, 这可能是可用的。",
@@ -1729,14 +1834,14 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-07-22T09:30:52Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "Find out about the force of law notice for the Carbon Border Adjustment Mechanism and reference document. Force of law notices These documents are in draft and have not yet commenced. They will have force of law when they come into effect on 1 January 2027. ‘The Carbon Border Adjustment Mechanism (Administrative Provisions and Determination of Carbon Price Relief) Force of Law Notice (Draft)’ was published on 14 July 2026 alongside the relevant CBAM secondary legislation being laid in parliament. ‘The Carbon Border Adjustment Mechanism (Emissions and Verification) Force of Law Notice (Draft)’ was published on the 9 September 2026 alongside the relevant CBAM secondary legislation being laid in parliament. ‘The Carbon Border Adjustment Mechanism (Default Values) Force of Law Notice (Draft)’ was published on the 16 October 2026. They cover a range of administrative and technical issues in respect of the tax. Carbon Pricing Verification Form Use the Carbon Pricing Verification Form to sup…",
       "source_observation": {
         "document": "23e6bdeb9450fda27e809aa9b90dd8f7a1e52c92278d0b376e6745fe7d33f35b",
         "govuk:title": "2d5995c6547d9699faa1030ecc8904f146172ed3c829c033852bb17c0e3f68bf",
         "govuk:excerpt": "a2f277323950412fe51ec45582153a84eaa8525c62c36e62828cccd130b41415"
       },
-      "source_revision_checked_at": "2026-12-15T10:21:05Z",
+      "source_revision_checked_at": "2026-12-17T00:38:20Z",
       "machine_translation": {
         "title_zh": "碳边境调节机制:法律通知和参考文件的效力",
         "excerpt_zh": "了解碳边境调节机制和参考文件的法律通知的效力。 这些文件是草稿, 尚未启动。 当它们于1 Appar 2027生效时, 它们将具有法律效力 。 `碳边境调节机制(行政规定和碳减价决定)法律通知的力量(草案) 已经公布在 14 7月 2026 上 。",
@@ -1788,14 +1893,14 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-08-28T17:43:16Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "Find out if embodied emissions in your Carbon Border Adjustment Mechanism (CBAM) goods have been subject to a production-based charge. We use some essential cookies to make this website work. We’d like to set additional cookies to understand how you use GOV.UK, remember your settings and improve government services. We also use cookies set by other sites to help us deliver content from their services. You have accepted additional cookies. You can change your cookie settings at any time. You have rejected additional cookies. You can change your cookie settings at any time. Data, Freedom of Information releases and corporate reports You may be able to claim production-based Carbon Price Relief if your CBAM goods were subject to a qualifying carbon pricing scheme before they were imported into the UK. You need to meet all of the following criteria to be able to claim production-based Carbon Price Relief. The scheme must be run by, or on behalf of, a government (a province, state, region…",
       "source_observation": {
         "document": "97e9d9903838fd701d910110102d1aa0419db6a6fe8685819c01fb824599d92c",
         "govuk:title": "1b00b029dfd38c0d6b82773fa4d0583fada3b658116750bdf9370a2adbf51825",
         "govuk:excerpt": "850b7c058b9b0d4b3756721eaaabc4b8b7f670d1657b698a8e8934fa1876763f"
       },
-      "source_revision_checked_at": "2026-12-15T10:21:05Z",
+      "source_revision_checked_at": "2026-12-17T00:38:20Z",
       "machine_translation": {
         "title_zh": "检查您的货物是否受到生产收费的影响",
         "excerpt_zh": "查找您的 碳边境调节机制 (CBAM) 货物中的内含排放是否受到基于生产的限制。 我们使用一些必需的曲奇来使这个网站发挥作用。 我们想要设置更多的曲奇来理解您如何使用 GOV. UK, 记住您的设置并改进政府服务。 我们还使用其他网站设置的曲奇来帮助我们从它们的服务中传递内容。 您已经接受了额外的 cookies。 您就是...",
@@ -1847,7 +1952,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-07-22T09:30:52Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "Find out which records you must keep if you're the importer of CBAM goods. evidence of UK origin materials, already carbon taxed in reimported goods they originated in the EU , European Economic Area ( EEA ) or Switzerland before being moved to the UK — goods being moved through the EU , EEA or Switzerland to the UK are not exempt Keep records of the origin of any CBAM goods you import (under the non-preferential rules of origin) . This could include: There is an exemption for goods that originated in the UK, EU , EEA or Switzerland. Keeping records of proof of origin is evidence of qualifying for that exemption. Information about goods originating in the European Union (EU), European Economic Area (EEA) and Switzerland being exempt from the Carbon Border Adjustment Mechanism (CBAM) has been added. You still need to keep records to demonstrate their origin, as the exemption is based on where the goods originate, not where they are imported from.",
       "source_observation": {
         "govuk:title": "e7c71f9e088dbbd2a8a87a54673f48463407d64568b9608d7cdc53897eb1a1f1",
@@ -1875,65 +1980,6 @@
       ],
       "source_translation": {
         "title_zh": "英国CBAM进口留档指南",
-        "translated_at": "2026-12-15T15:23:37Z",
-        "method": "editor_translation",
-        "coverage": "标题翻译，不代表全文核验"
-      }
-    },
-    {
-      "id": "c86ac4237b31906d2d87",
-      "title_zh": "英国CBAM准备指南汇入抵扣汇率和申报入口，1月1日起开始留档",
-      "title_en": "UK CBAM preparation collection adds relief and exchange-rate guidance",
-      "title_original": "Prepare for the Carbon Border Adjustment Mechanism (CBAM)",
-      "summary_zh": "12月15日HMRC汇总页补入相关抵扣汇率及计算指引，并链接更新后的留档指引。英国CBAM自2027年1月1日起实施，进口留档同日起适用，需注册者自2028年1月1日起开户注册。欧盟、EEA、瑞士原产豁免须核对实施法及货物原产地证据。",
-      "summary_en": "The 15 December collection adds relief resources and exchange rates, with updated record-keeping guidance. UK CBAM starts and records are required on 1 January 2027. Registration for liable importers opens 1 January 2028. Check the operative rules and origin evidence for any EU/EEA/Swiss exemption.",
-      "impact_zh": "英国订单在首次到货前确认实际进口人、税点和货物净重，分开记录排放、原产地及抵扣凭证。",
-      "impact_en": "Before the first 2027 import, confirm the importer, tax point and net mass, with separate emissions, origin and relief records.",
-      "url": "https://gov.uk/government/collections/carbon-border-adjustment-mechanism",
-      "published_at": "2026-12-15T00:00:00Z",
-      "source_published_date": "2026-12-15",
-      "source": {
-        "id": "govuk",
-        "name": "GOV.UK / 英国政府",
-        "kind": "official-notice",
-        "official": true
-      },
-      "country": "英国",
-      "region": "欧洲",
-      "category": "碳与环保",
-      "status": "官方来源核验",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "complete",
-      "first_seen": "2026-12-11T23:57:13Z",
-      "last_seen": "2026-12-16T21:25:46Z",
-      "source_excerpt": "Find out what to do if you import specific goods from the aluminium, cement, fertiliser, hydrogen, and iron and steel sectors into the UK from 1 January 2027. The Carbon Border Adjustment Mechanism ( CBAM ) comes into effect on 1 January 2027. It will tax embodied emissions in specific carbon intensive goods imported into the UK. If you import CBAM goods into the UK from the aluminium, cement, fertiliser, hydrogen, iron and steel sectors: you’ll have to keep records — from 1 January 2027 you may need to register — registration opens on 1 January 2028 If you import CBAM goods into the UK from the aluminium, cement, fertiliser, hydrogen, iron and steel sectors: 'Legislation, policy and consultations' section has been updated to include 'Draft legislation: exemption for EU, EEA and Swiss-origin goods from CBAM '.",
-      "source_observation": {
-        "govuk:title": "f0f1dd84b01acb043c113a3ac3c67b5a87d999073be0533a59c0575958cbbfd2",
-        "govuk:excerpt": "cb27a02faba4a6addca22e5a75c8a5c5acbf5942774e965baf5ed43c23b7b22b",
-        "document": "db5602390102fddb26efdd56c91f73741a72b6ecb061be67dc1a499b3fb1873d"
-      },
-      "machine_translation": {
-        "title_zh": "准备进入碳边境调节机制(CBAM)",
-        "excerpt_zh": "找出从铝、水泥、化肥、氢、钢和钢部门从11月2027进口到联合王国的具体货物。 碳边境调节机制(CBAM)于11月2027生效。这将对进口到英国的特定碳密集货物的排放量征税。如果从铝、水泥、化肥、氢、铁和钢部门进口到联合王国的CBAM货物:您将...",
-        "fingerprint": "c69949d0320b763c0583a5f6b7912ee4d7c5e24640bb29e38ec5f9e0b40dd73f",
-        "model": "Helsinki-NLP/opus-mt-en-zh",
-        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
-        "translated_at": "2026-12-15T10:22:43Z"
-      },
-      "source_revision_checked_at": "2026-12-15T14:28:07Z",
-      "evidence_url": "https://www.gov.uk/government/collections/carbon-border-adjustment-mechanism",
-      "coverage": "核对12月15日更新记录及此前11月23日版本。",
-      "review_method": "source_checked",
-      "reviewed_at": "2026-12-15T15:23:37Z",
-      "source_translation": {
-        "title_zh": "英国碳边境调节机制（CBAM）准备指南",
         "translated_at": "2026-12-15T15:23:37Z",
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
@@ -1971,7 +2017,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-07-22T09:30:52Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "This is a policy summary for the carbon border adjustment mechanism. This document provides a summary of CBAM policy. It includes the core policy framework which is set out via primary legislation in the Finance Act 2026 and details set out in the draft secondary legislation and notices. Further details will be included in secondary legislation, notices and GOV.UK guidance. The details in this document may be updated; any changes will be reflected here. Page updated to include new information about the 'draft legislation: exemption for EU, EEA and Swiss-origin goods from CBAM' which has been added to the 'legislation, policy and consultations'.",
       "source_observation": {
         "govuk:title": "5f79685c0c1220193c02c5a470a99169b42f9beb0c7d22288664309be9df0c2b",
@@ -2028,7 +2074,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-15T10:21:05Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "The U.S. Department of Commerce (Commerce) preliminarily determines that Al Jazeera Steel Products Co. SAOG (Al Jazeera) made sales of subject merchandise at less than normal value (NV) during the period of review (POR), December 1, 2024, through November 30, 2025. Interested parties are invited to comment on these preliminary results of review.",
       "source_observation": {
         "federal_register:title": "4a30290ea3b576cc0620f587a116f97e0998f64c421fd73383fe821dc46119d4",
@@ -2086,7 +2132,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-15T10:21:05Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "",
       "source_observation": {
         "federal_register:title": "393f160febf1979bee0d6154326235e3052760e012b1be844dfe184341a7ff6c"
@@ -2143,14 +2189,14 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-15T10:21:05Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "Find out if embodied emissions in your Carbon Border Adjustment Mechanism (CBAM) goods have been subject to a recognised import-based charge. We use some essential cookies to make this website work. We’d like to set additional cookies to understand how you use GOV.UK, remember your settings and improve government services. We also use cookies set by other sites to help us deliver content from their services. You have accepted additional cookies. You can change your cookie settings at any time. You have rejected additional cookies. You can change your cookie settings at any time. Data, Freedom of Information releases and corporate reports An import-based scheme must be recognised by HM Treasury and published in the Carbon Border Adjustment Mechanism (Administrative Provisions and Determination of Carbon Price Relief) Force of Law Notice before you can claim import-based Carbon Price Relief for a charge under that scheme. Only the following are recognised import-based schemes for the pu…",
       "source_observation": {
         "document": "6e6c1e2bfbeb254e79f4599d10ec1f5485ec9b9854b1c9df1059db04d3d80b96",
         "govuk:title": "f234ae39219842072f510fffbf28ce35e8dfedf579bfd856f5abab81859d01ef",
         "govuk:excerpt": "d68fdb47d6764b21382fd5375a099562db7193a9be6e035282f26de8aa04bd1b"
       },
-      "source_revision_checked_at": "2026-12-15T10:21:05Z",
+      "source_revision_checked_at": "2026-12-17T00:38:20Z",
       "machine_translation": {
         "title_zh": "检查您的货物是否受到基于进口的收费",
         "excerpt_zh": "查找您的 碳边境调节机制 (CBAM) 货物中的内含排放是否受到公认的基于进口的收费。 我们使用一些必需的 cookie 使该网站发挥作用。 我们想要设置更多的 cookie 来理解您如何使用 GOV. UK, 记住您的设置并改进政府服务 。 我们还使用其他网站设置的 cookie 来帮助我们从它们的服务中交付内容 。 您已经接受了额外的 cookie 。",
@@ -2202,14 +2248,14 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-15T10:21:05Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "Find out what you need to work out the Carbon Price Relief you might claim for Carbon Border Adjustment Mechanism (CBAM) goods. We use some essential cookies to make this website work. We’d like to set additional cookies to understand how you use GOV.UK, remember your settings and improve government services. We also use cookies set by other sites to help us deliver content from their services. You have accepted additional cookies. You can change your cookie settings at any time. You have rejected additional cookies. You can change your cookie settings at any time. Data, Freedom of Information releases and corporate reports To work out import-based carbon price relief, you will need to be able to calculate the gross recognised import-based charge your imported CBAM goods were subject to. This is the amount charged before taking account of any: To be able to calculate the gross charge, you will need to have: If your goods were subjected to more than one recognised import-based charge b…",
       "source_observation": {
         "document": "4e88064c313a522420c151a357deb4dbe1347ea2338e05b4f0c4987dd723b4f2",
         "govuk:title": "9601e194fb632dc49c122fd4be4374011b7e9c17362039c0f2b2cc1731501165",
         "govuk:excerpt": "0ba5e99a412ab73cc4b04df79467a947b3f36ec25f44f8621c203963227b1b61"
       },
-      "source_revision_checked_at": "2026-12-15T10:21:05Z",
+      "source_revision_checked_at": "2026-12-17T00:38:20Z",
       "evidence_url": "https://www.gov.uk/guidance/what-you-need-to-work-out-carbon-price-relief",
       "coverage": "核对12月15日更新的HMRC资料页及 https://www.gov.uk/guidance/get-a-carbon-pricing-verification-form。",
       "review_method": "source_checked",
@@ -2220,6 +2266,48 @@
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
       }
+    },
+    {
+      "id": "c86ac4237b31906d2d87",
+      "title_zh": "Prepare for the Carbon Border Adjustment Mechanism (CBAM)",
+      "title_en": "Prepare for the Carbon Border Adjustment Mechanism (CBAM)",
+      "title_original": "Prepare for the Carbon Border Adjustment Mechanism (CBAM)",
+      "summary_zh": "中文摘要暂未生成，请以原文为准。",
+      "summary_en": "The English brief is not available yet. Please review the original source.",
+      "impact_zh": "待自动分析；请先核对原文内容。",
+      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "url": "https://gov.uk/government/collections/carbon-border-adjustment-mechanism",
+      "published_at": "2026-12-15T00:00:00Z",
+      "source_published_date": "2026-12-15",
+      "source": {
+        "id": "govuk",
+        "name": "GOV.UK / 英国政府",
+        "kind": "official-notice",
+        "official": true
+      },
+      "country": "英国",
+      "region": "欧洲",
+      "category": "碳与环保",
+      "status": "待核对",
+      "importance": "中",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "pending",
+      "first_seen": "2026-12-17T00:38:20Z",
+      "last_seen": "2026-12-17T00:38:20Z",
+      "source_excerpt": "Find out what to do if you import specific goods from the aluminium, cement, fertiliser, hydrogen, and iron and steel sectors into the UK from 1 January 2027. The Carbon Border Adjustment Mechanism ( CBAM ) comes into effect on 1 January 2027. It will tax embodied emissions in specific carbon intensive goods imported into the UK. If you import CBAM goods into the UK from the aluminium, cement, fertiliser, hydrogen, iron and steel sectors: you’ll have to keep records — from 1 January 2027 you may need to register — registration opens on 1 January 2028 If you import CBAM goods into the UK from the aluminium, cement, fertiliser, hydrogen, iron and steel sectors: 'Legislation, policy and consultations' section has been updated to include 'Draft legislation: exemption for EU, EEA and Swiss-origin goods from CBAM '.",
+      "source_observation": {
+        "govuk:title": "f0f1dd84b01acb043c113a3ac3c67b5a87d999073be0533a59c0575958cbbfd2",
+        "govuk:excerpt": "cb27a02faba4a6addca22e5a75c8a5c5acbf5942774e965baf5ed43c23b7b22b",
+        "document": "653addc3d96e62f24e764ae3d6d2ef5edfe0f69972c6800590c4e712c0b710bd"
+      },
+      "source_revision_checked_at": "2026-12-17T00:38:20Z",
+      "source_revision": "927aff62d8b499cf"
     },
     {
       "id": "200b880c445332c36996",
@@ -2253,7 +2341,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-15T02:49:50Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "“进入欧盟的不只是中国钢铁，还有加工零部件” 德国钢铁行业7年流失5万岗位 DW.com",
       "coverage": "核对德新社采访的公开报道、DW中文稿Yahoo转载 https://tw.news.yahoo.com/%E8%A1%8C%E6%A5%AD%E5%8D%94%E6%9C%83-2019%E5%B9%B4%E4%BE%86%E5%BE%B7%E5%9C%8B%E9%8B%BC%E9%90%B5%E8%A1%8C%E6%A5%AD%E5%B7%B2%E6%B5%81%E5%A4%B15%E8%90%AC%E5%B7%A5%E4%BD%9C%E5%B4%97%E4%BD%8D-134000842.html 、WSM原声明 https://www.wsm-net.de/aktuelles/detail/kein-schirm-mit-loechern-initiative-fordert-iaa-ausweitung-auf-gesamte-automobilzulieferkette 及BDI 12月行业报告第33页 https://bdi.eu/media/pages/publications/industriebericht-dezember-2026/1b5d52411c-1796389853/2026-12-07-industriebericht_dezember-2026.pdf#page=33 。5万系WSM负责人经采访披露，未取得协会底表，亦不外推至炼钢行业。",
       "evidence_url": "https://www.idowa.de/wirtschaft/stahlverarbeiter-tausende-arbeitsplaetze-verloren-art-431148",
@@ -2298,7 +2386,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-16T17:37:36Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "China Iron Ore Imports Up 3.92% in November 2026, December Outlook - News and Statistics IndexBox",
       "evidence_url": "https://news.metal.com/newscontent/WCCKYHL6KJ5K4VA3IGTTS3BZ2DJ3LVELTN56R5I-smm-iron-ore-imports-analysis-iron-ore-imports-rose-392-mom-in-november-december-imports-are-expected-to-edge-up-slightly",
       "coverage": "核对IndexBox原页 https://www.indexbox.io/blog/chinas-november-iron-ore-imports-rise-392-to-1098-million-tons/ 、SMM测算原稿和冶金工业规划研究院转引 https://www.mpi1972.cn/News_detailed/2462.html 。本轮未取得海关原始商品量值表。",
@@ -2343,7 +2431,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-15T02:49:50Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "Platts clarifies CBAM cost inclusion in the UK hot-rolled coil assessment S&P Global",
       "machine_translation": {
         "title_zh": "Platts 澄清了将CBAM成本纳入联合王国热卷评估",
@@ -2396,7 +2484,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-14T08:19:19Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "SMM Steel | Indonesia's KADI Recommends Extending Anti-Dumping Duties on Chinese Alloy HRC for Five Years Shanghai Metals Market",
       "machine_translation": {
         "title_zh": "印度尼西亚KADI建议将中国合金税延长五年",
@@ -2494,7 +2582,7 @@
       "confidence": 0.2,
       "translation_state": "complete",
       "first_seen": "2026-12-14T04:00:04Z",
-      "last_seen": "2026-12-16T21:25:46Z",
+      "last_seen": "2026-12-17T00:38:20Z",
       "source_excerpt": "The U.S. Department of Commerce (Commerce) preliminarily determines that countervailable subsidies were not provided to SeAH Steel Corporation (SeAH Steel), a producer and exporter of oil country tubular goods (OCTG) from the Republic of Korea (Korea). The period of review (POR) is January 1, 2024, through December 31, 2024. In addition, Commerce is rescinding this review, in part, with respect to three companies. Interested parties are invited to comment on these preliminary results.",
       "source_observation": {
         "federal_register:title": "92b06e8d57644b703e684a5729b91dd54cae0f6bf96e3fb299da0d14086660d9",
@@ -2515,170 +2603,6 @@
       "reviewed_at": "2026-12-14T08:06:14Z",
       "source_translation": {
         "title_zh": "美国对韩国油井管反补贴行政复审初裁并部分终止（2024年度）",
-        "translated_at": "2026-12-14T08:06:14Z",
-        "method": "editor_translation",
-        "coverage": "标题翻译，不代表全文核验"
-      }
-    },
-    {
-      "id": "7f2bad313af810835cb6",
-      "title_zh": "美国终止加拿大大口径焊管情势变更复审，Interpro承继问题并入行政复审",
-      "title_en": "U.S. rescinds Canadian large-diameter pipe changed-circumstances review; Interpro succession moves to administrative review",
-      "title_original": "Large Diameter Welded Pipe From Canada: Rescission of Changed Circumstances Review",
-      "summary_zh": "美国商务部12月14日终止A-122-863项下单独的情势变更复审。9月22日曾初步认定Interpro为Evraz加拿大公司的承继者。商务部认为案卷中Interpro收购对原合并实体下EINA、CNSC的影响证据不足，将在已涵盖Interpro和Evraz的反倾销行政复审中继续评估承继。本次公告不设Interpro新保证金。原令适用于名义外径大于406.4毫米的特定非不锈钢碳钢及合金钢焊接输送管和结构管，参考7305.11、7305.12、7305.19、7305.31、7305.39。",
-      "summary_en": "Commerce rescinded the standalone A-122-863 changed-circumstances review on Dec. 14. On Sep. 22 it had preliminarily found Interpro to be Evraz Canada's successor. Commerce will address succession in the ongoing AD administrative review because the record lacked information on the effect on collapsed affiliates EINA and CNSC. The notice sets no new Interpro deposit. The original order covers specified welded carbon and alloy line and structural pipe above 406.4 mm nominal outer diameter, excluding stainless pipe.",
-      "impact_zh": "北美大口径管线管和结构焊管报价中，若供应商使用Interpro或Evraz名义，请进口商以现行CBP入境指令及生产商、出口商配对为准，暂不预用拟承继税率。关注行政复审终裁对加拿大供应比较的影响。",
-      "impact_en": "Confirm the current producer/exporter deposit and entry instructions for Interpro or Evraz U.S. bids and shipments. Track the pending administrative review before assuming Evraz's rate will apply to Interpro.",
-      "url": "https://federalregister.gov/documents/2026/12/14/2026-25372/large-diameter-welded-pipe-from-canada-rescission-of-changed-circumstances-review",
-      "published_at": "2026-12-14T00:00:00Z",
-      "source_published_date": "2026-12-14",
-      "source": {
-        "id": "federal_register",
-        "name": "U.S. Federal Register / 美国联邦公报",
-        "kind": "official-notice",
-        "official": true
-      },
-      "country": "美国",
-      "region": "北美",
-      "category": "贸易救济",
-      "status": "官方核验／情势变更复审终止",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "complete",
-      "first_seen": "2026-12-14T04:00:04Z",
-      "last_seen": "2026-12-16T21:25:46Z",
-      "source_excerpt": "The U.S. Department of Commerce (Commerce) is rescinding the changed circumstances review (CCR) of the antidumping duty (AD) order on large diameter welded pipe (LDWP) from Canada to determine whether Interpro Pipe & Steel Inc. (Interpro) is the successor-in-interest (SII) to Evraz Inc. NA Canada (Evraz).",
-      "source_observation": {
-        "federal_register:title": "ac9c547905442de1a957f4f2c436c669bc39e85e960978fdcb08ba5c4d8cc4b7",
-        "federal_register:excerpt": "0a8f96adf85e7d9cce5ce38d8bb5c574f8515efc0c9e56a066e664b1cac1c346"
-      },
-      "source_revision_checked_at": "2026-12-16T06:09:01Z",
-      "machine_translation": {
-        "title_zh": "来自加拿大的大直径焊接管道:消除变化情况审查",
-        "excerpt_zh": "美国商务部(商务部)正在撤销加拿大大直径焊接管(LDWP)的反倾销税(AD)订单的变更情况审查,以确定Interpro管道和钢铁公司(Interpro)是否是Evraz Inc. NA Canada(Evraz)的权益继承人。",
-        "fingerprint": "7126781a586301f3bbb934fd803b55c96fdecb583aa743284871d945e5a9327c",
-        "model": "Helsinki-NLP/opus-mt-en-zh",
-        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
-        "translated_at": "2026-12-14T04:01:37Z"
-      },
-      "evidence_url": "https://public-inspection.federalregister.gov/2026-25372.pdf",
-      "coverage": "核对公报预公开全文、9月22日初裁 https://public-inspection.federalregister.gov/2026-19377.pdf 及加拿大大口径焊管征税命令 https://www.govinfo.gov/content/pkg/FR-2019-05-02/pdf/2019-08955.pdf 。",
-      "review_method": "source_checked",
-      "reviewed_at": "2026-12-14T08:06:14Z",
-      "source_translation": {
-        "title_zh": "美国终止对加拿大大口径焊管的情势变更复审",
-        "translated_at": "2026-12-14T08:06:14Z",
-        "method": "editor_translation",
-        "coverage": "标题翻译，不代表全文核验"
-      }
-    },
-    {
-      "id": "536f3b212f765439a809",
-      "title_zh": "美国对印度不锈钢法兰反补贴复审初裁：Echjay为2.76%",
-      "title_en": "U.S. preliminary Indian stainless steel flange CVD review: Echjay at 2.76%",
-      "title_original": "Stainless Steel Flanges From India: Preliminary Results and Rescission, in Part, of Countervailing Duty Administrative Review; 2024",
-      "summary_zh": "美国商务部12月14日公布C-533-878的2024年度反补贴复审初裁，Echjay Forgings为2.76%；因撤回申请，对Cetus Engineering和Jai Auto终止复审，相关进口按入境时保证金率结算。调查设定的其他企业率为4.92%；初裁税率须待终裁才可转为保证金。案情书公布后21日、听证申请30日内通过ACCESS送达，期限日美东时间17:00。原令覆盖锻制不锈钢法兰，含毛坯、半成品及成品，公称管径½—24英寸，排除铸造法兰；原产地按锻造地，参考7307.21.1000和7307.21.5000。12月4日A-533-877属于另案反倾销复审，产品相同而复审期、企业及税种不同。",
-      "summary_en": "Commerce issued the preliminary C-533-878 calendar 2024 CVD results on Dec. 14, with Echjay at 2.76%. Cetus Engineering and Jai Auto were rescinded after withdrawals. The investigation all-others rate is 4.92%; new company deposits await the final results. Briefs and hearing requests are due 21 and 30 days after publication. The underlying order covers forged stainless steel flanges, finished or unfinished, NPS ½ to 24 inches, and excludes cast flanges. Forging determines origin. The Dec. 4 review A-533-877 is a separate AD proceeding.",
-      "impact_zh": "报美国市场锻制不锈钢法兰时，请进口商按锻造地、锻造厂、出口商和材质核对现行AD与CVD保证金，分开报价测算。Echjay的2.76%适用于终裁情景，当前订单按有效指令执行。中国货源适用自身征税令。",
-      "impact_en": "For U.S. forged stainless flange quotations, confirm forging location, mill, exporter and current AD and CVD deposits separately. Use Echjay's preliminary rate for scenario analysis and retain effective instructions for current entries.",
-      "url": "https://federalregister.gov/documents/2026/12/14/2026-25279/stainless-steel-flanges-from-india-preliminary-results-and-rescission-in-part-of-countervailing-duty",
-      "published_at": "2026-12-14T00:00:00Z",
-      "source_published_date": "2026-12-14",
-      "source": {
-        "id": "federal_register",
-        "name": "U.S. Federal Register / 美国联邦公报",
-        "kind": "official-notice",
-        "official": true
-      },
-      "country": "美国",
-      "region": "北美",
-      "category": "贸易救济",
-      "status": "官方核验／复审初裁",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "complete",
-      "first_seen": "2026-12-14T04:00:04Z",
-      "last_seen": "2026-12-16T21:25:46Z",
-      "source_excerpt": "The U.S. Department of Commerce (Commerce) preliminarily determines that countervailable subsidies were provided to Echjay Forgings Private Limited (Echjay), a producer and exporter of stainless steel flanges from India. The period of review (POR) is January 1, 2024, through December 31, 2024. In addition, Commerce is rescinding this review, in part, with respect to two companies. Interested parties are invited to comment on these preliminary results.",
-      "source_observation": {
-        "federal_register:title": "ae39d2f2222e980dec5f1b6aa046730e4e573aad9687beb0d79c12bb6da608d4",
-        "federal_register:excerpt": "2609b5b13b7e83caacb8fc881fc56779472c707d42ed6af116a2ed3d325cd9d2"
-      },
-      "source_revision_checked_at": "2026-12-16T06:09:01Z",
-      "evidence_url": "https://public-inspection.federalregister.gov/2026-25279.pdf",
-      "coverage": "核对Commerce预公开全文、2018征税令附件 https://www.govinfo.gov/content/pkg/FR-2018-10-05/pdf/2018-21732.pdf#page=3 及12月4日反倾销初裁 https://www.govinfo.gov/content/pkg/FR-2026-12-04/html/2026-24665.htm 。",
-      "review_method": "source_checked",
-      "reviewed_at": "2026-12-14T08:06:14Z",
-      "source_translation": {
-        "title_zh": "美国对印度不锈钢法兰反补贴行政复审初裁并部分终止（2024年度）",
-        "translated_at": "2026-12-14T08:06:14Z",
-        "method": "editor_translation",
-        "coverage": "标题翻译，不代表全文核验"
-      }
-    },
-    {
-      "id": "b0faab8e1e14cf34cdd4",
-      "title_zh": "美国对韩国热轧扁平钢材反补贴复审初裁：现代制铁0.66%、浦项1.10%",
-      "title_en": "U.S. preliminary Korean hot-rolled steel CVD review: Hyundai Steel 0.66%, POSCO 1.10%",
-      "title_original": "Certain Hot-Rolled Steel Flat Products From the Republic of Korea: Preliminary Results and Rescission, in Part, of Countervailing Duty Administrative Review; 2024",
-      "summary_zh": "美国商务部12月14日公布C-580-884的2024年度反补贴复审初裁：现代制铁0.66%、浦项1.10%，13家因无可复审的暂停清算进口而终止复审。浦项国际没有单独税率，其出口按报关所列生产商税率。与2023年度10月9日终裁1.28%和3.68%相比，本轮初裁均下降。现行保证金按既有裁定，新的复审保证金以终裁公布时税率为准，调查设定的其他企业税率为3.89%。听证申请为公布后30日，案情书时间另行通知。原令涵盖指定热轧卷及薄规格定尺材，排除金属镀覆和再冷轧品等，参考HTSUS 7208、7211、7225及7226相关号。",
-      "summary_en": "Commerce's Dec. 14 preliminary C-580-884 review for calendar 2024 gives Hyundai Steel 0.66% and POSCO 1.10%, down from 1.28% and 3.68% in the 2023 finals. Review was rescinded for 13 firms without reviewable suspended entries. POSCO International follows the producer on the entry. New deposits await final results; the investigation all-others rate is 3.89%. Hearing requests are due 30 days after publication; case-brief dates are to be announced. The existing order covers specified coils and straight lengths and excludes metal-coated and cold-reduced products, among others.",
-      "impact_zh": "若终裁维持，韩国热轧卷在美国的进口保证金成本可能降低，浦项降幅更明显。当前承诺价和清关继续使用生效中的保证金，请客户按生产商核实CVD，并将12月4日同产品A-580-883反倾销初裁及其他适用税单列，避免按两个初裁数直接改报。对华热轧适用规则单独核算。",
-      "impact_en": "If finalised, the lower CVD rates could improve Korean HRC offers in the U.S., particularly POSCO's. Confirm actual deposits by producer and model AD and other applicable duties separately. Keep binding offers and entries on rates in force until new instructions apply.",
-      "url": "https://federalregister.gov/documents/2026/12/14/2026-25275/certain-hot-rolled-steel-flat-products-from-the-republic-of-korea-preliminary-results-and-rescission",
-      "published_at": "2026-12-14T00:00:00Z",
-      "source_published_date": "2026-12-14",
-      "source": {
-        "id": "federal_register",
-        "name": "U.S. Federal Register / 美国联邦公报",
-        "kind": "official-notice",
-        "official": true
-      },
-      "country": "美国",
-      "region": "北美",
-      "category": "贸易救济",
-      "status": "官方核验／复审初裁",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "complete",
-      "first_seen": "2026-12-14T04:00:04Z",
-      "last_seen": "2026-12-16T21:25:46Z",
-      "source_excerpt": "The U.S. Department of Commerce (Commerce) preliminarily determines that countervailable subsidies were provided to producers and exporters of certain hot-rolled steel flat products (hot-rolled steel) from the Republic of Korea (Korea), during the period of review (POR) from January 1, 2024, through December 31, 2024. In addition, Commerce is rescinding this review, in part, with respect to 13 companies. Interested parties are invited to comment on these preliminary results.",
-      "source_observation": {
-        "federal_register:title": "deb676b914f9dfd86983ff7f5fff96ebcf1d17733f057d977b287e88731dd414",
-        "federal_register:excerpt": "68bcc40718bbdc4e08d3589bc666de36db762fcc056bd1703a4649965ac72aef"
-      },
-      "source_revision_checked_at": "2026-12-16T06:09:01Z",
-      "evidence_url": "https://public-inspection.federalregister.gov/2026-25275.pdf",
-      "coverage": "核对Commerce公报预公开全文、附录II、既有命令 https://www.govinfo.gov/content/pkg/FR-2016-10-03/pdf/2016-23835.pdf 、上期终裁 https://www.govinfo.gov/content/pkg/FR-2026-10-09/html/2026-20778.htm 及12月4日独立反倾销案 https://public-inspection.federalregister.gov/2026-24664.pdf 。未逐票查CBP保证金指令。",
-      "review_method": "source_checked",
-      "reviewed_at": "2026-12-14T08:06:14Z",
-      "related_sources": [
-        {
-          "name": "SteelRadar",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcUpUbXhIWjFvdkxMbVl0MW9kekI1WXViWjZfX3lNOF8wM1FKdk5YdEFTRUNvZGtIeDN4VnZudjZVX0JiVjVpZ2U4SG5vc2JKbFl1MUcxYTBmaUJjUk5BTHhrc1NQejA4Z1hlVWNORkVrSENPRzNYdlpRWWVTOVlWcTZ6MkNTcVdGV0NUVHlpeUlHTUU5WThueUVFUTFNRW1fNTJhZFhXbjdjbEttMkZnR08yOUx1X1BsVHplTWFZaHpXUGxremFZRlA4aw?oc=5"
-        }
-      ],
-      "source_translation": {
-        "title_zh": "美国对韩国特定热轧扁平钢材反补贴行政复审初裁并部分终止（2024年度）",
         "translated_at": "2026-12-14T08:06:14Z",
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
