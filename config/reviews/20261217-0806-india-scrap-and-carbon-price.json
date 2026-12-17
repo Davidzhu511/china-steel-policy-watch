@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-17T08:06:58Z",
+  "translations": [
+    {
+      "url": "https://gov.uk/government/collections/carbon-border-adjustment-mechanism",
+      "published_date": "2026-12-15",
+      "source_revision": "927aff62d8b499cf",
+      "title_original": "Prepare for the Carbon Border Adjustment Mechanism (CBAM)",
+      "title_zh": "英国碳边境调节机制（CBAM）准备指南",
+      "translated_at": "2026-12-17T08:06:58Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaGpsSXdtZGU2ZWdST2ZPdE5QLWE2WTRCU0VmU1NrclFCc3doaDdKR25JVXNKZXNNRkY2UERBamhCOWR3NXowQ1pxdVZLNUNrZkUwZnNUNDlpU0NDTVpFZmt0MjA4ank2NEdzdWdQTk9Jc25ENlhoZVdEbF93RnZ0Zms2aXp4UWxwSmV2VjFBelA5Tk1TZmI2dlJxeFMwVGV5RFFZM2x1MXk2WmQ2R3ZNVjZib2ZMeWEwVENnWWZmNGIwZmNtS0wzcUtiek5XUQ?oc=5",
+      "published_date": "2026-12-16",
+      "title_original": "Buyers weigh rising prices, lean inventories, and tariff uncertainty",
+      "title_zh": "美国钢材买家权衡价格上涨、库存偏低与关税不确定性",
+      "translated_at": "2026-12-17T08:06:58Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTFY2MVNRcmNpNFpORF9kb3lXaGtYeVRzMk4tQ2dkeVd2TUF3dmlYVzZIekhwNTBvam84V2VjcFVJT1A2SVB0Mlp4RVlyWFpTbEtmaUUzRHZCb1QtV2hQR3htVjh5bnpwX0VMaEduQ0gxNnFEM0ZVWVFpQnc0dksxUlBpNjUycXlRNlF5SUtkTlUzVUdiWWtJVzlXRm1xSXN3LUZEQ3F0akJYZnVNQ0Y2Slpwb2xMX21GVDZV?oc=5",
+      "published_date": "2026-12-16",
+      "title_original": "A new era in EU-India steel trade: 1.6 million-tonne quota and scrap export approval",
+      "title_zh": "欧印钢铁贸易新阶段：印度约160万吨配额，欧盟核准部分废钢出口",
+      "translated_at": "2026-12-17T08:06:58Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTVRMc0lJTEJYNW1Wd25aSWdGcGhRTS11SzVfSTBLRVZMbVJoR3Y5Wng5bktMVmpaUkhmZXpGQnB1VnZwY1lzanBXbFNYb1hwM1Nrc3RjOFNsSTdUdEhDSnlQY3pLRS1IZUM1M0FqNE9XclB5RzBGSUNfM1VCLUtiSXpjM0hHQmlEZ1dWUVd5SnF3U1h6aUxLSWVQWF9xY1paWG5LNzVPTTVCWkVR?oc=5",
+      "published_date": "2026-12-16",
+      "title_original": "European Commission recognizes Albania’s domestic carbon tax under CBAM rules",
+      "title_zh": "欧委会在CBAM抵扣规则中列入阿尔巴尼亚国内碳税",
+      "translated_at": "2026-12-17T08:06:58Z"
+    }
+  ],
+  "editorial": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaGpsSXdtZGU2ZWdST2ZPdE5QLWE2WTRCU0VmU1NrclFCc3doaDdKR25JVXNKZXNNRkY2UERBamhCOWR3NXowQ1pxdVZLNUNrZkUwZnNUNDlpU0NDTVpFZmt0MjA4ank2NEdzdWdQTk9Jc25ENlhoZVdEbF93RnZ0Zms2aXp4UWxwSmV2VjFBelA5Tk1TZmI2dlJxeFMwVGV5RFFZM2x1MXk2WmQ2R3ZNVjZib2ZMeWEwVENnWWZmNGIwZmNtS0wzcUtiek5XUQ?oc=5",
+      "published_date": "2026-12-16",
+      "reviewed_at": "2026-12-17T08:06:58Z",
+      "title_zh": "美国钢材买家调查提到供应偏紧及交货延迟，完整调查待核",
+      "title_en": "US steel buyers cite tight supply and mill delays in a limited survey excerpt",
+      "summary_zh": "Steel Market Update在12月16日公开导语称，其买家调查提及供应偏紧、钢厂交期延迟、需求坚挺，受访买家预期价格还可能上涨。期内调查询及价格、需求、库存、进口与关税。公开可读部分没有样本数、各品种价格或库存量。",
+      "summary_en": "The 16 December Steel Market Update public excerpt describes buyers expecting higher prices amid tight availability, mill delays and firm demand. The survey asked about prices, demand, inventories, imports and tariffs. The public excerpt gives no sample size, product-level prices or inventory volumes.",
+      "impact_zh": "此为美国本地买家反馈，可用于询问美国进口商的现货及交期。中国卷板报盘仍逐单按到岸成本、现行关税与贸易救济核价。取得样本及品种数据前仅作定性参考。",
+      "impact_en": "Use the buyer feedback to ask US importers about immediate availability and lead times. Price Chinese coil using landed costs, applicable tariffs and trade-remedy charges. Treat the excerpt as qualitative until product-level data are available.",
+      "evidence_url": "https://www.steelmarketupdate.com/2026/12/16/steel-market-chatter-buyers-weigh-rising-prices-lean-inventories-and-tariff-uncertainty/",
+      "coverage": "核对Steel Market Update原站的署名、日期、公开导语及调查主题。未取得完整调查、样本、钢种及库存数据。",
+      "status": "仅公开导语，全文待核",
+      "category": "市场与产能",
+      "importance": "中"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTFY2MVNRcmNpNFpORF9kb3lXaGtYeVRzMk4tQ2dkeVd2TUF3dmlYVzZIekhwNTBvam84V2VjcFVJT1A2SVB0Mlp4RVlyWFpTbEtmaUUzRHZCb1QtV2hQR3htVjh5bnpwX0VMaEduQ0gxNnFEM0ZVWVFpQnc0dksxUlBpNjUycXlRNlF5SUtkTlUzVUdiWWtJVzlXRm1xSXN3LUZEQ3F0akJYZnVNQ0Y2Slpwb2xMX21GVDZV?oc=5",
+      "published_date": "2026-12-16",
+      "reviewed_at": "2026-12-17T08:06:58Z",
+      "title_zh": "欧委会将印度列入废钢出口许可清单，并复核欧印协定配额附件",
+      "title_en": "Commission lists India for eligible EU ferrous scrap exports and steel quota text is checked",
+      "summary_zh": "欧委会12月15日通过、16日公开授权法规C(2026) 9161及附件。按第1、2条，法规在《欧盟官方公报》刊登后第20日生效，清单自2027年5月21日起适用于欧盟为回收向所列非OECD国家出口的特定非危险废物。印度项包括巴塞尔B1010钢铁废料和符合非危险条件的B1040发电设备黑色金属废件。按(EU) 2024/1157第40条，须送至当地获准回收相应废物的设施并满足后续回收条件。欧印FTA于12月16日签署。印度商务部9月公开的附件2-B第2-B.4条表列印度国别年配额1,641,470吨，其中MFN 946,616吨、FTA部分694,853吨（表列分项有取整差）。1A热轧板带509,605吨，第2类冷轧218,658吨，4A和4B金属镀层分别197,860和85,157吨，第5类有机涂层186,038吨。现行框架下约194.4万吨属媒体引用的年化分配口径，条文附件的164.1万吨与现行年化分配不能相加。超配适用(EU) 2026/1384第2条50%附加税。临时适用需要双方完成国内程序并相互通知。",
+      "summary_en": "The Commission adopted C(2026) 9161 on 15 December and published it on 16 December. The act enters into force twenty days after Official Journal publication and applies from 21 May 2027. The list covers eligible EU non-hazardous waste shipped to listed non-OECD countries for recovery. India includes Basel B1010 iron and steel scrap and qualifying B1040 ferrous power-generation scrap. Recovery must meet Regulation (EU) 2024/1157, including use of licensed facilities. The EU-India FTA was signed on 16 December. The Annex 2-B text published by India in September shows a country-specific annual total of 1,641,470 tonnes, including 946,616 MFN and 694,853 FTA tonnes, with rounding in the table. It lists 509,605 tonnes for 1A hot-rolled, 218,658 for category 2 cold-rolled, 197,860 and 85,157 for 4A and 4B metallic coated, and 186,038 for category 5 organic coated. The reported annualised 1.94 million tonnes is a different reference. The current regulation imposes a 50% out-of-quota duty. Provisional application requires both parties’ notification.",
+      "impact_zh": "废钢清单降低印度钢厂从欧盟采购符合条件废钢的政策不确定性，可跟踪2027年下半年印度电炉钢厂的到厂废钢价格及竞争报价，实际成本仍取决于运费、回收资质和用料结构。对欧盟热卷、冷卷和镀层板继续按实际原产地、具体CN/TARIC编号及预计报关日余量比价和清关，印度货也须分别计入适用的贸易救济措施和CBAM成本。欧盟对印度涉案冷轧平板钢现行反倾销税为9.5%，按(EU) 2026/2547产品范围核对。",
+      "impact_en": "The list reduces policy uncertainty over India’s eligible EU scrap supply. Track delivered scrap costs and Indian EAF offers in the second half of 2027. Quote and clear EU HRC, CRC and coated steel against verified origin, CN/TARIC codes and the quota available on the declaration date. Compare trade-remedy and CBAM costs independently. Subject Indian cold-rolled flat steel also faces a 9.5% definitive anti-dumping duty under Regulation (EU) 2026/2547.",
+      "evidence_url": "https://environment.ec.europa.eu/publications/commission-delegated-regulation-establishing-list-non-oecd-countries-which-exports-certain-non_en",
+      "coverage": "核读SteelRadar正文、欧委会C(2026) 9161第1条及附件印度栏B1010/B1040、现行欧盟钢材条例 https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32026R1384 。签约由欧委会 https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/india/eu-india-agreements_en 确认。配额拆分及品类按印度商务部9月版附件2-B第2-B.4条 https://www.commerce.gov.in/ministryofcommerce/node/5147 核验，待与可读签署版核对。现行分配年化按媒体归因及已核主条口径，未把它当作新分配。废物授权清单以欧委会采纳版、正式公报及后续条件为准。 印度涉案冷轧终裁税对照欧委会11月16日公告 https://policy.trade.ec.europa.eu/news/commission-imposes-anti-dumping-duties-certain-cold-rolled-flat-steel-products-2026-11-16_en 。",
+      "status": "欧委会授权法规正文及附件核验",
+      "category": "配额与关税",
+      "importance": "高"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTVRMc0lJTEJYNW1Wd25aSWdGcGhRTS11SzVfSTBLRVZMbVJoR3Y5Wng5bktMVmpaUkhmZXpGQnB1VnZwY1lzanBXbFNYb1hwM1Nrc3RjOFNsSTdUdEhDSnlQY3pLRS1IZUM1M0FqNE9XclB5RzBGSUNfM1VCLUtiSXpjM0hHQmlEZ1dWUVd5SnF3U1h6aUxLSWVQWF9xY1paWG5LNzVPTTVCWkVR?oc=5",
+      "published_date": "2026-12-16",
+      "reviewed_at": "2026-12-17T08:06:58Z",
+      "title_zh": "阿尔巴尼亚燃料碳税已列入欧盟CBAM抵扣规则，逐票抵扣需证明",
+      "title_en": "EU CBAM rules list Albania’s fuel carbon tax, with claim-level evidence required",
+      "summary_zh": "Yieh于12月16日报道阿尔巴尼亚国内碳税获认可。官方依据是欧盟11月16日公布的实施条例(EU) 2026/2498。附件II把Albania Carbon tax列为燃料碳税；附件是碳价机制示例清单。条例规定按可归属于涉案货物隐含排放、并扣除退款或其他补偿后的实际有效碳价计算证书减量，也设欧委会官方默认碳价途径。采用默认隐含排放时，抵扣须用欧委会提供的适用默认碳价。2026及2027报告期，符合条例资质的CBAM核查机构可按过渡规定认证实际碳价证据。本轮未发现12月另行公布的阿尔巴尼亚单独决定。",
+      "summary_en": "Yieh reported recognition on 16 December. Annex II of Implementing Regulation (EU) 2026/2498, published on 16 November, lists Albania’s carbon tax as a fuel-based carbon tax among non-exhaustive examples. Eligible net carbon prices effectively paid and attributable to embedded emissions may reduce CBAM certificates. A Commission default carbon-price route also exists. Declarations based on default emissions can only use the applicable Commission default carbon price for a deduction. In reporting years 2026–27, eligible CBAM verifiers may certify actual carbon-price evidence under the transitional qualification rules. No separate December decision was identified.",
+      "impact_zh": "欧盟进口商比较阿尔巴尼亚与中国卷板、钢管等报价时，请供应商提交实际净支付与货物对应证据，并核对适用的排放范围和证书减量。对两地货源均可先用可核抵扣和零抵扣情景测价，不按登记在册的名义碳价直接降低合同费用。",
+      "impact_en": "For EU comparisons of Albanian and Chinese flat products or tubes, ask suppliers for documented net payments attributable to the goods and confirm applicable emissions and resulting certificate reductions. Use evidenced and zero-relief scenarios in quotations.",
+      "evidence_url": "https://publications.europa.eu/resource/cellar/f29af7fa-e188-11f1-aefc-01aa75ed71a1.0006.01/DOC_1#page=50",
+      "coverage": "读Yieh正文 https://yieh.com/en/News/european-commission-recognizes-albanias-domestic-carbon-tax-under-cbam-rules/163902 及欧盟实施条例序言、过渡资质条款及附件II和欧委会11月16日规则说明 https://taxation-customs.ec.europa.eu/news/cbam-commission-adopts-rules-recognition-carbon-prices-paid-non-eu-countries-2026-11-16_en 。未核得各厂实际碳税净额。",
+      "status": "官方法规及附件核验",
+      "category": "碳与环保",
+      "importance": "中"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBvUWdhRlp6ZjJ2R2I3b3Bta09YcHFublVXbWNRMHZ3b0J4QXIwYmp1VE01TmNtV0FHZmtuRGlzN3JGVkFQMkh0VlNYMG1Ic1U2eVFzWnJnSlplUkJidW1IYmtBZFdoSnpRQ0RSeXNTZzJ0SlJqdkEw?oc=5",
+      "published_date": "2026-12-09",
+      "reviewed_at": "2026-12-17T08:06:58Z",
+      "title_zh": "智库提出美墨钢铝232配额方案，美国已作301可采取行动认定",
+      "title_en": "Think tank proposes US–Mexico steel and aluminium quota options as USTR finds Mexico actionable",
+      "summary_zh": "大西洋理事会12月9日发布方案原文，建议美墨先谈临时第232条钢铝关税配额，按品类及季度设限，先以转运监管及共同对外税率承诺为条件，配额内设想豁免新增232税、超量停止进口；后续设想逐步退出该安排。文件另提汽车税率及301豁免的独立议题。官方进展方面，USTR于12月11日认定墨西哥制造业结构性过剩的相关做法可按301条采取行动，12月16日刊载认定（2026-25558），拟采取措施另行提出。墨西哥与其他经济体的11月批次处于不同程序时间点。智库配额及其减免属建议。",
+      "summary_en": "The Atlantic Council’s 9 December brief proposes a temporary US Section 232 steel and aluminium quota for Mexico, with product and quarterly limits, transshipment commitments and shared external tariff elements. It envisages within-quota exemption from the additional Section 232 duty and stopping entries after the cap. A later phase would consider ending the arrangement. Autos and Section 301 exclusions are separate proposals. USTR found Mexico’s manufacturing overcapacity-related practices actionable on 11 December. Federal Register notice 2026-25558 was published on 16 December, with proposed responsive action still to follow. The think tank plan is a proposal.",
+      "impact_zh": "经墨西哥加工后销往美国的卷板、钢管和汽车供应链订单，维持现行232、USMCA原产资格及贸易救济成本核算，与美国进口商核对输入材料和最终工序。将301潜在响应作为合同税费调整情景，后续查实施公告、品类和征收起点。",
+      "impact_en": "For coil, tube and automotive supply chains through Mexico, check existing Section 232, USMCA origin and trade-remedy charges, plus inputs and actual processing with the US importer. Treat a future Section 301 response as a contract cost scenario pending an operative notice.",
+      "evidence_url": "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/skinny-deals-are-the-path-forward-for-the-us-mexico-economic-relationship/",
+      "coverage": "取得同日智库方案原文并核对钢铝、汽车与301分别提出的建议。Automotive News原文仍未读。当前政府立场对照USTR 12月11日 https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and 和12月16日联邦公报2026-25558。",
+      "status": "智库方案原文与官方程序核验",
+      "category": "配额与关税",
+      "importance": "中"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zRVo5VUxjb3dvVUpJMllIQ1JTR1MxanR5aFA3enBfaTY4NElBZ2laQVAxc3l1THpIZW5QR3diSXRkRDI5SWpfMkE3ekRyRVdjTkRrd3BJYmRqRzd3RThfdkgzbk5fVE55?oc=5",
+      "published_date": "2026-11-18",
+      "reviewed_at": "2026-12-17T08:06:58Z",
+      "title_zh": "行业媒体转引海关数据：中国10月钢铁板材出口574万吨，分项原表待核",
+      "title_en": "Trade press cites 5.74 Mt of Chinese flat steel exports in October, with the original table pending",
+      "summary_zh": "Mysteel 11月18日刊发数据称，2026年10月中国钢铁板材出口574万吨、同比下降3.9%，1—10月累计5620万吨、同比下降7.0%。中联钢次日综述转引相同数字。行业稿另列10月钢铁棒材183万吨，同比增12.7%，属于另一个出口统计分类。",
+      "summary_en": "Mysteel reported on 18 November that China exported 5.74 million tonnes of steel plate and sheet in October 2026, down 3.9% year on year, and 56.2 million tonnes in January–October, down 7.0%. Custeel reported identical figures. The industry report separately gives 1.83 million tonnes of October steel bars, up 12.7%.",
+      "impact_zh": "将板材和棒材分开看，板材大类同比数据可作出口节奏背景。热卷、冷卷、涂镀和中厚板仍需按具体税号与市场拆分后再判断订单或库存。",
+      "impact_en": "Use the flat steel figure as export context, separately from steel bars. For HRC, CRC, coated products and plate, break out product codes and markets before inferring order or inventory changes.",
+      "evidence_url": "https://news.mysteel.com/a/26111811/4DE65EBC229F6BD9.html",
+      "coverage": "核读同标题Mysteel行业稿及中联钢综述。海关钢铁板材分项原表、统计合并口径和各税号尚未独立核对。",
+      "status": "行业来源全文核读，海关分项待核",
+      "category": "市场与产能",
+      "importance": "中"
+    }
+  ],
+  "triage": [
+    {
+      "url": "https://gov.uk/government/collections/carbon-border-adjustment-mechanism",
+      "published_date": "2026-12-15",
+      "source_revision": "927aff62d8b499cf",
+      "attempted_at": "2026-12-17T08:06:58Z",
+      "decision": "duplicate",
+      "duplicate_of": "https://gov.uk/government/publications/currency-exchange-rates-when-claiming-carbon-price-relief-on-carbon-border-adjustment-mechanism-cbam-goods",
+      "reason_zh": "本次重新入队为12月15日准备汇总页版本。官方更新日志列出的实质新增为碳价抵扣汇率入口，已由主分支的HMRC专项汇率条目核验。",
+      "evidence_url": "https://www.gov.uk/government/collections/carbon-border-adjustment-mechanism",
+      "coverage": "核查GOV.UK更新日志、首季表和主分支2026年12月15日增量。准备页同时提示2027年1月1日起留档、2028年1月1日开放注册，属此前同页已有准备要求。保留本版准确中文标题及来源修订指纹。"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaGpsSXdtZGU2ZWdST2ZPdE5QLWE2WTRCU0VmU1NrclFCc3doaDdKR25JVXNKZXNNRkY2UERBamhCOWR3NXowQ1pxdVZLNUNrZkUwZnNUNDlpU0NDTVpFZmt0MjA4ank2NEdzdWdQTk9Jc25ENlhoZVdEbF93RnZ0Zms2aXp4UWxwSmV2VjFBelA5Tk1TZmI2dlJxeFMwVGV5RFFZM2x1MXk2WmQ2R3ZNVjZib2ZMeWEwVENnWWZmNGIwZmNtS0wzcUtiek5XUQ?oc=5",
+      "published_date": "2026-12-16",
+      "attempted_at": "2026-12-17T08:06:58Z",
+      "decision": "blocked",
+      "retry_policy": "scheduled",
+      "reason_zh": "原站公开导语可支持有限的美国买家反馈，调查完整正文、样本和分品种数据仍不可读。",
+      "evidence_url": "https://www.steelmarketupdate.com/2026/12/16/steel-market-chatter-buyers-weigh-rising-prices-lean-inventories-and-tariff-uncertainty/",
+      "coverage": "核对公开导语、署名、日期、问卷主题与聚合标题；保留有限摘要，待补充调查样本、库存或原始报价。",
+      "retry_after": "2026-12-24T08:06:58.000Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBvUWdhRlp6ZjJ2R2I3b3Bta09YcHFublVXbWNRMHZ3b0J4QXIwYmp1VE01TmNtV0FHZmtuRGlzN3JGVkFQMkh0VlNYMG1Ic1U2eVFzWnJnSlplUkJidW1IYmtBZFdoSnpRQ0RSeXNTZzJ0SlJqdkEw?oc=5",
+      "published_date": "2026-12-09",
+      "attempted_at": "2026-12-17T08:06:58Z",
+      "decision": "blocked",
+      "retry_policy": "manual",
+      "reason_zh": "已取得智库原始报告并核验其建议与美国政府程序，Automotive News原文仍未能读取。待原报道可用时核对该媒体是否转述其他独家细节。",
+      "evidence_url": "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/skinny-deals-are-the-path-forward-for-the-us-mexico-economic-relationship/",
+      "coverage": "原站及原题访问未取得正文。已核读大西洋理事会方案、USTR公告及联邦公报。具业务意义的核心内容已按一手文件写入研判。",
+      "retry_after": "2026-12-24T08:06:58.000Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcDA4d0VIaENydjhkRU1kQzdiZFdWYXZ6cTl0VWFEYUx3dWdvUWcydXRxVi1ldkN4Y1Q5TFp6dkljNmlCQV9xdmVUbEx1THI1R3FWdGRMMkY0TUJ3TXE2N1E2MGNGUlMySVBiWXg1eUhzN2c3dmIzbzA5aGlneGtIOW1od2J5ZXFDTy1UZHEwb1RxTU81?oc=5",
+      "published_date": "2026-11-25",
+      "attempted_at": "2026-12-17T08:06:58Z",
+      "decision": "blocked",
+      "retry_policy": "manual",
+      "reason_zh": "SMU公开导语仅能归因确认AISI主张更强的301措施。复查原出版页及AISI公开稿未取得此次具体诉求的完整文字，关闭例行复查并保留原文待核。",
+      "evidence_url": "https://www.steelmarketupdate.com/2026/11/25/section-301-tariff-decisions-disappoint-aisi/",
+      "coverage": "复查SMU导语、AISI公开声明目录及3月立案、9月相关声明，并区分USTR 12月3日发布的拟议行动与AISI意见；未取得超出公开导语的正文或同期协会完整稿。",
+      "retry_after": "2026-12-24T08:06:58.000Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9fSFhOUUp3bE8wTkNwQzRiUHNrcl9yX3NnakxrbnlOZGdEM1VFeE9WZzdsNFpTOVMxVnFQdEFna0JycGRpbU42WUp1M1NFZFhs?oc=5",
+      "published_date": "2026-11-25",
+      "attempted_at": "2026-12-17T08:06:58Z",
+      "decision": "blocked",
+      "retry_policy": "manual",
+      "reason_zh": "多轮仍未取得VanPeople原中文报道正文或能印证该条具体钢铁加税表述的一手材料。报道所涉汽车加税威胁与钢铁税令分别核对，保留原文待核。",
+      "evidence_url": "https://www.reuters.com/legal/government/canada-taking-trumps-threat-new-tariffs-seriously-negotiator-says-2026-12-02/",
+      "coverage": "检索VanPeople原题、白宫及USTR近期公开材料，复核12月2日路透及加拿大媒体的汽车关税报道。主分支另有后续谈判报道；本条未见可用于重算加拿大钢材税费的新增决定。",
+      "retry_after": "2026-12-24T08:06:58.000Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zRVo5VUxjb3dvVUpJMllIQ1JTR1MxanR5aFA3enBfaTY4NElBZ2laQVAxc3l1THpIZW5QR3diSXRkRDI5SWpfMkE3ekRyRVdjTkRrd3BJYmRqRzd3RThfdkgzbk5fVE55?oc=5",
+      "published_date": "2026-11-18",
+      "attempted_at": "2026-12-17T08:06:58Z",
+      "decision": "blocked",
+      "retry_policy": "scheduled",
+      "reason_zh": "Mysteel与中联钢转引数字一致，仍缺海关10月板材分项原表或原表明确分类口径。保留行业出处和待核状态。",
+      "evidence_url": "https://news.mysteel.com/a/26111811/4DE65EBC229F6BD9.html",
+      "coverage": "已读同标题Mysteel全文及中联钢11月19日日报。检索海关统计页面和重点商品量值表，未取得可逐项核对的海关原表。",
+      "retry_after": "2026-12-24T08:06:58.000Z"
+    }
+  ]
+}
