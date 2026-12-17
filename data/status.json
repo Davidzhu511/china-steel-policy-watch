@@ -4,19 +4,19 @@
   "model": "gpt-4.1-mini",
   "translation_available": false,
   "analysis_status": "unconfigured",
-  "active_items": 589,
-  "archived_items": 295,
-  "verified_items": 550,
-  "pending_analysis": 39,
-  "pending_translation": 13,
+  "active_items": 583,
+  "archived_items": 301,
+  "verified_items": 560,
+  "pending_analysis": 23,
+  "pending_translation": 0,
   "blocked_items": 23,
-  "actionable_count": 16,
+  "actionable_count": 0,
   "blocked_count": 23,
   "retry_due_count": 0,
   "next_retry_at": "2026-12-17T20:29:13Z",
-  "pending_machine_translation": 13,
-  "chinese_title_coverage": 97.8,
-  "oldest_actionable_hours": 1468.1,
+  "pending_machine_translation": 0,
+  "chinese_title_coverage": 100.0,
+  "oldest_actionable_hours": 0,
   "offline_translation": {
     "status": "unavailable",
     "translated": 0,
@@ -117,5 +117,6 @@
     "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-communication-and-news_en: HTTPError: 429 Client Error: Too Many Requests for url: https://taxation-customs.ec.europa.eu/ca",
     "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-legislation-and-guidance_en: HTTPError: 429 Client Error: Too Many Requests for url: https://taxation-customs.ec.europa.eu/ca"
   ],
-  "translation_updated_at": "2026-12-17T13:51:12Z"
+  "translation_updated_at": "2026-12-17T13:51:12Z",
+  "editorial_updated_at": "2026-12-17T15:19:59Z"
 }
