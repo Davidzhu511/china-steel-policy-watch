@@ -1,121 +1,10 @@
 {
   "schema_version": 2,
   "generated_at": "2026-12-17T00:38:20Z",
-  "pending_count": 29,
-  "actionable_count": 4,
-  "blocked_count": 25,
-  "items": [
-    {
-      "id": "c86ac4237b31906d2d87",
-      "url": "https://gov.uk/government/collections/carbon-border-adjustment-mechanism",
-      "published_at": "2026-12-15T00:00:00Z",
-      "title_original": "Prepare for the Carbon Border Adjustment Mechanism (CBAM)",
-      "first_seen": "2026-12-17T00:38:20Z",
-      "last_seen": "2026-12-17T00:38:20Z",
-      "source": {
-        "id": "govuk",
-        "name": "GOV.UK / 英国政府",
-        "kind": "official-notice",
-        "official": true
-      },
-      "category": "碳与环保",
-      "importance": "中",
-      "translation_state": "pending",
-      "source_revision": "927aff62d8b499cf",
-      "published_date": "2026-12-15",
-      "source_excerpt": "Find out what to do if you import specific goods from the aluminium, cement, fertiliser, hydrogen, and iron and steel sectors into the UK from 1 January 2027. The Carbon Border Adjustment Mechanism ( CBAM ) comes into effect on 1 January 2027. It will tax embodied emissions in specific carbon intensive goods imported into the UK. If you import CBAM goods into the UK from the aluminium, cement, fertiliser, hydrogen, iron and steel sectors: you’ll have to keep records — from 1 January 2027 you may need to register — registration opens on 1 January 2028 If you import CBAM goods into the UK from…",
-      "needs_translation": true,
-      "title_zh": "Prepare for the Carbon Border Adjustment Mechanism (CBAM)",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "7f70d37c0efcdc28",
-      "related_reviews": [
-        {
-          "url": "https://gov.uk/government/collections/carbon-border-adjustment-mechanism",
-          "published_at": "2026-11-10T00:00:00Z",
-          "title_zh": "英国CBAM：2027年起保存进口记录，2028年开放注册",
-          "evidence_url": "https://www.gov.uk/government/collections/carbon-border-adjustment-mechanism"
-        },
-        {
-          "url": "https://gov.uk/government/collections/carbon-border-adjustment-mechanism",
-          "published_at": "2026-11-23T00:00:00Z",
-          "title_zh": "英国CBAM准备指南11月23日增列欧盟、EEA及瑞士原产豁免立法草案",
-          "evidence_url": "https://www.gov.uk/government/collections/carbon-border-adjustment-mechanism"
-        }
-      ]
-    },
-    {
-      "id": "e66611f883f9f7aea669",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaGpsSXdtZGU2ZWdST2ZPdE5QLWE2WTRCU0VmU1NrclFCc3doaDdKR25JVXNKZXNNRkY2UERBamhCOWR3NXowQ1pxdVZLNUNrZkUwZnNUNDlpU0NDTVpFZmt0MjA4ank2NEdzdWdQTk9Jc25ENlhoZVdEbF93RnZ0Zms2aXp4UWxwSmV2VjFBelA5Tk1TZmI2dlJxeFMwVGV5RFFZM2x1MXk2WmQ2R3ZNVjZib2ZMeWEwVENnWWZmNGIwZmNtS0wzcUtiek5XUQ?oc=5",
-      "published_at": "2026-12-16T21:12:54Z",
-      "title_original": "Buyers weigh rising prices, lean inventories, and tariff uncertainty",
-      "first_seen": "2026-12-17T00:38:20Z",
-      "last_seen": "2026-12-17T00:38:20Z",
-      "source": {
-        "id": "rss",
-        "name": "Steel Market Update",
-        "kind": "news",
-        "official": false
-      },
-      "category": "配额与关税",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-16",
-      "source_excerpt": "Buyers weigh rising prices, lean inventories, and tariff uncertainty Steel Market Update",
-      "needs_translation": true,
-      "title_zh": "Buyers weigh rising prices, lean inventories, and tariff uncertainty",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "d7bd9526f62f75c8",
-      "related_reviews": []
-    },
-    {
-      "id": "eaf3242d9337681b0c65",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTFY2MVNRcmNpNFpORF9kb3lXaGtYeVRzMk4tQ2dkeVd2TUF3dmlYVzZIekhwNTBvam84V2VjcFVJT1A2SVB0Mlp4RVlyWFpTbEtmaUUzRHZCb1QtV2hQR3htVjh5bnpwX0VMaEduQ0gxNnFEM0ZVWVFpQnc0dksxUlBpNjUycXlRNlF5SUtkTlUzVUdiWWtJVzlXRm1xSXN3LUZEQ3F0akJYZnVNQ0Y2Slpwb2xMX21GVDZV?oc=5",
-      "published_at": "2026-12-16T15:31:38Z",
-      "title_original": "A new era in EU-India steel trade: 1.6 million-tonne quota and scrap export approval",
-      "first_seen": "2026-12-17T00:38:20Z",
-      "last_seen": "2026-12-17T00:38:20Z",
-      "source": {
-        "id": "rss",
-        "name": "SteelRadar",
-        "kind": "news",
-        "official": false
-      },
-      "category": "配额与关税",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-16",
-      "source_excerpt": "A new era in EU-India steel trade: 1.6 million-tonne quota and scrap export approval SteelRadar",
-      "needs_translation": true,
-      "title_zh": "A new era in EU-India steel trade: 1.6 million-tonne quota and scrap export approval",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "210a42139958ebad",
-      "related_reviews": []
-    },
-    {
-      "id": "6834832e06dba1b2bf84",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTVRMc0lJTEJYNW1Wd25aSWdGcGhRTS11SzVfSTBLRVZMbVJoR3Y5Wng5bktMVmpaUkhmZXpGQnB1VnZwY1lzanBXbFNYb1hwM1Nrc3RjOFNsSTdUdEhDSnlQY3pLRS1IZUM1M0FqNE9XclB5RzBGSUNfM1VCLUtiSXpjM0hHQmlEZ1dWUVd5SnF3U1h6aUxLSWVQWF9xY1paWG5LNzVPTTVCWkVR?oc=5",
-      "published_at": "2026-12-16T05:56:01Z",
-      "title_original": "European Commission recognizes Albania’s domestic carbon tax under CBAM rules",
-      "first_seen": "2026-12-17T00:38:20Z",
-      "last_seen": "2026-12-17T00:38:20Z",
-      "source": {
-        "id": "rss",
-        "name": "Yieh Corp.",
-        "kind": "news",
-        "official": false
-      },
-      "category": "碳与环保",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-16",
-      "source_excerpt": "European Commission recognizes Albania’s domestic carbon tax under CBAM rules Yieh Corp.",
-      "needs_translation": true,
-      "title_zh": "European Commission recognizes Albania’s domestic carbon tax under CBAM rules",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "1631abdb2514b174",
-      "related_reviews": []
-    }
-  ],
+  "pending_count": 23,
+  "actionable_count": 0,
+  "blocked_count": 23,
+  "items": [],
   "blocked_items": [
     {
       "id": "ab7c3c870c7b95c40960",
@@ -298,36 +187,6 @@
       "retry_policy": "scheduled"
     },
     {
-      "id": "aa2c3e056f7bb5dda5bc",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBvUWdhRlp6ZjJ2R2I3b3Bta09YcHFublVXbWNRMHZ3b0J4QXIwYmp1VE01TmNtV0FHZmtuRGlzN3JGVkFQMkh0VlNYMG1Ic1U2eVFzWnJnSlplUkJidW1IYmtBZFdoSnpRQ0RSeXNTZzJ0SlJqdkEw?oc=5",
-      "published_at": "2026-12-09T19:08:00Z",
-      "title_original": "Think tank proposes steel, auto, tariff deals to end U.S.-Mexico impasse",
-      "first_seen": "2026-12-09T21:45:52Z",
-      "last_seen": "2026-12-16T17:37:36Z",
-      "source": {
-        "id": "rss",
-        "name": "Automotive News",
-        "kind": "news",
-        "official": false
-      },
-      "category": "配额与关税",
-      "importance": "中",
-      "translation_state": "pending",
-      "review_disposition": "blocked",
-      "review_note_zh": "未取得Automotive News报道正文及所述智库方案，不能确认机制或税率；墨西哥官方仅证实232谈判，尚非生效协定。",
-      "review_evidence_url": "https://www.gob.mx/presidencia/es/articulos/version-estenografica-conferencia-de-prensa-de-la-presidenta-claudia-sheinbaum-pardo-del-04-de-diciembre-de-2026",
-      "review_coverage": "原站robots限制，检索原题及变体未取得方案完整文本；墨西哥总统12月4日公开记者会记录及路透12月9日谈判报道 https://www.reuters.com/business/autos-transportation/us-mexico-meeting-g20-hinges-trade-deal-sheinbaum-says-2026-12-09/ 可交叉确认谈判仍在进行。",
-      "published_date": "2026-12-09",
-      "source_excerpt": "Think tank proposes steel, auto, tariff deals to end U.S.-Mexico impasse Automotive News",
-      "needs_translation": false,
-      "title_zh": "智库提出钢铁、汽车及关税协议建议，以打破美墨谈判僵局",
-      "review_attempted_at": "2026-12-10T08:06:56Z",
-      "evidence_fingerprint": "6e2ab87b0b5a5a76",
-      "related_reviews": [],
-      "retry_after": "2026-12-17T08:06:56.000Z",
-      "retry_policy": "scheduled"
-    },
-    {
       "id": "db3f0ab78de17277b1ec",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRkdhc3FUQ1F6RjFZTHlVdnRLUlBCOWFaTEhlby10VjNMcl9UZmFmRGV2ZHA3UXJBcE5SSmdvUm5JMk1DMWRORkV4cFRudnU3cE1uTThUNlZaN1loX1NBVmJYWWZYOVlxSV9QSmtKWjZMY0pZWWhBVHJhbXJORHlKbEZ1SW9maDNtd0M4Q1V4QXdLRWNxaHVTSlVQdDJBbVlKazhDdmFlMmRHQTZTWDhSaE96dUYwUEtqNGRXXzhHWFh0akxEUG4w?oc=5",
       "published_at": "2026-12-07T12:06:22Z",
@@ -494,18 +353,18 @@
       "importance": "中",
       "translation_state": "pending",
       "review_disposition": "blocked",
-      "review_note_zh": "12月10日到期复查：可读SMU导语仍只有AISI希望采取更强的301措施；未发现协会针对11月25日决定的完整新声明，无新增具体诉求可以核实。",
+      "review_note_zh": "SMU公开导语仅能归因确认AISI主张更强的301措施。复查原出版页及AISI公开稿未取得此次具体诉求的完整文字，关闭例行复查并保留原文待核。",
       "review_evidence_url": "https://www.steelmarketupdate.com/2026/11/25/section-301-tariff-decisions-disappoint-aisi/",
-      "review_coverage": "复查SMU公开部分、AISI新闻稿目录 https://www.steel.org/all-press-releases/ 、USTR 11月25日拟议措施与12月3日正式公告；USTR正式主条已核验，不能将其等同协会观点。",
+      "review_coverage": "复查SMU导语、AISI公开声明目录及3月立案、9月相关声明，并区分USTR 12月3日发布的拟议行动与AISI意见；未取得超出公开导语的正文或同期协会完整稿。",
       "published_date": "2026-11-25",
       "source_excerpt": "Section 301 tariff decisions disappoint AISI Steel Market Update",
       "needs_translation": false,
       "title_zh": "美国钢铁协会对301关税提案力度表示失望",
-      "review_attempted_at": "2026-12-10T08:06:56Z",
+      "review_attempted_at": "2026-12-17T08:06:58Z",
       "evidence_fingerprint": "7363450055c069e9",
       "related_reviews": [],
-      "retry_after": "2026-12-17T08:06:56.000Z",
-      "retry_policy": "scheduled"
+      "retry_after": "2026-12-24T08:06:58.000Z",
+      "retry_policy": "manual"
     },
     {
       "id": "4f8d776c1b4a6b52fca4",
@@ -524,18 +383,18 @@
       "importance": "中",
       "translation_state": "pending",
       "review_disposition": "blocked",
-      "review_note_zh": "12月10日到期复查：未找到原中文报道正文或新钢铁税令；路透12月2日报道的是汽车加税威胁而非生效决定，不将汽车50%威胁扩展至加拿大钢铁。",
+      "review_note_zh": "多轮仍未取得VanPeople原中文报道正文或能印证该条具体钢铁加税表述的一手材料。报道所涉汽车加税威胁与钢铁税令分别核对，保留原文待核。",
       "review_evidence_url": "https://www.reuters.com/legal/government/canada-taking-trumps-threat-new-tariffs-seriously-negotiator-says-2026-12-02/",
-      "review_coverage": "检索原题及白宫、USTR和联邦公报并复核路透12月2日、Global News 11月25日访谈报道；未发现可核实的新增钢铁征税法律文件。",
+      "review_coverage": "检索VanPeople原题、白宫及USTR近期公开材料，复核12月2日路透及加拿大媒体的汽车关税报道。主分支另有后续谈判报道；本条未见可用于重算加拿大钢材税费的新增决定。",
       "published_date": "2026-11-25",
       "source_excerpt": "特朗普威胁加拿大汽车钢铁加税关税或成谈判筹码 VanPeople",
       "needs_translation": false,
       "title_zh": "特朗普威胁提高加拿大汽车和钢铁关税，关税或成谈判筹码",
-      "review_attempted_at": "2026-12-10T08:06:56Z",
+      "review_attempted_at": "2026-12-17T08:06:58Z",
       "evidence_fingerprint": "f3c29a80682df76d",
       "related_reviews": [],
-      "retry_after": "2026-12-17T08:06:56.000Z",
-      "retry_policy": "scheduled"
+      "retry_after": "2026-12-24T08:06:58.000Z",
+      "retry_policy": "manual"
     },
     {
       "id": "33459cdc9ca148f0653d",
@@ -566,36 +425,6 @@
       "related_reviews": [],
       "retry_after": "2026-12-05T20:33:15.000Z",
       "retry_policy": "manual"
-    },
-    {
-      "id": "639422b18795ed6ef2c1",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zRVo5VUxjb3dvVUpJMllIQ1JTR1MxanR5aFA3enBfaTY4NElBZ2laQVAxc3l1THpIZW5QR3diSXRkRDI5SWpfMkE3ekRyRVdjTkRrd3BJYmRqRzd3RThfdkgzbk5fVE55?oc=5",
-      "published_at": "2026-11-18T03:03:00Z",
-      "title_original": "海关总署：10月中国出口钢铁板材574万吨，同比降3.9%",
-      "first_seen": "2026-11-18T15:59:14Z",
-      "last_seen": "2026-11-25T02:49:37Z",
-      "source": {
-        "id": "rss",
-        "name": "钢铁网",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "review_disposition": "blocked",
-      "review_note_zh": "12月10日到期复查：Mysteel与其他钢铁资讯转引一致，10月板材574万吨、同比降3.9%，前10月累计5620万吨、同比降7.0%；海关原始分项统计仍未取得，保留媒体转引口径。",
-      "review_evidence_url": "https://news.mysteel.com/a/26111811/A6E09BD52921F3F3.html",
-      "review_coverage": "检索海关分项出口表及Mysteel、中联钢 https://www.custeel.com/reform/view.mv?articleID=8490354&cat=&group= 等行业来源，尚未取得海关原表及分类细节。",
-      "published_date": "2026-11-18",
-      "source_excerpt": "海关总署：10月中国出口钢铁板材574万吨，同比降3.9% 钢铁网",
-      "needs_translation": false,
-      "title_zh": "海关总署：10月中国钢铁板材出口574万吨，同比下降3.9%",
-      "review_attempted_at": "2026-12-10T08:06:56Z",
-      "evidence_fingerprint": "d7e1737dd52dc8dc",
-      "related_reviews": [],
-      "retry_after": "2026-12-17T08:06:56.000Z",
-      "retry_policy": "scheduled"
     },
     {
       "id": "a0b9dcdcc0aa3c3995e9",
@@ -876,6 +705,6 @@
   ],
   "retry_items": [],
   "retry_due_count": 0,
-  "next_retry_at": "2026-12-17T08:06:56Z",
-  "work_fingerprint": "77fcb500910d7bf18e38"
+  "next_retry_at": "2026-12-17T20:29:13Z",
+  "work_fingerprint": "4f53cda18c2baa0c0354"
 }
