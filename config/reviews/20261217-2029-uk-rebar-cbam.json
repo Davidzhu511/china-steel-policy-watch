@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "translations": [
+    {
+      "url": "https://gov.uk/government/publications/trade-remedies-notices-anti-dumping-duty-on-steel-reinforcing-bars-and-rods-from-china",
+      "published_date": "2026-12-17",
+      "title_original": "Trade remedies notices: anti-dumping duty on steel reinforcing bars and rods from China",
+      "title_zh": "英国贸易救济公告汇编：中国原产混凝土用钢筋反倾销税",
+      "translated_at": "2026-12-17T20:29:39Z"
+    },
+    {
+      "url": "https://gov.uk/government/publications/illustrative-cbam-rates-and-worked-example-for-carbon-border-adjustment-mechanism-cbam",
+      "published_date": "2026-12-17",
+      "title_original": "Illustrative CBAM rates and worked example for Carbon Border Adjustment Mechanism (CBAM)",
+      "title_zh": "英国碳边境调节机制（CBAM）示例税率及计算实例",
+      "translated_at": "2026-12-17T20:29:39Z"
+    },
+    {
+      "url": "https://gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary",
+      "published_date": "2026-12-17",
+      "title_original": "Carbon border adjustment mechanism (CBAM): Policy summary",
+      "title_zh": "英国碳边境调节机制（CBAM）政策概要",
+      "translated_at": "2026-12-17T20:29:39Z"
+    }
+  ],
+  "editorial": [
+    {
+      "url": "https://gov.uk/government/publications/trade-remedies-notices-anti-dumping-duty-on-steel-reinforcing-bars-and-rods-from-china",
+      "published_date": "2026-12-17",
+      "title_zh": "英国对中国高抗疲劳钢筋续征反倾销税至2031年7月，维持18.4%和22.5%两档税率",
+      "title_en": "UK extends anti-dumping duties on Chinese high-fatigue rebar to July 2031 at unchanged rates",
+      "summary_zh": "英国到期复审ER0090由复审期间暂维持措施转为正式续期。2026/39号公告12月18日生效，取代2023/03号，自原到期日2026年7月30日起延长五年，2031年7月30日停止适用。范围为中国原产热轧变形混凝土用铁或钢筋（含轧后扭转），不含不锈钢、高速钢和硅锰钢。应力比0.2、应力范围超过150 MPa时须能承受超过450万次疲劳循环。英国税号7214200010、7228302000、7228304100、7228304900、7228306100、7228306911、7228307000、7228308900。",
+      "summary_en": "Notice 2026/39 takes effect on 18 December 2026 after ER0090 and extends duties from 30 July 2026 until cessation on 30 July 2031. Covered hot-rolled deformed rebar includes bars twisted after rolling and must withstand over 4.5 million cycles at a stress ratio of 0.2 and a stress range above 150 MPa. Stainless, high-speed and silico-manganese steels are excluded.",
+      "impact_zh": "按未计其他进口税的英国边境净价核算。Jiangyin Xicheng Steel（C060）、Jiangyin Ruihe Metal Products（C061）适用18.4%，江苏永钢（C062）、江苏联峰（C063）、张家港宏昌高线（C064）、Zhangjiagang Shatai Steel（C065）及其他出口商（C999）为22.5%。在途及新单均应与进口商核对疲劳试验报告、生产商和TAP附加码。申请列名税率须在进口时提交有效商业发票及附件1声明，由开票方负责人注明姓名、职务、日期并签署。缺发票或声明按22.5%，低税率订单应核查4.1个百分点的差额由谁承担。",
+      "impact_en": "Budget 18.4% for Jiangyin Xicheng (C060) and Jiangyin Ruihe (C061), or 22.5% for C062–C065 and C999, on the net frontier price before other import duties. Verify fatigue tests, producer and TAP code with the importer. Missing invoices or Annex 1 declarations trigger 22.5%. Check contractual allocation of the 4.1-point exposure.",
+      "evidence_url": "https://www.gov.uk/government/publications/trade-remedies-notices-anti-dumping-duty-on-steel-reinforcing-bars-and-rods-from-china/trade-remedies-notice-202639-anti-dumping-duty-on-high-fatigue-performance-steel-concrete-reinforcement-bar-rebar-originating-from-china",
+      "coverage": "核对英国2026/18号复审期间安排、2026/39号决定及ER0090复审摘要、产品定义、八个税号、表1与附件1。此次决定未列新应诉期限。",
+      "reviewed_at": "2026-12-17T20:29:39Z"
+    },
+    {
+      "url": "https://gov.uk/government/publications/illustrative-cbam-rates-and-worked-example-for-carbon-border-adjustment-mechanism-cbam",
+      "published_date": "2026-12-17",
+      "title_zh": "英国撤下CBAM示例税率，更新后的算例以水泥为例",
+      "title_en": "UK removes illustrative CBAM rates and updates cement example",
+      "summary_zh": "英国税务海关总署12月17日移除10月版示例税率，保留水泥行业计算演示。另行公布的2027年1月1日至3月31日钢铁正式税率为每吨二氧化碳当量10.33英镑。",
+      "summary_en": "HMRC removed the illustrative rates on 17 December and retained a cement calculation. The separate official steel rate for January–March 2027 is £10.33/tCO₂e.",
+      "impact_zh": "检查输英钢材报价表，替换旧示例参数，按适用的隐含排放量估算税额。不要直接按钢材吨重乘税率，也不要套用水泥算例。",
+      "impact_en": "Replace illustrative inputs in UK steel quotes. Apply the rate to chargeable embedded emissions, not steel tonnage, and avoid using cement assumptions.",
+      "evidence_url": "https://www.gov.uk/government/publications/illustrative-cbam-rates-and-worked-example-for-carbon-border-adjustment-mechanism-cbam/carbon-border-adjustment-mechanism-cbam-illustrative-cbam-rates-and-worked-example",
+      "coverage": "核对HMRC更新日志、算例行业及正式税率表 https://www.gov.uk/guidance/rates-for-the-carbon-border-adjustment-mechanism-cbam",
+      "reviewed_at": "2026-12-17T20:29:39Z"
+    }
+  ],
+  "triage": [
+    {
+      "url": "https://gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary",
+      "published_date": "2026-12-17",
+      "decision": "duplicate",
+      "duplicate_of": "https://gov.uk/guidance/rates-for-the-carbon-border-adjustment-mechanism-cbam",
+      "evidence_url": "https://www.gov.uk/guidance/rates-for-the-carbon-border-adjustment-mechanism-cbam",
+      "reason_zh": "12月17日政策概要更新仅同步首季正式税率，已由当日HMRC税率主条覆盖。摘录中的欧洲原产货物豁免草案属11月23日更新。",
+      "coverage": "核对政策概要更新日志及HMRC正式税率表，区分12月15日抵扣说明与17日税率更新。",
+      "attempted_at": "2026-12-17T20:29:39Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qMTZmZnpzQllqVU5ibjZueUl5VVMtbDBuLW5FZzJWTU1WRWg5V2xsQW9LbHVXcGwtUlFxNlJrb3JLTVFEakJzZEF3dnJKaXM3ZjB4VHpuMVhaQ3c?oc=5",
+      "published_date": "2026-12-03",
+      "decision": "blocked",
+      "reason_zh": "12月17日复查仍未找到可归属于12月3日风闻版本的正文，无法确认有无新增业务信息。",
+      "coverage": "尝试原RSS入口、精确标题和风闻站内域名检索，仅有队列标题可用，其他CBAM综述不能代替原文。",
+      "evidence_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qMTZmZnpzQllqVU5ibjZueUl5VVMtbDBuLW5FZzJWTU1WRWg5V2xsQW9LbHVXcGwtUlFxNlJrb3JLTVFEakJzZEF3dnJKaXM3ZjB4VHpuMVhaQ3c?oc=5",
+      "retry_policy": "scheduled",
+      "retry_after": "2026-12-24T20:30:00Z",
+      "attempted_at": "2026-12-17T20:29:39Z"
+    }
+  ],
+  "created_at": "2026-12-17T20:29:39Z"
+}
