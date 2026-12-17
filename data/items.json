@@ -1332,6 +1332,12 @@
       "evidence_url": "https://www.gov.uk/guidance/rates-for-the-carbon-border-adjustment-mechanism-cbam",
       "review_method": "source_checked",
       "reviewed_at": "2026-12-17T15:14:35Z",
+      "related_sources": [
+        {
+          "name": "GOV.UK / 英国政府",
+          "url": "https://gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary"
+        }
+      ],
       "source_translation": {
         "title_zh": "英国碳边境调节机制（CBAM）税率",
         "translated_at": "2026-12-17T15:14:35Z",
@@ -11675,13 +11681,13 @@
     },
     {
       "id": "3678913c561cec666f28",
-      "title_zh": "Illustrative CBAM rates and worked example for Carbon Border Adjustment Mechanism (CBAM)",
-      "title_en": "Illustrative CBAM rates and worked example for Carbon Border Adjustment Mechanism (CBAM)",
+      "title_zh": "英国撤下CBAM示例税率，更新后的算例以水泥为例",
+      "title_en": "UK removes illustrative CBAM rates and updates cement example",
       "title_original": "Illustrative CBAM rates and worked example for Carbon Border Adjustment Mechanism (CBAM)",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "英国税务海关总署12月17日移除10月版示例税率，保留水泥行业计算演示。另行公布的2027年1月1日至3月31日钢铁正式税率为每吨二氧化碳当量10.33英镑。",
+      "summary_en": "HMRC removed the illustrative rates on 17 December and retained a cement calculation. The separate official steel rate for January–March 2027 is £10.33/tCO₂e.",
+      "impact_zh": "检查输英钢材报价表，替换旧示例参数，按适用的隐含排放量估算税额。不要直接按钢材吨重乘税率，也不要套用水泥算例。",
+      "impact_en": "Replace illustrative inputs in UK steel quotes. Apply the rate to chargeable embedded emissions, not steel tonnage, and avoid using cement assumptions.",
       "url": "https://gov.uk/government/publications/illustrative-cbam-rates-and-worked-example-for-carbon-border-adjustment-mechanism-cbam",
       "published_at": "2026-12-17T00:00:00Z",
       "source_published_date": "2026-12-17",
@@ -11703,7 +11709,7 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-10-17T09:43:35Z",
       "last_seen": "2026-12-17T18:05:43Z",
       "source_excerpt": "Find out how sector-level CBAM rates are calculated under the CBAM rate methodology using a worked example. The UK Carbon Border Adjustment Mechanism ( CBAM ) is designed to address the risk of carbon leakage as the UK decarbonises its economy. It does this by applying a carbon price to imported goods in covered sectors that reflects the carbon price faced by comparable domestic production. Unlike most taxes, CBAM does not have a single headline rate set out in primary legislation. Instead, the rate is determined using a methodology that combines recent carbon pricing data, sector-level emissions information and the extent to which domestic producers continue to receive free allowances under the UK Emissions Trading Scheme. This methodology is set out in law, via the Finance Act 2026. The purpose of this note is to explain how sector-level CBAM rates are calculated under the CBAM rate methodology. It is intended as a transparency tool to help businesses understand how UK CBAM rates ar…",
@@ -11712,7 +11718,27 @@
         "govuk:title": "54e61fdfede4a85c6769f9302f903a7e87d0a7c2d083e79e7e3cf00a0f15cdaf",
         "govuk:excerpt": "4610099f9e17b17d8ee4f9bf83e8ee6eca91ec1e9b7b03323de0beae5ebd7f1e"
       },
-      "source_revision_checked_at": "2026-12-17T18:05:43Z"
+      "source_revision_checked_at": "2026-12-17T18:05:43Z",
+      "coverage": "核对HMRC更新日志、算例行业及正式税率表 https://www.gov.uk/guidance/rates-for-the-carbon-border-adjustment-mechanism-cbam",
+      "evidence_url": "https://www.gov.uk/government/publications/illustrative-cbam-rates-and-worked-example-for-carbon-border-adjustment-mechanism-cbam/carbon-border-adjustment-mechanism-cbam-illustrative-cbam-rates-and-worked-example",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-17T20:29:39Z",
+      "related_sources": [
+        {
+          "name": "Yieh Corp.",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMTVrQ1QtckstWXlhTGR0cE5RUmpTc2l4NDlJeFMzUGc3WVV1MDVsVGxQRFl6UkJmdHJZcUMzSDhNYVpDd2RXZXRyUXE5NDE3MVBvaGsyeXBZOXMyMnBCNm1OWlJqNUFTeHNCTnJkQU1LaWp4bG90WDZyWlRDRzBYcTlvUThLOUJFM3RfaGtvRV9uaTZZYTE2dUdaSEI3NzBrX3AyYg?oc=5"
+        },
+        {
+          "name": "BusinessGreen",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONTc4cG9OZzg2U3BkNXhlM3RIbzRIN1gwOUg5dlV1M2U3R29UVFd5U2lrTTY3SllFaEpvVVdEOGgxV0cyZ0dSMFpkWDctQzRhWE5KS003OW5NWlNjZ3E3SzdBalNhWFVKSndWZUN3RF9kSmZuXzctTUtnZ3JibUdZbUpyalhOUlBITWtSTlR0NFl0bV9TNnQ0N25iWDQyYmxMblZB?oc=5"
+        }
+      ],
+      "source_translation": {
+        "title_zh": "英国碳边境调节机制（CBAM）示例税率及计算实例",
+        "translated_at": "2026-12-17T20:29:39Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "836a42fee2c293533eec",
@@ -11751,17 +11777,28 @@
       "source_observation": {
         "govuk:title": "5f79685c0c1220193c02c5a470a99169b42f9beb0c7d22288664309be9df0c2b",
         "govuk:excerpt": "51af2d7ee30c9dbd06283cc9208ee2cc91b72b7fec16d6b9de0baa6bab02a4d9"
+      },
+      "review_disposition": "duplicate",
+      "review_note_zh": "12月17日政策概要更新仅同步首季正式税率，已由当日HMRC税率主条覆盖。摘录中的欧洲原产货物豁免草案属11月23日更新。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-17T20:29:39Z",
+      "duplicate_of": "https://gov.uk/guidance/rates-for-the-carbon-border-adjustment-mechanism-cbam",
+      "source_translation": {
+        "title_zh": "英国碳边境调节机制（CBAM）政策概要",
+        "translated_at": "2026-12-17T20:29:39Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
       "id": "e777e2eb43c5817759d9",
-      "title_zh": "Trade remedies notices: anti-dumping duty on steel reinforcing bars and rods from China",
-      "title_en": "Trade remedies notices: anti-dumping duty on steel reinforcing bars and rods from China",
+      "title_zh": "英国对中国高抗疲劳钢筋续征反倾销税至2031年7月，维持18.4%和22.5%两档税率",
+      "title_en": "UK extends anti-dumping duties on Chinese high-fatigue rebar to July 2031 at unchanged rates",
       "title_original": "Trade remedies notices: anti-dumping duty on steel reinforcing bars and rods from China",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "英国到期复审ER0090由复审期间暂维持措施转为正式续期。2026/39号公告12月18日生效，取代2023/03号，自原到期日2026年7月30日起延长五年，2031年7月30日停止适用。范围为中国原产热轧变形混凝土用铁或钢筋（含轧后扭转），不含不锈钢、高速钢和硅锰钢。应力比0.2、应力范围超过150 MPa时须能承受超过450万次疲劳循环。英国税号7214200010、7228302000、7228304100、7228304900、7228306100、7228306911、7228307000、7228308900。",
+      "summary_en": "Notice 2026/39 takes effect on 18 December 2026 after ER0090 and extends duties from 30 July 2026 until cessation on 30 July 2031. Covered hot-rolled deformed rebar includes bars twisted after rolling and must withstand over 4.5 million cycles at a stress ratio of 0.2 and a stress range above 150 MPa. Stainless, high-speed and silico-manganese steels are excluded.",
+      "impact_zh": "按未计其他进口税的英国边境净价核算。Jiangyin Xicheng Steel（C060）、Jiangyin Ruihe Metal Products（C061）适用18.4%，江苏永钢（C062）、江苏联峰（C063）、张家港宏昌高线（C064）、Zhangjiagang Shatai Steel（C065）及其他出口商（C999）为22.5%。在途及新单均应与进口商核对疲劳试验报告、生产商和TAP附加码。申请列名税率须在进口时提交有效商业发票及附件1声明，由开票方负责人注明姓名、职务、日期并签署。缺发票或声明按22.5%，低税率订单应核查4.1个百分点的差额由谁承担。",
+      "impact_en": "Budget 18.4% for Jiangyin Xicheng (C060) and Jiangyin Ruihe (C061), or 22.5% for C062–C065 and C999, on the net frontier price before other import duties. Verify fatigue tests, producer and TAP code with the importer. Missing invoices or Annex 1 declarations trigger 22.5%. Check contractual allocation of the 4.1-point exposure.",
       "url": "https://gov.uk/government/publications/trade-remedies-notices-anti-dumping-duty-on-steel-reinforcing-bars-and-rods-from-china",
       "published_at": "2026-12-17T00:00:00Z",
       "source_published_date": "2026-12-17",
@@ -11783,7 +11820,7 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-17T18:05:43Z",
       "last_seen": "2026-12-17T18:05:43Z",
       "source_excerpt": "Trade remedies notices published by the Secretary of State relating to the anti-dumping duty on steel reinforcing bars and rods from China. This page brings together public notices published by the Secretary of State for Business, Innovation, Science and Trade (BIST) in relation to the anti-dumping measure on imports of high fatigue performance steel concrete reinforcement bar (rebar) originating from China. Further public notices will be added as appropriate. A transition review of the anti-dumping duty was initiated on 29 April 2021 under Trade Remedies Authority (TRA) case TD0010 . A transition review of the anti-dumping duty was initiated on 29 April 2021 under Trade Remedies Authority (TRA) case TD0010 . 'Trade remedies notice 2026/39: anti-dumping duty on high fatigue performance steel concrete reinforcement bar (rebar) originating from China' added to page. 'Trade remedies notice 2026/18: anti-dumping duty on high fatigue performance steel concrete reinforcement bar (rebar) ori…",
@@ -11796,6 +11833,16 @@
       "priority_signal": {
         "zh": "贸易救济程序 · 待核对",
         "en": "Trade-remedy procedure · review needed"
+      },
+      "coverage": "核对英国2026/18号复审期间安排、2026/39号决定及ER0090复审摘要、产品定义、八个税号、表1与附件1。此次决定未列新应诉期限。",
+      "evidence_url": "https://www.gov.uk/government/publications/trade-remedies-notices-anti-dumping-duty-on-steel-reinforcing-bars-and-rods-from-china/trade-remedies-notice-202639-anti-dumping-duty-on-high-fatigue-performance-steel-concrete-reinforcement-bar-rebar-originating-from-china",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-17T20:29:39Z",
+      "source_translation": {
+        "title_zh": "英国贸易救济公告汇编：中国原产混凝土用钢筋反倾销税",
+        "translated_at": "2026-12-17T20:29:39Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
@@ -24322,13 +24369,13 @@
       "last_seen": "2026-12-05T15:57:04Z",
       "source_excerpt": "从钢铁到制造业：欧盟碳关税规则正在改变中国企业的出口竞争逻辑 风闻",
       "review_disposition": "blocked",
-      "review_note_zh": "12月10日到期复查：仍未取得与该12月3日版本标题、发布来源一致的风闻正文或可核实的文章摘录。搜索所得其他新闻、论文及CBAM政策说明不能替代该文，不能确定是否包含新的可执行业务信息，维持待核验。",
+      "review_note_zh": "12月17日复查仍未找到可归属于12月3日风闻版本的正文，无法确认有无新增业务信息。",
       "review_note_en": "",
-      "review_attempted_at": "2026-12-10T20:29:13Z",
-      "retry_after": "2026-12-17T20:29:13.000Z",
+      "review_attempted_at": "2026-12-17T20:29:39Z",
+      "retry_after": "2026-12-24T20:30:00Z",
       "retry_policy": "scheduled",
       "review_evidence_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qMTZmZnpzQllqVU5ibjZueUl5VVMtbDBuLW5FZzJWTU1WRWg5V2xsQW9LbHVXcGwtUlFxNlJrb3JLTVFEakJzZEF3dnJKaXM3ZjB4VHpuMVhaQ3c?oc=5",
-      "review_coverage": "尝试队列原RSS链接、精确完整标题、标题关键短语、风闻/观察者网域名限定与两套公开检索；原RSS链接不可访问，检索未定位同题正文。已查到的其他一般性评论及官方政策信息不作为该文证据。保留12月3日版本身份，不合并12月1日同URL版本。"
+      "review_coverage": "尝试原RSS入口、精确标题和风闻站内域名检索，仅有队列标题可用，其他CBAM综述不能代替原文。"
     },
     {
       "id": "8b04cea176a6c4a1dfc9",

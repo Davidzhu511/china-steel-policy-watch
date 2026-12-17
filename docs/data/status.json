@@ -4,19 +4,19 @@
   "model": "gpt-4.1-mini",
   "translation_available": false,
   "analysis_status": "unconfigured",
-  "active_items": 586,
-  "archived_items": 301,
-  "verified_items": 560,
-  "pending_analysis": 26,
-  "pending_translation": 3,
+  "active_items": 585,
+  "archived_items": 302,
+  "verified_items": 562,
+  "pending_analysis": 23,
+  "pending_translation": 0,
   "blocked_items": 23,
-  "actionable_count": 3,
+  "actionable_count": 0,
   "blocked_count": 23,
   "retry_due_count": 0,
-  "next_retry_at": "2026-12-17T20:29:13Z",
-  "pending_machine_translation": 3,
-  "chinese_title_coverage": 99.5,
-  "oldest_actionable_hours": 3560.6,
+  "next_retry_at": "2026-12-18T08:07:16Z",
+  "pending_machine_translation": 0,
+  "chinese_title_coverage": 100.0,
+  "oldest_actionable_hours": 0,
   "offline_translation": {
     "status": "unavailable",
     "translated": 0,
@@ -121,5 +121,6 @@
     "https://news.google.com/rss/search?q=%28Shougang%20OR%20Baowu%20OR%20Baosteel%20OR%20Ansteel%20OR%20HBIS%20OR%20Tsingshan%29%20steel%20when%3A7d&hl=en-GB&gl=GB&ceid=GB%3Aen: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28Shougang%20OR%20Baowu%20OR%20Baos",
     "https://news.google.com/rss/search?q=%28钢铁%20OR%20首钢%20OR%20宝武%29%20%28出口%20OR%20关税%20OR%20反倾销%20OR%20CBAM%29%20when%3A7d&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28%E9%92%A2%E9%93%81%20OR%20%E9%A6%"
   ],
-  "translation_updated_at": "2026-12-17T18:07:31Z"
+  "translation_updated_at": "2026-12-17T18:07:31Z",
+  "editorial_updated_at": "2026-12-17T20:30:54Z"
 }
