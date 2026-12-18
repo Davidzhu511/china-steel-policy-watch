@@ -1,10 +1,138 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T17:54:39Z",
-  "pending_count": 27,
-  "actionable_count": 0,
+  "generated_at": "2026-12-18T22:28:33Z",
+  "pending_count": 32,
+  "actionable_count": 5,
   "blocked_count": 27,
-  "items": [],
+  "items": [
+    {
+      "id": "598961e592b201be81d0",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc19wbDczeVNMeFRBWjBkQmRSMlNsNDRNN0tnTVVEWmdaeDlIcWVrVjVCcHJZV1N4bzhNVkoweG8zcnNMMlMyWlNPVUloR0gxTmROVHhyNk9KTU1pZzdZVDV3SWFaV1ZzeFo5T1FGTkpUVTVfMGFleVZnQUdJaVdTTG5RVGZXeEg5RHRZVUpiQURab1BUTTZOSDE0X09iOUd1X05HbkIzZTJRU2hEVmF3bTd6TUVHSXU3VEJQdWNldw?oc=5",
+      "published_at": "2026-12-18T18:37:16Z",
+      "title_original": "Canada slaps tariff on some imports containing Russian steel, aluminum",
+      "first_seen": "2026-12-18T22:28:33Z",
+      "last_seen": "2026-12-18T22:28:33Z",
+      "source": {
+        "id": "rss",
+        "name": "Reuters",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-18",
+      "source_excerpt": "Canada slaps tariff on some imports containing Russian steel, aluminum Reuters",
+      "needs_translation": true,
+      "title_zh": "Canada slaps tariff on some imports containing Russian steel, aluminum",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "841c0815b6898305",
+      "related_reviews": []
+    },
+    {
+      "id": "ca0ce876683a4cd51099",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNGpBX1JJZThVdEhhbkhHdVVoRk4wb0ZjMzFTS3ItQzBqNmZTTmN0ZnFHQW03WEdkLVlaMk9wbTU5dVV1QlcwOUFKempUUWVaYWp3SFFpa3pvMmN3cjJUVElzQ3Rfa05qM0xOdXMwdHQzQV9qTUViLTJBYjcxOWpuUWhUMG1FWnV1Mmk0UDB6MENDU0JidC1rNUxhaFdjN0ZuVVdlOFZuTlFuYVB1Rmx0RnhJLWl0Y0tnS3hpNnp3?oc=5",
+      "published_at": "2026-12-18T15:39:10Z",
+      "title_original": "EU updates country-by-country allocation of its 18.3 million tonne steel import quota",
+      "first_seen": "2026-12-18T22:28:33Z",
+      "last_seen": "2026-12-18T22:28:33Z",
+      "source": {
+        "id": "rss",
+        "name": "SteelRadar",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-18",
+      "source_excerpt": "EU updates country-by-country allocation of its 18.3 million tonne steel import quota SteelRadar",
+      "needs_translation": true,
+      "title_zh": "EU updates country-by-country allocation of its 18.3 million tonne steel import quota",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "394dc4210f26a28b",
+      "related_reviews": []
+    },
+    {
+      "id": "3cad6bf125820bf1707c",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVnhad0xVZVRXVWRZcFJmbGw1ajdHQmROWmhfaTZzRFFKdzNyR0tMX1M5ZTB4dkcyaTROdXZleGJNOU51ODJEam83NEVwbVBFSld1SW5CTDhuRFhCMjRmZ3lkRFM0b3h5dWppaHUxMWlSTlFvNk1PYzRTN01ramlEd2VYeXYxSmhkX1JDS1pBMXktMTMyV3RSQ2dHWmtjNy1fa1ZZOGZwMA?oc=5",
+      "published_at": "2026-12-18T12:52:13Z",
+      "title_original": "欧英钢铁关税谈判：有望于2026年底前达成协议 - 新闻和统计",
+      "first_seen": "2026-12-18T22:28:33Z",
+      "last_seen": "2026-12-18T22:28:33Z",
+      "source": {
+        "id": "rss",
+        "name": "IndexBox",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-18",
+      "source_excerpt": "欧英钢铁关税谈判：有望于2026年底前达成协议 - 新闻和统计 IndexBox",
+      "needs_translation": false,
+      "title_zh": "欧英钢铁关税谈判：有望于2026年底前达成协议 - 新闻和统计",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "5e070f635279ce93",
+      "related_reviews": []
+    },
+    {
+      "id": "f541061ad1c26bc1f864",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JbWRRMkpYVTU4YXhLaWJ6bml3bE9DTVZwclVxa3BKRGlpOVByVGNjbHhKaUkyYWdwUkY0aG05NHJ0Rl9XNEdBTlZtaTRPSjN1aDUxUDlpclZjZVpwMFpNOEtOZzc?oc=5",
+      "published_at": "2026-12-18T09:43:03Z",
+      "title_original": "UK announces initial CBAM rates",
+      "first_seen": "2026-12-18T22:28:33Z",
+      "last_seen": "2026-12-18T22:28:33Z",
+      "source": {
+        "id": "rss",
+        "name": "EUROMETAL",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-18",
+      "source_excerpt": "UK announces initial CBAM rates EUROMETAL",
+      "needs_translation": true,
+      "title_zh": "UK announces initial CBAM rates",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "713d413f4688e549",
+      "related_reviews": []
+    },
+    {
+      "id": "6ec32a4fbfff24f7f0a9",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWlRNVC1hMVg0UmhxTW5ydTB0SXVEMkVaazQ5bktONnZQdHBYeXY0bHBHUTdqWlVkQWNKR1hPMUpfcUxDdE9DOUhaNmU3d28xbFRLOWhhS0ZUdExMenczQk1OSzl3UWVEWG1Na1I2SGVLNkNXVWdBMHFCdVlmcFdwaXlraEhFR0k?oc=5",
+      "published_at": "2026-12-17T05:56:44Z",
+      "title_original": "打脸“印度制造”！4月钢铁数据曝光：狂买中国货，净进口20万吨",
+      "first_seen": "2026-12-12T22:45:40Z",
+      "last_seen": "2026-12-18T22:28:33Z",
+      "source": {
+        "id": "rss",
+        "name": "华人头条",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-17",
+      "source_excerpt": "打脸“印度制造”！4月钢铁数据曝光：狂买中国货，净进口20万吨 华人头条",
+      "needs_translation": false,
+      "title_zh": "打脸“印度制造”！4月钢铁数据曝光：狂买中国货，净进口20万吨",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "6a89af1055ceee36",
+      "related_reviews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWlRNVC1hMVg0UmhxTW5ydTB0SXVEMkVaazQ5bktONnZQdHBYeXY0bHBHUTdqWlVkQWNKR1hPMUpfcUxDdE9DOUhaNmU3d28xbFRLOWhhS0ZUdExMenczQk1OSzl3UWVEWG1Na1I2SGVLNkNXVWdBMHFCdVlmcFdwaXlraEhFR0k?oc=5",
+          "published_at": "2026-05-27T00:00:00Z",
+          "title_zh": "印度4月成品钢净进口21万吨为5月旧数据，4—10月中国仍为主要进口来源",
+          "evidence_url": "https://steel.gov.in/sites/default/files/2026-05/Monthly%20Economic%20Report%20for%20the%20month%20of%20April%2C%202026.pdf#page=2"
+        }
+      ]
+    }
+  ],
   "blocked_items": [
     {
       "id": "568599b787dc3d837d40",
@@ -12,7 +140,7 @@
       "published_at": "2026-12-17T23:00:00Z",
       "title_original": "Commission Implementing Regulation (EU) 2026/2819 of 17 December 2026 on the distribution of tariff quotas opened under Regulation (EU) 2026/1384 of the European Parliament and of the Council addressing the negative trade-related effects of global overcapacity on the Union steel market and amending Regulation (EU) 2020/2170, amending Commission Implementing Regulation (EU) 2026/1930 and repealing Commission Implementing Regulation (EU) 2026/1457",
       "first_seen": "2026-12-18T13:26:17Z",
-      "last_seen": "2026-12-18T17:54:39Z",
+      "last_seen": "2026-12-18T22:28:33Z",
       "source": {
         "id": "eurlex",
         "name": "EUR-Lex / 欧盟官方公报",
@@ -55,7 +183,7 @@
       "published_at": "2026-12-17T23:00:00Z",
       "title_original": "Commission Notice to importers and national customs authorities concerning imports of EU-originating steel products under Regulation (EU) 2026/1384 (the Steel Regulation) into the EU",
       "first_seen": "2026-12-18T13:26:17Z",
-      "last_seen": "2026-12-18T17:54:39Z",
+      "last_seen": "2026-12-18T22:28:33Z",
       "source": {
         "id": "eurlex",
         "name": "EUR-Lex / 欧盟官方公报",
@@ -85,7 +213,7 @@
       "published_at": "2026-12-18T07:59:22Z",
       "title_original": "一周钢铁业要闻回顾（2026.12.18）",
       "first_seen": "2026-12-18T17:54:39Z",
-      "last_seen": "2026-12-18T17:54:39Z",
+      "last_seen": "2026-12-18T22:28:33Z",
       "source": {
         "id": "rss",
         "name": "中国煤炭资源网",
@@ -128,7 +256,7 @@
       "published_at": "2026-12-18T09:49:59Z",
       "title_original": "Stainless Steel: EU Extends Anti-Dumping Duties Despite Contradictions",
       "first_seen": "2026-12-18T13:26:17Z",
-      "last_seen": "2026-12-18T17:54:39Z",
+      "last_seen": "2026-12-18T22:28:33Z",
       "source": {
         "id": "rss",
         "name": "Steel and Stainless Steel News",
@@ -859,5 +987,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-12-20T08:07:48Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "work_fingerprint": "3595c483e16c80676974"
 }
