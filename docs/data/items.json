@@ -1336,6 +1336,10 @@
         {
           "name": "GOV.UK / 英国政府",
           "url": "https://gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary"
+        },
+        {
+          "name": "Quantum Commodity Intelligence",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYlk4X2VCMlVhOFk5bjNUTFFON0ZyVTg0Sjh3T2t6aVpkSDVSYkZaUjRCSnNybVBXZEFEMk9XTGZHeVY5YVBsOC14djVwb1dnOUwxamRHVjgxZ1JadmNISVB3Si1kaFg0dG5TUk5hQU9WQ2NOQ25ubnhBaG9ZbmxWalliUXZ6LUp4T1NYYU9xekJYWngwQkJQMkoxTkl3LU0?oc=5"
         }
       ],
       "source_translation": {
@@ -7450,6 +7454,51 @@
       }
     },
     {
+      "id": "ed25388e25afd1f176b4",
+      "title_zh": "美国对土耳其焊接不锈钢管线管及压力管反补贴初裁，12月17日起保证金6.42%",
+      "title_en": "US sets 6.42% preliminary subsidy deposits on Turkish welded stainless line and pressure pipe",
+      "title_original": "US imposes preliminary countervailing duty on stainless steel pipes from Türkiye",
+      "summary_zh": "美国商务部C-489-859案由8月10日立案进入肯定性初裁，调查期为2025年全年。12月15日宣布结果，17日刊登2026-25728号公告。对当日起进口报关或从保税仓提取消费的涉案货物暂停清算，单独调查企业Cimtas Boru及其他企业现金保证金率均为6.42%。范围涵盖任意直径的圆形奥氏体不锈钢焊接管线管和压力管，包括ASTM A312、A358、A409、A778和API 5LC等。排除壁厚小于1.65毫米的焊接不锈钢管、A554机械管、A249或A688等锅炉及换热等用管、A269或A270专用管及相当标准产品，附件另排除印度原有不锈钢焊接压力管双反令覆盖产品。参考HTSUS 7305.31.6010、7306.11.0010、7306.11.0050及7306.40项下5005、5040、5062、5064、5085、5042、5044、5080、5090，文字范围优先。听证请求须在刊登后30天内提出，书面意见通常于最后一份核查报告出具后7天内提交，反驳期为意见截止后5天。终裁与反倾销案同步，若无延期预计最迟2027年4月26日。",
+      "summary_en": "Commerce announced an affirmative preliminary finding on 15 December in C-489-859 covering calendar 2025. From 17 December, US consumption entries and warehouse withdrawals of covered Turkish pipe face suspended liquidation and 6.42% deposits for Cimtas Boru and all others. Circular welded austenitic line and pressure pipe of any diameter is covered, subject to Appendix I exclusions including walls below 1.65 mm and specified mechanical, boiler, heat-exchanger and special tubing. Hearing requests are due within 30 days of publication. Briefs are due seven days after the last verification report, rebuttals five days after the brief deadline. The aligned AD/CVD final is expected by 26 April 2027 unless postponed.",
+      "impact_zh": "请美国进口商复核12月17日起报关及提仓记录，对照材质、壁厚、用途、标准和生产商核算保证金，确认合同垫资责任。壁厚恰为1.65毫米的产品须继续核对其他排除条件。比较印度货源时另查对应企业保证金率，中国货源另查适用税令。",
+      "impact_en": "Have the US importer audit entries from 17 December and check specifications, mill, exclusions and contractual funding of deposits. A 1.65 mm wall needs further scope checks. Review Indian company rates and Chinese orders independently.",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd0dfRWFYMTVXdjlYUktzRXBhVVpwbm9jalRaeVAxc3BLR3Bid1gydlVDQUtVWU9EeEIzVzFSb0ZPbWFjZnVJUnF4ZGRZZVdTcFUyMHBZbHpQQkg4T1BBeHczVDN0S0NHdEkwUUZkSFE4YlJmU29fcktDYUJTX3hkR1ZzRkw5eUt4QzBrZ2Uxel9QdHF1ZVlIVEkwci1kaFcyU3FUNEhHUGp6ZzNF0gGyAUFVX3lxTE5fRHk3eXZwYV9INGxCREF6dHpkdlNmQ2U1QjBCc2J6Zmxxd2hiMkI2dy1QZFhxQ2JuQ2hkanp0LWRUb0ZGOXRLTmtRczRsX1hHREtPaDA5QTQzYUkwajNpYy1faGpXdE9HbjFmSTBCSXRESDdSWnNrVGlkcVhNZWFwZDNYQ3RZWDBQUGZpVmZNZURzSTUzd3QxLW4wZWRwWFREUnl4WG5xdFdIQWJxWFFzM0E?oc=5",
+      "published_at": "2026-12-17T13:37:01Z",
+      "source_published_date": "2026-12-17",
+      "source": {
+        "id": "rss",
+        "name": "GMK Center",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "贸易救济",
+      "status": "美国商务部初裁公告及附件核验",
+      "importance": "高",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-12-17T22:32:37Z",
+      "last_seen": "2026-12-17T22:32:37Z",
+      "source_excerpt": "US imposes preliminary countervailing duty on stainless steel pipes from Türkiye GMK Center",
+      "evidence_url": "https://public-inspection.federalregister.gov/2026-25728.pdf",
+      "coverage": "核读商务部公告正文和附件I、II及联邦公报12月17日刊本 https://www.govinfo.gov/content/pkg/FR-2026-12-17/pdf/FR-2026-12-17.pdf#page=63 。对照商务部12月15日发布的两国税率表 https://www.trade.gov/preliminary-affirmative-determinations-countervailing-duty-investigations-welded-stainless-line-and 和GMK原稿，区分宣布、刊登与保证金起算日期。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-18T08:04:31Z",
+      "source_translation": {
+        "title_zh": "美国对土耳其焊接不锈钢管线管及压力管作出反补贴肯定性初裁",
+        "translated_at": "2026-12-18T08:04:31Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
       "id": "3eeb8383adcd33f067a6",
       "title_zh": "欧盟CBAM申报细则征询12月17日截止，未核实排放用于季度持证仍待立法",
       "title_en": "EU CBAM declaration feedback closes on 17 December while 2027 holding flexibility awaits adoption",
@@ -7705,6 +7754,14 @@
         {
           "name": "매일경제",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMU0ZzLTlVc3h1b3N0ZWhFRlktdWpmR2o0dkFaTkg3b0xLcFlvc0o5YmtLcmNFaEYwS3hPRXBYamdaV3MzbEZsdFdjbFR5dnF5Wkxj?oc=5"
+        },
+        {
+          "name": "매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DRW84Zm1hS0xKdkVOUXk1aFFUY2pBelhtSUVxZDFHa2xWajhqQVRSWlluVWZVdG5EV1doa3VEMEhmcnhuNXAta0ZwNkUtb0E?oc=5"
+        },
+        {
+          "name": "SteelRadar",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeWtQeW9vdkFoX3ZQeFRETm9Kb2VFbXE0TW1CN2NlRmhJbHRvYnlPTVl6a3JYWVlydXBzdEE2VVZ2UEZteTF5TnVPRm4tQ05xT0xic1p1c0U3SHNrdGJXRlhWOFlOTW44aWZleDA4OWUySHIxYnNTY1g5Smd2S1RQY0tmYjJjQ19Rb2dhUmJHLTF1YTFQZ2NRSXptcy1tSHEtTnoyNnhrLVN3bDFFMmk1a1Npb3RIUQ?oc=5"
         }
       ],
       "source_translation": {
@@ -18051,42 +18108,18 @@
       "translation_state": "pending",
       "first_seen": "2026-12-17T22:32:37Z",
       "last_seen": "2026-12-17T22:32:37Z",
-      "source_excerpt": "UK releases CBAM rates for first quarter of 2027 Quantum Commodity Intelligence"
-    },
-    {
-      "id": "ed25388e25afd1f176b4",
-      "title_zh": "US imposes preliminary countervailing duty on stainless steel pipes from Türkiye",
-      "title_en": "US imposes preliminary countervailing duty on stainless steel pipes from Türkiye",
-      "title_original": "US imposes preliminary countervailing duty on stainless steel pipes from Türkiye",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd0dfRWFYMTVXdjlYUktzRXBhVVpwbm9jalRaeVAxc3BLR3Bid1gydlVDQUtVWU9EeEIzVzFSb0ZPbWFjZnVJUnF4ZGRZZVdTcFUyMHBZbHpQQkg4T1BBeHczVDN0S0NHdEkwUUZkSFE4YlJmU29fcktDYUJTX3hkR1ZzRkw5eUt4QzBrZ2Uxel9QdHF1ZVlIVEkwci1kaFcyU3FUNEhHUGp6ZzNF0gGyAUFVX3lxTE5fRHk3eXZwYV9INGxCREF6dHpkdlNmQ2U1QjBCc2J6Zmxxd2hiMkI2dy1QZFhxQ2JuQ2hkanp0LWRUb0ZGOXRLTmtRczRsX1hHREtPaDA5QTQzYUkwajNpYy1faGpXdE9HbjFmSTBCSXRESDdSWnNrVGlkcVhNZWFwZDNYQ3RZWDBQUGZpVmZNZURzSTUzd3QxLW4wZWRwWFREUnl4WG5xdFdIQWJxWFFzM0E?oc=5",
-      "published_at": "2026-12-17T13:37:01Z",
-      "source_published_date": "2026-12-17",
-      "source": {
-        "id": "rss",
-        "name": "GMK Center",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "贸易救济",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-17T22:32:37Z",
-      "last_seen": "2026-12-17T22:32:37Z",
-      "source_excerpt": "US imposes preliminary countervailing duty on stainless steel pipes from Türkiye GMK Center"
+      "source_excerpt": "UK releases CBAM rates for first quarter of 2027 Quantum Commodity Intelligence",
+      "review_disposition": "duplicate",
+      "review_note_zh": "Quantum标题对应已核验的英国首季行业税率，沿用HMRC税率主条。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-18T08:04:31Z",
+      "duplicate_of": "https://gov.uk/guidance/rates-for-the-carbon-border-adjustment-mechanism-cbam",
+      "source_translation": {
+        "title_zh": "英国公布2027年第一季度碳边境调节机制（CBAM）税率",
+        "translated_at": "2026-12-18T08:04:31Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "5f0ae68373ae0793ed6d",
@@ -18136,13 +18169,13 @@
     },
     {
       "id": "382ab284b558a11baf59",
-      "title_zh": "European steel processors demand protection from CBAM extension",
-      "title_en": "European steel processors demand protection from CBAM extension",
+      "title_zh": "欧洲钢材加工商担心CBAM扩围后进口制品仍有价格优势",
+      "title_en": "European processors question whether wider CBAM coverage will close price gaps",
       "title_original": "European steel processors demand protection from CBAM extension",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "GMK转引MEPS对欧洲钢材服务中心和加工商的采访。受访者认为，碳成本可能不足以消除欧盟本地制品与进口制品之间的价差。欧盟理事会和欧洲议会12月1日达成的临时协议拟从2028年1月1日起新增417项下游商品。受访企业的保护诉求尚待政策回应。",
+      "summary_en": "MEPS respondents expect imported finished goods to retain a price advantage. The provisional EU deal of 1 December envisages adding 417 downstream goods from 1 January 2028. The request for protection reflects industry views.",
+      "impact_zh": "向欧洲加工客户报价时，将卷板与加工制品按各自CN编码核算。跨2028年订单约定排放数据交付和法规变化分担，按最终生效清单确认零部件范围。",
+      "impact_en": "Cost coil and finished components by CN code. For contracts spanning 2028, agree on emissions data and regulatory changes and check final coverage.",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRlNPZ21rS2tIV1c0UWNrY2JJempMdFZBY0lJWW9IUmxEQVR6QzI5UGFuY3otRU9ZUllBLU9yc0tiVWNDcWI2SkJiNGFENXJzZ0JBVGdlelhENmd6WDJoc1ZuMWpzN2wxTHpyZVZnSkpsWlhQemk4VWZMTlBUWVJoTmRUcG05NUZkdWtnU2d1SXpwRUJBeUHSAZsBQVVfeXFMTzhaWm1jMDhpV2RBWERFNG9KZ2RReU8tVENTY0xWRk4wODJtdlE2aVJ5MzdWZ3J1WGdPajJKYU1Ya3h0d2JQZW1qQ0hacnBtX1hOWm4xSGNPQ1RyQm11QmM1UHEwYUFNMkMxSHpLVWdQeURHdktaa3pacmM3bjN2WGtnaVZTM3FTT01BRXczUDlYR01xanZTN3pnQ3M?oc=5",
       "published_at": "2026-12-17T12:54:21Z",
       "source_published_date": "2026-12-17",
@@ -18155,7 +18188,7 @@
       "country": "全球",
       "region": "全球",
       "category": "碳与环保",
-      "status": "新闻",
+      "status": "采访原文与临时协议核验",
       "importance": "中",
       "products": [],
       "products_en": [],
@@ -18164,10 +18197,20 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-17T22:32:37Z",
       "last_seen": "2026-12-17T22:32:37Z",
-      "source_excerpt": "European steel processors demand protection from CBAM extension GMK Center"
+      "source_excerpt": "European steel processors demand protection from CBAM extension GMK Center",
+      "evidence_url": "https://mepsinternational.com/news/eu-cbam-reforms-questioned-as-processors-profit-margins-tighten",
+      "coverage": "核对GMK 12月17日报道及MEPS 12月15日原文，程序与拟覆盖数量据欧盟理事会 https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules/ 。未据行业意见推定具体零部件已纳入。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-18T08:04:31Z",
+      "source_translation": {
+        "title_zh": "欧洲钢材加工企业呼吁在CBAM扩围时加强对下游产业的保护",
+        "translated_at": "2026-12-18T08:04:31Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "5e3f0b16ce044a312cf6",
@@ -18338,7 +18381,18 @@
       "translation_state": "pending",
       "first_seen": "2026-12-17T22:32:37Z",
       "last_seen": "2026-12-17T22:32:37Z",
-      "source_excerpt": "Brazil Opens Anti-Dumping Probe Into South Korean Cold-Rolled Steel 매일경제"
+      "source_excerpt": "Brazil Opens Anti-Dumping Probe Into South Korean Cold-Rolled Steel 매일경제",
+      "review_disposition": "duplicate",
+      "review_note_zh": "韩媒报道巴西第124号通告同一立案。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-18T08:04:31Z",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYS1uWFZDbWpsQ2FuSTEyYmNocGtNZk9BUjRLWVEtb2J6RFozVE5xUzhQdXkyWjdsdnFIS3paZWc5UExHSWo2NlpiZ2prMjA0eHU3QzFWZ0FwaXFJbnBUdWhPVnFsRFplMTJ5b0kxejh0QWlTRmVhWERJZWdsLXB4enV1TlB4MXgxYmJKS3RfOGItc2Fub3UwMFpCRWs1MXE5d2N3LV96cXNIYTZ4SG5jRGZnaUNNLW9seEpfUFFVTUlteTVZdlpGbWctcFV5NGVTT0R3NVBR?oc=5",
+      "source_translation": {
+        "title_zh": "巴西对韩国冷轧钢板卷启动反倾销调查",
+        "translated_at": "2026-12-18T08:04:31Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "75f2ee19db6867dca27f",
@@ -18556,7 +18610,18 @@
       "translation_state": "pending",
       "first_seen": "2026-12-17T22:32:37Z",
       "last_seen": "2026-12-17T22:32:37Z",
-      "source_excerpt": "Brazil launches anti-dumping investigation into South Korean cold-rolled steel SteelRadar"
+      "source_excerpt": "Brazil launches anti-dumping investigation into South Korean cold-rolled steel SteelRadar",
+      "review_disposition": "duplicate",
+      "review_note_zh": "SteelRadar报道同一韩国冷轧案立案。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-18T08:04:31Z",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYS1uWFZDbWpsQ2FuSTEyYmNocGtNZk9BUjRLWVEtb2J6RFozVE5xUzhQdXkyWjdsdnFIS3paZWc5UExHSWo2NlpiZ2prMjA0eHU3QzFWZ0FwaXFJbnBUdWhPVnFsRFplMTJ5b0kxejh0QWlTRmVhWERJZWdsLXB4enV1TlB4MXgxYmJKS3RfOGItc2Fub3UwMFpCRWs1MXE5d2N3LV96cXNIYTZ4SG5jRGZnaUNNLW9seEpfUFFVTUlteTVZdlpGbWctcFV5NGVTT0R3NVBR?oc=5",
+      "source_translation": {
+        "title_zh": "巴西对韩国原产冷轧钢板卷发起反倾销调查",
+        "translated_at": "2026-12-18T08:04:31Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "decae23700645ef33cac",
@@ -18885,6 +18950,10 @@
         {
           "name": "BigGo Finance",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12Y0czUGJmM1h2SW9zLVJ4Y3Y1VWUwQ2hNTFljS2gtX1FBVV8xb3Uza0RscW1tN0ZTTndZemdCdnhBRVc3Q2duVzZ6MmR0d1dSRVBwaHBCSVAyYzhUUjNUQlU5QlJnV0I5OWNHZTYwa1NvWTN2Unc?oc=5"
+        },
+        {
+          "name": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaGliMnhjQ1ZpdF8weEg5RVNFNVhVTzFZNFFwQVNKU2M4T0d6NFBMQl83U0JrUUlqbTNpZUZISGpKdE1OaHE4Mkl1aUZqNklvU0J5RldTUHR5cTJ5eDVpaTZ1RmdLVDVMQmhuWTBfblp6cGwzS1lzSGE2Y0xHMGx0dFc5dko?oc=5"
         }
       ],
       "source_translation": {
@@ -19072,7 +19141,18 @@
       "translation_state": "pending",
       "first_seen": "2026-12-17T22:32:37Z",
       "last_seen": "2026-12-17T22:32:37Z",
-      "source_excerpt": "EU and UK close to steel tariffs deal, says Brussels trade negotiator Financial Times"
+      "source_excerpt": "EU and UK close to steel tariffs deal, says Brussels trade negotiator Financial Times",
+      "review_disposition": "duplicate",
+      "review_note_zh": "原题对应同一篇金融时报专访，内容为欧英钢材关税谈判进度。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-18T08:04:31Z",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rV3RMOTZvaF94bkthUjNHWFZqd1R2YkVEVXF1WUZ5Nkh1RDdTTVBqUjNycTJfbThQb2pTMnZIUnlOZWFxdkZkSWJxZmVxMG10X3RyZ0RGMWlJSjByLTNlZGlEU21QNnJadTVtYUR3?oc=5",
+      "source_translation": {
+        "title_zh": "欧盟贸易谈判代表称欧英接近达成钢材关税协议",
+        "translated_at": "2026-12-18T08:04:31Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "00748f5ecdb6653e6d26",
@@ -19889,13 +19969,13 @@
     },
     {
       "id": "1588162b6db1b50735fd",
-      "title_zh": "埃及上调钢铁、石化和化肥行业天然气关税 - 新闻和统计",
-      "title_en": "埃及上调钢铁、石化和化肥行业天然气关税 - 新闻和统计",
+      "title_zh": "埃及钢铁业天然气供应价据报升至8.75美元/百万英热单位，执行日期待核",
+      "title_en": "Egyptian steelmakers reportedly face gas at $8.75/MMBtu, start date pending",
       "title_original": "埃及上调钢铁、石化和化肥行业天然气关税 - 新闻和统计",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "IndexBox、埃及当地财经媒体均报道，钢铁、石化及非氮肥行业天然气供应价由每百万英热单位7.75美元升至8.75美元，增幅约12.9%。这是工业用气成本。各厂实际用气量与合同计价仍待确认。",
+      "summary_en": "IndexBox and Egyptian outlets report a rise in industrial gas prices from $7.75 to $8.75 per MMBtu for steel, petrochemicals and non-nitrogen fertilisers, up about 12.9%. Mill consumption and contract terms vary.",
+      "impact_zh": "向埃及直接还原铁及电炉钢厂客户确认新气价执行日期、合同和吨钢耗气量。按每百万英热单位增加1美元测算成本敏感性，结合当地钢坯、热卷成交价再评估中国货源的到岸报价。",
+      "impact_en": "Ask Egyptian DRI and EAF customers for the start date, gas terms and consumption per tonne. Apply a $1/MMBtu sensitivity before comparing landed billet and coil offers.",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc1UtdXNtRGY4MFNGZWZiMkptY3dja0lCN3VuNlN4TXFOSUI0eUdtT1FPTmpkUUowSHVlNW4zWm02dXBjREtCYW5tVXBVcUxZSGU3c25EWmlaUHlUTUpBV2xyUjZmdDJ2V1dsUDE1cnl1UnVWYlBPUngwRHNlbE1HMjRlU0Zlckl1NzhzVHVaZko5d2VVaVFMcUQ2czNfdEMxeEpnY2R4UzZFTlVHOWJhMTBHaXIwLWtyRXdKMEhwYXNmOXhSTkI0?oc=5",
       "published_at": "2026-12-14T11:20:46Z",
       "source_published_date": "2026-12-14",
@@ -19908,7 +19988,7 @@
       "country": "全球",
       "region": "全球",
       "category": "市场与产能",
-      "status": "新闻",
+      "status": "媒体交叉核对，原令待核",
       "importance": "中",
       "products": [],
       "products_en": [],
@@ -19917,10 +19997,20 @@
       "language": "zh",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-17T22:32:37Z",
       "last_seen": "2026-12-17T22:32:37Z",
-      "source_excerpt": "埃及上调钢铁、石化和化肥行业天然气关税 - 新闻和统计 IndexBox"
+      "source_excerpt": "埃及上调钢铁、石化和化肥行业天然气关税 - 新闻和统计 IndexBox",
+      "evidence_url": "https://www.indexbox.io/blog/egypt-raises-natural-gas-tariffs-for-energy-intensive-industries-amid-middle-east-tensions/",
+      "coverage": "核读IndexBox及埃及媒体 https://africa.dailynewsegypt.com/egypt-gas-prices-industry/ 和 https://www.economyplusme.com/ar/news/34770 。未取得埃及公报原令，钢铁业生效日及合同例外待核。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-18T08:04:31Z",
+      "source_translation": {
+        "title_zh": "埃及上调钢铁、石化和化肥行业工业天然气供应价格",
+        "translated_at": "2026-12-18T08:04:31Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "f7ad47638d1f85cb0c62",
