@@ -1,255 +1,10 @@
 {
   "schema_version": 2,
   "generated_at": "2026-12-18T17:54:39Z",
-  "pending_count": 34,
-  "actionable_count": 8,
-  "blocked_count": 26,
-  "items": [
-    {
-      "id": "e35ed0d5a73d3dbbcac1",
-      "url": "https://taxation-customs.ec.europa.eu/document/download/a782dacf-ab68-44cc-986c-28fd1b4daa94_en?filename=State-of-play+CBAM+accreditation.pdf",
-      "published_at": "2026-12-18T00:00:00Z",
-      "title_original": "State-of-play CBAM accreditation",
-      "first_seen": "2026-09-28T11:50:11Z",
-      "last_seen": "2026-12-18T17:54:39Z",
-      "source": {
-        "id": "ec_watch_pages",
-        "name": "DG TAXUD · CBAM Verification",
-        "kind": "official-notice",
-        "official": true
-      },
-      "category": "碳与环保",
-      "importance": "中",
-      "priority_signal": {
-        "zh": "CBAM 执行信息 · 待核对",
-        "en": "CBAM implementation · review needed"
-      },
-      "translation_state": "pending",
-      "published_date": "2026-12-18",
-      "source_excerpt": "State-of-play CBAM accreditation 18 December 2026 English Download (292.79 KB - PDF)",
-      "needs_translation": true,
-      "title_zh": "State-of-play CBAM accreditation",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "63fbac9602827ea4",
-      "related_reviews": [
-        {
-          "url": "https://taxation-customs.ec.europa.eu/document/download/a782dacf-ab68-44cc-986c-28fd1b4daa94_en?filename=State-of-play+CBAM+accreditation.pdf",
-          "published_at": "2026-11-13T00:00:00Z",
-          "title_zh": "CBAM认可进度表已可读取：受理状态与此前核验汇总一致",
-          "evidence_url": "https://taxation-customs.ec.europa.eu/document/download/a782dacf-ab68-44cc-986c-28fd1b4daa94_en?filename=State-of-play+CBAM+accreditation.pdf"
-        }
-      ]
-    },
-    {
-      "id": "756b38bc3076f3324875",
-      "url": "https://taxation-customs.ec.europa.eu/news/cbam-operators-emissions-report-template-now-available-2026-12-18_en",
-      "published_at": "2026-12-18T00:00:00Z",
-      "title_original": "Operator’s emissions report template now available",
-      "first_seen": "2026-12-18T17:54:39Z",
-      "last_seen": "2026-12-18T17:54:39Z",
-      "source": {
-        "id": "ec_watch_pages",
-        "name": "DG TAXUD · CBAM News",
-        "kind": "official-notice",
-        "official": true
-      },
-      "category": "碳与环保",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-18",
-      "source_excerpt": "18 Dec 2026 Operator’s emissions report template now available The template enables operators to report embedded emissions in CBAM goods and compile the data required for verification, which is essential for the use of actual values in CBAM declarations. An accompanying user manual provides practical guidance on completing the template.",
-      "needs_translation": true,
-      "title_zh": "Operator’s emissions report template now available",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "c89ee012cc6bde92",
-      "related_reviews": []
-    },
-    {
-      "id": "dd4440172fae7b9e3ee0",
-      "url": "https://taxation-customs.ec.europa.eu/document/download/9f3561bf-1ce5-4e76-83be-f6c1e739e1db_en?filename=CBAM+operator+emissions+report+template+-+V1.0+-+18.12.2026.xlsx",
-      "published_at": "2026-12-18T00:00:00Z",
-      "title_original": "CBAM operator emissions report template - V1.0 - 18.12.2026",
-      "first_seen": "2026-12-18T17:54:39Z",
-      "last_seen": "2026-12-18T17:54:39Z",
-      "source": {
-        "id": "ec_watch_pages",
-        "name": "DG TAXUD · CBAM Guidance",
-        "kind": "official-notice",
-        "official": true
-      },
-      "category": "碳与环保",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-18",
-      "source_excerpt": "CBAM operator emissions report template 18 December 2026 English Download (7.69 MB - XLSX)",
-      "needs_translation": true,
-      "title_zh": "CBAM operator emissions report template - V1.0 - 18.12.2026",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "fbd09695421af8b7",
-      "related_reviews": []
-    },
-    {
-      "id": "abbdbdf109875122fd81",
-      "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
-      "published_at": "2026-10-05T00:00:00Z",
-      "title_original": "Price of CBAM certificates",
-      "first_seen": "2026-12-18T17:54:39Z",
-      "last_seen": "2026-12-18T17:54:39Z",
-      "source": {
-        "id": "ec_watch_pages",
-        "name": "DG TAXUD · CBAM Certificate Price",
-        "kind": "official-notice",
-        "official": true
-      },
-      "category": "碳与环保",
-      "importance": "中",
-      "translation_state": "pending",
-      "source_revision": "7345a302a94003f8",
-      "published_date": "2026-10-05",
-      "source_excerpt": "Price of CBAM certificates - Taxation and Customs Union Skip to main content en Select your language Close bg български es español cs čeština da dansk de Deutsch et eesti el ελληνικά en English fr français ga Gaeilge hr hrvatski it italiano lv latviešu lt lietuvių hu magyar mt Malti nl Nederlands pl polski pt português ro română sk slovenčina sl slovenščina fi suomi sv svenska Search Search Taxation and Customs Union Menu Close Menu Back Previous items Next items Home About us Directorate-General for Taxation and Customs Union Application of EU Law EU funding for customs and tax Transparency…",
-      "needs_translation": true,
-      "title_zh": "Price of CBAM certificates",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "d93ba0a6c94a18c6",
-      "related_reviews": [
-        {
-          "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14132-Sale-and-repurchase-of-CBAM-certificates_en",
-          "published_at": "2026-11-25T11:51:00Z",
-          "title_zh": "欧委会通过CBAM证书购售和回购细则，平台每张收取0.05欧元",
-          "evidence_url": "https://data.consilium.europa.eu/doc/document/ST-16474-2026-INIT/en/pdf"
-        },
-        {
-          "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14132-Sale-and-repurchase-of-CBAM-certificates_en",
-          "published_at": "2026-07-09T11:08:21Z",
-          "title_zh": "CBAM证书销售与回购草案：咨询已于8月6日结束",
-          "evidence_url": "https://ec.europa.eu/info/law/better-regulation/brpapi/groupInitiatives/14132"
-        }
-      ]
-    },
-    {
-      "id": "48d797eba9609891f28d",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOblBNR1pCSXlZX293d2RnVU5ybnRRemc0bG5zSTJmeGxRYnViajJrQXR4RmZzd2txTjBxR0N2RHMwNnRjMVBMVEZjRTdfT0YtaEZCOTdTVnlWcG1Ndkl1MkROeGZvOWVvWE4tMHp1Z3pvcWNaRzdXUEh6aFEtY2FJVHE2d1RvZ1V6dG9laG1GWG04RF85VkE40gGcAUFVX3lxTE5hUzBJaXZhU2JacG9weHhIQV84TXpBZnJ6eGYyZUpyc3V3ZHdzbXluM3VYaTdTd2ZzTjJPc2FpaGRfLURXbWZuWEU5WmZ5WnRocHlsUE1VN0dNVi1ueDAzTl93TW82bGwzblJxeGJUZFBNU0V0Zmw0d0s4akJqZTlmdWxoVzd4Z2Z6aGJ2dS1UY0x1WUtfejF5NmlWUg?oc=5",
-      "published_at": "2026-12-18T15:00:34Z",
-      "title_original": "European Commission updates allocation of EU steel tariff quotas",
-      "first_seen": "2026-12-18T17:54:39Z",
-      "last_seen": "2026-12-18T17:54:39Z",
-      "source": {
-        "id": "rss",
-        "name": "GMK Center",
-        "kind": "news",
-        "official": false
-      },
-      "category": "配额与关税",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-18",
-      "source_excerpt": "European Commission updates allocation of EU steel tariff quotas GMK Center",
-      "needs_translation": true,
-      "title_zh": "European Commission updates allocation of EU steel tariff quotas",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "a832d60f89e1483f",
-      "related_reviews": [
-        {
-          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852",
-          "published_at": "2026-12-18T00:00:00Z",
-          "title_zh": "欧盟钢铁新配额分配明年1月实施，欧盟原产回流货仍须申报熔炼和浇铸信息",
-          "evidence_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852"
-        }
-      ]
-    },
-    {
-      "id": "2938ed3db5ae6ae5ec29",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNmhJYk8tNVN4Q0dLMFE2aG9EMWI5LTdzeFFIcDllR1JIdmE2NW9sSC00UGh2ZG42OUdiT05zOXd6aE5Ga2pXQjQtZ2tOLU5ETTlNMDZJcDBYXzUwdWlRcUt6SGNHdGF5MTQ5c3JSN25XZl82dUxTNkxremx5RUdnV2VpYWZ3anlpLWhpVnh4WjBUam5y?oc=5",
-      "published_at": "2026-12-18T14:00:45Z",
-      "title_original": "Commission updates distribution of EU steel tariff quotas from 2027",
-      "first_seen": "2026-12-18T17:54:39Z",
-      "last_seen": "2026-12-18T17:54:39Z",
-      "source": {
-        "id": "rss",
-        "name": "EU Law Live",
-        "kind": "news",
-        "official": false
-      },
-      "category": "配额与关税",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-18",
-      "source_excerpt": "Commission updates distribution of EU steel tariff quotas from 2027 EU Law Live",
-      "needs_translation": true,
-      "title_zh": "Commission updates distribution of EU steel tariff quotas from 2027",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "1a9a3e55c948d4ef",
-      "related_reviews": [
-        {
-          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852",
-          "published_at": "2026-12-18T00:00:00Z",
-          "title_zh": "欧盟钢铁新配额分配明年1月实施，欧盟原产回流货仍须申报熔炼和浇铸信息",
-          "evidence_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852"
-        }
-      ]
-    },
-    {
-      "id": "31ce4005cec0042d6c98",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBva0lPN3dMWUI5QVFrVTFDZ0VRM08yU0pHY2xMWWYxQTNSdzUwcnl0OWgxQk45Y1BELW94OHJEbzIxOXFrRmF5My1odWwtMFZVOUIyYld1X3lXdVV4M1ZPUENmdjB1RTJNZElDTUNwM0XSAXZBVV95cUxQaHBhMWEyNjZoNWRGNDRqeGQ2WHZub1JYRmFMeERfZHdqMDJpYXNjakl5V3pWN05Uc0pjanhBMUctMHZKV2ZFc2M0MVVIcWdhRzJIbWxaQXBkQ2FGUXRGWFktSi1TdWJHdDUweThxZEFjV1lFSDVB?oc=5",
-      "published_at": "2026-12-18T12:55:52Z",
-      "title_original": "UK announces CBAM rates for Q1 2027",
-      "first_seen": "2026-12-18T17:54:39Z",
-      "last_seen": "2026-12-18T17:54:39Z",
-      "source": {
-        "id": "rss",
-        "name": "GMK Center",
-        "kind": "news",
-        "official": false
-      },
-      "category": "碳与环保",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-18",
-      "source_excerpt": "UK announces CBAM rates for Q1 2027 GMK Center",
-      "needs_translation": true,
-      "title_zh": "UK announces CBAM rates for Q1 2027",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "a8dbbcb313adb173",
-      "related_reviews": []
-    },
-    {
-      "id": "99a4aa74e56bb8ca7c0c",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaaWFEZlVBMEFFOFZtZTB6Tm5lRER1bGJycjFpMk5aaklSQmVEcUUzSnhjMlZVUHFiZXk4aE9hc3dZODgwUUx1UTd2UnFuVU9BZ1dLSmZjNTU1Q2FOVmdya1B1bkY?oc=5",
-      "published_at": "2026-12-18T07:59:22Z",
-      "title_original": "一周钢铁业要闻回顾（2026.12.18）",
-      "first_seen": "2026-12-18T17:54:39Z",
-      "last_seen": "2026-12-18T17:54:39Z",
-      "source": {
-        "id": "rss",
-        "name": "中国煤炭资源网",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-18",
-      "source_excerpt": "一周钢铁业要闻回顾（2026.12.18） 中国煤炭资源网",
-      "needs_translation": false,
-      "title_zh": "一周钢铁业要闻回顾（2026.12.18）",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "f3e700356c1f8f80",
-      "related_reviews": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94MXkzb0pqZ3UxU3AxVldmcHZqSUxsN3F1dlFNb3BvQ2ZOcXYxdVNZdnYwMlNJRXlVVHpUWHd1R2ZoWk5JbUVzem1MbHUtdmVQQjBPQ1Y1bXhRel8zdXp1RDN2bG4?oc=5",
-          "published_at": "2026-12-11T07:20:51Z",
-          "title_zh": "钢铁周报摘录核验：1—10月生铁产量下降，淡水河谷2040年约23亿吨指钢产量而非铁矿需求",
-          "evidence_url": "https://vale.com/documents/d/guest/valeday26-01122026-eng-site"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UUzE0T2hYQ2thQU85QUcwNnJpWjVLc2hkbXdmTkhWUkdqb1JVNWNwZmVQeTh3eElJWkRyY3EtMnFKR2ZjcWw4LVFseFdvOEhxTVBWYnEzLTZTclNTZDRJTTNwZWU?oc=5",
-          "published_at": "2026-12-04T08:34:48Z",
-          "title_zh": "印度塔塔钢铁取消向APL Apollo转让管材和彩涂业务，维持1550万吨合计产能目标",
-          "evidence_url": "https://www.tatasteel.com/newsroom/press-releases/india/2026/tata-steel-revises-transaction-terms-for-apl-apollo-tubes-while-remaining-committed-to-building-an-indian-downstream-powerhouse/"
-        }
-      ]
-    }
-  ],
+  "pending_count": 27,
+  "actionable_count": 0,
+  "blocked_count": 27,
+  "items": [],
   "blocked_items": [
     {
       "id": "568599b787dc3d837d40",
@@ -322,6 +77,49 @@
       "evidence_fingerprint": "643de8cc19d111be",
       "related_reviews": [],
       "retry_after": "2026-12-21T15:16:57Z",
+      "retry_policy": "scheduled"
+    },
+    {
+      "id": "99a4aa74e56bb8ca7c0c",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaaWFEZlVBMEFFOFZtZTB6Tm5lRER1bGJycjFpMk5aaklSQmVEcUUzSnhjMlZVUHFiZXk4aE9hc3dZODgwUUx1UTd2UnFuVU9BZ1dLSmZjNTU1Q2FOVmdya1B1bkY?oc=5",
+      "published_at": "2026-12-18T07:59:22Z",
+      "title_original": "一周钢铁业要闻回顾（2026.12.18）",
+      "first_seen": "2026-12-18T17:54:39Z",
+      "last_seen": "2026-12-18T17:54:39Z",
+      "source": {
+        "id": "rss",
+        "name": "中国煤炭资源网",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "review_disposition": "blocked",
+      "review_note_zh": "中国煤炭资源网摘要称12月上旬重点钢企库存环比增2.2%，社会库存连续六旬下降，宝钢次年1月内销价格持平。尚缺周报全文及分品种价格依据，暂不据此调整出口报价。",
+      "review_evidence_url": "https://www.sxcoal.com/",
+      "review_coverage": "原RSS未返回正文，按标题查到发布方首页12月18日同题摘要，未核实品种明细。",
+      "published_date": "2026-12-18",
+      "source_excerpt": "一周钢铁业要闻回顾（2026.12.18） 中国煤炭资源网",
+      "needs_translation": false,
+      "title_zh": "一周钢铁业要闻回顾（2026.12.18）",
+      "review_attempted_at": "2026-12-18T20:33:29Z",
+      "evidence_fingerprint": "f3e700356c1f8f80",
+      "related_reviews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94MXkzb0pqZ3UxU3AxVldmcHZqSUxsN3F1dlFNb3BvQ2ZOcXYxdVNZdnYwMlNJRXlVVHpUWHd1R2ZoWk5JbUVzem1MbHUtdmVQQjBPQ1Y1bXhRel8zdXp1RDN2bG4?oc=5",
+          "published_at": "2026-12-11T07:20:51Z",
+          "title_zh": "钢铁周报摘录核验：1—10月生铁产量下降，淡水河谷2040年约23亿吨指钢产量而非铁矿需求",
+          "evidence_url": "https://vale.com/documents/d/guest/valeday26-01122026-eng-site"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UUzE0T2hYQ2thQU85QUcwNnJpWjVLc2hkbXdmTkhWUkdqb1JVNWNwZmVQeTh3eElJWkRyY3EtMnFKR2ZjcWw4LVFseFdvOEhxTVBWYnEzLTZTclNTZDRJTTNwZWU?oc=5",
+          "published_at": "2026-12-04T08:34:48Z",
+          "title_zh": "印度塔塔钢铁取消向APL Apollo转让管材和彩涂业务，维持1550万吨合计产能目标",
+          "evidence_url": "https://www.tatasteel.com/newsroom/press-releases/india/2026/tata-steel-revises-transaction-terms-for-apl-apollo-tubes-while-remaining-committed-to-building-an-indian-downstream-powerhouse/"
+        }
+      ],
+      "retry_after": "2026-12-25T20:33:29Z",
       "retry_policy": "scheduled"
     },
     {
@@ -1061,5 +859,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-12-20T08:07:48Z",
-  "work_fingerprint": "479d479deb092139c174"
+  "work_fingerprint": "4f53cda18c2baa0c0354"
 }

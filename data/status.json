@@ -4,19 +4,19 @@
   "model": "gpt-4.1-mini",
   "translation_available": false,
   "analysis_status": "unconfigured",
-  "active_items": 608,
-  "archived_items": 312,
-  "verified_items": 574,
-  "pending_analysis": 34,
-  "pending_translation": 7,
-  "blocked_items": 26,
-  "actionable_count": 8,
-  "blocked_count": 26,
+  "active_items": 604,
+  "archived_items": 316,
+  "verified_items": 577,
+  "pending_analysis": 27,
+  "pending_translation": 0,
+  "blocked_items": 27,
+  "actionable_count": 0,
+  "blocked_count": 27,
   "retry_due_count": 0,
   "next_retry_at": "2026-12-20T08:07:48Z",
-  "pending_machine_translation": 7,
-  "chinese_title_coverage": 98.8,
-  "oldest_actionable_hours": 1950.1,
+  "pending_machine_translation": 0,
+  "chinese_title_coverage": 100.0,
+  "oldest_actionable_hours": 0,
   "offline_translation": {
     "status": "unavailable",
     "translated": 0,
@@ -111,5 +111,6 @@
   "warnings": [
     "正文摘录 DG TAXUD · CBAM Verification: HTTPError: 429 Client Error: Too Many Requests for url: https://taxation-customs.ec.europa.eu/document/download/a782dacf-ab68-44cc-"
   ],
-  "translation_updated_at": "2026-12-18T17:56:08Z"
+  "translation_updated_at": "2026-12-18T17:56:08Z",
+  "editorial_updated_at": "2026-12-18T20:34:58Z"
 }
