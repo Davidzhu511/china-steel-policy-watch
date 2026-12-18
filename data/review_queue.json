@@ -1,215 +1,11 @@
 {
   "schema_version": 2,
   "generated_at": "2026-12-18T13:26:17Z",
-  "pending_count": 41,
-  "actionable_count": 18,
-  "blocked_count": 23,
-  "items": [
-    {
-      "id": "2d70abb7dbe798673c7d",
-      "url": "https://federalregister.gov/documents/2026/12/18/2026-25749/certain-steel-racks-and-parts-thereof-from-the-peoples-republic-of-china-preliminary-results-and",
-      "published_at": "2026-12-18T00:00:00Z",
-      "title_original": "Certain Steel Racks and Parts Thereof From the People's Republic of China: Preliminary Results and Rescission, in Part, of the Antidumping Duty Administrative Review; 2024-2025",
-      "first_seen": "2026-12-18T13:26:17Z",
-      "last_seen": "2026-12-18T13:26:17Z",
-      "source": {
-        "id": "federal_register",
-        "name": "U.S. Federal Register / 美国联邦公报",
-        "kind": "official-notice",
-        "official": true
-      },
-      "category": "贸易救济",
-      "importance": "中",
-      "priority_signal": {
-        "zh": "贸易救济程序 · 待核对",
-        "en": "Trade-remedy procedure · review needed"
-      },
-      "translation_state": "pending",
-      "published_date": "2026-12-18",
-      "source_excerpt": "The U.S. Department of Commerce (Commerce) preliminarily determines that Jiangsu JISE Intelligent Storage Equipment Co., Ltd. (JISE) and the collapsed entity Jiangsu Nova Intelligent Logistics Equipment Co., Ltd./Nanjing Jinshidai Storage Equipment Co., Ltd./Hebei Nova Intelligent Logistics Equipment Co., Ltd. (collectively, Nova) sold subject merchandise at less than normal value during the period of review (POR), September 1, 2024, through August 31, 2025. In addition, Commerce is rescinding the review with respect to six companies. Interested parties are invited to comment on these prelimi…",
-      "needs_translation": true,
-      "title_zh": "Certain Steel Racks and Parts Thereof From the People's Republic of China: Preliminary Results and Rescission, in Part, of the Antidumping Duty Administrative Review; 2024-2025",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "94b4a7c6649c9227",
-      "related_reviews": [
-        {
-          "url": "https://federalregister.gov/documents/2026/09/15/2026-18791/certain-steel-racks-and-parts-thereof-from-the-peoples-republic-of-china-final-results-and",
-          "published_at": "2026-09-15T00:00:00Z",
-          "title_zh": "美国钢制货架复审终裁：Nova及JISE为10.34%，Urgo适用全国实体税率",
-          "evidence_url": "https://federalregister.gov/documents/2026/09/15/2026-18791/certain-steel-racks-and-parts-thereof-from-the-peoples-republic-of-china-final-results-and"
-        },
-        {
-          "url": "https://federalregister.gov/documents/2026/11/04/2026-22526/certain-steel-nails-from-the-peoples-republic-of-china-preliminary-results-and-rescission-in-part-of",
-          "published_at": "2026-11-04T00:00:00Z",
-          "title_zh": "美国对华钢钉2024—2025年度反倾销复审初裁：悦达9.27%，9家企业终止复审",
-          "evidence_url": "https://public-inspection.federalregister.gov/2026-22526.pdf"
-        }
-      ]
-    },
-    {
-      "id": "e6d986e0e5ea7f538141",
-      "url": "https://federalregister.gov/documents/2026/12/18/2026-25748/non-oriented-electrical-steel-from-japan-final-results-and-rescission-of-antidumping-duty",
-      "published_at": "2026-12-18T00:00:00Z",
-      "title_original": "Non-Oriented Electrical Steel From Japan: Final Results and Rescission of Antidumping Duty Administrative Review; 2023-2024",
-      "first_seen": "2026-12-18T13:26:17Z",
-      "last_seen": "2026-12-18T13:26:17Z",
-      "source": {
-        "id": "federal_register",
-        "name": "U.S. Federal Register / 美国联邦公报",
-        "kind": "official-notice",
-        "official": true
-      },
-      "category": "贸易救济",
-      "importance": "中",
-      "priority_signal": {
-        "zh": "贸易救济程序 · 待核对",
-        "en": "Trade-remedy procedure · review needed"
-      },
-      "translation_state": "pending",
-      "published_date": "2026-12-18",
-      "source_excerpt": "The U.S. Department of Commerce (Commerce) is rescinding this review because the sole respondent under review, Nippon Steel Corporation (NSC), did not make a bona fide sale during the period of review (POR) December 1, 2023, through November 30, 2024.",
-      "needs_translation": true,
-      "title_zh": "Non-Oriented Electrical Steel From Japan: Final Results and Rescission of Antidumping Duty Administrative Review; 2023-2024",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "d1f8fc6eac4507fd",
-      "related_reviews": [
-        {
-          "url": "https://federalregister.gov/documents/2026/11/16/2026-23277/steel-concrete-reinforcing-bar-from-mexico-final-results-of-antidumping-duty-administrative-review",
-          "published_at": "2026-11-16T00:00:00Z",
-          "title_zh": "美国对墨西哥混凝土钢筋反倾销行政复审终裁（2023—2024年度）",
-          "evidence_url": "https://federalregister.gov/documents/2026/11/16/2026-23277/steel-concrete-reinforcing-bar-from-mexico-final-results-of-antidumping-duty-administrative-review"
-        },
-        {
-          "url": "https://federalregister.gov/documents/2026/11/05/2026-22630/circular-welded-non-alloy-steel-pipe-from-the-republic-of-korea-final-results-of-antidumping-duty",
-          "published_at": "2026-11-05T00:00:00Z",
-          "title_zh": "大韩民国圆形焊接非合金钢管:反倾销税行政审查的最后结果;2023-2024",
-          "evidence_url": "https://federalregister.gov/documents/2026/11/05/2026-22630/circular-welded-non-alloy-steel-pipe-from-the-republic-of-korea-final-results-of-antidumping-duty"
-        }
-      ]
-    },
-    {
-      "id": "d6a6414c6996864775d8",
-      "url": "https://federalregister.gov/documents/2026/12/18/2026-25746/certain-corrosion-resistant-steel-products-from-the-republic-of-korea-preliminary-affirmative",
-      "published_at": "2026-12-18T00:00:00Z",
-      "title_original": "Certain Corrosion-Resistant Steel Products From the Republic of Korea: Preliminary Affirmative Determination of Circumvention of the Antidumping Duty and Countervailing Duty Orders",
-      "first_seen": "2026-12-18T13:26:17Z",
-      "last_seen": "2026-12-18T13:26:17Z",
-      "source": {
-        "id": "federal_register",
-        "name": "U.S. Federal Register / 美国联邦公报",
-        "kind": "official-notice",
-        "official": true
-      },
-      "category": "贸易救济",
-      "importance": "中",
-      "priority_signal": {
-        "zh": "贸易救济程序 · 待核对",
-        "en": "Trade-remedy procedure · review needed"
-      },
-      "translation_state": "pending",
-      "published_date": "2026-12-18",
-      "source_excerpt": "The U.S. Department of Commerce (Commerce) preliminarily determines that imports of certain corrosion-resistant steel (CORE) completed in the Kingdom of Thailand (Thailand) using cold-rolled steel (CRS) manufactured in the Republic of Korea (Korea), is circumventing the antidumping duty (AD) and countervailing duty (CVD) orders on CORE from Korea. Interested parties are invited to comment on this preliminary determination.",
-      "needs_translation": true,
-      "title_zh": "Certain Corrosion-Resistant Steel Products From the Republic of Korea: Preliminary Affirmative Determination of Circumvention of the Antidumping Duty and Countervailing Duty Orders",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "e54aeed7b1d19adc",
-      "related_reviews": [
-        {
-          "url": "https://federalregister.gov/documents/2026/11/24/2026-23942/certain-corrosion-resistant-steel-products-from-the-peoples-republic-of-china-preliminary-negative",
-          "published_at": "2026-11-24T00:00:00Z",
-          "title_zh": "美国初裁认定印尼使用中国热轧或冷轧基料加工的特定耐腐蚀钢板未规避中国双反令",
-          "evidence_url": "https://public-inspection.federalregister.gov/2026-23942.pdf"
-        },
-        {
-          "url": "https://federalregister.gov/documents/2026/11/24/2026-23944/certain-corrosion-resistant-steel-products-from-the-socialist-republic-of-vietnam-preliminary",
-          "published_at": "2026-11-24T00:00:00Z",
-          "title_zh": "美国初裁认定印尼使用越南冷轧基料加工的特定耐腐蚀钢板未规避越南双反令",
-          "evidence_url": "https://public-inspection.federalregister.gov/2026-23944.pdf"
-        }
-      ]
-    },
-    {
-      "id": "05f4c6b6505a535ba4c4",
-      "url": "https://federalregister.gov/documents/2026/12/18/2026-25839/certain-non-refillable-steel-cylinders-from-india-final-results-of-antidumping-duty-administrative",
-      "published_at": "2026-12-18T00:00:00Z",
-      "title_original": "Certain Non-Refillable Steel Cylinders From India: Final Results of Antidumping Duty Administrative Review; 2023-2025",
-      "first_seen": "2026-12-18T13:26:17Z",
-      "last_seen": "2026-12-18T13:26:17Z",
-      "source": {
-        "id": "federal_register",
-        "name": "U.S. Federal Register / 美国联邦公报",
-        "kind": "official-notice",
-        "official": true
-      },
-      "category": "贸易救济",
-      "importance": "中",
-      "priority_signal": {
-        "zh": "贸易救济程序 · 待核对",
-        "en": "Trade-remedy procedure · review needed"
-      },
-      "translation_state": "pending",
-      "published_date": "2026-12-18",
-      "source_excerpt": "The U.S. Department of Commerce (Commerce) determines that producers/exporters subject to this review made sales of subject merchandise at less than normal value during the period of review (POR) December 1, 2023, through May 31, 2025.",
-      "needs_translation": true,
-      "title_zh": "Certain Non-Refillable Steel Cylinders From India: Final Results of Antidumping Duty Administrative Review; 2023-2025",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "b32f1fb24b7b9ceb",
-      "related_reviews": [
-        {
-          "url": "https://federalregister.gov/documents/2026/11/13/2026-23083/stainless-steel-bar-from-india-final-results-of-antidumping-duty-administrative-review-2024-2025",
-          "published_at": "2026-11-13T00:00:00Z",
-          "title_zh": "美国对印度不锈钢棒材反倾销行政复审终裁（2024—2025年度）",
-          "evidence_url": "https://federalregister.gov/documents/2026/11/13/2026-23083/stainless-steel-bar-from-india-final-results-of-antidumping-duty-administrative-review-2024-2025"
-        },
-        {
-          "url": "https://federalregister.gov/documents/2026/07/17/2026-14420/certain-non-refillable-steel-cylinders-from-the-peoples-republic-of-china-final-results-of-the",
-          "published_at": "2026-07-17T00:00:00Z",
-          "title_zh": "美国不可重复充装钢瓶反倾销日落复审：认定撤销措施可能导致再发生",
-          "evidence_url": "https://federalregister.gov/documents/2026/07/17/2026-14420/certain-non-refillable-steel-cylinders-from-the-peoples-republic-of-china-final-results-of-the"
-        }
-      ]
-    },
-    {
-      "id": "5e4749e10c4e4674e802",
-      "url": "https://gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-technical-guidance-for-monitoring-verifying-and-reporting-emissions",
-      "published_at": "2026-12-18T00:00:00Z",
-      "title_original": "Carbon Border Adjustment Mechanism (CBAM): technical guidance for monitoring, verifying and reporting emissions",
-      "first_seen": "2026-10-17T09:43:35Z",
-      "last_seen": "2026-12-18T13:26:17Z",
-      "source": {
-        "id": "govuk",
-        "name": "GOV.UK / 英国政府",
-        "kind": "official-notice",
-        "official": true
-      },
-      "category": "碳与环保",
-      "importance": "中",
-      "priority_signal": {
-        "zh": "CBAM 执行信息 · 待核对",
-        "en": "CBAM implementation · review needed"
-      },
-      "translation_state": "pending",
-      "published_date": "2026-12-18",
-      "source_excerpt": "This guide provides detailed information for overseas installation operators, verifiers and importers (liable persons) who monitor, verify and report Carbon Border Adjustment Mechanism (CBAM) emissions.",
-      "needs_translation": true,
-      "title_zh": "Carbon Border Adjustment Mechanism (CBAM): technical guidance for monitoring, verifying and reporting emissions",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "f6805587d763211b",
-      "related_reviews": [
-        {
-          "url": "https://gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-technical-guidance-for-monitoring-verifying-and-reporting-emissions",
-          "published_at": "2026-10-16T00:00:00Z",
-          "title_zh": "英国313页CBAM技术指南开放反馈至11月13日，钢铁须按装置和工艺核算",
-          "evidence_url": "https://gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-technical-guidance-for-monitoring-verifying-and-reporting-emissions"
-        },
-        {
-          "url": "https://gov.uk/guidance/verifyingemissions-data-for-carbon-border-adjustment-mechanismcbamgoods",
-          "published_at": "2026-10-16T00:00:00Z",
-          "title_zh": "英国CBAM核查机构须独立且认可范围覆盖钢厂工艺",
-          "evidence_url": "https://gov.uk/guidance/verifyingemissions-data-for-carbon-border-adjustment-mechanismcbamgoods"
-        }
-      ]
-    },
+  "pending_count": 26,
+  "actionable_count": 0,
+  "blocked_count": 26,
+  "items": [],
+  "blocked_items": [
     {
       "id": "568599b787dc3d837d40",
       "url": "https://eur-lex.europa.eu/./legal-content/AUTO?uri=CELEX%3A32026R2819",
@@ -226,11 +22,15 @@
       "category": "配额与关税",
       "importance": "中",
       "translation_state": "pending",
+      "review_disposition": "blocked",
+      "review_note_zh": "需核对2027年中国及竞争来源分项吨数、配额号和等待期。",
+      "review_evidence_url": "https://eur-lex.europa.eu/./legal-content/AUTO?uri=CELEX%3A32026R2819",
+      "review_coverage": "EUR-Lex及ELI未取到附件，欧委会新闻稿仅确认总体安排。",
       "published_date": "2026-12-17",
       "source_excerpt": "",
-      "needs_translation": true,
-      "title_zh": "Commission Implementing Regulation (EU) 2026/2819 of 17 December 2026 on the distribution of tariff quotas opened under Regulation (EU) 2026/1384 of the European Parliament and of the Council addressing the negative trade-related effects of global overcapacity on the Union steel market and amending Regulation (EU) 2020/2170, amending Commission Implementing Regulation (EU) 2026/1930 and repealing Commission Implementing Regulation (EU) 2026/1457",
-      "review_attempted_at": "",
+      "needs_translation": false,
+      "title_zh": "欧委会2026年12月17日第2026/2819号实施条例，根据应对全球产能过剩对欧盟钢铁市场贸易冲击并修订第2020/2170号条例的第2026/1384号条例分配关税配额，修订第2026/1930号实施条例并废止第2026/1457号实施条例",
+      "review_attempted_at": "2026-12-18T15:16:57Z",
       "evidence_fingerprint": "8cc7ede59a47c632",
       "related_reviews": [
         {
@@ -245,38 +45,9 @@
           "title_zh": "欧盟2026/1457：钢铁配额按国家和季度分配，现行实施期至12月31日",
           "evidence_url": "https://eur-lex.europa.eu/eli/reg_impl/2026/1457/oj/eng"
         }
-      ]
-    },
-    {
-      "id": "80a141609bba55ae6df7",
-      "url": "https://eur-lex.europa.eu/./legal-content/AUTO?uri=CELEX%3A22026A06647",
-      "published_at": "2026-12-17T23:00:00Z",
-      "title_original": "Agreement on Norway and Iceland joining the Joint Procurement Agreement to procure the Carbon Border Adjustment Mechanism Common Central Platform",
-      "first_seen": "2026-12-18T13:26:17Z",
-      "last_seen": "2026-12-18T13:26:17Z",
-      "source": {
-        "id": "eurlex",
-        "name": "EUR-Lex / 欧盟官方公报",
-        "kind": "official-law",
-        "official": true
-      },
-      "category": "碳与环保",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-17",
-      "source_excerpt": "",
-      "needs_translation": true,
-      "title_zh": "Agreement on Norway and Iceland joining the Joint Procurement Agreement to procure the Carbon Border Adjustment Mechanism Common Central Platform",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "7350a2b51b62be02",
-      "related_reviews": [
-        {
-          "url": "https://taxation-customs.ec.europa.eu/news/norway-and-iceland-sign-agreement-join-cbam-common-central-platform-procurement-arrangement-2026-12-10_en",
-          "published_at": "2026-12-10T00:00:00Z",
-          "title_zh": "挪威、冰岛签署CBAM共同购证平台协议：2027年1月1日纳入同一CBAM区域",
-          "evidence_url": "https://taxation-customs.ec.europa.eu/news/norway-and-iceland-sign-agreement-join-cbam-common-central-platform-procurement-arrangement-2026-12-10_en"
-        }
-      ]
+      ],
+      "retry_after": "2026-12-21T15:16:57Z",
+      "retry_policy": "scheduled"
     },
     {
       "id": "95d7b925fafcd4161da0",
@@ -294,184 +65,19 @@
       "category": "法规与正式文件",
       "importance": "中",
       "translation_state": "pending",
+      "review_disposition": "blocked",
+      "review_note_zh": "回流钢材申报代码和凭证要求尚待通知原文。",
+      "review_evidence_url": "https://eur-lex.europa.eu/./legal-content/AUTO?uri=CELEX%3A52026XC06654",
+      "review_coverage": "欧委会新闻稿明确原产地原则，EUR-Lex通知全文未取得。",
       "published_date": "2026-12-17",
       "source_excerpt": "",
-      "needs_translation": true,
-      "title_zh": "Commission Notice to importers and national customs authorities concerning imports of EU-originating steel products under Regulation (EU) 2026/1384 (the Steel Regulation) into the EU",
-      "review_attempted_at": "",
+      "needs_translation": false,
+      "title_zh": "欧委会就按钢铁条例（EU）2026/1384向欧盟进口欧盟原产钢材致进口商和各国海关的通知",
+      "review_attempted_at": "2026-12-18T15:16:57Z",
       "evidence_fingerprint": "643de8cc19d111be",
-      "related_reviews": []
-    },
-    {
-      "id": "e8917cb2d5b173430a09",
-      "url": "https://taxation-customs.ec.europa.eu/news/cbam-conversation-carbon-price-deduction-2026-12-15_en",
-      "published_at": "2026-12-18T00:00:00Z",
-      "title_original": "Carbon price deduction: avoiding double payment under CBAM",
-      "first_seen": "2026-12-18T13:26:17Z",
-      "last_seen": "2026-12-18T13:26:17Z",
-      "source": {
-        "id": "ec_watch_pages",
-        "name": "DG TAXUD · CBAM News",
-        "kind": "official-notice",
-        "official": true
-      },
-      "category": "碳与环保",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-18",
-      "source_excerpt": "18 Dec 2026 Carbon price deduction: avoiding double payment under CBAM The European Commission has released the fifth in a series of online information sessions on the implementation of the EU’s Carbon Border Adjustment Mechanism (CBAM). This session takes the form of a recorded audio conversation.",
-      "needs_translation": true,
-      "title_zh": "Carbon price deduction: avoiding double payment under CBAM",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "3170112e0e3482cc",
-      "related_reviews": []
-    },
-    {
-      "id": "9cf29ee03da2d87d513b",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852",
-      "published_at": "2026-12-17T23:00:00Z",
-      "title_original": "Commission updates EU steel tariff quota distribution",
-      "first_seen": "2026-12-18T13:26:17Z",
-      "last_seen": "2026-12-18T13:26:17Z",
-      "source": {
-        "id": "rss",
-        "name": "DG TRADE RSS",
-        "kind": "official-notice",
-        "official": true
-      },
-      "category": "配额与关税",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-17",
-      "source_excerpt": "The European Commission published today a new implementing act updating the distribution of steel tariff quotas to the EU's trading partners defined in an implementing act adopted in June 2026.",
-      "needs_translation": true,
-      "title_zh": "Commission updates EU steel tariff quota distribution",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "66fa2693eb60c3d7",
-      "related_reviews": []
-    },
-    {
-      "id": "e290e2a48385ffcb5632",
-      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16932-CBAM-declarations_en",
-      "published_at": "2026-11-19T16:34:00Z",
-      "title_original": "CBAM declarations",
-      "first_seen": "2026-12-18T13:26:17Z",
-      "last_seen": "2026-12-18T13:26:17Z",
-      "source": {
-        "id": "ec_have_your_say",
-        "name": "EC Have Your Say / 欧盟公众咨询",
-        "kind": "official-notice",
-        "official": true
-      },
-      "category": "碳与环保",
-      "importance": "中",
-      "translation_state": "pending",
-      "consultation": {
-        "status": "CLOSED",
-        "stage": "ISC_WORKFLOW",
-        "opens_at": "2026-11-19T16:34:00Z",
-        "closes_at": "2026-12-17T23:59:59Z"
-      },
-      "source_revision": "3b710157c2bee6c5",
-      "published_date": "2026-11-19",
-      "source_excerpt": "Pursuant to Article 6(6) of the CBAM Regulation, the Commission is empowered to adopt implementing acts as regards to the establishment of the CBAM declarations. This implementing act will set out rules on the standard format of the CBAM declaration, including detailed information, the procedure for submitting the CBAM declaration via the CBAM registry and the arrangements for surrendering the CBAM certificates. Feedback status: CLOSED. Feedback period: 2026-11-19T16:34:00Z to 2026-12-17T23:59:59Z. Topics: Customs, Taxation. Type of act: REG_IMPL. Reference: Ares(2026)1634728.",
-      "needs_translation": true,
-      "title_zh": "CBAM declarations",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "a0ecdbb08b6dcc45",
-      "related_reviews": [
-        {
-          "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16932-CBAM-declarations_en",
-          "published_at": "2026-02-19T11:08:31Z",
-          "title_zh": "CBAM申报格式倡议：标准表格、登记册提交及证书清缴规则待细化",
-          "evidence_url": "https://ec.europa.eu/info/law/better-regulation/brpapi/groupInitiatives/16932"
-        }
-      ]
-    },
-    {
-      "id": "97e800927deecb542fe6",
-      "url": "https://gov.uk/government/publications/carbon-border-adjustment-mechanism-force-of-law-notice-and-reference-document",
-      "published_at": "2026-12-18T00:00:00Z",
-      "title_original": "Carbon Border Adjustment Mechanism: force of law notices and reference document",
-      "first_seen": "2026-07-22T09:30:52Z",
-      "last_seen": "2026-12-18T13:26:17Z",
-      "source": {
-        "id": "govuk",
-        "name": "GOV.UK / 英国政府",
-        "kind": "official-notice",
-        "official": true
-      },
-      "category": "碳与环保",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-18",
-      "source_excerpt": "Find out about the force of law notice for the Carbon Border Adjustment Mechanism and reference document. No further changes are expected before they come into force.",
-      "needs_translation": true,
-      "title_zh": "Carbon Border Adjustment Mechanism: force of law notices and reference document",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "52abe40a8c4abc5d",
-      "related_reviews": [
-        {
-          "url": "https://gov.uk/government/publications/carbon-border-adjustment-mechanism-force-of-law-notice-and-reference-document",
-          "published_at": "2026-10-16T00:00:00Z",
-          "title_zh": "英国新增CBAM默认值公告草案：当前尚无法律效力，拟2027年起施行",
-          "evidence_url": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-force-of-law-notice-and-reference-document/the-carbon-border-adjustment-mechanism-default-values-force-of-law-notice-draft--4"
-        },
-        {
-          "url": "https://gov.uk/government/publications/carbon-border-adjustment-mechanism-force-of-law-notice-and-reference-document",
-          "published_at": "2026-12-15T00:00:00Z",
-          "title_zh": "英国CBAM法律效力公告页面新增CarbonVP1核查表",
-          "evidence_url": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-force-of-law-notice-and-reference-document"
-        }
-      ]
-    },
-    {
-      "id": "c43e4f78df2e06803367",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOEVHUlRJZy1sVmp0bWZLdHNxMFVxYkRvU3drMlRCUExOVTJLRzVqeEFBaWxSbjE5NDA2WWk2ZWhrQjhhRzhYWmF4VXVhN0JqR0g3bFpxZ0lmcERrbjI3M2Q5dTZRTTlNazdkTjJ3QVo0YnAxbmVLNWw3Y0FDWUNUZjY2V3hPY1Zwa3M3dTZMYVdpZHBlUTdRWnN0ajFoeE1LdzkyWEl2ZTZDeE5HUDhKNA?oc=5",
-      "published_at": "2026-12-18T12:20:48Z",
-      "title_original": "EU considers extra free carbon allowances for steel and CBAM-listed exports",
-      "first_seen": "2026-12-18T13:26:17Z",
-      "last_seen": "2026-12-18T13:26:17Z",
-      "source": {
-        "id": "rss",
-        "name": "Yieh Corp.",
-        "kind": "news",
-        "official": false
-      },
-      "category": "碳与环保",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-18",
-      "source_excerpt": "EU considers extra free carbon allowances for steel and CBAM-listed exports Yieh Corp.",
-      "needs_translation": true,
-      "title_zh": "EU considers extra free carbon allowances for steel and CBAM-listed exports",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "d7f058b092391d84",
-      "related_reviews": []
-    },
-    {
-      "id": "b1e4885c4a02bb37289f",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdmlBY21Jd1hQem81RUtxTFdQY3BfLU1ETW1aOEVhZ1VWMVRBUk83aEFubENmUVc2QWZDSEp4RUVkV0lLLXRqYlZsTkpaU2k3TkhkbXIzRVU3aURGZHZtWFlPQ1lsMGJST183MjRNRm81Qmk2NlZoakhVUkR0Wnk3WDR0U0VXRVhsX2FwUkJnai11aWpZX2NvM211anl5bUtsOS0tZHlDT3FZZ1lhS0VZdGg4dWRGcjIycS14Y3V4WEpkYVpiaUFrTHRLbzJ4VzNQdlJxbEtFZw?oc=5",
-      "published_at": "2026-12-18T11:51:23Z",
-      "title_original": "EU Updates Tariff Quota Distribution to Safeguard Steel Sector from Global Overcapacity",
-      "first_seen": "2026-12-18T13:26:17Z",
-      "last_seen": "2026-12-18T13:26:17Z",
-      "source": {
-        "id": "rss",
-        "name": "www.marketscreener.com",
-        "kind": "news",
-        "official": false
-      },
-      "category": "配额与关税",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-18",
-      "source_excerpt": "EU Updates Tariff Quota Distribution to Safeguard Steel Sector from Global Overcapacity www.marketscreener.com",
-      "needs_translation": true,
-      "title_zh": "EU Updates Tariff Quota Distribution to Safeguard Steel Sector from Global Overcapacity",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "8cfdf13ec63a440e",
-      "related_reviews": []
+      "related_reviews": [],
+      "retry_after": "2026-12-21T15:16:57Z",
+      "retry_policy": "scheduled"
     },
     {
       "id": "841aa6fe028bf3929af7",
@@ -489,11 +95,15 @@
       "category": "贸易救济",
       "importance": "中",
       "translation_state": "pending",
+      "review_disposition": "blocked",
+      "review_note_zh": "尚不能确定评论所涉不锈钢品类及案件。",
+      "review_evidence_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnSFlWRTV5RUJzVFZGUGZ0aHhCUGJrT0dkUDVIX09nbFpiZGNZbU9LZ2s0aWlCclA1UE9KTmZfZnlTS21ZODlBdnZtaW5sS1J3NFJET1BPU3N1Qk5yU3E2ckN0Y1Y3Ni1fUEVDU3U0STBkMXhUSE5aSA?oc=5",
+      "review_coverage": "按标题及媒体检索未获正文，暂不并入热轧不锈钢复审。",
       "published_date": "2026-12-18",
       "source_excerpt": "Stainless Steel: EU Extends Anti-Dumping Duties Despite Contradictions Steel and Stainless Steel News",
-      "needs_translation": true,
-      "title_zh": "Stainless Steel: EU Extends Anti-Dumping Duties Despite Contradictions",
-      "review_attempted_at": "",
+      "needs_translation": false,
+      "title_zh": "不锈钢行业媒体质疑欧盟延长反倾销税的依据",
+      "review_attempted_at": "2026-12-18T15:16:57Z",
       "evidence_fingerprint": "d0a4890083e30e00",
       "related_reviews": [
         {
@@ -502,82 +112,10 @@
           "title_zh": "印度钢铁协会质疑欧盟冷轧板反倾销终裁中的特殊市场状况认定",
           "evidence_url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/indian-steel-association-calls-eus-anti-dumping-duty-assessment-unfair/articleshow/135900514.cms"
         }
-      ]
+      ],
+      "retry_after": "2026-12-25T15:16:57Z",
+      "retry_policy": "scheduled"
     },
-    {
-      "id": "8bb9733ae4d3222b5b7d",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUjdsUUFmTFRTVFJwWTVDQUthSllLVTlxSkVoUlJ2bURzaEZ3S0ZycmVpcnUyeXNKMF9BTUNubkFvVU5BVERhSHZxUFFLdGdrUWxjSHRIeTBkVF9iZ2U3THhsMzRQTU9Fakd4ZFhPTkNVTDBDSnVCRzRSZ1Zqbk1MenZPamktYll3dDl2LU1xcFpRak9ObUVIYjM0U2FXNlZNa29GTWR4ZHN5NW5UV3IxRjE2cUM3NmxYTkNBUG1DTlNOdw?oc=5",
-      "published_at": "2026-12-17T21:47:15Z",
-      "title_original": "European Council endorses CBAM expansion to 417 products",
-      "first_seen": "2026-12-18T13:26:17Z",
-      "last_seen": "2026-12-18T13:26:17Z",
-      "source": {
-        "id": "rss",
-        "name": "PwC Nederland",
-        "kind": "news",
-        "official": false
-      },
-      "category": "碳与环保",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-17",
-      "source_excerpt": "European Council endorses CBAM expansion to 417 products PwC Nederland",
-      "needs_translation": true,
-      "title_zh": "European Council endorses CBAM expansion to 417 products",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "8b606dd8ef6c6ac0",
-      "related_reviews": []
-    },
-    {
-      "id": "74ec6635515ba0872be5",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94bThKSkhXckozSnQyS1dCX2tGcGRsbUVNV2tDakhiaUpveGNhZVVJRlNXSnpYeHBKOTBXNmxkMndNY2tYNUZQNDFKSGV3QzJSdkdRc29TOUNqZk0?oc=5",
-      "published_at": "2026-12-17T12:16:00Z",
-      "title_original": "欧盟明确CBAM季度持证义务，2027年2月启动购买",
-      "first_seen": "2026-12-18T13:26:17Z",
-      "last_seen": "2026-12-18T13:26:17Z",
-      "source": {
-        "id": "rss",
-        "name": "汇通财经",
-        "kind": "news",
-        "official": false
-      },
-      "category": "碳与环保",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-17",
-      "source_excerpt": "欧盟明确CBAM季度持证义务，2027年2月启动购买 汇通财经",
-      "needs_translation": false,
-      "title_zh": "欧盟明确CBAM季度持证义务，2027年2月启动购买",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "0c6f76b9e45fbfd9",
-      "related_reviews": []
-    },
-    {
-      "id": "409c88c975126052bd77",
-      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPeDNSNkpkQnlFcUVaeTBiTTJocU8zNjhNbjJnV0ItTGRoS1c0czdXWlU5MjY0MmdtWkNhVDJMeDI2RzQ4VlhIdG40cUZXOEZfWFJZZmF1RkNvSGJIWFRuUFZiR21yRENzZ0pDNkN0dzExX3ZOUi1ZajJ3RFlBMEpzTVRPN0cwNDNzc0M1VXNoYjR1YTh0QXJmQ0U0enhwOHVyZU81TS1XV0RNbWxPTkU0NUVqaG5YNjhoeG5mamdtTE1jc1lmN1FFNF9mel9KY04xajhrYmJvbXFOOXEzUW1MQS1QZjlRbkViemM4TWQ3THRwVVBneWhHSFJBaXBpYzFkTlVPQmxuM0lUVjlPdWZPeFlWcTNSR3hfdEF3UTAtdUtJZw?oc=5",
-      "published_at": "2026-12-17T02:17:00Z",
-      "title_original": "EU steel import quota successor rules: draft implementing regulation classified sensitive, current rules expire 31 December",
-      "first_seen": "2026-12-18T13:26:17Z",
-      "last_seen": "2026-12-18T13:26:17Z",
-      "source": {
-        "id": "rss",
-        "name": "Shanghai Metals Market",
-        "kind": "news",
-        "official": false
-      },
-      "category": "配额与关税",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-17",
-      "source_excerpt": "EU steel import quota successor rules: draft implementing regulation classified sensitive, current rules expire 31 December Shanghai Metals Market",
-      "needs_translation": true,
-      "title_zh": "EU steel import quota successor rules: draft implementing regulation classified sensitive, current rules expire 31 December",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "13edf101d6c97410",
-      "related_reviews": []
-    }
-  ],
-  "blocked_items": [
     {
       "id": "ab7c3c870c7b95c40960",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMVd0Y0FlV2pyUEd5RkpncHBPbzliU3NhVnBDMmNpNmI0bTBpajNxak5vbnR5ZFNTcXZMNl9nVlNLUkwtcS1ZWG5sVnh4ZGE5cXpyQk5MZlJPWnprRXd0V2lUX2hLRTh0eXJYemNpdEhWcTNJT2RqbmxDcEpfc25DWA?oc=5",
@@ -895,17 +433,17 @@
       "importance": "中",
       "translation_state": "pending",
       "review_disposition": "blocked",
-      "review_note_zh": "12月11日到期复查，Heavy Lift原文仍不可访问；同题聚合报道只笼统列举钢铁、电力设备、风电部件及船舶材料潜在风险，无法确认其对应哪项具体提案或措施。保留待核，不将标题标成新税率。",
-      "review_evidence_url": "https://www.heavyliftpfi.com/news/2026/11/26/new-us-tariff-proposals-set-to-hit-industrial-supply-chains/",
-      "review_coverage": "尝试原链接、原题及副标题检索；同题聚合 https://www.geopoliticsalpha.com/news/new-us-tariff-proposals-set-to-hit-industrial-supply-chains-ecf0b031-2793-40d8-8fe8-437aa201b6ee 仅列潜在对象。比对USTR 11月25日301提案 https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural 与白宫10月22日232风电公告 https://www.whitehouse.gov/presidential-actions/2026/10/adjusting-imports-of-wind-turbines-and-their-parts-and-components-into-the-united-states/ ；两者属不同程序，既有官方主条仍适用。",
+      "review_note_zh": "需核清关税计划所涉钢材及风电产品和政策阶段。",
+      "review_evidence_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc3dKTU5vLTdMc3lNNG5EN29NT1U1bDNjbzFudlZfa0Ywb2xRLTcxcl9ZeGItQUZKUTFHMmxyN2ZoRFRKYUI5bjZpeTNnV3JSYnJNUVhDdFZfakltRHdVYkRFbVdRQnc1el8zQzBuMHRER1VESEFsVV9QVTFfWnladDNta3J1c01nQmJqcG5wOGh5Y0haY2JtZzJLc1J0dWt0MmxXUGFva24?oc=5",
+      "review_coverage": "按原题及出版机构网站复查，未取得正文或唯一对应公告。",
       "published_date": "2026-11-26",
       "source_excerpt": "Trump tariff plan hits steel and wind Heavy Lift & Project Forwarding International",
       "needs_translation": false,
       "title_zh": "特朗普关税计划波及钢铁和风电",
-      "review_attempted_at": "2026-12-11T08:07:16Z",
+      "review_attempted_at": "2026-12-18T15:16:57Z",
       "evidence_fingerprint": "d0566dda82d90d23",
       "related_reviews": [],
-      "retry_after": "2026-12-18T08:07:16.000Z",
+      "retry_after": "2026-12-25T15:16:57Z",
       "retry_policy": "scheduled"
     },
     {
@@ -1275,39 +813,8 @@
       "retry_policy": "manual"
     }
   ],
-  "retry_items": [
-    {
-      "id": "1277c42e36ec14cd056b",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc3dKTU5vLTdMc3lNNG5EN29NT1U1bDNjbzFudlZfa0Ywb2xRLTcxcl9ZeGItQUZKUTFHMmxyN2ZoRFRKYUI5bjZpeTNnV3JSYnJNUVhDdFZfakltRHdVYkRFbVdRQnc1el8zQzBuMHRER1VESEFsVV9QVTFfWnladDNta3J1c01nQmJqcG5wOGh5Y0haY2JtZzJLc1J0dWt0MmxXUGFva24?oc=5",
-      "published_at": "2026-11-26T11:22:04Z",
-      "title_original": "Trump tariff plan hits steel and wind",
-      "first_seen": "2026-11-26T17:20:43Z",
-      "last_seen": "2026-12-01T08:45:27Z",
-      "source": {
-        "id": "rss",
-        "name": "Heavy Lift & Project Forwarding International",
-        "kind": "news",
-        "official": false
-      },
-      "category": "配额与关税",
-      "importance": "中",
-      "translation_state": "pending",
-      "review_disposition": "blocked",
-      "review_note_zh": "12月11日到期复查，Heavy Lift原文仍不可访问；同题聚合报道只笼统列举钢铁、电力设备、风电部件及船舶材料潜在风险，无法确认其对应哪项具体提案或措施。保留待核，不将标题标成新税率。",
-      "review_evidence_url": "https://www.heavyliftpfi.com/news/2026/11/26/new-us-tariff-proposals-set-to-hit-industrial-supply-chains/",
-      "review_coverage": "尝试原链接、原题及副标题检索；同题聚合 https://www.geopoliticsalpha.com/news/new-us-tariff-proposals-set-to-hit-industrial-supply-chains-ecf0b031-2793-40d8-8fe8-437aa201b6ee 仅列潜在对象。比对USTR 11月25日301提案 https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural 与白宫10月22日232风电公告 https://www.whitehouse.gov/presidential-actions/2026/10/adjusting-imports-of-wind-turbines-and-their-parts-and-components-into-the-united-states/ ；两者属不同程序，既有官方主条仍适用。",
-      "published_date": "2026-11-26",
-      "source_excerpt": "Trump tariff plan hits steel and wind Heavy Lift & Project Forwarding International",
-      "needs_translation": false,
-      "title_zh": "特朗普关税计划波及钢铁和风电",
-      "review_attempted_at": "2026-12-11T08:07:16Z",
-      "evidence_fingerprint": "d0566dda82d90d23",
-      "related_reviews": [],
-      "retry_after": "2026-12-18T08:07:16.000Z",
-      "retry_policy": "scheduled"
-    }
-  ],
-  "retry_due_count": 1,
+  "retry_items": [],
+  "retry_due_count": 0,
   "next_retry_at": "2026-12-20T08:07:48Z",
-  "work_fingerprint": "c5b8f8bdb776e0f06a8f"
+  "work_fingerprint": "4f53cda18c2baa0c0354"
 }
