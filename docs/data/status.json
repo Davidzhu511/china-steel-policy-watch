@@ -1,37 +1,33 @@
 {
-  "generated_at": "2026-12-19T12:48:26Z",
+  "generated_at": "2026-12-19T17:20:37Z",
   "run_ok": true,
   "model": "gpt-4.1-mini",
   "translation_available": false,
   "analysis_status": "unconfigured",
-  "active_items": 605,
-  "archived_items": 323,
-  "verified_items": 578,
-  "pending_analysis": 27,
-  "pending_translation": 0,
+  "active_items": 607,
+  "archived_items": 324,
+  "verified_items": 577,
+  "pending_analysis": 30,
+  "pending_translation": 3,
   "blocked_items": 27,
-  "actionable_count": 0,
+  "actionable_count": 3,
   "blocked_count": 27,
   "retry_due_count": 0,
   "next_retry_at": "2026-12-20T08:07:48Z",
-  "pending_machine_translation": 0,
-  "chinese_title_coverage": 100.0,
-  "oldest_actionable_hours": 0,
+  "pending_machine_translation": 2,
+  "chinese_title_coverage": 99.5,
+  "oldest_actionable_hours": 0.0,
   "offline_translation": {
-    "status": "unavailable",
+    "status": "queued",
     "translated": 0,
-    "warnings": [
-      "离线翻译加载失败：OSError"
-    ],
-    "attempted_at": "2026-12-19T12:49:56Z",
-    "retry_after": "2026-12-19T18:49:56.568492+00:00"
+    "warnings": []
   },
   "machine_translated_items": 8,
   "collected_items": 135,
   "processed_items": 3,
   "deferred_items": 0,
   "new_items": 3,
-  "total_items": 928,
+  "total_items": 931,
   "source_success": 6,
   "source_total": 6,
   "sources": [
@@ -41,22 +37,22 @@
       "ok": true,
       "count": 17,
       "error": "",
-      "duration_ms": 9056,
+      "duration_ms": 8476,
       "warnings": [],
-      "last_success_at": "2026-12-19T12:48:26Z",
-      "last_observed_at": "2026-12-19T12:48:26Z",
+      "last_success_at": "2026-12-19T17:20:37Z",
+      "last_observed_at": "2026-12-19T17:20:37Z",
       "consecutive_failures": 0
     },
     {
       "id": "ec_watch_pages",
       "name": "重点官方页面直采",
       "ok": true,
-      "count": 17,
+      "count": 18,
       "error": "",
-      "duration_ms": 13097,
+      "duration_ms": 19255,
       "warnings": [],
-      "last_success_at": "2026-12-19T12:48:26Z",
-      "last_observed_at": "2026-12-19T12:48:26Z",
+      "last_success_at": "2026-12-19T17:20:37Z",
+      "last_observed_at": "2026-12-19T17:20:37Z",
       "consecutive_failures": 0
     },
     {
@@ -65,10 +61,10 @@
       "ok": true,
       "count": 7,
       "error": "",
-      "duration_ms": 602,
+      "duration_ms": 453,
       "warnings": [],
-      "last_success_at": "2026-12-19T12:48:26Z",
-      "last_observed_at": "2026-12-19T12:48:26Z",
+      "last_success_at": "2026-12-19T17:20:37Z",
+      "last_observed_at": "2026-12-19T17:20:37Z",
       "consecutive_failures": 0
     },
     {
@@ -77,10 +73,10 @@
       "ok": true,
       "count": 33,
       "error": "",
-      "duration_ms": 701,
+      "duration_ms": 762,
       "warnings": [],
-      "last_success_at": "2026-12-19T12:48:26Z",
-      "last_observed_at": "2026-12-19T12:48:26Z",
+      "last_success_at": "2026-12-19T17:20:37Z",
+      "last_observed_at": "2026-12-19T17:20:37Z",
       "consecutive_failures": 0
     },
     {
@@ -89,10 +85,10 @@
       "ok": true,
       "count": 24,
       "error": "",
-      "duration_ms": 8128,
+      "duration_ms": 8139,
       "warnings": [],
-      "last_success_at": "2026-12-19T12:48:26Z",
-      "last_observed_at": "2026-12-19T12:48:26Z",
+      "last_success_at": "2026-12-19T17:20:37Z",
+      "last_observed_at": "2026-12-19T17:20:37Z",
       "consecutive_failures": 0
     },
     {
@@ -101,14 +97,14 @@
       "ok": true,
       "count": 39,
       "error": "",
-      "duration_ms": 1843,
+      "duration_ms": 2072,
       "warnings": [],
-      "last_success_at": "2026-12-19T12:48:26Z",
-      "last_observed_at": "2026-12-19T12:48:26Z",
+      "last_success_at": "2026-12-19T17:20:37Z",
+      "last_observed_at": "2026-12-19T17:20:37Z",
       "consecutive_failures": 0
     }
   ],
-  "warnings": [],
-  "translation_updated_at": "2026-12-19T12:49:56Z",
-  "editorial_updated_at": "2026-12-19T15:15:30Z"
+  "warnings": [
+    "官方版本检查 哥伦比亚官方法规汇总 · L/U型钢铁型材反倾销: ValueError: Refusing a non-public URL"
+  ]
 }
