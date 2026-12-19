@@ -3,13 +3,13 @@
   "items": [
     {
       "id": "598961e592b201be81d0",
-      "title_zh": "Canada slaps tariff on some imports containing Russian steel, aluminum",
-      "title_en": "Canada slaps tariff on some imports containing Russian steel, aluminum",
+      "title_zh": "加拿大将25%钢铝附加税扩至俄罗斯原料，12月17日起适用",
+      "title_en": "Canada extends 25% steel and aluminum surtax to Russian inputs from 17 December",
       "title_original": "Canada slaps tariff on some imports containing Russian steel, aluminum",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "加拿大财政部12月18日宣布，原自2025年7月31日起适用于中国钢铝原料的措施，自2026年12月17日起扩至俄罗斯。列名钢材只要有部分粗钢在中国或俄罗斯首次熔炼并浇铸成固态，即使在第三国加工，也可能按整件货物完税价格加征25%。涉及热轧板卷、镀锌板和彩涂板等，税号示例为7208.36.00、7210.49.00、7210.70.00。列名铝品另按原铝产量来源和最后熔铸地判断。仅本次新纳入且生效日已由承运人控制、在途运往加拿大的货物可用此次过渡例外。",
+      "summary_en": "The 25% surtax on listed goods using Chinese inputs since July 2025 now covers Russian inputs from 17 December 2026. Any share of steel first melted and poured in either country can trigger duty on the full customs value despite third-country processing. Aluminum has separate tests. The new transit exception covers only newly affected goods already in carrier custody en route to Canada that day.",
+      "impact_zh": "立即复核输加板卷及第三国轧制订单，按炉号追溯板坯和基板，向进口商提供注明熔炼浇铸地的材质证书。仅凭发票不能证明，海关要求时无法提供合格证明将按含中俄钢料处理。在途货留存提单。先核对美国原产、单份商业报关单内涉税货物合计完税价不超过5000加元等例外；已适用2024年中国附加税令的货物不重复计征本税。其余适用订单按25%重算到岸成本并核对合同税负归属。",
+      "impact_en": "Trace slab and substrate heats and send mill certificates to the importer. Invoices alone do not suffice. Keep bills of lading for transit claims. Check US origin, the CAD 5,000 threshold for covered goods per declaration and exclusion for goods subject to the 2024 China surtax before repricing and reviewing duty clauses.",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc19wbDczeVNMeFRBWjBkQmRSMlNsNDRNN0tnTVVEWmdaeDlIcWVrVjVCcHJZV1N4bzhNVkoweG8zcnNMMlMyWlNPVUloR0gxTmROVHhyNk9KTU1pZzdZVDV3SWFaV1ZzeFo5T1FGTkpUVTVfMGFleVZnQUdJaVdTTG5RVGZXeEg5RHRZVUpiQURab1BUTTZOSDE0X09iOUd1X05HbkIzZTJRU2hEVmF3bTd6TUVHSXU3VEJQdWNldw?oc=5",
       "published_at": "2026-12-18T18:37:16Z",
       "source_published_date": "2026-12-18",
@@ -22,8 +22,8 @@
       "country": "全球",
       "region": "全球",
       "category": "配额与关税",
-      "status": "新闻",
-      "importance": "中",
+      "status": "修订令已生效",
+      "importance": "高",
       "products": [],
       "products_en": [],
       "tags": [],
@@ -31,80 +31,20 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-18T22:28:33Z",
       "last_seen": "2026-12-18T22:28:33Z",
-      "source_excerpt": "Canada slaps tariff on some imports containing Russian steel, aluminum Reuters"
-    },
-    {
-      "id": "ca0ce876683a4cd51099",
-      "title_zh": "EU updates country-by-country allocation of its 18.3 million tonne steel import quota",
-      "title_en": "EU updates country-by-country allocation of its 18.3 million tonne steel import quota",
-      "title_original": "EU updates country-by-country allocation of its 18.3 million tonne steel import quota",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNGpBX1JJZThVdEhhbkhHdVVoRk4wb0ZjMzFTS3ItQzBqNmZTTmN0ZnFHQW03WEdkLVlaMk9wbTU5dVV1QlcwOUFKempUUWVaYWp3SFFpa3pvMmN3cjJUVElzQ3Rfa05qM0xOdXMwdHQzQV9qTUViLTJBYjcxOWpuUWhUMG1FWnV1Mmk0UDB6MENDU0JidC1rNUxhaFdjN0ZuVVdlOFZuTlFuYVB1Rmx0RnhJLWl0Y0tnS3hpNnp3?oc=5",
-      "published_at": "2026-12-18T15:39:10Z",
-      "source_published_date": "2026-12-18",
-      "source": {
-        "id": "rss",
-        "name": "SteelRadar",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "配额与关税",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-18T22:28:33Z",
-      "last_seen": "2026-12-18T22:28:33Z",
-      "source_excerpt": "EU updates country-by-country allocation of its 18.3 million tonne steel import quota SteelRadar"
-    },
-    {
-      "id": "3cad6bf125820bf1707c",
-      "title_zh": "欧英钢铁关税谈判：有望于2026年底前达成协议 - 新闻和统计",
-      "title_en": "欧英钢铁关税谈判：有望于2026年底前达成协议 - 新闻和统计",
-      "title_original": "欧英钢铁关税谈判：有望于2026年底前达成协议 - 新闻和统计",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVnhad0xVZVRXVWRZcFJmbGw1ajdHQmROWmhfaTZzRFFKdzNyR0tMX1M5ZTB4dkcyaTROdXZleGJNOU51ODJEam83NEVwbVBFSld1SW5CTDhuRFhCMjRmZ3lkRFM0b3h5dWppaHUxMWlSTlFvNk1PYzRTN01ramlEd2VYeXYxSmhkX1JDS1pBMXktMTMyV3RSQ2dHWmtjNy1fa1ZZOGZwMA?oc=5",
-      "published_at": "2026-12-18T12:52:13Z",
-      "source_published_date": "2026-12-18",
-      "source": {
-        "id": "rss",
-        "name": "IndexBox",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "市场与产能",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "zh",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-18T22:28:33Z",
-      "last_seen": "2026-12-18T22:28:33Z",
-      "source_excerpt": "欧英钢铁关税谈判：有望于2026年底前达成协议 - 新闻和统计 IndexBox"
+      "source_excerpt": "Canada slaps tariff on some imports containing Russian steel, aluminum Reuters",
+      "coverage": "核对加拿大财政部12月18日公告、修订令SOR/2026-0281（https://orders-in-council.canada.ca/attachment.php?attach=49480&lang=en&pc-number=2026-1269）、海关通知25-28第7至29段相关条款及原令附表所列示例税号（https://orders-in-council.canada.ca/attachment.php?attach=47486&lang=en）。",
+      "evidence_url": "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn25-28-eng.html",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-19T08:02:33.000Z",
+      "source_translation": {
+        "title_zh": "加拿大对部分含俄罗斯钢铝原料的进口商品加征关税",
+        "translated_at": "2026-12-19T08:02:33.000Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "c43e4f78df2e06803367",
@@ -199,41 +139,6 @@
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
       }
-    },
-    {
-      "id": "f541061ad1c26bc1f864",
-      "title_zh": "UK announces initial CBAM rates",
-      "title_en": "UK announces initial CBAM rates",
-      "title_original": "UK announces initial CBAM rates",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JbWRRMkpYVTU4YXhLaWJ6bml3bE9DTVZwclVxa3BKRGlpOVByVGNjbHhKaUkyYWdwUkY0aG05NHJ0Rl9XNEdBTlZtaTRPSjN1aDUxUDlpclZjZVpwMFpNOEtOZzc?oc=5",
-      "published_at": "2026-12-18T09:43:03Z",
-      "source_published_date": "2026-12-18",
-      "source": {
-        "id": "rss",
-        "name": "EUROMETAL",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "碳与环保",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-18T22:28:33Z",
-      "last_seen": "2026-12-18T22:28:33Z",
-      "source_excerpt": "UK announces initial CBAM rates EUROMETAL"
     },
     {
       "id": "99a4aa74e56bb8ca7c0c",
@@ -488,6 +393,10 @@
         {
           "name": "EU Law Live",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNmhJYk8tNVN4Q0dLMFE2aG9EMWI5LTdzeFFIcDllR1JIdmE2NW9sSC00UGh2ZG42OUdiT05zOXd6aE5Ga2pXQjQtZ2tOLU5ETTlNMDZJcDBYXzUwdWlRcUt6SGNHdGF5MTQ5c3JSN25XZl82dUxTNkxremx5RUdnV2VpYWZ3anlpLWhpVnh4WjBUam5y?oc=5"
+        },
+        {
+          "name": "SteelRadar",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNGpBX1JJZThVdEhhbkhHdVVoRk4wb0ZjMzFTS3ItQzBqNmZTTmN0ZnFHQW03WEdkLVlaMk9wbTU5dVV1QlcwOUFKempUUWVaYWp3SFFpa3pvMmN3cjJUVElzQ3Rfa05qM0xOdXMwdHQzQV9qTUViLTJBYjcxOWpuUWhUMG1FWnV1Mmk0UDB6MENDU0JidC1rNUxhaFdjN0ZuVVdlOFZuTlFuYVB1Rmx0RnhJLWl0Y0tnS3hpNnp3?oc=5"
         }
       ],
       "source_translation": {
@@ -1145,41 +1054,6 @@
       }
     },
     {
-      "id": "6ec32a4fbfff24f7f0a9",
-      "title_zh": "打脸“印度制造”！4月钢铁数据曝光：狂买中国货，净进口20万吨",
-      "title_en": "打脸“印度制造”！4月钢铁数据曝光：狂买中国货，净进口20万吨",
-      "title_original": "打脸“印度制造”！4月钢铁数据曝光：狂买中国货，净进口20万吨",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWlRNVC1hMVg0UmhxTW5ydTB0SXVEMkVaazQ5bktONnZQdHBYeXY0bHBHUTdqWlVkQWNKR1hPMUpfcUxDdE9DOUhaNmU3d28xbFRLOWhhS0ZUdExMenczQk1OSzl3UWVEWG1Na1I2SGVLNkNXVWdBMHFCdVlmcFdwaXlraEhFR0k?oc=5",
-      "published_at": "2026-12-17T05:56:44Z",
-      "source_published_date": "2026-12-17",
-      "source": {
-        "id": "rss",
-        "name": "华人头条",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "市场与产能",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "zh",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-12T22:45:40Z",
-      "last_seen": "2026-12-18T22:28:33Z",
-      "source_excerpt": "打脸“印度制造”！4月钢铁数据曝光：狂买中国货，净进口20万吨 华人头条"
-    },
-    {
       "id": "3817b3f79047b0bf97e4",
       "title_zh": "欧盟日落复审延续三地热轧不锈钢板卷反倾销税，土耳其发运仍在范围内",
       "title_en": "EU expiry review maintains stainless hot-rolled flat duties on three origins and Turkish consignments",
@@ -1333,6 +1207,10 @@
         {
           "name": "GMK Center",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBva0lPN3dMWUI5QVFrVTFDZ0VRM08yU0pHY2xMWWYxQTNSdzUwcnl0OWgxQk45Y1BELW94OHJEbzIxOXFrRmF5My1odWwtMFZVOUIyYld1X3lXdVV4M1ZPUENmdjB1RTJNZElDTUNwM0XSAXZBVV95cUxQaHBhMWEyNjZoNWRGNDRqeGQ2WHZub1JYRmFMeERfZHdqMDJpYXNjakl5V3pWN05Uc0pjanhBMUctMHZKV2ZFc2M0MVVIcWdhRzJIbWxaQXBkQ2FGUXRGWFktSi1TdWJHdDUweThxZEFjV1lFSDVB?oc=5"
+        },
+        {
+          "name": "EUROMETAL",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JbWRRMkpYVTU4YXhLaWJ6bml3bE9DTVZwclVxa3BKRGlpOVByVGNjbHhKaUkyYWdwUkY0aG05NHJ0Rl9XNEdBTlZtaTRPSjN1aDUxUDlpclZjZVpwMFpNOEtOZzc?oc=5"
         }
       ],
       "source_translation": {
@@ -2054,6 +1932,10 @@
         {
           "name": "Financial Times",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaGliMnhjQ1ZpdF8weEg5RVNFNVhVTzFZNFFwQVNKU2M4T0d6NFBMQl83U0JrUUlqbTNpZUZISGpKdE1OaHE4Mkl1aUZqNklvU0J5RldTUHR5cTJ5eDVpaTZ1RmdLVDVMQmhuWTBfblp6cGwzS1lzSGE2Y0xHMGx0dFc5dko?oc=5"
+        },
+        {
+          "name": "IndexBox",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVnhad0xVZVRXVWRZcFJmbGw1ajdHQmROWmhfaTZzRFFKdzNyR0tMX1M5ZTB4dkcyaTROdXZleGJNOU51ODJEam83NEVwbVBFSld1SW5CTDhuRFhCMjRmZ3lkRFM0b3h5dWppaHUxMWlSTlFvNk1PYzRTN01ramlEd2VYeXYxSmhkX1JDS1pBMXktMTMyV3RSQ2dHWmtjNy1fa1ZZOGZwMA?oc=5"
         }
       ],
       "source_translation": {
@@ -2475,6 +2357,236 @@
       "source_translation": {
         "title_zh": "英国碳边境调节机制（CBAM）宣传资料",
         "translated_at": "2026-12-16T20:35:27Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
+      "id": "8fb482188674fac13128",
+      "title_zh": "巴西对韩国冷轧钢板卷立案，首钢及京唐中国原产涉案货仍按既有税令",
+      "title_en": "Brazil opens Korean cold-rolled flat steel investigation; existing China duties continue",
+      "title_original": "Brazil opens anti-dumping case on South Korean cold-rolled steel",
+      "summary_zh": "巴西SECEX第124号通告于12月15日刊登并立案，申请人为Usiminas，案卷SEI 19972.000872/2026-56及19972.000871/2026-10。覆盖韩国原产冷轧碳钢或合金钢板及卷，宽厚不限，参考NCM 7209.15/.16/.17/.18/.25/.26/.27/.28/.90（末两位00）、7211.23.00、7211.29.10/.20、7225.50.90、7226.92.00。立案附件排除最低保证抗拉强度≥400 MPa的冷轧板、硅含量≥0.6%的全工艺及半工艺无取向电工钢、不锈钢扁平材和高速工具钢冷轧扁平材。2025年为倾销审查期；DECOM立案证据测算487.76美元/吨（80.2%），当前处于调查阶段。官方时间表列其他利害关系方登记至2027年1月4日，进口商常规问卷1月19日，入选或自愿答卷出口商1月21日。中国原产涉案品另有GECEX 854既有定额税，官方现行表列首钢集团和首钢京唐均为583.87美元/吨。",
+      "summary_en": "Brazil's SECEX Circular 124 opened a Korean cold-rolled flat steel investigation on 15 Dec. at Usiminas' request. The scope includes carbon or alloy sheet and coil, with exclusions for guaranteed tensile strength of at least 400 MPa, specified non-oriented electrical steel, stainless and high-speed steel. DECOM's USD 487.76/t (80.2%) estimate supports opening the case. Other parties may register by 4 Jan.; standard importer and exporter questionnaires are due 19 and 21 Jan. Existing separate duties continue on covered China-origin goods, with Shougang Group and Shougang Jingtang both listed at USD 583.87/t.",
+      "impact_zh": "巴西冷轧报价按实际原产地和生产商分别核费。首钢及京唐的普通冷轧板卷仍需把已施行的定额税纳入落地成本，牌号接近排除边界的订单请进口商凭质保书和NCM核对。韩国货源仅在做未来税费情景时参考立案测算，跟踪临时措施和韩国供应转向。",
+      "impact_en": "For Brazilian CRC offers, cost China and Korea separately. Include the existing specific duty on covered Shougang shipments and have the importer verify mill certificates and NCM for possible exclusions. Monitor any provisional ruling and shifts in Korean availability.",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYS1uWFZDbWpsQ2FuSTEyYmNocGtNZk9BUjRLWVEtb2J6RFozVE5xUzhQdXkyWjdsdnFIS3paZWc5UExHSWo2NlpiZ2prMjA0eHU3QzFWZ0FwaXFJbnBUdWhPVnFsRFplMTJ5b0kxejh0QWlTRmVhWERJZWdsLXB4enV1TlB4MXgxYmJKS3RfOGItc2Fub3UwMFpCRWs1MXE5d2N3LV96cXNIYTZ4SG5jRGZnaUNNLW9seEpfUFFVTUlteTVZdlpGbWctcFV5NGVTT0R3NVBR?oc=5",
+      "published_at": "2026-12-15T20:56:00Z",
+      "source_published_date": "2026-12-15",
+      "source": {
+        "id": "rss",
+        "name": "Shanghai Metals Market",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "贸易救济",
+      "status": "官方立案与时限核验／附件与既有税令对照",
+      "importance": "高",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-12-16T02:40:21Z",
+      "last_seen": "2026-12-17T00:38:20Z",
+      "source_excerpt": "Brazil opens anti-dumping case on South Korean cold-rolled steel Shanghai Metals Market",
+      "machine_translation": {
+        "title_zh": "巴西在南朝鲜冷轧钢上开始反倾销案",
+        "excerpt_zh": "巴西在韩国冷轧钢上海金属市场上开始反倾销案件",
+        "fingerprint": "38c1a26cd55f36c4268a01560d11dd88fb2b50882d24ab83405a7debba5362d8",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-16T02:41:55Z"
+      },
+      "evidence_url": "https://www.gov.br/mdic/pt-br/assuntos/comercio-exterior/defesa-comercial-e-interesse-publico/investigacoes/investigacoes-de-defesa-comercial/laminados-a-frio-cs",
+      "coverage": "核对MDIC案页、完整公开通告转载 https://atlaspublico.com.br/regulacao/dou/circular-n-124-de-14-de-dezembro-de-2026-1042912 及DOU期号页码44链接，初步幅度见附件119—122、220段，产品排除见44、47段；对照中国措施现行官方税表 https://www.gov.br/mdic/pt-br/assuntos/comercio-exterior/defesa-comercial-e-interesse-publico/medidas-em-vigor/medidas-em-vigor/laminados-planos-a-frio 及SMM原稿。未将立案证据用于清关计税。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-16T08:03:39Z",
+      "related_sources": [
+        {
+          "name": "매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4weUtWT01DbTNrYi1BT21PYmlIWmticnV6eWdXZHdKTVhvQnpDd2pRZUhYOWtQMnF2M3R6Zmg2S01TRmdad0NnUEQ5NDBPVEtSRFFv?oc=5"
+        },
+        {
+          "name": "매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMU0ZzLTlVc3h1b3N0ZWhFRlktdWpmR2o0dkFaTkg3b0xLcFlvc0o5YmtLcmNFaEYwS3hPRXBYamdaV3MzbEZsdFdjbFR5dnF5Wkxj?oc=5"
+        },
+        {
+          "name": "매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DRW84Zm1hS0xKdkVOUXk1aFFUY2pBelhtSUVxZDFHa2xWajhqQVRSWlluVWZVdG5EV1doa3VEMEhmcnhuNXAta0ZwNkUtb0E?oc=5"
+        },
+        {
+          "name": "SteelRadar",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeWtQeW9vdkFoX3ZQeFRETm9Kb2VFbXE0TW1CN2NlRmhJbHRvYnlPTVl6a3JYWVlydXBzdEE2VVZ2UEZteTF5TnVPRm4tQ05xT0xic1p1c0U3SHNrdGJXRlhWOFlOTW44aWZleDA4OWUySHIxYnNTY1g5Smd2S1RQY0tmYjJjQ19Rb2dhUmJHLTF1YTFQZ2NRSXptcy1tSHEtTnoyNnhrLVN3bDFFMmk1a1Npb3RIUQ?oc=5"
+        }
+      ],
+      "source_translation": {
+        "title_zh": "巴西对韩国原产冷轧钢板和钢卷启动反倾销调查",
+        "translated_at": "2026-12-16T08:03:39Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
+      "id": "9b5bc16c0f8fb2654aac",
+      "title_zh": "平陆运河缩短西南货物出海内河航程逾560公里",
+      "title_en": "Pinglu Canal shortens the inland export route for southwest China by more than 560 km",
+      "title_original": "China Shortened a Freight Route by 560 Kilometres. CBAM Can’t Match That.",
+      "summary_zh": "交通运输部网站刊发的通航报道显示，平陆运河全长134.2公里、可通航5,000吨级船舶，9月16日正式通航。广西发布会预计，西南货物较传统路线出海可缩短内河航程560公里以上，综合物流成本降低18%—30%，是项目层面的估计。Medium作者用物流案例评论欧洲CBAM的竞争影响；欧盟CBAM按产品嵌入排放和规则核算证书，航程缩短并不是碳价抵扣依据。",
+      "summary_en": "China's Ministry of Transport reports the 134.2 km canal opened on 16 September and accommodates 5,000-tonne-class vessels. Guangxi estimates that cargo from southwest China saves over 560 km on the inland leg and 18–30% in overall logistics costs at project level. A Medium commentary compared those logistics effects with CBAM costs; shorter shipment distance does not qualify as carbon-price relief under EU CBAM.",
+      "impact_zh": "西南钢厂的钢卷、钢坯及其他适运钢材如走钦州港赴东盟，可分别询价内河驳船、换装、港杂和海运，并核实船期及吨位。出口欧盟订单继续单列CBAM，必要时与进口商核对实际排放及付款凭证。",
+      "impact_en": "For suitable coils or billets from southwest mills to ASEAN via Qinzhou, obtain quotes for barge, transshipment, port and ocean legs and verify sailings and load limits. Keep CBAM as a separate line on EU offers and confirm installation emissions and payment evidence with importers.",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVmU5V21oZTNIeklzaFRZaTNNdWZFTEpmYUhyUkxvdjBXaW5XdU1Hc3lyUmJ2QkhIOHNZcElWcmp1aV9xZlo1UzdqZkFlclJvWHRuVmFPcWdfWWEtM29wcjlXV0ZzelYzQVp0TGpNeXlxZUhsQ0JwM3Y2TnAya3pQRW8yZVNaN1A2SlhTTUNEbjlicmNseDYxeFFyR01WWXRuV0hrZldfdjhGZmZrckFZMUZGaVk5Uk1MN3pHMTFxYjg4NVk?oc=5",
+      "published_at": "2026-12-15T15:51:36Z",
+      "source_published_date": "2026-12-15",
+      "source": {
+        "id": "rss",
+        "name": "Medium",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "市场与产能",
+      "status": "通航与航程核验／成本为估计",
+      "importance": "中",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-12-16T08:50:56Z",
+      "last_seen": "2026-12-18T13:26:17Z",
+      "source_excerpt": "China Shortened a Freight Route by 560 Kilometres. CBAM Can’t Match That. Medium",
+      "machine_translation": {
+        "title_zh": "中国用560公里缩短了一条货运路线。 CBAM无法匹配。",
+        "excerpt_zh": "中国用560公里缩短了一条货运路线。 CBAM 无法匹配。",
+        "fingerprint": "3aa1bb973a33ccfabc6b3e4d971e486b9feb26222d4c9548ce9607dabf145fcc",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-16T08:52:14Z"
+      },
+      "coverage": "核读交通运输部发布会材料和通航报道 https://www.mot.gov.cn/xinwen/tupianxinwen/202609/t20260917_4224446.html 、Medium署名原文 https://medium.com/the-future-is-electric/china-shortened-a-freight-route-by-560-kilometres-cbam-cant-match-that-dd0f4a85f8ee 及欧委会抵扣制度说明 https://taxation-customs.ec.europa.eu/news/cbam-commission-adopts-rules-recognition-carbon-prices-paid-non-eu-countries-2026-11-16_en 。未取得钢材逐票运价，未采用评论中的假设运价作实测。",
+      "evidence_url": "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202609/t20260908_4223957.html",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-16T15:17:28Z",
+      "source_translation": {
+        "title_zh": "中国平陆运河缩短货运航程逾560公里，作者称物流优势超出欧盟CBAM的影响",
+        "translated_at": "2026-12-16T15:17:28Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
+      "id": "b9fba4ffb6f3a3ccfac1",
+      "title_zh": "中国11月粗钢产量同比降2.9%，机构跟踪螺纹钢期货靠近2,900元",
+      "title_en": "China November crude steel output down 2.9%; rebar futures approach CNY 2,900 per tonne",
+      "title_original": "Steel rebar futures hit a two-year low as China data weakens",
+      "summary_zh": "国家统计局12月15日发布11月粗钢6,788万吨，同比下降2.9%，钢材11,165万吨，同比下降2.8%；1—11月全国房地产开发投资同比下降22.1%。IndexBox援引Trading Economics称螺纹钢期货跌近2,900元/吨，处于逾两年低位；12月施工钢材需求进一步下滑6%来自机构预测。具体合约及连续序列低位未用上期所长周期历史复算。",
+      "summary_en": "NBS reported November crude steel output of 67.88 Mt, down 2.9% year on year, and steel products of 111.65 Mt, down 2.8%. January–November property investment fell 22.1%. IndexBox cited Trading Economics for rebar futures near CNY 2,900/t and a more-than-two-year low. The reported December construction-steel decline is a forecast; the historical low was not independently reconstructed from exchange series.",
+      "impact_zh": "出口螺纹钢和建筑长材询盘可参考国内需求和远期成本，报价仍以当日实际牌号、钢厂离厂价、目标国运费与贸易措施计算。不要直接把螺纹期货映射到热卷和冷轧现货报价。",
+      "impact_en": "For rebar and construction longs, use the data as demand and pricing context but cost the actual grade, mill offer, freight and destination trade measures. Check product-specific flat-steel prices independently.",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSUpCUkNCelkzblU5NVh6UVpSeEYyejNJY1lGcGg5YUY0b2doU1lNRXZ4cktoblJzUi1VajlZckVqQ1hJMk5obUEzMjRoVmRzZWw5VTdYQmxidzRDc3RTS2lqckIyc2tiaFFHVWFNV1E2aDZBVm9Uc01YNUxUWXQwdUJ3?oc=5",
+      "published_at": "2026-12-15T12:35:13Z",
+      "source_published_date": "2026-12-15",
+      "source": {
+        "id": "rss",
+        "name": "IndexBox",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "市场与产能",
+      "status": "官方产量核验／期货与预测按来源归因",
+      "importance": "中",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-12-16T02:40:21Z",
+      "last_seen": "2026-12-17T13:49:43Z",
+      "source_excerpt": "Steel rebar futures hit a two-year low as China data weakens - News and Statistics IndexBox",
+      "machine_translation": {
+        "title_zh": "随着中国数据衰弱,钢铁回压期货跌了两年之久",
+        "excerpt_zh": "随着中国数据疲软,钢铁回压期货跌了两年之低 - 新闻和统计索引Box",
+        "fingerprint": "1f8b52aab7ad02c49b24044bf886a5ecebb8a98f3850aee8c12b28e3e4856787",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-16T02:41:56Z"
+      },
+      "evidence_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html",
+      "coverage": "核对国家统计局工业产量和房地产发布 https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966081.html 、IndexBox原稿 https://www.indexbox.io/blog/chinas-weak-data-weighs-on-steel-rebar-futures/ 及Trading Economics https://tradingeconomics.com/commodity/steel/news/609721 。期货序列和施工需求预测按来源归因。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-16T08:03:39Z",
+      "source_translation": {
+        "title_zh": "中国经济数据走弱，螺纹钢期货触及逾两年低位",
+        "translated_at": "2026-12-16T08:03:39Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
+      "id": "82f1456ef2f59a7eaeb2",
+      "title_zh": "欧盟ETS主席国草案拟设出口免费配额储备，环境理事会未达成共识",
+      "title_en": "EU presidency proposes export allowance reserve as ETS talks remain unresolved",
+      "title_original": "EU ETS draft proposes additional free allowances for steel exports",
+      "summary_zh": "此前库内报道12月11日理事会拟议定立场。会后欧盟理事会确认未能达成一致。爱尔兰主席国ST 16578/26 ADD 1拟新增第10ba—10bg条，建立剩余碳泄漏调整（RECLA）。拟对部分列入CBAM附件I、高剩余碳泄漏风险的欧盟生产货物出口分配免费配额，排除出口至EEA或已与欧盟ETS连接的目的地。2028—2040年拟将每年按第10a(1a)条减少的相关免费配额的7.5%划入储备；核算拟考虑上年出口、产品组成、基准、目的地已付碳价和既有免费配额。公开条文采用2022—2024年欧盟产量对应出口强度高于10%的判据；年出口净重门槛[50吨]仍以方括号标示。首批拟在2029年4月30日前申报2028年出口。媒体另述个别成员20%标准，所核ADD 1未见同项规则，产品清单待后续立法。欧洲议会程序载12月7日委员会表决，待全会立场。",
+      "summary_en": "The Council reported no agreement at the 11 Dec. meeting, updating the earlier plan for a general approach. Presidency text ST 16578/26 ADD 1 proposes RECLA free allowances for certain high-risk EU-produced CBAM Annex I goods exported outside the EEA and ETS-linked markets. The reserve would use 7.5% of the relevant annual reduction in free allocation in 2028–2040. The draft uses EU-wide export intensity above 10% in 2022–24 and a bracketed [50 t] net annual threshold. First declarations would be due on 30 April 2029 for 2028 exports. Official product lists and final law are pending.",
+      "impact_zh": "对输往同一第三市场的中欧钢材比价，可在2028年后的竞争情景里单列欧盟钢厂可能获得的出口支持，并按成品、市场及欧盟生产条件判断。现阶段仍用现行CBAM规则核算中国钢材进入欧盟的成本，待正式ETS文本、商品范围和计算细则再改模型。",
+      "impact_en": "Model potential EU-exporter support separately for competition in the same third-country markets after 2028. Keep using applicable CBAM rules for China-to-EU landed costs and update models after final ETS legislation and product and calculation rules.",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZnJ2aDNRaWRTX3J6SnhyUFh2VHlBR00tU29TM2FWVjNYdnBKZzU3MzhJckhNdE16YTMzWVpLWnEweThTd3h5YUhsZnB1bGhiQ1pfZ3dPRUtEZHpYdF9INnpjY3NhaEtXYjhqb0N3MjlScmlMUHAzUnFxMkNfU1VLLWxhOFNfLXNZNG12RnBhMzJFT3A3RTlpZ19VTldKdw?oc=5",
+      "published_at": "2026-12-15T12:31:40Z",
+      "source_published_date": "2026-12-15",
+      "source": {
+        "id": "rss",
+        "name": "SteelRadar",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "碳与环保",
+      "status": "主席国全文与会后进度核验／谈判中",
+      "importance": "中",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-12-16T02:40:21Z",
+      "last_seen": "2026-12-18T22:28:33Z",
+      "source_excerpt": "EU ETS draft proposes additional free allowances for steel exports SteelRadar",
+      "machine_translation": {
+        "title_zh": "EU ETS草案提议为钢出口提供额外的免税优惠",
+        "excerpt_zh": "EU ETS草案提议为钢铁出口提供额外的免费补贴",
+        "fingerprint": "07e1ee2f1d2bca538ac30e462b5d6988f23731aae0961dba758b3abdb48c128c",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-16T02:41:56Z"
+      },
+      "evidence_url": "https://data.consilium.europa.eu/doc/document/ST-16578-2026-ADD-1/en/pdf#page=122",
+      "coverage": "核读爱尔兰主席国ST 16578/26 ADD 1序言及拟议第10ba—10bg条、环境理事会会后通报 https://www.consilium.europa.eu/en/meetings/env/2026/12/11/ 、欧洲议会2026/0212(COD) https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026%2F0212%28COD%29 。补足此前仓库仅取得主席国说明的细节，媒体其他门槛保留归因。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-16T08:03:39Z",
+      "source_translation": {
+        "title_zh": "欧盟ETS改革草案拟向符合条件的钢材出口提供额外免费排放配额",
+        "translated_at": "2026-12-16T08:03:39Z",
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
       }

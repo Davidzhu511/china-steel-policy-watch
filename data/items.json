@@ -1498,6 +1498,10 @@
         {
           "name": "EU Law Live",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNmhJYk8tNVN4Q0dLMFE2aG9EMWI5LTdzeFFIcDllR1JIdmE2NW9sSC00UGh2ZG42OUdiT05zOXd6aE5Ga2pXQjQtZ2tOLU5ETTlNMDZJcDBYXzUwdWlRcUt6SGNHdGF5MTQ5c3JSN25XZl82dUxTNkxremx5RUdnV2VpYWZ3anlpLWhpVnh4WjBUam5y?oc=5"
+        },
+        {
+          "name": "SteelRadar",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNGpBX1JJZThVdEhhbkhHdVVoRk4wb0ZjMzFTS3ItQzBqNmZTTmN0ZnFHQW03WEdkLVlaMk9wbTU5dVV1QlcwOUFKempUUWVaYWp3SFFpa3pvMmN3cjJUVElzQ3Rfa05qM0xOdXMwdHQzQV9qTUViLTJBYjcxOWpuUWhUMG1FWnV1Mmk0UDB6MENDU0JidC1rNUxhaFdjN0ZuVVdlOFZuTlFuYVB1Rmx0RnhJLWl0Y0tnS3hpNnp3?oc=5"
         }
       ],
       "source_translation": {
@@ -1563,6 +1567,10 @@
         {
           "name": "GMK Center",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBva0lPN3dMWUI5QVFrVTFDZ0VRM08yU0pHY2xMWWYxQTNSdzUwcnl0OWgxQk45Y1BELW94OHJEbzIxOXFrRmF5My1odWwtMFZVOUIyYld1X3lXdVV4M1ZPUENmdjB1RTJNZElDTUNwM0XSAXZBVV95cUxQaHBhMWEyNjZoNWRGNDRqeGQ2WHZub1JYRmFMeERfZHdqMDJpYXNjakl5V3pWN05Uc0pjanhBMUctMHZKV2ZFc2M0MVVIcWdhRzJIbWxaQXBkQ2FGUXRGWFktSi1TdWJHdDUweThxZEFjV1lFSDVB?oc=5"
+        },
+        {
+          "name": "EUROMETAL",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JbWRRMkpYVTU4YXhLaWJ6bml3bE9DTVZwclVxa3BKRGlpOVByVGNjbHhKaUkyYWdwUkY0aG05NHJ0Rl9XNEdBTlZtaTRPSjN1aDUxUDlpclZjZVpwMFpNOEtOZzc?oc=5"
         }
       ],
       "source_translation": {
@@ -7678,6 +7686,51 @@
         "ec_have_your_say:title": "29926df65501a72d386981041a0bf2f1fcdfcb3747c878de08d0c7d9360a255f",
         "ec_have_your_say:excerpt": "4d77de449b1b504a51a91631f47b3c23dcba01cd1f0f76e124efd27b3e5d0da8",
         "ec_have_your_say:consultation": "1a8fdce9e123a5a9a5660f15305ad70b10025a7a9a4b5b04095a81dea57a19c9"
+      }
+    },
+    {
+      "id": "598961e592b201be81d0",
+      "title_zh": "加拿大将25%钢铝附加税扩至俄罗斯原料，12月17日起适用",
+      "title_en": "Canada extends 25% steel and aluminum surtax to Russian inputs from 17 December",
+      "title_original": "Canada slaps tariff on some imports containing Russian steel, aluminum",
+      "summary_zh": "加拿大财政部12月18日宣布，原自2025年7月31日起适用于中国钢铝原料的措施，自2026年12月17日起扩至俄罗斯。列名钢材只要有部分粗钢在中国或俄罗斯首次熔炼并浇铸成固态，即使在第三国加工，也可能按整件货物完税价格加征25%。涉及热轧板卷、镀锌板和彩涂板等，税号示例为7208.36.00、7210.49.00、7210.70.00。列名铝品另按原铝产量来源和最后熔铸地判断。仅本次新纳入且生效日已由承运人控制、在途运往加拿大的货物可用此次过渡例外。",
+      "summary_en": "The 25% surtax on listed goods using Chinese inputs since July 2025 now covers Russian inputs from 17 December 2026. Any share of steel first melted and poured in either country can trigger duty on the full customs value despite third-country processing. Aluminum has separate tests. The new transit exception covers only newly affected goods already in carrier custody en route to Canada that day.",
+      "impact_zh": "立即复核输加板卷及第三国轧制订单，按炉号追溯板坯和基板，向进口商提供注明熔炼浇铸地的材质证书。仅凭发票不能证明，海关要求时无法提供合格证明将按含中俄钢料处理。在途货留存提单。先核对美国原产、单份商业报关单内涉税货物合计完税价不超过5000加元等例外；已适用2024年中国附加税令的货物不重复计征本税。其余适用订单按25%重算到岸成本并核对合同税负归属。",
+      "impact_en": "Trace slab and substrate heats and send mill certificates to the importer. Invoices alone do not suffice. Keep bills of lading for transit claims. Check US origin, the CAD 5,000 threshold for covered goods per declaration and exclusion for goods subject to the 2024 China surtax before repricing and reviewing duty clauses.",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc19wbDczeVNMeFRBWjBkQmRSMlNsNDRNN0tnTVVEWmdaeDlIcWVrVjVCcHJZV1N4bzhNVkoweG8zcnNMMlMyWlNPVUloR0gxTmROVHhyNk9KTU1pZzdZVDV3SWFaV1ZzeFo5T1FGTkpUVTVfMGFleVZnQUdJaVdTTG5RVGZXeEg5RHRZVUpiQURab1BUTTZOSDE0X09iOUd1X05HbkIzZTJRU2hEVmF3bTd6TUVHSXU3VEJQdWNldw?oc=5",
+      "published_at": "2026-12-18T18:37:16Z",
+      "source_published_date": "2026-12-18",
+      "source": {
+        "id": "rss",
+        "name": "Reuters",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "配额与关税",
+      "status": "修订令已生效",
+      "importance": "高",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-12-18T22:28:33Z",
+      "last_seen": "2026-12-18T22:28:33Z",
+      "source_excerpt": "Canada slaps tariff on some imports containing Russian steel, aluminum Reuters",
+      "coverage": "核对加拿大财政部12月18日公告、修订令SOR/2026-0281（https://orders-in-council.canada.ca/attachment.php?attach=49480&lang=en&pc-number=2026-1269）、海关通知25-28第7至29段相关条款及原令附表所列示例税号（https://orders-in-council.canada.ca/attachment.php?attach=47486&lang=en）。",
+      "evidence_url": "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn25-28-eng.html",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-19T08:02:33.000Z",
+      "source_translation": {
+        "title_zh": "加拿大对部分含俄罗斯钢铝原料的进口商品加征关税",
+        "translated_at": "2026-12-19T08:02:33.000Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
@@ -18967,41 +19020,6 @@
       }
     },
     {
-      "id": "598961e592b201be81d0",
-      "title_zh": "Canada slaps tariff on some imports containing Russian steel, aluminum",
-      "title_en": "Canada slaps tariff on some imports containing Russian steel, aluminum",
-      "title_original": "Canada slaps tariff on some imports containing Russian steel, aluminum",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc19wbDczeVNMeFRBWjBkQmRSMlNsNDRNN0tnTVVEWmdaeDlIcWVrVjVCcHJZV1N4bzhNVkoweG8zcnNMMlMyWlNPVUloR0gxTmROVHhyNk9KTU1pZzdZVDV3SWFaV1ZzeFo5T1FGTkpUVTVfMGFleVZnQUdJaVdTTG5RVGZXeEg5RHRZVUpiQURab1BUTTZOSDE0X09iOUd1X05HbkIzZTJRU2hEVmF3bTd6TUVHSXU3VEJQdWNldw?oc=5",
-      "published_at": "2026-12-18T18:37:16Z",
-      "source_published_date": "2026-12-18",
-      "source": {
-        "id": "rss",
-        "name": "Reuters",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "配额与关税",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-18T22:28:33Z",
-      "last_seen": "2026-12-18T22:28:33Z",
-      "source_excerpt": "Canada slaps tariff on some imports containing Russian steel, aluminum Reuters"
-    },
-    {
       "id": "ca0ce876683a4cd51099",
       "title_zh": "EU updates country-by-country allocation of its 18.3 million tonne steel import quota",
       "title_en": "EU updates country-by-country allocation of its 18.3 million tonne steel import quota",
@@ -19034,7 +19052,18 @@
       "translation_state": "pending",
       "first_seen": "2026-12-18T22:28:33Z",
       "last_seen": "2026-12-18T22:28:33Z",
-      "source_excerpt": "EU updates country-by-country allocation of its 18.3 million tonne steel import quota SteelRadar"
+      "source_excerpt": "EU updates country-by-country allocation of its 18.3 million tonne steel import quota SteelRadar",
+      "review_disposition": "duplicate",
+      "review_note_zh": "同属欧盟第2026/2819号实施条例对钢材配额的国别再分配，主条已覆盖1月1日实施安排。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-19T08:02:33.000Z",
+      "duplicate_of": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852",
+      "source_translation": {
+        "title_zh": "欧盟更新1830万吨钢材进口配额的国别分配",
+        "translated_at": "2026-12-19T08:02:33.000Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "48d797eba9609891f28d",
@@ -19207,7 +19236,18 @@
       "translation_state": "pending",
       "first_seen": "2026-12-18T22:28:33Z",
       "last_seen": "2026-12-18T22:28:33Z",
-      "source_excerpt": "欧英钢铁关税谈判：有望于2026年底前达成协议 - 新闻和统计 IndexBox"
+      "source_excerpt": "欧英钢铁关税谈判：有望于2026年底前达成协议 - 新闻和统计 IndexBox",
+      "review_disposition": "duplicate",
+      "review_note_zh": "仍为欧英钢材配额谈判预期，未见签署协议或新增生效安排。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-19T08:02:33.000Z",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rV3RMOTZvaF94bkthUjNHWFZqd1R2YkVEVXF1WUZ5Nkh1RDdTTVBqUjNycTJfbThQb2pTMnZIUnlOZWFxdkZkSWJxZmVxMG10X3RyZ0RGMWlJSjByLTNlZGlEU21QNnJadTVtYUR3?oc=5",
+      "source_translation": {
+        "title_zh": "欧英钢铁关税谈判有望于2026年底前达成协议",
+        "translated_at": "2026-12-19T08:02:33.000Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "c43e4f78df2e06803367",
@@ -19382,7 +19422,18 @@
       "translation_state": "pending",
       "first_seen": "2026-12-18T22:28:33Z",
       "last_seen": "2026-12-18T22:28:33Z",
-      "source_excerpt": "UK announces initial CBAM rates EUROMETAL"
+      "source_excerpt": "UK announces initial CBAM rates EUROMETAL",
+      "review_disposition": "duplicate",
+      "review_note_zh": "同一份英国首季CBAM税率表，钢铁每吨二氧化碳当量10.33英镑已收录。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-19T08:02:33.000Z",
+      "duplicate_of": "https://gov.uk/guidance/rates-for-the-carbon-border-adjustment-mechanism-cbam",
+      "source_translation": {
+        "title_zh": "英国公布首批碳边境调节机制税率",
+        "translated_at": "2026-12-19T08:02:33.000Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "99a4aa74e56bb8ca7c0c",
@@ -19870,7 +19921,18 @@
       "translation_state": "pending",
       "first_seen": "2026-12-12T22:45:40Z",
       "last_seen": "2026-12-18T22:28:33Z",
-      "source_excerpt": "打脸“印度制造”！4月钢铁数据曝光：狂买中国货，净进口20万吨 华人头条"
+      "source_excerpt": "打脸“印度制造”！4月钢铁数据曝光：狂买中国货，净进口20万吨 华人头条",
+      "review_disposition": "duplicate",
+      "review_note_zh": "5月旧稿再次收录，约20万吨为4月进出口差额的概数，主条已按印度钢铁部数据核实为21万吨。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-19T08:02:33.000Z",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWlRNVC1hMVg0UmhxTW5ydTB0SXVEMkVaazQ5bktONnZQdHBYeXY0bHBHUTdqWlVkQWNKR1hPMUpfcUxDdE9DOUhaNmU3d28xbFRLOWhhS0ZUdExMenczQk1OSzl3UWVEWG1Na1I2SGVLNkNXVWdBMHFCdVlmcFdwaXlraEhFR0k?oc=5",
+      "source_translation": {
+        "title_zh": "印度4月成品钢净进口约20万吨，中国是主要供应国之一",
+        "translated_at": "2026-12-19T08:02:33.000Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "75f2ee19db6867dca27f",
@@ -20478,6 +20540,10 @@
         {
           "name": "Financial Times",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaGliMnhjQ1ZpdF8weEg5RVNFNVhVTzFZNFFwQVNKU2M4T0d6NFBMQl83U0JrUUlqbTNpZUZISGpKdE1OaHE4Mkl1aUZqNklvU0J5RldTUHR5cTJ5eDVpaTZ1RmdLVDVMQmhuWTBfblp6cGwzS1lzSGE2Y0xHMGx0dFc5dko?oc=5"
+        },
+        {
+          "name": "IndexBox",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVnhad0xVZVRXVWRZcFJmbGw1ajdHQmROWmhfaTZzRFFKdzNyR0tMX1M5ZTB4dkcyaTROdXZleGJNOU51ODJEam83NEVwbVBFSld1SW5CTDhuRFhCMjRmZ3lkRFM0b3h5dWppaHUxMWlSTlFvNk1PYzRTN01ramlEd2VYeXYxSmhkX1JDS1pBMXktMTMyV3RSQ2dHWmtjNy1fa1ZZOGZwMA?oc=5"
         }
       ],
       "source_translation": {
@@ -46328,6 +46394,12 @@
       "coverage": "核读华人头条原页 https://www.52hrtt.com/df/n/w/info/F1779175952303 、印度钢铁部4月原表及后续4—10月政府快报 https://www.pib.gov.in/PressReleasePage.aspx?PRID=2341960&lang=1&reg=3 。队列日期12月12日用于匹配旧文。",
       "review_method": "source_checked",
       "reviewed_at": "2026-12-13T08:07:48Z",
+      "related_sources": [
+        {
+          "name": "华人头条",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWlRNVC1hMVg0UmhxTW5ydTB0SXVEMkVaazQ5bktONnZQdHBYeXY0bHBHUTdqWlVkQWNKR1hPMUpfcUxDdE9DOUhaNmU3d28xbFRLOWhhS0ZUdExMenczQk1OSzl3UWVEWG1Na1I2SGVLNkNXVWdBMHFCdVlmcFdwaXlraEhFR0k?oc=5"
+        }
+      ],
       "source_translation": {
         "title_zh": "印度4月成品钢净进口约20万吨，中国为主要进口来源",
         "translated_at": "2026-12-13T08:07:48Z",
