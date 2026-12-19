@@ -1,10 +1,122 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T17:20:37Z",
-  "pending_count": 27,
-  "actionable_count": 0,
+  "generated_at": "2026-12-19T21:44:22Z",
+  "pending_count": 31,
+  "actionable_count": 4,
   "blocked_count": 27,
-  "items": [],
+  "items": [
+    {
+      "id": "c86ac4237b31906d2d87",
+      "url": "https://gov.uk/government/collections/carbon-border-adjustment-mechanism",
+      "published_at": "2026-12-15T00:00:00Z",
+      "title_original": "Prepare for the Carbon Border Adjustment Mechanism (CBAM)",
+      "first_seen": "2026-12-19T21:44:22Z",
+      "last_seen": "2026-12-19T21:44:22Z",
+      "source": {
+        "id": "govuk",
+        "name": "GOV.UK / 英国政府",
+        "kind": "official-notice",
+        "official": true
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "source_revision": "cd1f216bda6da85e",
+      "published_date": "2026-12-15",
+      "source_excerpt": "Find out what to do if you import specific goods from the aluminium, cement, fertiliser, hydrogen, and iron and steel sectors into the UK from 1 January 2027. The Carbon Border Adjustment Mechanism ( CBAM ) comes into effect on 1 January 2027. It will tax embodied emissions in specific carbon intensive goods imported into the UK. If you import CBAM goods into the UK from the aluminium, cement, fertiliser, hydrogen, iron and steel sectors: you’ll have to keep records — from 1 January 2027 you may need to register — registration opens on 1 January 2028 If you import CBAM goods into the UK from…",
+      "needs_translation": true,
+      "title_zh": "Prepare for the Carbon Border Adjustment Mechanism (CBAM)",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "50cd2d980d914d9a",
+      "related_reviews": [
+        {
+          "url": "https://gov.uk/government/collections/carbon-border-adjustment-mechanism",
+          "published_at": "2026-11-10T00:00:00Z",
+          "title_zh": "英国CBAM：2027年起保存进口记录，2028年开放注册",
+          "evidence_url": "https://www.gov.uk/government/collections/carbon-border-adjustment-mechanism"
+        },
+        {
+          "url": "https://gov.uk/government/collections/carbon-border-adjustment-mechanism",
+          "published_at": "2026-11-23T00:00:00Z",
+          "title_zh": "英国CBAM准备指南11月23日增列欧盟、EEA及瑞士原产豁免立法草案",
+          "evidence_url": "https://www.gov.uk/government/collections/carbon-border-adjustment-mechanism"
+        }
+      ]
+    },
+    {
+      "id": "2e7aafd213c5b553bfe3",
+      "url": "https://mcinet.gov.ma/fr/content/avis-public-ndeg-ddc122026-relatif-aux-resultats-de-lenquete-de-reexamen-pour-prorogation",
+      "published_at": "2026-10-26T00:00:00Z",
+      "title_original": "Avis public n° DDC/12/2026 relatif aux résultats du réexamen de la mesure de sauvegarde sur les tubes et tuyaux en fer ou en acier",
+      "first_seen": "2026-12-19T21:44:22Z",
+      "last_seen": "2026-12-19T21:44:22Z",
+      "source": {
+        "id": "ec_watch_pages",
+        "name": "摩洛哥工贸部 · 焊接钢管保障措施复审终裁",
+        "kind": "official-notice",
+        "official": true
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "source_revision": "d249db4a136ac853",
+      "published_date": "2026-10-26",
+      "source_excerpt": "Avis public n° DDC/12/2026 relatif aux résultats de l’enquête de réexamen pour prorogation de la mesure de sauvegarde appliquée aux importations de tubes et tuyaux en fer ou en acier. | Ministère de l’Industrie, du Commerce, de l'Investissement et de l'Inclusion Économique العربية | Français | English Accueil (current) Le Ministère (current) Le Ministre Le Ministre délégué chargé du Commerce extérieur Missions Organigramme Les Directions Délégations du Commerce et de l'Industrie (DPCI) Organismes sous tutelle Les Chambres de Commerce, d'Industrie et de Services - CCIS Secteurs (current) Indus…",
+      "needs_translation": true,
+      "title_zh": "Avis public n° DDC/12/2026 relatif aux résultats du réexamen de la mesure de sauvegarde sur les tubes et tuyaux en fer ou en acier",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "9be1ef3362ec1c4a",
+      "related_reviews": []
+    },
+    {
+      "id": "7eba37185e0b3690d4ee",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTFBnTGZuUmV5N0d0eGpUSWhCdmxpVzRzNFB3d0kxcEhvb0xSUjlnVXRRdVZkWnhKcFExcFpMbTk1X1ZUd2kxUUtmTDVkb1pqa0hiQmFMVG82ZjUzc3BrN2x2bi1ZcHo1M3BRVXJ0U0k2QVFWTjRveklfSnU1ZzBxM1FiVzBCVVo5eFRSVmlpVk4zaGdXYV9YR0hqTW5KYi1Ja1FsV3VhVVdRYzJ5dGN6VVp4Qnd4SDZjUHBQQU9sTGtRNDFDSmstNXdB?oc=5",
+      "published_at": "2026-12-18T08:00:00Z",
+      "title_original": "EU to maintain anti-dumping duties on stainless steel imports from four countries, including Türkiye",
+      "first_seen": "2026-12-19T21:44:22Z",
+      "last_seen": "2026-12-19T21:44:22Z",
+      "source": {
+        "id": "rss",
+        "name": "SteelRadar",
+        "kind": "news",
+        "official": false
+      },
+      "category": "贸易救济",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-18",
+      "source_excerpt": "EU to maintain anti-dumping duties on stainless steel imports from four countries, including Türkiye SteelRadar",
+      "needs_translation": true,
+      "title_zh": "EU to maintain anti-dumping duties on stainless steel imports from four countries, including Türkiye",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "3e3c2d87385c98c5",
+      "related_reviews": []
+    },
+    {
+      "id": "cb1f0653bffe91019bf2",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOV3NnY1BTc29uUU5RYkNidHNYYUZoTFNPdEFTbGVqVEVUM2NFeDU3eUVDZzZLWEtDRTF3YTV0NEQtdUY3cUJySVlEMkFaZmRXQWZpVnJEQkxkZkdSVmZUOHlLaXBLcFp5RmVSc1A3SkVvR0kxQUc0RkZOV1BCcDhPNlNOazZhMi1XN1JacXJpQzR6Qnk3bUZLdFZkRXhOWUU1MEJfXzVIRG8zdVpTQ1FSblpPWElnMzkyNnJCU3RMVjVoYk1JSkZ4MjZGMU5FTVBiYjFubXNVSGl5ams?oc=5",
+      "published_at": "2026-12-16T04:27:51Z",
+      "title_original": "COMMODITIES 2027: US set to import steel at pre-tariff levels in 2027",
+      "first_seen": "2026-12-19T21:44:22Z",
+      "last_seen": "2026-12-19T21:44:22Z",
+      "source": {
+        "id": "rss",
+        "name": "S&P Global",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-16",
+      "source_excerpt": "COMMODITIES 2027: US set to import steel at pre-tariff levels in 2027 S&P Global",
+      "needs_translation": true,
+      "title_zh": "COMMODITIES 2027: US set to import steel at pre-tariff levels in 2027",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "e202962b8b968bda",
+      "related_reviews": []
+    }
+  ],
   "blocked_items": [
     {
       "id": "568599b787dc3d837d40",
@@ -12,7 +124,7 @@
       "published_at": "2026-12-17T23:00:00Z",
       "title_original": "Commission Implementing Regulation (EU) 2026/2819 of 17 December 2026 on the distribution of tariff quotas opened under Regulation (EU) 2026/1384 of the European Parliament and of the Council addressing the negative trade-related effects of global overcapacity on the Union steel market and amending Regulation (EU) 2020/2170, amending Commission Implementing Regulation (EU) 2026/1930 and repealing Commission Implementing Regulation (EU) 2026/1457",
       "first_seen": "2026-12-18T13:26:17Z",
-      "last_seen": "2026-12-19T17:20:37Z",
+      "last_seen": "2026-12-19T21:44:22Z",
       "source": {
         "id": "eurlex",
         "name": "EUR-Lex / 欧盟官方公报",
@@ -55,7 +167,7 @@
       "published_at": "2026-12-17T23:00:00Z",
       "title_original": "Commission Notice to importers and national customs authorities concerning imports of EU-originating steel products under Regulation (EU) 2026/1384 (the Steel Regulation) into the EU",
       "first_seen": "2026-12-18T13:26:17Z",
-      "last_seen": "2026-12-19T17:20:37Z",
+      "last_seen": "2026-12-19T21:44:22Z",
       "source": {
         "id": "eurlex",
         "name": "EUR-Lex / 欧盟官方公报",
@@ -128,7 +240,7 @@
       "published_at": "2026-12-18T09:49:59Z",
       "title_original": "Stainless Steel: EU Extends Anti-Dumping Duties Despite Contradictions",
       "first_seen": "2026-12-18T13:26:17Z",
-      "last_seen": "2026-12-19T17:20:37Z",
+      "last_seen": "2026-12-19T21:44:22Z",
       "source": {
         "id": "rss",
         "name": "Steel and Stainless Steel News",
@@ -859,5 +971,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-12-20T08:07:48Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "work_fingerprint": "f97577653b50eede8f07"
 }
