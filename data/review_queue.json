@@ -1,84 +1,10 @@
 {
   "schema_version": 2,
   "generated_at": "2026-12-19T17:20:37Z",
-  "pending_count": 30,
-  "actionable_count": 3,
+  "pending_count": 27,
+  "actionable_count": 0,
   "blocked_count": 27,
-  "items": [
-    {
-      "id": "2e7aafd213c5b553bfe3",
-      "url": "https://mcinet.gov.ma/fr/content/avis-public-ndeg-ddc122026-relatif-aux-resultats-de-lenquete-de-reexamen-pour-prorogation",
-      "published_at": "2026-10-26T00:00:00Z",
-      "title_original": "Avis public n° DDC/12/2026 relatif aux résultats du réexamen de la mesure de sauvegarde sur les tubes et tuyaux en fer ou en acier",
-      "first_seen": "2026-12-19T17:20:37Z",
-      "last_seen": "2026-12-19T17:20:37Z",
-      "source": {
-        "id": "ec_watch_pages",
-        "name": "摩洛哥工贸部 · 焊接钢管保障措施复审终裁",
-        "kind": "official-notice",
-        "official": true
-      },
-      "category": "法规与正式文件",
-      "importance": "中",
-      "translation_state": "pending",
-      "source_revision": "4f7008a583da7ff3",
-      "published_date": "2026-10-26",
-      "source_excerpt": "Request Rejected The requested URL was rejected. Please consult with your administrator. Your support ID is: 12573663238991574138 [Go Back]",
-      "needs_translation": true,
-      "title_zh": "Avis public n° DDC/12/2026 relatif aux résultats du réexamen de la mesure de sauvegarde sur les tubes et tuyaux en fer ou en acier",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "16fe539d56539c30",
-      "related_reviews": []
-    },
-    {
-      "id": "406f996613b84859a6f1",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPel9DTGRqQy1pUEdyMndleXhvMlF4R3RVYXZuM1pNdWthT0NoMTkwRTR0ZE9CcDdSZHpjZ1dqWWszcmxwam40UEZUdzY2SmdGVGs3SHNFUjFQWEhLRVJVRTFxa2lRMGtLSHNVdld4RFEtNzVZMVJSM0MtS3l1SnVRSDBYSldDMnRwcGYwbmJ6cXU1Vno2V2gxUm9tRlNfX1hOb1ZxajloQVlKRlJER05CblRKcnRPSnMyakVxQkJQaWhwRG5TU0lha0xON3LSAdIBQVVfeXFMT2FVdUg5VGoybnRpZ2NqeEtDNmJGUFIydmNoR2hVelVFdUZUaDlIcHhLLXJtbTI1VVF6anVvdGIxdEF1TjdVdVgxUHNQMm1CbmJTZ0NyaUp5dzBHNVh0X21od2ZYb0Y0UkNuREhPWkdXQUliWlp0RjRWSGtTT2lUdU4xQXZYRjZfS0phQXpaMXRPcXh6Y3RSVVRxZmtzalFwLXRXelNQdmJDRkZtSEFiczJld2ZmQWk0S3pnSjBYZmdmSXFPNnpvci1fWU8tVUM3b2VB?oc=5",
-      "published_at": "2026-12-19T15:49:36Z",
-      "title_original": "EU updates its steel quota allocations, maintaining same volumes for Ukraine despite Kyiv's attempts to increase them - document",
-      "first_seen": "2026-12-19T17:20:37Z",
-      "last_seen": "2026-12-19T17:20:37Z",
-      "source": {
-        "id": "rss",
-        "name": "Ukranews",
-        "kind": "news",
-        "official": false
-      },
-      "category": "配额与关税",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-19",
-      "source_excerpt": "EU updates its steel quota allocations, maintaining same volumes for Ukraine despite Kyiv's attempts to increase them - document Ukranews",
-      "needs_translation": true,
-      "title_zh": "EU updates its steel quota allocations, maintaining same volumes for Ukraine despite Kyiv's attempts to increase them - document",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "3b09787ed2559bc2",
-      "related_reviews": []
-    },
-    {
-      "id": "2188c73688e23cf986ae",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLXAzZ0VsMDZQaGljTE5teng5TVVYRndhQ1VidHRZOVlXRF8zdGllSE9zREhwUVdLMEtBRmVqN24xcVpBN2xwTHAyVl80WGNLLUw2S0lZUWt2RjUtQXNiU3VYZ09ON0U0SFZTdzZQNHpjQUhnTUhNZG5HazR4LUx4N1lpc2VFWjNSclE5TnQ5RjFQUWhhOTRKM2lmbEM3M0NmWnFKMDhrOA?oc=5",
-      "published_at": "2026-12-18T18:22:36Z",
-      "title_original": "EU retools steel import quotas, enforcing 50% duties over key limits",
-      "first_seen": "2026-12-19T17:20:37Z",
-      "last_seen": "2026-12-19T17:20:37Z",
-      "source": {
-        "id": "rss",
-        "name": "The Brussels Times",
-        "kind": "news",
-        "official": false
-      },
-      "category": "配额与关税",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-18",
-      "source_excerpt": "EU retools steel import quotas, enforcing 50% duties over key limits The Brussels Times",
-      "needs_translation": true,
-      "title_zh": "EU retools steel import quotas, enforcing 50% duties over key limits",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "ef1a551602cfeafe",
-      "related_reviews": []
-    }
-  ],
+  "items": [],
   "blocked_items": [
     {
       "id": "568599b787dc3d837d40",
@@ -933,5 +859,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-12-20T08:07:48Z",
-  "work_fingerprint": "4defed9c1271c33731c5"
+  "work_fingerprint": "4f53cda18c2baa0c0354"
 }

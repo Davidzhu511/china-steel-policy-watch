@@ -3,13 +3,13 @@
   "items": [
     {
       "id": "406f996613b84859a6f1",
-      "title_zh": "EU updates its steel quota allocations, maintaining same volumes for Ukraine despite Kyiv's attempts to increase them - document",
-      "title_en": "EU updates its steel quota allocations, maintaining same volumes for Ukraine despite Kyiv's attempts to increase them - document",
+      "title_zh": "欧盟钢铁配额新表中乌克兰九项国别年配额合计约105万吨，较旧表不变",
+      "title_en": "Ukraine retains about 1.05 million tonnes across nine EU steel country quotas",
       "title_original": "EU updates its steel quota allocations, maintaining same volumes for Ukraine despite Kyiv's attempts to increase them - document",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "欧委会12月18日公布配额重新分配安排。按2026/2819和2026/1457两版附件逐项比对，乌克兰九项国别年额度合计均为1,049,959.99吨。其中1A热轧板带（09.9805）483,529.41吨，2类冷轧板（09.9823）106,197.91吨。新表自2027年1月1日起适用。",
+      "summary_en": "The nine Ukrainian country allocations total 1,049,959.99 tonnes annually in both schedules. Category 1A accounts for 483,529.41 tonnes and category 2 for 106,197.91 tonnes. The replacement schedule applies from 1 January 2027.",
+      "impact_zh": "对欧热轧、冷轧报价暂不考虑乌克兰国别配额扩大的影响。年额度不等于季度可用余额，中国订单仍须按自身原产地、品类和清关日期核对TARIC。",
+      "impact_en": "Do not assume additional Ukrainian quota supply for hot- or cold-rolled sheet. Check TARIC balances by origin, category and entry date before pricing Chinese orders.",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPel9DTGRqQy1pUEdyMndleXhvMlF4R3RVYXZuM1pNdWthT0NoMTkwRTR0ZE9CcDdSZHpjZ1dqWWszcmxwam40UEZUdzY2SmdGVGs3SHNFUjFQWEhLRVJVRTFxa2lRMGtLSHNVdld4RFEtNzVZMVJSM0MtS3l1SnVRSDBYSldDMnRwcGYwbmJ6cXU1Vno2V2gxUm9tRlNfX1hOb1ZxajloQVlKRlJER05CblRKcnRPSnMyakVxQkJQaWhwRG5TU0lha0xON3LSAdIBQVVfeXFMT2FVdUg5VGoybnRpZ2NqeEtDNmJGUFIydmNoR2hVelVFdUZUaDlIcHhLLXJtbTI1VVF6anVvdGIxdEF1TjdVdVgxUHNQMm1CbmJTZ0NyaUp5dzBHNVh0X21od2ZYb0Y0UkNuREhPWkdXQUliWlp0RjRWSGtTT2lUdU4xQXZYRjZfS0phQXpaMXRPcXh6Y3RSVVRxZmtzalFwLXRXelNQdmJDRkZtSEFiczJld2ZmQWk0S3pnSjBYZmdmSXFPNnpvci1fWU8tVUM3b2VB?oc=5",
       "published_at": "2026-12-19T15:49:36Z",
       "source_published_date": "2026-12-19",
@@ -31,10 +31,20 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-19T17:20:37Z",
       "last_seen": "2026-12-19T17:20:37Z",
-      "source_excerpt": "EU updates its steel quota allocations, maintaining same volumes for Ukraine despite Kyiv's attempts to increase them - document Ukranews"
+      "source_excerpt": "EU updates its steel quota allocations, maintaining same volumes for Ukraine despite Kyiv's attempts to increase them - document Ukranews",
+      "coverage": "欧委会公告 https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852 确认更新。新公报直链未读出正文，按 https://regelex.com/legislation/32026R2819 第8条及附件与 https://regelex.com/legislation/32026R1457 对读，合计为编辑计算，仅含乌克兰具名行。未核实谈判过程及实时余额。",
+      "evidence_url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2819/oj",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-19T20:27:23Z",
+      "source_translation": {
+        "title_zh": "据文件显示，欧盟更新钢铁配额分配，乌克兰争取增额未果",
+        "translated_at": "2026-12-19T20:27:23Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "598961e592b201be81d0",
@@ -86,41 +96,6 @@
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
       }
-    },
-    {
-      "id": "2188c73688e23cf986ae",
-      "title_zh": "EU retools steel import quotas, enforcing 50% duties over key limits",
-      "title_en": "EU retools steel import quotas, enforcing 50% duties over key limits",
-      "title_original": "EU retools steel import quotas, enforcing 50% duties over key limits",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLXAzZ0VsMDZQaGljTE5teng5TVVYRndhQ1VidHRZOVlXRF8zdGllSE9zREhwUVdLMEtBRmVqN24xcVpBN2xwTHAyVl80WGNLLUw2S0lZUWt2RjUtQXNiU3VYZ09ON0U0SFZTdzZQNHpjQUhnTUhNZG5HazR4LUx4N1lpc2VFWjNSclE5TnQ5RjFQUWhhOTRKM2lmbEM3M0NmWnFKMDhrOA?oc=5",
-      "published_at": "2026-12-18T18:22:36Z",
-      "source_published_date": "2026-12-18",
-      "source": {
-        "id": "rss",
-        "name": "The Brussels Times",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "配额与关税",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-19T17:20:37Z",
-      "last_seen": "2026-12-19T17:20:37Z",
-      "source_excerpt": "EU retools steel import quotas, enforcing 50% duties over key limits The Brussels Times"
     },
     {
       "id": "c43e4f78df2e06803367",
@@ -477,6 +452,10 @@
         {
           "name": "INSIGHT EU MONITORING",
           "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOa2hXRDJEczFrU211RjhYemRMSjREcXEyNUxNMjJiVU9vTURrdGtOLXZkYUMtdW10ZzdIZXQzdTJGTjhrdnhyTU4tYWRJRUhHOExCMXB5WE1yZHlxd1lMNXZiZGZ6RHhwSU40ZzY0QWktUUlaLXlwOVN6aXI5MjNZWWFYcGpqZkx3T2NaSk8xaUNCeE04b0cyeUxYX1N5X0dUUkxORXpRbEE3VzI3VWptNk5CSHRBUzV4RnZWelY2Z19xd0RzNDBiR3ZVOXV5bGFwRWJzLXhJYw?oc=5"
+        },
+        {
+          "name": "The Brussels Times",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLXAzZ0VsMDZQaGljTE5teng5TVVYRndhQ1VidHRZOVlXRF8zdGllSE9zREhwUVdLMEtBRmVqN24xcVpBN2xwTHAyVl80WGNLLUw2S0lZUWt2RjUtQXNiU3VYZ09ON0U0SFZTdzZQNHpjQUhnTUhNZG5HazR4LUx4N1lpc2VFWjNSclE5TnQ5RjFQUWhhOTRKM2lmbEM3M0NmWnFKMDhrOA?oc=5"
         }
       ],
       "source_translation": {
@@ -2562,6 +2541,59 @@
       "source_translation": {
         "title_zh": "中国平陆运河缩短货运航程逾560公里，作者称物流优势超出欧盟CBAM的影响",
         "translated_at": "2026-12-16T15:17:28Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
+      "id": "b9fba4ffb6f3a3ccfac1",
+      "title_zh": "中国11月粗钢产量同比降2.9%，机构跟踪螺纹钢期货靠近2,900元",
+      "title_en": "China November crude steel output down 2.9%; rebar futures approach CNY 2,900 per tonne",
+      "title_original": "Steel rebar futures hit a two-year low as China data weakens",
+      "summary_zh": "国家统计局12月15日发布11月粗钢6,788万吨，同比下降2.9%，钢材11,165万吨，同比下降2.8%；1—11月全国房地产开发投资同比下降22.1%。IndexBox援引Trading Economics称螺纹钢期货跌近2,900元/吨，处于逾两年低位；12月施工钢材需求进一步下滑6%来自机构预测。具体合约及连续序列低位未用上期所长周期历史复算。",
+      "summary_en": "NBS reported November crude steel output of 67.88 Mt, down 2.9% year on year, and steel products of 111.65 Mt, down 2.8%. January–November property investment fell 22.1%. IndexBox cited Trading Economics for rebar futures near CNY 2,900/t and a more-than-two-year low. The reported December construction-steel decline is a forecast; the historical low was not independently reconstructed from exchange series.",
+      "impact_zh": "出口螺纹钢和建筑长材询盘可参考国内需求和远期成本，报价仍以当日实际牌号、钢厂离厂价、目标国运费与贸易措施计算。不要直接把螺纹期货映射到热卷和冷轧现货报价。",
+      "impact_en": "For rebar and construction longs, use the data as demand and pricing context but cost the actual grade, mill offer, freight and destination trade measures. Check product-specific flat-steel prices independently.",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSUpCUkNCelkzblU5NVh6UVpSeEYyejNJY1lGcGg5YUY0b2doU1lNRXZ4cktoblJzUi1VajlZckVqQ1hJMk5obUEzMjRoVmRzZWw5VTdYQmxidzRDc3RTS2lqckIyc2tiaFFHVWFNV1E2aDZBVm9Uc01YNUxUWXQwdUJ3?oc=5",
+      "published_at": "2026-12-15T12:35:13Z",
+      "source_published_date": "2026-12-15",
+      "source": {
+        "id": "rss",
+        "name": "IndexBox",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "市场与产能",
+      "status": "官方产量核验／期货与预测按来源归因",
+      "importance": "中",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-12-16T02:40:21Z",
+      "last_seen": "2026-12-17T13:49:43Z",
+      "source_excerpt": "Steel rebar futures hit a two-year low as China data weakens - News and Statistics IndexBox",
+      "machine_translation": {
+        "title_zh": "随着中国数据衰弱,钢铁回压期货跌了两年之久",
+        "excerpt_zh": "随着中国数据疲软,钢铁回压期货跌了两年之低 - 新闻和统计索引Box",
+        "fingerprint": "1f8b52aab7ad02c49b24044bf886a5ecebb8a98f3850aee8c12b28e3e4856787",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-16T02:41:56Z"
+      },
+      "evidence_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html",
+      "coverage": "核对国家统计局工业产量和房地产发布 https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966081.html 、IndexBox原稿 https://www.indexbox.io/blog/chinas-weak-data-weighs-on-steel-rebar-futures/ 及Trading Economics https://tradingeconomics.com/commodity/steel/news/609721 。期货序列和施工需求预测按来源归因。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-16T08:03:39Z",
+      "source_translation": {
+        "title_zh": "中国经济数据走弱，螺纹钢期货触及逾两年低位",
+        "translated_at": "2026-12-16T08:03:39Z",
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
       }
