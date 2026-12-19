@@ -18,9 +18,13 @@
   "chinese_title_coverage": 99.7,
   "oldest_actionable_hours": 0.0,
   "offline_translation": {
-    "status": "queued",
+    "status": "unavailable",
     "translated": 0,
-    "warnings": []
+    "warnings": [
+      "离线翻译加载失败：OSError"
+    ],
+    "attempted_at": "2026-12-19T12:49:56Z",
+    "retry_after": "2026-12-19T18:49:56.568492+00:00"
   },
   "machine_translated_items": 8,
   "collected_items": 135,
@@ -104,5 +108,6 @@
       "consecutive_failures": 0
     }
   ],
-  "warnings": []
+  "warnings": [],
+  "translation_updated_at": "2026-12-19T12:49:56Z"
 }
