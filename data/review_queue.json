@@ -1,10 +1,104 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T22:28:33Z",
-  "pending_count": 27,
-  "actionable_count": 0,
+  "generated_at": "2026-12-19T12:48:26Z",
+  "pending_count": 30,
+  "actionable_count": 3,
   "blocked_count": 27,
-  "items": [],
+  "items": [
+    {
+      "id": "6d316a962be2f85188c3",
+      "url": "https://gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-communications-resources",
+      "published_at": "2026-12-16T00:00:00Z",
+      "title_original": "Carbon Border Adjustment Mechanism (CBAM) — communications resources",
+      "first_seen": "2026-12-19T12:48:26Z",
+      "last_seen": "2026-12-19T12:48:26Z",
+      "source": {
+        "id": "govuk",
+        "name": "GOV.UK / 英国政府",
+        "kind": "official-notice",
+        "official": true
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "source_revision": "177c25fbfc3d2931",
+      "published_date": "2026-12-16",
+      "source_excerpt": "These resources are designed to enable you to cascade accurate, timely information about the upcoming Carbon Border Adjustment Mechanism (CBAM) to your members, customers and supply chains importing goods to the UK from the following 5 sectors: aluminium, cement, fertiliser, hydrogen, iron and steel",
+      "needs_translation": true,
+      "title_zh": "Carbon Border Adjustment Mechanism (CBAM) — communications resources",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "d78a54d120d5bcf0",
+      "related_reviews": [
+        {
+          "url": "https://gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary",
+          "published_at": "2026-12-15T00:00:00Z",
+          "title_zh": "英国CBAM政策概要更新：纳入进口环节抵扣、合并条件及核算规则",
+          "evidence_url": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary"
+        },
+        {
+          "url": "https://gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary",
+          "published_at": "2026-11-02T00:00:00Z",
+          "title_zh": "英国CBAM政策汇总11月2日更新已付碳价抵扣示意，非新增征税范围或税率",
+          "evidence_url": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary"
+        }
+      ]
+    },
+    {
+      "id": "6b80210534f989e318ba",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtVWdOSXU5ZUxpT3FXVzdya1ZWWTJKbUZXd19zQW5vQXVTM0JHM09ac0ZWVnpVV2pGVFFhMzB4TGxHODc3WWVTZkpxeXlGTHVaT09wc0s3c20wVzct?oc=5",
+      "published_at": "2026-12-19T11:54:42Z",
+      "title_original": "加拿大对含俄原材料钢铁铝征收 25% 关税",
+      "first_seen": "2026-12-19T12:48:26Z",
+      "last_seen": "2026-12-19T12:48:26Z",
+      "source": {
+        "id": "rss",
+        "name": "CryptoRank",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-19",
+      "source_excerpt": "加拿大对含俄原材料钢铁铝征收 25% 关税 CryptoRank",
+      "needs_translation": false,
+      "title_zh": "加拿大对含俄原材料钢铁铝征收 25% 关税",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "ee86a75af28a22c9",
+      "related_reviews": []
+    },
+    {
+      "id": "b502c425aa5db51dd1f4",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOa2hXRDJEczFrU211RjhYemRMSjREcXEyNUxNMjJiVU9vTURrdGtOLXZkYUMtdW10ZzdIZXQzdTJGTjhrdnhyTU4tYWRJRUhHOExCMXB5WE1yZHlxd1lMNXZiZGZ6RHhwSU40ZzY0QWktUUlaLXlwOVN6aXI5MjNZWWFYcGpqZkx3T2NaSk8xaUNCeE04b0cyeUxYX1N5X0dUUkxORXpRbEE3VzI3VWptNk5CSHRBUzV4RnZWelY2Z19xd0RzNDBiR3ZVOXV5bGFwRWJzLXhJYw?oc=5",
+      "published_at": "2026-12-19T03:03:36Z",
+      "title_original": "EU Commission updates steel tariff quota distribution from 1 January 2027",
+      "first_seen": "2026-12-19T12:48:26Z",
+      "last_seen": "2026-12-19T12:48:26Z",
+      "source": {
+        "id": "rss",
+        "name": "INSIGHT EU MONITORING",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-19",
+      "source_excerpt": "EU Commission updates steel tariff quota distribution from 1 January 2027 INSIGHT EU MONITORING",
+      "needs_translation": true,
+      "title_zh": "EU Commission updates steel tariff quota distribution from 1 January 2027",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "ce70c4ac3a6e32aa",
+      "related_reviews": [
+        {
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852",
+          "published_at": "2026-12-18T00:00:00Z",
+          "title_zh": "欧盟钢铁新配额分配明年1月实施，欧盟原产回流货仍须申报熔炼和浇铸信息",
+          "evidence_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852"
+        }
+      ]
+    }
+  ],
   "blocked_items": [
     {
       "id": "568599b787dc3d837d40",
@@ -12,7 +106,7 @@
       "published_at": "2026-12-17T23:00:00Z",
       "title_original": "Commission Implementing Regulation (EU) 2026/2819 of 17 December 2026 on the distribution of tariff quotas opened under Regulation (EU) 2026/1384 of the European Parliament and of the Council addressing the negative trade-related effects of global overcapacity on the Union steel market and amending Regulation (EU) 2020/2170, amending Commission Implementing Regulation (EU) 2026/1930 and repealing Commission Implementing Regulation (EU) 2026/1457",
       "first_seen": "2026-12-18T13:26:17Z",
-      "last_seen": "2026-12-18T22:28:33Z",
+      "last_seen": "2026-12-19T12:48:26Z",
       "source": {
         "id": "eurlex",
         "name": "EUR-Lex / 欧盟官方公报",
@@ -55,7 +149,7 @@
       "published_at": "2026-12-17T23:00:00Z",
       "title_original": "Commission Notice to importers and national customs authorities concerning imports of EU-originating steel products under Regulation (EU) 2026/1384 (the Steel Regulation) into the EU",
       "first_seen": "2026-12-18T13:26:17Z",
-      "last_seen": "2026-12-18T22:28:33Z",
+      "last_seen": "2026-12-19T12:48:26Z",
       "source": {
         "id": "eurlex",
         "name": "EUR-Lex / 欧盟官方公报",
@@ -85,7 +179,7 @@
       "published_at": "2026-12-18T07:59:22Z",
       "title_original": "一周钢铁业要闻回顾（2026.12.18）",
       "first_seen": "2026-12-18T17:54:39Z",
-      "last_seen": "2026-12-18T22:28:33Z",
+      "last_seen": "2026-12-19T12:48:26Z",
       "source": {
         "id": "rss",
         "name": "中国煤炭资源网",
@@ -128,7 +222,7 @@
       "published_at": "2026-12-18T09:49:59Z",
       "title_original": "Stainless Steel: EU Extends Anti-Dumping Duties Despite Contradictions",
       "first_seen": "2026-12-18T13:26:17Z",
-      "last_seen": "2026-12-18T22:28:33Z",
+      "last_seen": "2026-12-19T12:48:26Z",
       "source": {
         "id": "rss",
         "name": "Steel and Stainless Steel News",
@@ -859,5 +953,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-12-20T08:07:48Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "work_fingerprint": "dde22de293312a03880b"
 }
