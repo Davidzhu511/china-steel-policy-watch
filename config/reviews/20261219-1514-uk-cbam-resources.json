@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-19T15:14:06Z",
+  "translations": [
+    {
+      "url": "https://gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-communications-resources",
+      "published_date": "2026-12-16",
+      "source_revision": "177c25fbfc3d2931",
+      "title_original": "Carbon Border Adjustment Mechanism (CBAM) — communications resources",
+      "title_zh": "英国碳边境调节机制（CBAM）宣传资料包",
+      "translated_at": "2026-12-19T15:14:06Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOa2hXRDJEczFrU211RjhYemRMSjREcXEyNUxNMjJiVU9vTURrdGtOLXZkYUMtdW10ZzdIZXQzdTJGTjhrdnhyTU4tYWRJRUhHOExCMXB5WE1yZHlxd1lMNXZiZGZ6RHhwSU40ZzY0QWktUUlaLXlwOVN6aXI5MjNZWWFYcGpqZkx3T2NaSk8xaUNCeE04b0cyeUxYX1N5X0dUUkxORXpRbEE3VzI3VWptNk5CSHRBUzV4RnZWelY2Z19xd0RzNDBiR3ZVOXV5bGFwRWJzLXhJYw?oc=5",
+      "published_date": "2026-12-19",
+      "title_original": "EU Commission updates steel tariff quota distribution from 1 January 2027",
+      "title_zh": "欧委会更新钢铁关税配额分配方案，2027年1月1日起适用",
+      "translated_at": "2026-12-19T15:14:06Z"
+    }
+  ],
+  "editorial": [
+    {
+      "url": "https://gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-communications-resources",
+      "published_date": "2026-12-16",
+      "source_revision": "177c25fbfc3d2931",
+      "reviewed_at": "2026-12-19T15:14:06Z",
+      "title_zh": "英国税务海关总署更新CBAM供应链宣传资料包",
+      "title_en": "HMRC refreshes its UK CBAM communications pack",
+      "summary_zh": "英国税务海关总署12月16日重新发布宣传资料包，提供英、威尔士双语宣传单、社交媒体图片和视频链接，供钢铁等行业向客户和供应商说明2027年1月1日实施的CBAM。",
+      "summary_en": "HMRC republished its communications pack on 16 December with English and Welsh leaflets and graphics plus a video link ahead of the 1 January 2027 start.",
+      "impact_zh": "输英钢厂可用宣传单与进口商确认排放资料联系人和交付时间。此次更新未公布新税率，无需据此调整报价。",
+      "impact_en": "Use the leaflet to agree data contacts and delivery dates with UK importers. The update gives no new rate for repricing.",
+      "status": "官方更新说明已核",
+      "category": "碳与环保",
+      "importance": "低",
+      "coverage": "核对HMRC资源目录、用途及12月16日更新记录，未审阅压缩包或视频内容。",
+      "evidence_url": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-communications-resources"
+    }
+  ],
+  "triage": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtVWdOSXU5ZUxpT3FXVzdya1ZWWTJKbUZXd19zQW5vQXVTM0JHM09ac0ZWVnpVV2pGVFFhMzB4TGxHODc3WWVTZkpxeXlGTHVaT09wc0s3c20wVzct?oc=5",
+      "published_date": "2026-12-19",
+      "decision": "duplicate",
+      "attempted_at": "2026-12-19T15:14:06Z",
+      "reason_zh": "加拿大将钢铝附加税扩至俄料的消息已有主条，标题未显示新增措施。",
+      "coverage": "比对标题、加拿大财政部12月18日公告和既有海关通知研判。",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc19wbDczeVNMeFRBWjBkQmRSMlNsNDRNN0tnTVVEWmdaeDlIcWVrVjVCcHJZV1N4bzhNVkoweG8zcnNMMlMyWlNPVUloR0gxTmROVHhyNk9KTU1pZzdZVDV3SWFaV1ZzeFo5T1FGTkpUVTVfMGFleVZnQUdJaVdTTG5RVGZXeEg5RHRZVUpiQURab1BUTTZOSDE0X09iOUd1X05HbkIzZTJRU2hEVmF3bTd6TUVHSXU3VEJQdWNldw?oc=5",
+      "evidence_url": "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn25-28-eng.html"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOa2hXRDJEczFrU211RjhYemRMSjREcXEyNUxNMjJiVU9vTURrdGtOLXZkYUMtdW10ZzdIZXQzdTJGTjhrdnhyTU4tYWRJRUhHOExCMXB5WE1yZHlxd1lMNXZiZGZ6RHhwSU40ZzY0QWktUUlaLXlwOVN6aXI5MjNZWWFYcGpqZkx3T2NaSk8xaUNCeE04b0cyeUxYX1N5X0dUUkxORXpRbEE3VzI3VWptNk5CSHRBUzV4RnZWelY2Z19xd0RzNDBiR3ZVOXV5bGFwRWJzLXhJYw?oc=5",
+      "published_date": "2026-12-19",
+      "decision": "duplicate",
+      "attempted_at": "2026-12-19T15:14:06Z",
+      "reason_zh": "同一欧委会配额更新及适用日期，已有主条。",
+      "coverage": "比对题名及欧委会IP/26/2852公告。",
+      "duplicate_of": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852",
+      "evidence_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852"
+    }
+  ]
+}
