@@ -2,76 +2,6 @@
   "generated_at": "2026-12-19T12:48:26Z",
   "items": [
     {
-      "id": "6b80210534f989e318ba",
-      "title_zh": "加拿大对含俄原材料钢铁铝征收 25% 关税",
-      "title_en": "加拿大对含俄原材料钢铁铝征收 25% 关税",
-      "title_original": "加拿大对含俄原材料钢铁铝征收 25% 关税",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtVWdOSXU5ZUxpT3FXVzdya1ZWWTJKbUZXd19zQW5vQXVTM0JHM09ac0ZWVnpVV2pGVFFhMzB4TGxHODc3WWVTZkpxeXlGTHVaT09wc0s3c20wVzct?oc=5",
-      "published_at": "2026-12-19T11:54:42Z",
-      "source_published_date": "2026-12-19",
-      "source": {
-        "id": "rss",
-        "name": "CryptoRank",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "市场与产能",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "zh",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-19T12:48:26Z",
-      "last_seen": "2026-12-19T12:48:26Z",
-      "source_excerpt": "加拿大对含俄原材料钢铁铝征收 25% 关税 CryptoRank"
-    },
-    {
-      "id": "b502c425aa5db51dd1f4",
-      "title_zh": "EU Commission updates steel tariff quota distribution from 1 January 2027",
-      "title_en": "EU Commission updates steel tariff quota distribution from 1 January 2027",
-      "title_original": "EU Commission updates steel tariff quota distribution from 1 January 2027",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOa2hXRDJEczFrU211RjhYemRMSjREcXEyNUxNMjJiVU9vTURrdGtOLXZkYUMtdW10ZzdIZXQzdTJGTjhrdnhyTU4tYWRJRUhHOExCMXB5WE1yZHlxd1lMNXZiZGZ6RHhwSU40ZzY0QWktUUlaLXlwOVN6aXI5MjNZWWFYcGpqZkx3T2NaSk8xaUNCeE04b0cyeUxYX1N5X0dUUkxORXpRbEE3VzI3VWptNk5CSHRBUzV4RnZWelY2Z19xd0RzNDBiR3ZVOXV5bGFwRWJzLXhJYw?oc=5",
-      "published_at": "2026-12-19T03:03:36Z",
-      "source_published_date": "2026-12-19",
-      "source": {
-        "id": "rss",
-        "name": "INSIGHT EU MONITORING",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "配额与关税",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-19T12:48:26Z",
-      "last_seen": "2026-12-19T12:48:26Z",
-      "source_excerpt": "EU Commission updates steel tariff quota distribution from 1 January 2027 INSIGHT EU MONITORING"
-    },
-    {
       "id": "598961e592b201be81d0",
       "title_zh": "加拿大将25%钢铝附加税扩至俄罗斯原料，12月17日起适用",
       "title_en": "Canada extends 25% steel and aluminum surtax to Russian inputs from 17 December",
@@ -109,6 +39,12 @@
       "evidence_url": "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn25-28-eng.html",
       "review_method": "source_checked",
       "reviewed_at": "2026-12-19T08:02:33.000Z",
+      "related_sources": [
+        {
+          "name": "CryptoRank",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtVWdOSXU5ZUxpT3FXVzdya1ZWWTJKbUZXd19zQW5vQXVTM0JHM09ac0ZWVnpVV2pGVFFhMzB4TGxHODc3WWVTZkpxeXlGTHVaT09wc0s3c20wVzct?oc=5"
+        }
+      ],
       "source_translation": {
         "title_zh": "加拿大对部分含俄罗斯钢铝原料的进口商品加征关税",
         "translated_at": "2026-12-19T08:02:33.000Z",
@@ -467,6 +403,10 @@
         {
           "name": "SteelRadar",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNGpBX1JJZThVdEhhbkhHdVVoRk4wb0ZjMzFTS3ItQzBqNmZTTmN0ZnFHQW03WEdkLVlaMk9wbTU5dVV1QlcwOUFKempUUWVaYWp3SFFpa3pvMmN3cjJUVElzQ3Rfa05qM0xOdXMwdHQzQV9qTUViLTJBYjcxOWpuUWhUMG1FWnV1Mmk0UDB6MENDU0JidC1rNUxhaFdjN0ZuVVdlOFZuTlFuYVB1Rmx0RnhJLWl0Y0tnS3hpNnp3?oc=5"
+        },
+        {
+          "name": "INSIGHT EU MONITORING",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOa2hXRDJEczFrU211RjhYemRMSjREcXEyNUxNMjJiVU9vTURrdGtOLXZkYUMtdW10ZzdIZXQzdTJGTjhrdnhyTU4tYWRJRUhHOExCMXB5WE1yZHlxd1lMNXZiZGZ6RHhwSU40ZzY0QWktUUlaLXlwOVN6aXI5MjNZWWFYcGpqZkx3T2NaSk8xaUNCeE04b0cyeUxYX1N5X0dUUkxORXpRbEE3VzI3VWptNk5CSHRBUzV4RnZWelY2Z19xd0RzNDBiR3ZVOXV5bGFwRWJzLXhJYw?oc=5"
         }
       ],
       "source_translation": {
@@ -2279,48 +2219,6 @@
       }
     },
     {
-      "id": "6d316a962be2f85188c3",
-      "title_zh": "Carbon Border Adjustment Mechanism (CBAM) — communications resources",
-      "title_en": "Carbon Border Adjustment Mechanism (CBAM) — communications resources",
-      "title_original": "Carbon Border Adjustment Mechanism (CBAM) — communications resources",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-communications-resources",
-      "published_at": "2026-12-16T00:00:00Z",
-      "source_published_date": "2026-12-16",
-      "source": {
-        "id": "govuk",
-        "name": "GOV.UK / 英国政府",
-        "kind": "official-notice",
-        "official": true
-      },
-      "country": "英国",
-      "region": "欧洲",
-      "category": "碳与环保",
-      "status": "待核对",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-19T12:48:26Z",
-      "last_seen": "2026-12-19T12:48:26Z",
-      "source_excerpt": "These resources are designed to enable you to cascade accurate, timely information about the upcoming Carbon Border Adjustment Mechanism (CBAM) to your members, customers and supply chains importing goods to the UK from the following 5 sectors: aluminium, cement, fertiliser, hydrogen, iron and steel",
-      "source_observation": {
-        "document": "de6638c364d46e3a9ba8508ef0e5c93a4081c61359a6194afc5dcbc6e3668868",
-        "govuk:title": "ab6a387cc13d4241e6ee3c2ed7097507d5fa4a86da57ce7faafb66c6feefade9",
-        "govuk:excerpt": "5211aaa70394b63ec2fd0b5c376d1a37dbe443872a24a4b3e704b99eefd2c732"
-      },
-      "source_revision_checked_at": "2026-12-19T12:48:26Z",
-      "source_revision": "177c25fbfc3d2931"
-    },
-    {
       "id": "4392b26e4b5b870c6e20",
       "title_zh": "韩国请求加拿大扩大部分钢材配额附加税减免，具体新增范围待加方公布",
       "title_en": "South Korea asks Canada for broader steel TRQ surtax relief",
@@ -2367,6 +2265,58 @@
       "source_translation": {
         "title_zh": "李在明请求加拿大扩大韩国钢材配额附加税减免，韩方拟继续争取撤销配额措施",
         "translated_at": "2026-12-16T08:03:39Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
+      "id": "6d316a962be2f85188c3",
+      "title_zh": "英国税务海关总署更新CBAM供应链宣传资料包",
+      "title_en": "HMRC refreshes its UK CBAM communications pack",
+      "title_original": "Carbon Border Adjustment Mechanism (CBAM) — communications resources",
+      "summary_zh": "英国税务海关总署12月16日重新发布宣传资料包，提供英、威尔士双语宣传单、社交媒体图片和视频链接，供钢铁等行业向客户和供应商说明2027年1月1日实施的CBAM。",
+      "summary_en": "HMRC republished its communications pack on 16 December with English and Welsh leaflets and graphics plus a video link ahead of the 1 January 2027 start.",
+      "impact_zh": "输英钢厂可用宣传单与进口商确认排放资料联系人和交付时间。此次更新未公布新税率，无需据此调整报价。",
+      "impact_en": "Use the leaflet to agree data contacts and delivery dates with UK importers. The update gives no new rate for repricing.",
+      "url": "https://gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-communications-resources",
+      "published_at": "2026-12-16T00:00:00Z",
+      "source_published_date": "2026-12-16",
+      "source": {
+        "id": "govuk",
+        "name": "GOV.UK / 英国政府",
+        "kind": "official-notice",
+        "official": true
+      },
+      "country": "英国",
+      "region": "欧洲",
+      "category": "碳与环保",
+      "status": "官方更新说明已核",
+      "importance": "低",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-12-19T12:48:26Z",
+      "last_seen": "2026-12-19T12:48:26Z",
+      "source_excerpt": "These resources are designed to enable you to cascade accurate, timely information about the upcoming Carbon Border Adjustment Mechanism (CBAM) to your members, customers and supply chains importing goods to the UK from the following 5 sectors: aluminium, cement, fertiliser, hydrogen, iron and steel",
+      "source_observation": {
+        "document": "de6638c364d46e3a9ba8508ef0e5c93a4081c61359a6194afc5dcbc6e3668868",
+        "govuk:title": "ab6a387cc13d4241e6ee3c2ed7097507d5fa4a86da57ce7faafb66c6feefade9",
+        "govuk:excerpt": "5211aaa70394b63ec2fd0b5c376d1a37dbe443872a24a4b3e704b99eefd2c732"
+      },
+      "source_revision_checked_at": "2026-12-19T12:48:26Z",
+      "source_revision": "177c25fbfc3d2931",
+      "evidence_url": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-communications-resources",
+      "coverage": "核对HMRC资源目录、用途及12月16日更新记录，未审阅压缩包或视频内容。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-19T15:14:06Z",
+      "source_translation": {
+        "title_zh": "英国碳边境调节机制（CBAM）宣传资料包",
+        "translated_at": "2026-12-19T15:14:06Z",
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
       }
@@ -2542,6 +2492,112 @@
       "source_translation": {
         "title_zh": "中国平陆运河缩短货运航程逾560公里，作者称物流优势超出欧盟CBAM的影响",
         "translated_at": "2026-12-16T15:17:28Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
+      "id": "b9fba4ffb6f3a3ccfac1",
+      "title_zh": "中国11月粗钢产量同比降2.9%，机构跟踪螺纹钢期货靠近2,900元",
+      "title_en": "China November crude steel output down 2.9%; rebar futures approach CNY 2,900 per tonne",
+      "title_original": "Steel rebar futures hit a two-year low as China data weakens",
+      "summary_zh": "国家统计局12月15日发布11月粗钢6,788万吨，同比下降2.9%，钢材11,165万吨，同比下降2.8%；1—11月全国房地产开发投资同比下降22.1%。IndexBox援引Trading Economics称螺纹钢期货跌近2,900元/吨，处于逾两年低位；12月施工钢材需求进一步下滑6%来自机构预测。具体合约及连续序列低位未用上期所长周期历史复算。",
+      "summary_en": "NBS reported November crude steel output of 67.88 Mt, down 2.9% year on year, and steel products of 111.65 Mt, down 2.8%. January–November property investment fell 22.1%. IndexBox cited Trading Economics for rebar futures near CNY 2,900/t and a more-than-two-year low. The reported December construction-steel decline is a forecast; the historical low was not independently reconstructed from exchange series.",
+      "impact_zh": "出口螺纹钢和建筑长材询盘可参考国内需求和远期成本，报价仍以当日实际牌号、钢厂离厂价、目标国运费与贸易措施计算。不要直接把螺纹期货映射到热卷和冷轧现货报价。",
+      "impact_en": "For rebar and construction longs, use the data as demand and pricing context but cost the actual grade, mill offer, freight and destination trade measures. Check product-specific flat-steel prices independently.",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSUpCUkNCelkzblU5NVh6UVpSeEYyejNJY1lGcGg5YUY0b2doU1lNRXZ4cktoblJzUi1VajlZckVqQ1hJMk5obUEzMjRoVmRzZWw5VTdYQmxidzRDc3RTS2lqckIyc2tiaFFHVWFNV1E2aDZBVm9Uc01YNUxUWXQwdUJ3?oc=5",
+      "published_at": "2026-12-15T12:35:13Z",
+      "source_published_date": "2026-12-15",
+      "source": {
+        "id": "rss",
+        "name": "IndexBox",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "市场与产能",
+      "status": "官方产量核验／期货与预测按来源归因",
+      "importance": "中",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-12-16T02:40:21Z",
+      "last_seen": "2026-12-17T13:49:43Z",
+      "source_excerpt": "Steel rebar futures hit a two-year low as China data weakens - News and Statistics IndexBox",
+      "machine_translation": {
+        "title_zh": "随着中国数据衰弱,钢铁回压期货跌了两年之久",
+        "excerpt_zh": "随着中国数据疲软,钢铁回压期货跌了两年之低 - 新闻和统计索引Box",
+        "fingerprint": "1f8b52aab7ad02c49b24044bf886a5ecebb8a98f3850aee8c12b28e3e4856787",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-16T02:41:56Z"
+      },
+      "evidence_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html",
+      "coverage": "核对国家统计局工业产量和房地产发布 https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966081.html 、IndexBox原稿 https://www.indexbox.io/blog/chinas-weak-data-weighs-on-steel-rebar-futures/ 及Trading Economics https://tradingeconomics.com/commodity/steel/news/609721 。期货序列和施工需求预测按来源归因。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-16T08:03:39Z",
+      "source_translation": {
+        "title_zh": "中国经济数据走弱，螺纹钢期货触及逾两年低位",
+        "translated_at": "2026-12-16T08:03:39Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
+      "id": "82f1456ef2f59a7eaeb2",
+      "title_zh": "欧盟ETS主席国草案拟设出口免费配额储备，环境理事会未达成共识",
+      "title_en": "EU presidency proposes export allowance reserve as ETS talks remain unresolved",
+      "title_original": "EU ETS draft proposes additional free allowances for steel exports",
+      "summary_zh": "此前库内报道12月11日理事会拟议定立场。会后欧盟理事会确认未能达成一致。爱尔兰主席国ST 16578/26 ADD 1拟新增第10ba—10bg条，建立剩余碳泄漏调整（RECLA）。拟对部分列入CBAM附件I、高剩余碳泄漏风险的欧盟生产货物出口分配免费配额，排除出口至EEA或已与欧盟ETS连接的目的地。2028—2040年拟将每年按第10a(1a)条减少的相关免费配额的7.5%划入储备；核算拟考虑上年出口、产品组成、基准、目的地已付碳价和既有免费配额。公开条文采用2022—2024年欧盟产量对应出口强度高于10%的判据；年出口净重门槛[50吨]仍以方括号标示。首批拟在2029年4月30日前申报2028年出口。媒体另述个别成员20%标准，所核ADD 1未见同项规则，产品清单待后续立法。欧洲议会程序载12月7日委员会表决，待全会立场。",
+      "summary_en": "The Council reported no agreement at the 11 Dec. meeting, updating the earlier plan for a general approach. Presidency text ST 16578/26 ADD 1 proposes RECLA free allowances for certain high-risk EU-produced CBAM Annex I goods exported outside the EEA and ETS-linked markets. The reserve would use 7.5% of the relevant annual reduction in free allocation in 2028–2040. The draft uses EU-wide export intensity above 10% in 2022–24 and a bracketed [50 t] net annual threshold. First declarations would be due on 30 April 2029 for 2028 exports. Official product lists and final law are pending.",
+      "impact_zh": "对输往同一第三市场的中欧钢材比价，可在2028年后的竞争情景里单列欧盟钢厂可能获得的出口支持，并按成品、市场及欧盟生产条件判断。现阶段仍用现行CBAM规则核算中国钢材进入欧盟的成本，待正式ETS文本、商品范围和计算细则再改模型。",
+      "impact_en": "Model potential EU-exporter support separately for competition in the same third-country markets after 2028. Keep using applicable CBAM rules for China-to-EU landed costs and update models after final ETS legislation and product and calculation rules.",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZnJ2aDNRaWRTX3J6SnhyUFh2VHlBR00tU29TM2FWVjNYdnBKZzU3MzhJckhNdE16YTMzWVpLWnEweThTd3h5YUhsZnB1bGhiQ1pfZ3dPRUtEZHpYdF9INnpjY3NhaEtXYjhqb0N3MjlScmlMUHAzUnFxMkNfU1VLLWxhOFNfLXNZNG12RnBhMzJFT3A3RTlpZ19VTldKdw?oc=5",
+      "published_at": "2026-12-15T12:31:40Z",
+      "source_published_date": "2026-12-15",
+      "source": {
+        "id": "rss",
+        "name": "SteelRadar",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "碳与环保",
+      "status": "主席国全文与会后进度核验／谈判中",
+      "importance": "中",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-12-16T02:40:21Z",
+      "last_seen": "2026-12-19T12:48:26Z",
+      "source_excerpt": "EU ETS draft proposes additional free allowances for steel exports SteelRadar",
+      "machine_translation": {
+        "title_zh": "EU ETS草案提议为钢出口提供额外的免税优惠",
+        "excerpt_zh": "EU ETS草案提议为钢铁出口提供额外的免费补贴",
+        "fingerprint": "07e1ee2f1d2bca538ac30e462b5d6988f23731aae0961dba758b3abdb48c128c",
+        "model": "Helsinki-NLP/opus-mt-en-zh",
+        "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+        "translated_at": "2026-12-16T02:41:56Z"
+      },
+      "evidence_url": "https://data.consilium.europa.eu/doc/document/ST-16578-2026-ADD-1/en/pdf#page=122",
+      "coverage": "核读爱尔兰主席国ST 16578/26 ADD 1序言及拟议第10ba—10bg条、环境理事会会后通报 https://www.consilium.europa.eu/en/meetings/env/2026/12/11/ 、欧洲议会2026/0212(COD) https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026%2F0212%28COD%29 。补足此前仓库仅取得主席国说明的细节，媒体其他门槛保留归因。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-16T08:03:39Z",
+      "source_translation": {
+        "title_zh": "欧盟ETS改革草案拟向符合条件的钢材出口提供额外免费排放配额",
+        "translated_at": "2026-12-16T08:03:39Z",
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
       }

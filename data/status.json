@@ -4,19 +4,19 @@
   "model": "gpt-4.1-mini",
   "translation_available": false,
   "analysis_status": "unconfigured",
-  "active_items": 607,
-  "archived_items": 321,
-  "verified_items": 577,
-  "pending_analysis": 30,
-  "pending_translation": 2,
+  "active_items": 605,
+  "archived_items": 323,
+  "verified_items": 578,
+  "pending_analysis": 27,
+  "pending_translation": 0,
   "blocked_items": 27,
-  "actionable_count": 3,
+  "actionable_count": 0,
   "blocked_count": 27,
   "retry_due_count": 0,
   "next_retry_at": "2026-12-20T08:07:48Z",
-  "pending_machine_translation": 2,
-  "chinese_title_coverage": 99.7,
-  "oldest_actionable_hours": 0.0,
+  "pending_machine_translation": 0,
+  "chinese_title_coverage": 100.0,
+  "oldest_actionable_hours": 0,
   "offline_translation": {
     "status": "unavailable",
     "translated": 0,
@@ -109,5 +109,6 @@
     }
   ],
   "warnings": [],
-  "translation_updated_at": "2026-12-19T12:49:56Z"
+  "translation_updated_at": "2026-12-19T12:49:56Z",
+  "editorial_updated_at": "2026-12-19T15:15:30Z"
 }
