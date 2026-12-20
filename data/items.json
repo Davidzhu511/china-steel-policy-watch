@@ -7751,6 +7751,57 @@
       }
     },
     {
+      "id": "22e2f0bac34e3c75714a",
+      "title_zh": "日本输欧钢材国别年配额增加9.31万吨，约三分之二增量来自1A热卷",
+      "title_en": "Japan gains 93,144 tonnes in annual EU steel quotas, led by category 1A",
+      "title_original": "Japan’s tariff-free steel quota for EU to rise nearly 12%",
+      "summary_zh": "欧盟新分配方案2027年1月1日起适用。按新旧附件各11项日本具名年额度加总，合计由797,627.56吨升至890,771.87吨，增11.68%，不含共享池。1A热轧板卷（09.9802）由551,539.13吨升至612,693.69吨，2类冷轧板（09.9822）由117,831.23吨升至131,945.15吨。中国4B金属镀层板（09.9838）仍为每季度45,749.21吨。",
+      "summary_en": "From 1 January 2027 the 11 named Japanese allocations total 890,771.87 t annualised, up 11.68% excluding shared pools. Category 1A rises by 61,154.56 t and category 2 by 14,113.92 t. China’s 4B allocation stays at 45,749.21 t per quarter.",
+      "impact_zh": "日本1A、2类一季度表列量分别为153,173.42吨和32,986.29吨。对欧热卷、冷轧板报价应重新比较日本同规格到岸价，确认对方配额使用情况后再议价。表列量不代表实时余额，中国4B订单仍按自身配额号核查。",
+      "impact_en": "Benchmark Japanese offers against Q1 allocations of 153,173.42 t for 1A and 32,986.29 t for category 2. Check live balances before repricing and verify Chinese 4B separately.",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbUlwYTdLOEEyTXkzbkFrWVQ3LXlIUmZzeHB2UUdRR3lwYWlGcm5oWkJfbmtBOHhzeV9MclVSWVVETGNyT2ZTY3pZVGNlS0tTRmt1bDRFRDE1c2Y2MWtzNnhoZjBYVGczdHpqc3FZX285Y3dEQWNYZzZFRHBDSVpnczRVcEVyVzBhbF9mMlQzYw?oc=5",
+      "published_at": "2026-12-20T03:41:00Z",
+      "source_published_date": "2026-12-20",
+      "source": {
+        "id": "rss",
+        "name": "The Japan Times",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "配额与关税",
+      "status": "附件转载对照及编辑测算",
+      "importance": "高",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-12-20T12:54:14Z",
+      "last_seen": "2026-12-20T12:54:14Z",
+      "source_excerpt": "Japan’s tariff-free steel quota for EU to rise nearly 12% The Japan Times",
+      "evidence_url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2819/oj/eng",
+      "coverage": "欧委会 https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852 确认适用日期。EUR-Lex直链未读出，按法规转载 https://regelex.com/legislation/32026R2819 和 https://regelex.com/legislation/32026R1457 附件逐行计算，与时事社报道对照。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-20T15:15:07Z",
+      "related_sources": [
+        {
+          "name": "旅日侨网",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOVItQm9PUGhHYW9Zd1FRUzQzN3J4QlZtUWhmbkRfT2NZeU9uUFFMNlNPUF9RbldjV3ZlbGVIcFZlN283OTExNlZBcWV6enRnbzRpQWg5QllMREFPbXh1eG0wVUFlM1k4WjNCLUlRRDhSVHVGSXFFdDQwNjVvbGRvbk1BTWVZNmZ1M3c?oc=5"
+        }
+      ],
+      "source_translation": {
+        "title_zh": "日本钢材输欧免税配额将增加近12%",
+        "translated_at": "2026-12-20T15:15:07Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
       "id": "598961e592b201be81d0",
       "title_zh": "加拿大将25%钢铝附加税扩至俄罗斯原料，12月17日起适用",
       "title_en": "Canada extends 25% steel and aluminum surtax to Russian inputs from 17 December",
@@ -7792,6 +7843,10 @@
         {
           "name": "CryptoRank",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtVWdOSXU5ZUxpT3FXVzdya1ZWWTJKbUZXd19zQW5vQXVTM0JHM09ac0ZWVnpVV2pGVFFhMzB4TGxHODc3WWVTZkpxeXlGTHVaT09wc0s3c20wVzct?oc=5"
+        },
+        {
+          "name": "UA.NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMXZOcTNncmtDU0FsOE5RMW5BR2xLY24tTjlyZzBtZ2RmaXpxUGRENEpOQkdEZkZGWlNJWk5EZEZ1eXhKQ001NWJoaERUSm4tQXdkazJMa0toS3JOclVucmJqcDd4aFpYdkRjUkR0elNKb05jaVZONmxDcGthbHdJMS1GRU52TVZLeGN1ejMzWlA0a3lNOFhQMVl6TENJTG90WEM2Qm5yUkJxblBnRDdCUVVCVVpKczRCXzJr?oc=5"
         }
       ],
       "source_translation": {
@@ -8489,6 +8544,10 @@
         {
           "name": "IndexBox",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNllSUmQyNHlKd1NELXY1b1Z5LS1JZHBKTFlSSlVUT2hLSml6a0sySGQxVGVEb0ZoX2dqcDF3M05nMzNfcXljY2V2N2ZIWFpSUXJjWUVXNXhObEZCbUY1cU1iTkM2bDVXSWxuLU1CSkdvSExzUU1BVWVWck1MMFU0N3psV3NMQjFqZkd3LTFjdkdGSlpfb3Y4Ui14S3FuOTUydEVscGZaUHFkWnZGcF9qSllXcjZjVVFy?oc=5"
+        },
+        {
+          "name": "The Coal Trader",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb2Q3a0J3bFU2b3BJS2hoaDlvWUxVR1EwdWpaczZTalVIX1d6Y3J5UWtKZnBxOWx2c29nbnJjVllOY2g1SldfSk5XNjItQ1paaW1zSzJ6dnNNSEJ6OXpmeVpEVXFYaWFWY1ZxaWJuSTVHbnhMOHljelJtRmVBUkp5dVVvM3J0MXRwdlFlVnlnODE3SXl4QnF4TWc2bWtiRThYQ2p4Ti1ld3p0SlJoYTJMRA?oc=5"
         }
       ],
       "source_translation": {
@@ -19239,41 +19298,6 @@
       }
     },
     {
-      "id": "22e2f0bac34e3c75714a",
-      "title_zh": "Japan’s tariff-free steel quota for EU to rise nearly 12%",
-      "title_en": "Japan’s tariff-free steel quota for EU to rise nearly 12%",
-      "title_original": "Japan’s tariff-free steel quota for EU to rise nearly 12%",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbUlwYTdLOEEyTXkzbkFrWVQ3LXlIUmZzeHB2UUdRR3lwYWlGcm5oWkJfbmtBOHhzeV9MclVSWVVETGNyT2ZTY3pZVGNlS0tTRmt1bDRFRDE1c2Y2MWtzNnhoZjBYVGczdHpqc3FZX285Y3dEQWNYZzZFRHBDSVpnczRVcEVyVzBhbF9mMlQzYw?oc=5",
-      "published_at": "2026-12-20T03:41:00Z",
-      "source_published_date": "2026-12-20",
-      "source": {
-        "id": "rss",
-        "name": "The Japan Times",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "配额与关税",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-20T12:54:14Z",
-      "last_seen": "2026-12-20T12:54:14Z",
-      "source_excerpt": "Japan’s tariff-free steel quota for EU to rise nearly 12% The Japan Times"
-    },
-    {
       "id": "bf7ba4ae96f50ae6f35f",
       "title_zh": "【SMM钢铁】美国公布对韩重壁矩形碳钢焊管反倾销初裁",
       "title_en": "【SMM钢铁】美国公布对韩重壁矩形碳钢焊管反倾销初裁",
@@ -19306,7 +19330,11 @@
       "translation_state": "pending",
       "first_seen": "2026-12-20T12:54:14Z",
       "last_seen": "2026-12-20T12:54:14Z",
-      "source_excerpt": "【SMM钢铁】美国公布对韩重壁矩形碳钢焊管反倾销初裁 上海有色金属网"
+      "source_excerpt": "【SMM钢铁】美国公布对韩重壁矩形碳钢焊管反倾销初裁 上海有色金属网",
+      "review_disposition": "excluded",
+      "review_note_zh": "同题SMM原稿为3月25日的2023—2024年度复审旧闻，不能作为12月新裁定。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-20T15:15:07Z"
     },
     {
       "id": "18d5d796520569bd678e",
@@ -19341,7 +19369,12 @@
       "translation_state": "pending",
       "first_seen": "2026-12-20T12:54:14Z",
       "last_seen": "2026-12-20T12:54:14Z",
-      "source_excerpt": "加拿大对含俄罗斯钢铁和铝的商品征收25%关税—— 阿纳多卢通讯社 UA.NEWS"
+      "source_excerpt": "加拿大对含俄罗斯钢铁和铝的商品征收25%关税—— 阿纳多卢通讯社 UA.NEWS",
+      "review_disposition": "duplicate",
+      "review_note_zh": "加拿大俄料附加税已收录。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-20T15:15:07Z",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc19wbDczeVNMeFRBWjBkQmRSMlNsNDRNN0tnTVVEWmdaeDlIcWVrVjVCcHJZV1N4bzhNVkoweG8zcnNMMlMyWlNPVUloR0gxTmROVHhyNk9KTU1pZzdZVDV3SWFaV1ZzeFo5T1FGTkpUVTVfMGFleVZnQUdJaVdTTG5RVGZXeEg5RHRZVUpiQURab1BUTTZOSDE0X09iOUd1X05HbkIzZTJRU2hEVmF3bTd6TUVHSXU3VEJQdWNldw?oc=5"
     },
     {
       "id": "0251b24b907f9af9fe3c",
@@ -19376,7 +19409,12 @@
       "translation_state": "pending",
       "first_seen": "2026-12-20T12:54:14Z",
       "last_seen": "2026-12-20T12:54:14Z",
-      "source_excerpt": "日欧就钢铁关税配额达成初步协议 旅日侨网"
+      "source_excerpt": "日欧就钢铁关税配额达成初步协议 旅日侨网",
+      "review_disposition": "duplicate",
+      "review_note_zh": "同一日欧钢铁配额谈判结果。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-20T15:15:07Z",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbUlwYTdLOEEyTXkzbkFrWVQ3LXlIUmZzeHB2UUdRR3lwYWlGcm5oWkJfbmtBOHhzeV9MclVSWVVETGNyT2ZTY3pZVGNlS0tTRmt1bDRFRDE1c2Y2MWtzNnhoZjBYVGczdHpqc3FZX285Y3dEQWNYZzZFRHBDSVpnczRVcEVyVzBhbF9mMlQzYw?oc=5"
     },
     {
       "id": "406f996613b84859a6f1",
@@ -19465,13 +19503,13 @@
     },
     {
       "id": "7367a877b41c32b6be6f",
-      "title_zh": "India-EU FTA CBAM costs may top €500 million EU package, affecting steel, aluminium and downstream products",
-      "title_en": "India-EU FTA CBAM costs may top €500 million EU package, affecting steel, aluminium and downstream products",
+      "title_zh": "欧盟拟向印度提供5亿欧元气候支持，印度输欧钢材仍需核算CBAM",
+      "title_en": "EU climate support for India does not remove steel CBAM exposure",
       "title_original": "India-EU FTA CBAM costs may top €500 million EU package, affecting steel, aluminium and downstream products",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "欧委会12月18日公布5亿欧元气候与工业脱碳支持计划。欧洲议会研究处指出钢材配额内仍适用CBAM。印度国家公共财政与政策研究所学者Tandon认为碳成本可能超过支持金额，报道未给出可复算的总额。",
+      "summary_en": "The Commission announced €500 million in climate support on 18 December. EPRS says CBAM still applies within steel quotas. Economist Suranjali Tandon suggests costs could exceed the package, without a reproducible aggregate estimate.",
+      "impact_zh": "与印度钢厂竞争时，分别比较配额、经核查的排放强度及可抵碳价。不能将支持资金直接折成印度钢材每吨补贴。",
+      "impact_en": "Compare quota access, verified intensity and eligible carbon prices separately. Do not treat the package as a per-tonne subsidy.",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR2tfYVNLLTZjZ29sZUktd29xWnF2WDhrMjM4ZTZfS19MSVhqVnlMLU1YX1hyOGE0QTZJZWxsb0liMEpZY3pSOTdPb3Zkemg1b3ZfX0J0YUs5a1RTUFFWOUF0aTNVeHU4b3pnNkNxMVZUNXB0MnFLTmpZRS05UG1fcE05RTVyUU5ybjNRMEVFSmJzVURaMU1fc1U0M2dfRW9MUGdCdEtYdVg2Znp5SDdFaVJFM1dUM0IyM29pbDg1akFtY19uRnNZMnUzcnREUldfTDdZb3FQd1M?oc=5",
       "published_at": "2026-12-19T06:57:16Z",
       "source_published_date": "2026-12-19",
@@ -19484,7 +19522,7 @@
       "country": "全球",
       "region": "全球",
       "category": "碳与环保",
-      "status": "新闻",
+      "status": "官方计划与学者观点分列",
       "importance": "中",
       "products": [],
       "products_en": [],
@@ -19493,10 +19531,20 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-20T12:54:14Z",
       "last_seen": "2026-12-20T12:54:14Z",
-      "source_excerpt": "India-EU FTA CBAM costs may top €500 million EU package, affecting steel, aluminium and downstream products AL Circle"
+      "source_excerpt": "India-EU FTA CBAM costs may top €500 million EU package, affecting steel, aluminium and downstream products AL Circle",
+      "evidence_url": "https://international-partnerships.ec.europa.eu/news-and-events/news/eu-steps-climate-cooperation-india-eur500-million-support-package-2026-12-18_en",
+      "coverage": "核对欧委会公告、欧洲议会研究处 https://research.europarl.europa.eu/EPRS_BRI%282026%29799354 和 https://www.alcircle.com/news/india-eu-fta-cbam-costs-may-top-500-million-eu-package-affecting-steel-aluminium-and-downstream-products-122419 。保留媒体发布日期。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-20T15:15:07Z",
+      "source_translation": {
+        "title_zh": "印欧自贸协定下的CBAM成本或超过欧盟5亿欧元支持资金，涉及钢铝及下游产品",
+        "translated_at": "2026-12-20T15:15:07Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "b502c425aa5db51dd1f4",
@@ -22116,7 +22164,18 @@
       "translation_state": "pending",
       "first_seen": "2026-12-20T12:54:14Z",
       "last_seen": "2026-12-20T12:54:14Z",
-      "source_excerpt": "China tightens customs controls on steel exports, targeting HRC, wire rod, coated steel The Coal Trader"
+      "source_excerpt": "China tightens customs controls on steel exports, targeting HRC, wire rod, coated steel The Coal Trader",
+      "review_disposition": "duplicate",
+      "review_note_zh": "同一报关监管调整，未见新增钢材专项措施。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-20T15:15:07Z",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMFNHcjZXckhjUXNKYk9OVG1ZRFVZYXhRdWNqeUV3eUFVeE1oOVdDUjlIQURTRnNJZ1dzb18tSjUyQWhzZ1o3V1VNOE1HMzlPZ0lHd2RpRjBlMWUzY1ZNMlJRQkF6aEpoWmdXT1lBaVVkR0F0RDVlRUxQWml6SGF0NVIzSUJsWkNhX3JLU1hNOHLSAZYBQVVfeXFMTnV3V0lSOWZjbDFBQU5yOE9lZmFJWVVZN1FSa21RT2VLdGlSbDBmaWpQblJLLUt0Wmk3ZWwtclRDdGY1QW93ZmZ6TFJyNWRSejV6d0FUcExtZGxFd0RZQU9yTXI3eHBvdWo5MUUzalkwallPT1F0eXVhcEF6Y0lvQmpyUHZ3LVlJb0RGVGdKdGQxLUlRdTdB?oc=5",
+      "source_translation": {
+        "title_zh": "据报中国加强钢材出口海关监管，重点涉及热卷、线材和镀涂钢材",
+        "translated_at": "2026-12-20T15:15:07Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "200b880c445332c36996",
@@ -23307,13 +23366,13 @@
       "last_seen": "2026-12-15T14:28:07Z",
       "source_excerpt": "印度宣布对东大钢铁加征关税，国外网友：这就是不听话的后果 网易新闻客户端",
       "review_disposition": "blocked",
-      "review_note_zh": "网易原文未找到，标题无法确认任何12月新加征决定。印度已公示扁平材保障税的现行年段11.5%仍为可验证基线。",
+      "review_note_zh": "缺少可唯一匹配的印度公告、品种及案号。",
       "review_note_en": "",
-      "review_attempted_at": "2026-12-13T08:07:48Z",
-      "retry_after": "2026-12-20T08:07:48.000Z",
+      "review_attempted_at": "2026-12-20T15:15:07Z",
+      "retry_after": "2026-12-27T15:15:07Z",
       "retry_policy": "scheduled",
-      "review_evidence_url": "https://egazette.gov.in/WriteReadData/2025/268941.pdf#page=4",
-      "review_coverage": "检索原标题、网易入口和印度DGTR及财政部公报，未定位同题正文或相应新税令。同类12月10日券商续期情景已由现行印度第02/2025-Customs(SG)核对，不能据此关联本条为同一事件。",
+      "review_evidence_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jRW9mU2Q4YlFXT2dDX0s2dmhjSmVlaTVXZ1JTRGZubTFKSlRRRDVhUmZ2VTB0V0EwYTFXZTV5SGwxV2JwdkZNRjlWeVBQczZNXzM4?oc=5",
+      "review_coverage": "按中文原题、网易和印度贸易救济总局检索，无法判明是否为旧措施。",
       "source_translation": {
         "title_zh": "报道声称印度对中国钢材加征关税",
         "translated_at": "2026-12-13T08:07:48Z",
@@ -28412,13 +28471,13 @@
       "last_seen": "2026-12-06T00:36:40Z",
       "source_excerpt": "从钢铁到制造业：欧盟碳关税规则正在改变中国企业的出口竞争逻辑 风闻",
       "review_disposition": "blocked",
-      "review_note_zh": "本轮12月13日到期复查，12月1日版本风闻原文仍未找到。欧盟妥协正文已由另一主条单独核验，此条不能据标题认定具有新增规则。",
+      "review_note_zh": "未找到可核对的作者原文及具体测算。",
       "review_note_en": "",
-      "review_attempted_at": "2026-12-13T08:07:48Z",
-      "retry_after": "2026-12-20T08:07:48.000Z",
+      "review_attempted_at": "2026-12-20T15:15:07Z",
+      "retry_after": "2026-12-27T15:15:07Z",
       "retry_policy": "scheduled",
       "review_evidence_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qMTZmZnpzQllqVU5ibjZueUl5VVMtbDBuLW5FZzJWTU1WRWg5V2xsQW9LbHVXcGwtUlFxNlJrb3JLTVFEakJzZEF3dnJKaXM3ZjB4VHpuMVhaQ3c?oc=5",
-      "review_coverage": "检索精确标题、风闻/观察者正文和Google RSS入口，未取得该版本。组件CN清单和规则以12月9日理事会妥协正文为准。",
+      "review_coverage": "按标题及风闻站点复查，仅有队列题名，无法判断企业案例。",
       "source_translation": {
         "title_zh": "从钢铁到制造业：欧盟碳关税规则正在改变中国企业的出口竞争逻辑",
         "translated_at": "2026-12-04T20:36:49Z",
@@ -29046,14 +29105,10 @@
       "first_seen": "2026-12-05T15:57:04Z",
       "last_seen": "2026-12-07T00:42:05Z",
       "source_excerpt": "不仅年年亏损赔钱，还污染环境，为什么中国还要\"死守\"钢铁产业？ Sohu",
-      "review_disposition": "blocked",
-      "review_note_zh": "本轮12月13日到期复查取得措辞相似的搜狐时间线评论，但题名及载体与原队列不一致，仍不能确认11月30日精确条目。",
+      "review_disposition": "excluded",
+      "review_note_zh": "产业宏观评论，未见可用于报价或订单判断的新增政策或项目。",
       "review_note_en": "",
-      "review_attempted_at": "2026-12-13T08:07:48Z",
-      "retry_after": "2026-12-20T08:07:48.000Z",
-      "retry_policy": "scheduled",
-      "review_evidence_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ndl8wbzM0TnJkaDV6LTVmVVpCX0ZiVy1YYU1uRDdGY1AwX1FDWVhvVVVoMVBvOEtvLTU1UVRscmFid0Nsb25GWnFYYXJva3M5Y1kw?oc=5",
-      "review_coverage": "检索原题和相似措辞，取得搜狐时间线 https://timeline.sohu.com/news/kvDZVSOgRy 。相似评论讨论行业一般背景和既有CBAM规则，无法判断是否为同篇或原条目有新增信息。"
+      "review_attempted_at": "2026-12-20T15:15:07Z"
     },
     {
       "id": "8d1194816f934c7aceaa",
