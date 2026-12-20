@@ -1,10 +1,121 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T17:31:20Z",
-  "pending_count": 26,
-  "actionable_count": 0,
+  "generated_at": "2026-12-20T21:57:27Z",
+  "pending_count": 30,
+  "actionable_count": 4,
   "blocked_count": 26,
-  "items": [],
+  "items": [
+    {
+      "id": "3e453ad13b1a979ac7e0",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWFZCUkpEZ1FsdnVqcVd4RE4ydUVjQnA0dEZWbGxCVldQR0ZSM1N3VUZzQndQbGd1T01TT01BX2dnbUJWbGNNTHl5THhmcWNHTXRyTWZMaDBXd0RiQ18zb19HeFVFVE84M3BpMUF4WTRkOGdMNHNRNS1RMlY3cDYtMFZNcWMzSjY0bTE1a2Vsaw?oc=5",
+      "published_at": "2026-12-20T19:53:35Z",
+      "title_original": "EU Commission revamps steel tariff quota distribution",
+      "first_seen": "2026-12-20T21:57:27Z",
+      "last_seen": "2026-12-20T21:57:27Z",
+      "source": {
+        "id": "rss",
+        "name": "European Interest",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-20",
+      "source_excerpt": "EU Commission revamps steel tariff quota distribution European Interest",
+      "needs_translation": true,
+      "title_zh": "EU Commission revamps steel tariff quota distribution",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "60dfb023e0e9f41f",
+      "related_reviews": [
+        {
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852",
+          "published_at": "2026-12-18T00:00:00Z",
+          "title_zh": "欧盟钢铁新配额分配明年1月实施，欧盟原产回流货仍须申报熔炼和浇铸信息",
+          "evidence_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852"
+        }
+      ]
+    },
+    {
+      "id": "46a4819238231b751891",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeWM4Q2VmeWF6bmxNYVdlTDBYMTljcnFVMllJdFVNZ29HUEdtaVQ5ZjJxWllwQTZ2S1AwZkwwOWpNWFhaSDVRNk02RC1Yb3RhQXVrOS1XdXkxQ3M5eXBDeVV5a3ZWN2gwWmN6MHZYSDhYT3FkS1dDUzFnRVJMWmgtZ1pPMlFFWFllUENNZkxvbUtSU3pXT1I1UGR2NDd6X2pIa29RMnRFd0tSUUZTT0E1ZTdfR0x1bW1Z?oc=5",
+      "published_at": "2026-12-19T23:01:00Z",
+      "title_original": "日本与欧盟委员会同意将钢铁配额提高11.7%——《日本时报》",
+      "first_seen": "2026-12-20T21:57:27Z",
+      "last_seen": "2026-12-20T21:57:27Z",
+      "source": {
+        "id": "rss",
+        "name": "UA.NEWS",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-19",
+      "source_excerpt": "日本与欧盟委员会同意将钢铁配额提高11.7%——《日本时报》 UA.NEWS",
+      "needs_translation": false,
+      "title_zh": "日本与欧盟委员会同意将钢铁配额提高11.7%——《日本时报》",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "5e434ca323445ace",
+      "related_reviews": []
+    },
+    {
+      "id": "7cb7449e746068c4bc60",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pRzA3d1NNWG16Z3kyU3hKdnBxTXNYMG15bEU0TnpfYTdfYlk5TEpNUTVUVE5GdC1nR2YzSnM5SVZMMUZ5UmN3NUxQdkE4aGNLQkJVWE9iRVBxMnpzM3RBVEEtd9IBaEFVX3lxTE1LejZUS1hhRFZSSWowbXA5U1k3Y280cjA2ZWdCZDBtQW54YkxoTTlyUk9MWWRzRTY0cEdweDg5YXdjek16bWprSmpTTEt4QlptOEh3VWgxZWhEYUZ4alFFWktFZi1VQ3Z0?oc=5",
+      "published_at": "2026-12-19T14:19:53Z",
+      "title_original": "European Commission updates steel quota allocations, maintaining same low volumes for Ukraine despite Kyiv’s efforts to increase them",
+      "first_seen": "2026-12-20T21:57:27Z",
+      "last_seen": "2026-12-20T21:57:27Z",
+      "source": {
+        "id": "rss",
+        "name": "Interfax-Ukraine",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-19",
+      "source_excerpt": "European Commission updates steel quota allocations, maintaining same low volumes for Ukraine despite Kyiv’s efforts to increase them Interfax-Ukraine",
+      "needs_translation": true,
+      "title_zh": "European Commission updates steel quota allocations, maintaining same low volumes for Ukraine despite Kyiv’s efforts to increase them",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "79ad57412bdea943",
+      "related_reviews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPel9DTGRqQy1pUEdyMndleXhvMlF4R3RVYXZuM1pNdWthT0NoMTkwRTR0ZE9CcDdSZHpjZ1dqWWszcmxwam40UEZUdzY2SmdGVGs3SHNFUjFQWEhLRVJVRTFxa2lRMGtLSHNVdld4RFEtNzVZMVJSM0MtS3l1SnVRSDBYSldDMnRwcGYwbmJ6cXU1Vno2V2gxUm9tRlNfX1hOb1ZxajloQVlKRlJER05CblRKcnRPSnMyakVxQkJQaWhwRG5TU0lha0xON3LSAdIBQVVfeXFMT2FVdUg5VGoybnRpZ2NqeEtDNmJGUFIydmNoR2hVelVFdUZUaDlIcHhLLXJtbTI1VVF6anVvdGIxdEF1TjdVdVgxUHNQMm1CbmJTZ0NyaUp5dzBHNVh0X21od2ZYb0Y0UkNuREhPWkdXQUliWlp0RjRWSGtTT2lUdU4xQXZYRjZfS0phQXpaMXRPcXh6Y3RSVVRxZmtzalFwLXRXelNQdmJDRkZtSEFiczJld2ZmQWk0S3pnSjBYZmdmSXFPNnpvci1fWU8tVUM3b2VB?oc=5",
+          "published_at": "2026-12-19T15:49:36Z",
+          "title_zh": "欧盟钢铁配额新表中乌克兰九项国别年配额合计约105万吨，较旧表不变",
+          "evidence_url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2819/oj"
+        }
+      ]
+    },
+    {
+      "id": "07f1d519ab7213c81ba3",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS19DN1VnSjdFeFJVR0Q5WTJ0bUpDMHo5Wmc4TFQ5OUNGQ1pwbG5OT2tDaGd4M1JyVTlhU1VudjFsVUx2Y0wzNE5mbDhZMzRacTh4LVY1MkpYOTFMYy1qUnYtOGExWmhOQ2sya2R0SVlpMzhmMG1aUHU1RG1pTFpyQmVfbWxUaFlWVmpIbF9LbGR0bER4Y2xVbk9TRml1djZNTWI3WWdZRlFBUQ?oc=5",
+      "published_at": "2026-12-18T11:43:50Z",
+      "title_original": "加拿大自12月30日起将钢铁进口配额提高7.6% - 新闻和统计",
+      "first_seen": "2026-12-20T21:57:27Z",
+      "last_seen": "2026-12-20T21:57:27Z",
+      "source": {
+        "id": "rss",
+        "name": "IndexBox",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-18",
+      "source_excerpt": "加拿大自12月30日起将钢铁进口配额提高7.6% - 新闻和统计 IndexBox",
+      "needs_translation": false,
+      "title_zh": "加拿大自12月30日起将钢铁进口配额提高7.6% - 新闻和统计",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "96837c7f84e946b6",
+      "related_reviews": []
+    }
+  ],
   "blocked_items": [
     {
       "id": "568599b787dc3d837d40",
@@ -12,7 +123,7 @@
       "published_at": "2026-12-17T23:00:00Z",
       "title_original": "Commission Implementing Regulation (EU) 2026/2819 of 17 December 2026 on the distribution of tariff quotas opened under Regulation (EU) 2026/1384 of the European Parliament and of the Council addressing the negative trade-related effects of global overcapacity on the Union steel market and amending Regulation (EU) 2020/2170, amending Commission Implementing Regulation (EU) 2026/1930 and repealing Commission Implementing Regulation (EU) 2026/1457",
       "first_seen": "2026-12-18T13:26:17Z",
-      "last_seen": "2026-12-20T17:31:20Z",
+      "last_seen": "2026-12-20T21:57:27Z",
       "source": {
         "id": "eurlex",
         "name": "EUR-Lex / 欧盟官方公报",
@@ -55,7 +166,7 @@
       "published_at": "2026-12-17T23:00:00Z",
       "title_original": "Commission Notice to importers and national customs authorities concerning imports of EU-originating steel products under Regulation (EU) 2026/1384 (the Steel Regulation) into the EU",
       "first_seen": "2026-12-18T13:26:17Z",
-      "last_seen": "2026-12-20T17:31:20Z",
+      "last_seen": "2026-12-20T21:57:27Z",
       "source": {
         "id": "eurlex",
         "name": "EUR-Lex / 欧盟官方公报",
@@ -128,7 +239,7 @@
       "published_at": "2026-12-18T09:49:59Z",
       "title_original": "Stainless Steel: EU Extends Anti-Dumping Duties Despite Contradictions",
       "first_seen": "2026-12-18T13:26:17Z",
-      "last_seen": "2026-12-20T12:54:14Z",
+      "last_seen": "2026-12-20T21:57:27Z",
       "source": {
         "id": "rss",
         "name": "Steel and Stainless Steel News",
@@ -195,7 +306,7 @@
       "published_at": "2026-12-15T03:46:17Z",
       "title_original": "德国之声｜行业协会：2019年来德国钢铁行业 已流失5万工作岗位",
       "first_seen": "2026-12-15T10:21:05Z",
-      "last_seen": "2026-12-20T12:54:14Z",
+      "last_seen": "2026-12-20T21:57:27Z",
       "source": {
         "id": "rss",
         "name": "China Press",
@@ -829,5 +940,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-12-21T15:16:57Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "work_fingerprint": "ceafd250cf1de977c25e"
 }
