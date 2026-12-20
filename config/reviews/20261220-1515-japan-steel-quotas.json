@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-20T15:15:07Z",
+  "translations": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbUlwYTdLOEEyTXkzbkFrWVQ3LXlIUmZzeHB2UUdRR3lwYWlGcm5oWkJfbmtBOHhzeV9MclVSWVVETGNyT2ZTY3pZVGNlS0tTRmt1bDRFRDE1c2Y2MWtzNnhoZjBYVGczdHpqc3FZX285Y3dEQWNYZzZFRHBDSVpnczRVcEVyVzBhbF9mMlQzYw?oc=5",
+      "published_date": "2026-12-20",
+      "translated_at": "2026-12-20T15:15:07Z",
+      "title_original": "Japan’s tariff-free steel quota for EU to rise nearly 12%",
+      "title_zh": "日本钢材输欧免税配额将增加近12%"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR2tfYVNLLTZjZ29sZUktd29xWnF2WDhrMjM4ZTZfS19MSVhqVnlMLU1YX1hyOGE0QTZJZWxsb0liMEpZY3pSOTdPb3Zkemg1b3ZfX0J0YUs5a1RTUFFWOUF0aTNVeHU4b3pnNkNxMVZUNXB0MnFLTmpZRS05UG1fcE05RTVyUU5ybjNRMEVFSmJzVURaMU1fc1U0M2dfRW9MUGdCdEtYdVg2Znp5SDdFaVJFM1dUM0IyM29pbDg1akFtY19uRnNZMnUzcnREUldfTDdZb3FQd1M?oc=5",
+      "published_date": "2026-12-19",
+      "translated_at": "2026-12-20T15:15:07Z",
+      "title_original": "India-EU FTA CBAM costs may top €500 million EU package, affecting steel, aluminium and downstream products",
+      "title_zh": "印欧自贸协定下的CBAM成本或超过欧盟5亿欧元支持资金，涉及钢铝及下游产品"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb2Q3a0J3bFU2b3BJS2hoaDlvWUxVR1EwdWpaczZTalVIX1d6Y3J5UWtKZnBxOWx2c29nbnJjVllOY2g1SldfSk5XNjItQ1paaW1zSzJ6dnNNSEJ6OXpmeVpEVXFYaWFWY1ZxaWJuSTVHbnhMOHljelJtRmVBUkp5dVVvM3J0MXRwdlFlVnlnODE3SXl4QnF4TWc2bWtiRThYQ2p4Ti1ld3p0SlJoYTJMRA?oc=5",
+      "published_date": "2026-12-14",
+      "translated_at": "2026-12-20T15:15:07Z",
+      "title_original": "China tightens customs controls on steel exports, targeting HRC, wire rod, coated steel",
+      "title_zh": "据报中国加强钢材出口海关监管，重点涉及热卷、线材和镀涂钢材"
+    }
+  ],
+  "editorial": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbUlwYTdLOEEyTXkzbkFrWVQ3LXlIUmZzeHB2UUdRR3lwYWlGcm5oWkJfbmtBOHhzeV9MclVSWVVETGNyT2ZTY3pZVGNlS0tTRmt1bDRFRDE1c2Y2MWtzNnhoZjBYVGczdHpqc3FZX285Y3dEQWNYZzZFRHBDSVpnczRVcEVyVzBhbF9mMlQzYw?oc=5",
+      "published_date": "2026-12-20",
+      "reviewed_at": "2026-12-20T15:15:07Z",
+      "category": "配额与关税",
+      "importance": "高",
+      "title_zh": "日本输欧钢材国别年配额增加9.31万吨，约三分之二增量来自1A热卷",
+      "title_en": "Japan gains 93,144 tonnes in annual EU steel quotas, led by category 1A",
+      "summary_zh": "欧盟新分配方案2027年1月1日起适用。按新旧附件各11项日本具名年额度加总，合计由797,627.56吨升至890,771.87吨，增11.68%，不含共享池。1A热轧板卷（09.9802）由551,539.13吨升至612,693.69吨，2类冷轧板（09.9822）由117,831.23吨升至131,945.15吨。中国4B金属镀层板（09.9838）仍为每季度45,749.21吨。",
+      "summary_en": "From 1 January 2027 the 11 named Japanese allocations total 890,771.87 t annualised, up 11.68% excluding shared pools. Category 1A rises by 61,154.56 t and category 2 by 14,113.92 t. China’s 4B allocation stays at 45,749.21 t per quarter.",
+      "impact_zh": "日本1A、2类一季度表列量分别为153,173.42吨和32,986.29吨。对欧热卷、冷轧板报价应重新比较日本同规格到岸价，确认对方配额使用情况后再议价。表列量不代表实时余额，中国4B订单仍按自身配额号核查。",
+      "impact_en": "Benchmark Japanese offers against Q1 allocations of 153,173.42 t for 1A and 32,986.29 t for category 2. Check live balances before repricing and verify Chinese 4B separately.",
+      "evidence_url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2819/oj/eng",
+      "coverage": "欧委会 https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852 确认适用日期。EUR-Lex直链未读出，按法规转载 https://regelex.com/legislation/32026R2819 和 https://regelex.com/legislation/32026R1457 附件逐行计算，与时事社报道对照。",
+      "status": "附件转载对照及编辑测算"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR2tfYVNLLTZjZ29sZUktd29xWnF2WDhrMjM4ZTZfS19MSVhqVnlMLU1YX1hyOGE0QTZJZWxsb0liMEpZY3pSOTdPb3Zkemg1b3ZfX0J0YUs5a1RTUFFWOUF0aTNVeHU4b3pnNkNxMVZUNXB0MnFLTmpZRS05UG1fcE05RTVyUU5ybjNRMEVFSmJzVURaMU1fc1U0M2dfRW9MUGdCdEtYdVg2Znp5SDdFaVJFM1dUM0IyM29pbDg1akFtY19uRnNZMnUzcnREUldfTDdZb3FQd1M?oc=5",
+      "published_date": "2026-12-19",
+      "reviewed_at": "2026-12-20T15:15:07Z",
+      "category": "碳与环保",
+      "importance": "中",
+      "title_zh": "欧盟拟向印度提供5亿欧元气候支持，印度输欧钢材仍需核算CBAM",
+      "title_en": "EU climate support for India does not remove steel CBAM exposure",
+      "summary_zh": "欧委会12月18日公布5亿欧元气候与工业脱碳支持计划。欧洲议会研究处指出钢材配额内仍适用CBAM。印度国家公共财政与政策研究所学者Tandon认为碳成本可能超过支持金额，报道未给出可复算的总额。",
+      "summary_en": "The Commission announced €500 million in climate support on 18 December. EPRS says CBAM still applies within steel quotas. Economist Suranjali Tandon suggests costs could exceed the package, without a reproducible aggregate estimate.",
+      "impact_zh": "与印度钢厂竞争时，分别比较配额、经核查的排放强度及可抵碳价。不能将支持资金直接折成印度钢材每吨补贴。",
+      "impact_en": "Compare quota access, verified intensity and eligible carbon prices separately. Do not treat the package as a per-tonne subsidy.",
+      "coverage": "核对欧委会公告、欧洲议会研究处 https://research.europarl.europa.eu/EPRS_BRI%282026%29799354 和 https://www.alcircle.com/news/india-eu-fta-cbam-costs-may-top-500-million-eu-package-affecting-steel-aluminium-and-downstream-products-122419 。保留媒体发布日期。",
+      "evidence_url": "https://international-partnerships.ec.europa.eu/news-and-events/news/eu-steps-climate-cooperation-india-eur500-million-support-package-2026-12-18_en",
+      "status": "官方计划与学者观点分列"
+    }
+  ],
+  "triage": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE52N0ZNeU1SOXFaSWdOOXluSU5IbDRRaWhGa3d1OF9nQ3g5VFp3dWJnQXF3Wl9jbUdCanVldDlVcEFxeE8zT0d5ZEhIWndNYktjN3VhMVlRdTI2b01xRmZpc2tNS2t0SThxWTNPWENOUWV0YzBnaTY4OVBqOA?oc=5",
+      "published_date": "2026-12-20",
+      "reason_zh": "同题SMM原稿为3月25日的2023—2024年度复审旧闻，不能作为12月新裁定。",
+      "coverage": "对照SMM原稿及美国商务部本期公告 https://public-inspection.federalregister.gov/2026-24666.pdf ，本期复审期为2024年9月至2025年8月。",
+      "evidence_url": "https://news.smm.cn/live/detail/103824648",
+      "attempted_at": "2026-12-20T15:15:07Z",
+      "decision": "excluded"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMXZOcTNncmtDU0FsOE5RMW5BR2xLY24tTjlyZzBtZ2RmaXpxUGRENEpOQkdEZkZGWlNJWk5EZEZ1eXhKQ001NWJoaERUSm4tQXdkazJMa0toS3JOclVucmJqcDd4aFpYdkRjUkR0elNKb05jaVZONmxDcGthbHdJMS1GRU52TVZLeGN1ejMzWlA0a3lNOFhQMVl6TENJTG90WEM2Qm5yUkJxblBnRDdCUVVCVVpKczRCXzJr?oc=5",
+      "published_date": "2026-12-19",
+      "reason_zh": "加拿大俄料附加税已收录。",
+      "coverage": "标题与加拿大财政部12月18日公告及已核主条一致。",
+      "evidence_url": "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn25-28-eng.html",
+      "attempted_at": "2026-12-20T15:15:07Z",
+      "decision": "duplicate",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc19wbDczeVNMeFRBWjBkQmRSMlNsNDRNN0tnTVVEWmdaeDlIcWVrVjVCcHJZV1N4bzhNVkoweG8zcnNMMlMyWlNPVUloR0gxTmROVHhyNk9KTU1pZzdZVDV3SWFaV1ZzeFo5T1FGTkpUVTVfMGFleVZnQUdJaVdTTG5RVGZXeEg5RHRZVUpiQURab1BUTTZOSDE0X09iOUd1X05HbkIzZTJRU2hEVmF3bTd6TUVHSXU3VEJQdWNldw?oc=5"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOVItQm9PUGhHYW9Zd1FRUzQzN3J4QlZtUWhmbkRfT2NZeU9uUFFMNlNPUF9RbldjV3ZlbGVIcFZlN283OTExNlZBcWV6enRnbzRpQWg5QllMREFPbXh1eG0wVUFlM1k4WjNCLUlRRDhSVHVGSXFFdDQwNjVvbGRvbk1BTWVZNmZ1M3c?oc=5",
+      "published_date": "2026-12-19",
+      "reason_zh": "同一日欧钢铁配额谈判结果。",
+      "coverage": "比对题名、日文时事社报道及新配额表。",
+      "evidence_url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2819/oj/eng",
+      "attempted_at": "2026-12-20T15:15:07Z",
+      "decision": "duplicate",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbUlwYTdLOEEyTXkzbkFrWVQ3LXlIUmZzeHB2UUdRR3lwYWlGcm5oWkJfbmtBOHhzeV9MclVSWVVETGNyT2ZTY3pZVGNlS0tTRmt1bDRFRDE1c2Y2MWtzNnhoZjBYVGczdHpqc3FZX285Y3dEQWNYZzZFRHBDSVpnczRVcEVyVzBhbF9mMlQzYw?oc=5"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb2Q3a0J3bFU2b3BJS2hoaDlvWUxVR1EwdWpaczZTalVIX1d6Y3J5UWtKZnBxOWx2c29nbnJjVllOY2g1SldfSk5XNjItQ1paaW1zSzJ6dnNNSEJ6OXpmeVpEVXFYaWFWY1ZxaWJuSTVHbnhMOHljelJtRmVBUkp5dVVvM3J0MXRwdlFlVnlnODE3SXl4QnF4TWc2bWtiRThYQ2p4Ti1ld3p0SlJoYTJMRA?oc=5",
+      "published_date": "2026-12-14",
+      "reason_zh": "同一报关监管调整，未见新增钢材专项措施。",
+      "coverage": "核对The Coal Trader原文和海关公告，品种受影响程度为媒体观点。",
+      "evidence_url": "https://zj.singlewindow.cn/detail/article/2026_4/12_2/1796260065869_1.shtml",
+      "attempted_at": "2026-12-20T15:15:07Z",
+      "decision": "duplicate",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMFNHcjZXckhjUXNKYk9OVG1ZRFVZYXhRdWNqeUV3eUFVeE1oOVdDUjlIQURTRnNJZ1dzb18tSjUyQWhzZ1o3V1VNOE1HMzlPZ0lHd2RpRjBlMWUzY1ZNMlJRQkF6aEpoWmdXT1lBaVVkR0F0RDVlRUxQWml6SGF0NVIzSUJsWkNhX3JLU1hNOHLSAZYBQVVfeXFMTnV3V0lSOWZjbDFBQU5yOE9lZmFJWVVZN1FSa21RT2VLdGlSbDBmaWpQblJLLUt0Wmk3ZWwtclRDdGY1QW93ZmZ6TFJyNWRSejV6d0FUcExtZGxFd0RZQU9yTXI3eHBvdWo5MUUzalkwallPT1F0eXVhcEF6Y0lvQmpyUHZ3LVlJb0RGVGdKdGQxLUlRdTdB?oc=5"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jRW9mU2Q4YlFXT2dDX0s2dmhjSmVlaTVXZ1JTRGZubTFKSlRRRDVhUmZ2VTB0V0EwYTFXZTV5SGwxV2JwdkZNRjlWeVBQczZNXzM4?oc=5",
+      "published_date": "2026-12-11",
+      "reason_zh": "缺少可唯一匹配的印度公告、品种及案号。",
+      "coverage": "按中文原题、网易和印度贸易救济总局检索，无法判明是否为旧措施。",
+      "evidence_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jRW9mU2Q4YlFXT2dDX0s2dmhjSmVlaTVXZ1JTRGZubTFKSlRRRDVhUmZ2VTB0V0EwYTFXZTV5SGwxV2JwdkZNRjlWeVBQczZNXzM4?oc=5",
+      "attempted_at": "2026-12-20T15:15:07Z",
+      "decision": "blocked",
+      "retry_policy": "scheduled",
+      "retry_after": "2026-12-27T15:15:07Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ndl8wbzM0TnJkaDV6LTVmVVpCX0ZiVy1YYU1uRDdGY1AwX1FDWVhvVVVoMVBvOEtvLTU1UVRscmFid0Nsb25GWnFYYXJva3M5Y1kw?oc=5",
+      "published_date": "2026-11-30",
+      "reason_zh": "产业宏观评论，未见可用于报价或订单判断的新增政策或项目。",
+      "coverage": "核读搜狐时间线所载产业利润和战略价值讨论。",
+      "evidence_url": "https://timeline.sohu.com/news/XZe12Kjn0T",
+      "attempted_at": "2026-12-20T15:15:07Z",
+      "decision": "excluded"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qMTZmZnpzQllqVU5ibjZueUl5VVMtbDBuLW5FZzJWTU1WRWg5V2xsQW9LbHVXcGwtUlFxNlJrb3JLTVFEakJzZEF3dnJKaXM3ZjB4VHpuMVhaQ3c?oc=5",
+      "published_date": "2026-12-01",
+      "reason_zh": "未找到可核对的作者原文及具体测算。",
+      "coverage": "按标题及风闻站点复查，仅有队列题名，无法判断企业案例。",
+      "evidence_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qMTZmZnpzQllqVU5ibjZueUl5VVMtbDBuLW5FZzJWTU1WRWg5V2xsQW9LbHVXcGwtUlFxNlJrb3JLTVFEakJzZEF3dnJKaXM3ZjB4VHpuMVhaQ3c?oc=5",
+      "attempted_at": "2026-12-20T15:15:07Z",
+      "decision": "blocked",
+      "retry_policy": "scheduled",
+      "retry_after": "2026-12-27T15:15:07Z"
+    }
+  ]
+}
