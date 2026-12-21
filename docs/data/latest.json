@@ -2,41 +2,6 @@
   "generated_at": "2026-12-20T21:57:27Z",
   "items": [
     {
-      "id": "3e453ad13b1a979ac7e0",
-      "title_zh": "EU Commission revamps steel tariff quota distribution",
-      "title_en": "EU Commission revamps steel tariff quota distribution",
-      "title_original": "EU Commission revamps steel tariff quota distribution",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWFZCUkpEZ1FsdnVqcVd4RE4ydUVjQnA0dEZWbGxCVldQR0ZSM1N3VUZzQndQbGd1T01TT01BX2dnbUJWbGNNTHl5THhmcWNHTXRyTWZMaDBXd0RiQ18zb19HeFVFVE84M3BpMUF4WTRkOGdMNHNRNS1RMlY3cDYtMFZNcWMzSjY0bTE1a2Vsaw?oc=5",
-      "published_at": "2026-12-20T19:53:35Z",
-      "source_published_date": "2026-12-20",
-      "source": {
-        "id": "rss",
-        "name": "European Interest",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "配额与关税",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-20T21:57:27Z",
-      "last_seen": "2026-12-20T21:57:27Z",
-      "source_excerpt": "EU Commission revamps steel tariff quota distribution European Interest"
-    },
-    {
       "id": "22e2f0bac34e3c75714a",
       "title_zh": "日本输欧钢材国别年配额增加9.31万吨，约三分之二增量来自1A热卷",
       "title_en": "Japan gains 93,144 tonnes in annual EU steel quotas, led by category 1A",
@@ -89,13 +54,13 @@
     },
     {
       "id": "46a4819238231b751891",
-      "title_zh": "日本与欧盟委员会同意将钢铁配额提高11.7%——《日本时报》",
-      "title_en": "日本与欧盟委员会同意将钢铁配额提高11.7%——《日本时报》",
+      "title_zh": "欧盟明年1月调整日本钢材国别配额，11项年额度合计增加约11.7%",
+      "title_en": "EU raises Japan’s annual country-specific steel quotas by about 11.7% from January",
       "title_original": "日本与欧盟委员会同意将钢铁配额提高11.7%——《日本时报》",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "对比欧盟2026/1457与2026/2819号条例附件一，日本11项国别年额度合计由797,627.56吨升至890,771.87吨。1A类热轧板带由551,539.13吨升至612,693.69吨，2类冷轧板由117,831.23吨升至131,945.15吨。新表自2027年1月1日起适用，增量为年度口径。",
+      "summary_en": "The 11 Japanese country allocations rise from 797,627.56 to 890,771.87 tonnes on an annual basis. Category 1A rises to 612,693.69 tonnes and category 2 to 131,945.15 tonnes from January 2027.",
+      "impact_zh": "输欧热轧、冷轧询价应比较日本同规格到岸报价。新表日本1A季度量153,173.42吨、2类32,986.29吨，不应将全年增量计入一季度，也不能用于中国原产货清关。",
+      "impact_en": "Benchmark Japanese offers against quarterly volumes of 153,173.42 tonnes for 1A and 32,986.29 for category 2. These allocations cannot cover Chinese origin.",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeWM4Q2VmeWF6bmxNYVdlTDBYMTljcnFVMllJdFVNZ29HUEdtaVQ5ZjJxWllwQTZ2S1AwZkwwOWpNWFhaSDVRNk02RC1Yb3RhQXVrOS1XdXkxQ3M5eXBDeVV5a3ZWN2gwWmN6MHZYSDhYT3FkS1dDUzFnRVJMWmgtZ1pPMlFFWFllUENNZkxvbUtSU3pXT1I1UGR2NDd6X2pIa29RMnRFd0tSUUZTT0E1ZTdfR0x1bW1Z?oc=5",
       "published_at": "2026-12-19T23:01:00Z",
       "source_published_date": "2026-12-19",
@@ -107,8 +72,8 @@
       },
       "country": "全球",
       "region": "全球",
-      "category": "市场与产能",
-      "status": "新闻",
+      "category": "配额与关税",
+      "status": "已公布，尚未生效",
       "importance": "中",
       "products": [],
       "products_en": [],
@@ -117,10 +82,20 @@
       "language": "zh",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-20T21:57:27Z",
       "last_seen": "2026-12-20T21:57:27Z",
-      "source_excerpt": "日本与欧盟委员会同意将钢铁配额提高11.7%——《日本时报》 UA.NEWS"
+      "source_excerpt": "日本与欧盟委员会同意将钢铁配额提高11.7%——《日本时报》 UA.NEWS",
+      "evidence_url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2819/oj",
+      "coverage": "欧委会公告核生效日，旧表 https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-80992 与新表转录 https://regelex.com/legislation/32026R2819/anx_I 逐行合计。新表西班牙公报检索摘录交叉核对热轧及冷轧，EUR-Lex正文未直接加载。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-21T08:05:58.000Z",
+      "source_translation": {
+        "title_zh": "《日本时报》：日本与欧委会就日本输欧钢材配额提高11.7%达成原则性协议",
+        "translated_at": "2026-12-21T08:05:58.000Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "406f996613b84859a6f1",
@@ -160,47 +135,18 @@
       "evidence_url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2819/oj",
       "review_method": "source_checked",
       "reviewed_at": "2026-12-19T20:27:23Z",
+      "related_sources": [
+        {
+          "name": "Interfax-Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pRzA3d1NNWG16Z3kyU3hKdnBxTXNYMG15bEU0TnpfYTdfYlk5TEpNUTVUVE5GdC1nR2YzSnM5SVZMMUZ5UmN3NUxQdkE4aGNLQkJVWE9iRVBxMnpzM3RBVEEtd9IBaEFVX3lxTE1LejZUS1hhRFZSSWowbXA5U1k3Y280cjA2ZWdCZDBtQW54YkxoTTlyUk9MWWRzRTY0cEdweDg5YXdjek16bWprSmpTTEt4QlptOEh3VWgxZWhEYUZ4alFFWktFZi1VQ3Z0?oc=5"
+        }
+      ],
       "source_translation": {
         "title_zh": "据文件显示，欧盟更新钢铁配额分配，乌克兰争取增额未果",
         "translated_at": "2026-12-19T20:27:23Z",
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
       }
-    },
-    {
-      "id": "7cb7449e746068c4bc60",
-      "title_zh": "European Commission updates steel quota allocations, maintaining same low volumes for Ukraine despite Kyiv’s efforts to increase them",
-      "title_en": "European Commission updates steel quota allocations, maintaining same low volumes for Ukraine despite Kyiv’s efforts to increase them",
-      "title_original": "European Commission updates steel quota allocations, maintaining same low volumes for Ukraine despite Kyiv’s efforts to increase them",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pRzA3d1NNWG16Z3kyU3hKdnBxTXNYMG15bEU0TnpfYTdfYlk5TEpNUTVUVE5GdC1nR2YzSnM5SVZMMUZ5UmN3NUxQdkE4aGNLQkJVWE9iRVBxMnpzM3RBVEEtd9IBaEFVX3lxTE1LejZUS1hhRFZSSWowbXA5U1k3Y280cjA2ZWdCZDBtQW54YkxoTTlyUk9MWWRzRTY0cEdweDg5YXdjek16bWprSmpTTEt4QlptOEh3VWgxZWhEYUZ4alFFWktFZi1VQ3Z0?oc=5",
-      "published_at": "2026-12-19T14:19:53Z",
-      "source_published_date": "2026-12-19",
-      "source": {
-        "id": "rss",
-        "name": "Interfax-Ukraine",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "配额与关税",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-20T21:57:27Z",
-      "last_seen": "2026-12-20T21:57:27Z",
-      "source_excerpt": "European Commission updates steel quota allocations, maintaining same low volumes for Ukraine despite Kyiv’s efforts to increase them Interfax-Ukraine"
     },
     {
       "id": "7367a877b41c32b6be6f",
@@ -349,13 +295,13 @@
     },
     {
       "id": "07f1d519ab7213c81ba3",
-      "title_zh": "加拿大自12月30日起将钢铁进口配额提高7.6% - 新闻和统计",
-      "title_en": "加拿大自12月30日起将钢铁进口配额提高7.6% - 新闻和统计",
+      "title_zh": "加拿大12月30日调整钢材配额，非自贸伙伴镀层板季度额度下降近20%",
+      "title_en": "Canada cuts non-FTA coated sheet quota by nearly 20% from 30 December",
       "title_original": "加拿大自12月30日起将钢铁进口配额提高7.6% - 新闻和统计",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "加拿大第1169号通知调整8类钢材。按表1、2各23类加总，季度总量增约7.6%，但非自贸伙伴从117,800.8吨降至107,947.4吨。该组镀层板从18,732.8吨降至15,006.4吨，单国上限从37%升至43%，折算仍从约6,931吨降至6,453吨。彩涂板降至3,446.4吨，镀锡类降至378.3吨，螺纹钢降至10,129.3吨。非美墨自贸伙伴镀层板则增至45,101.8吨。",
+      "summary_en": "Notice 1169 changes eight classes. Combined quarterly volumes rise about 7.6% by our calculation, but non-FTA coated sheet falls from 18,732.8 to 15,006.4 tonnes. The single-country ceiling falls to about 6,453 tonnes despite a higher percentage. FTA coated sheet excluding USMCA rises to 45,101.8 tonnes.",
+      "impact_zh": "中国原产镀层板按非自贸组核价，单国上限并非中国专享。预计12月30日放行的货物现可由进口商申请逐票许可证，按预计放行日最多提前15天、先到先得。核对熔炼浇铸国和许可数量，缺少有效许可或超许可部分按50%附加税测算，另查其他适用税。",
+      "impact_en": "Ask importers to apply now for expected 30 December releases. Permits are first come, first served up to 15 days ahead. Verify melt and pour, validity and quantity. Model the 50% surtax on uncovered volumes.",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS19DN1VnSjdFeFJVR0Q5WTJ0bUpDMHo5Wmc4TFQ5OUNGQ1pwbG5OT2tDaGd4M1JyVTlhU1VudjFsVUx2Y0wzNE5mbDhZMzRacTh4LVY1MkpYOTFMYy1qUnYtOGExWmhOQ2sya2R0SVlpMzhmMG1aUHU1RG1pTFpyQmVfbWxUaFlWVmpIbF9LbGR0bER4Y2xVbk9TRml1djZNTWI3WWdZRlFBUQ?oc=5",
       "published_at": "2026-12-18T11:43:50Z",
       "source_published_date": "2026-12-18",
@@ -367,9 +313,9 @@
       },
       "country": "全球",
       "region": "全球",
-      "category": "市场与产能",
-      "status": "新闻",
-      "importance": "中",
+      "category": "配额与关税",
+      "status": "已公布，尚未生效",
+      "importance": "高",
       "products": [],
       "products_en": [],
       "tags": [],
@@ -377,10 +323,20 @@
       "language": "zh",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-20T21:57:27Z",
       "last_seen": "2026-12-20T21:57:27Z",
-      "source_excerpt": "加拿大自12月30日起将钢铁进口配额提高7.6% - 新闻和统计 IndexBox"
+      "source_excerpt": "加拿大自12月30日起将钢铁进口配额提高7.6% - 新闻和统计 IndexBox",
+      "evidence_url": "https://www.international.gc.ca/trade-commerce/controls-controles/notices-avis/1169.aspx?lang=eng",
+      "coverage": "核对第1169号通知第1、3、4节。两组季度合计由356,887.2吨增至384,071.8吨，增幅和单国吨数为编辑测算，未核定个票余量。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-21T08:05:58.000Z",
+      "source_translation": {
+        "title_zh": "加拿大自12月30日起将钢材进口季度配额总量提高约7.6%",
+        "translated_at": "2026-12-21T08:05:58.000Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "841aa6fe028bf3929af7",
@@ -741,6 +697,10 @@
         {
           "name": "The Brussels Times",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLXAzZ0VsMDZQaGljTE5teng5TVVYRndhQ1VidHRZOVlXRF8zdGllSE9zREhwUVdLMEtBRmVqN24xcVpBN2xwTHAyVl80WGNLLUw2S0lZUWt2RjUtQXNiU3VYZ09ON0U0SFZTdzZQNHpjQUhnTUhNZG5HazR4LUx4N1lpc2VFWjNSclE5TnQ5RjFQUWhhOTRKM2lmbEM3M0NmWnFKMDhrOA?oc=5"
+        },
+        {
+          "name": "European Interest",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWFZCUkpEZ1FsdnVqcVd4RE4ydUVjQnA0dEZWbGxCVldQR0ZSM1N3VUZzQndQbGd1T01TT01BX2dnbUJWbGNNTHl5THhmcWNHTXRyTWZMaDBXd0RiQ18zb19HeFVFVE84M3BpMUF4WTRkOGdMNHNRNS1RMlY3cDYtMFZNcWMzSjY0bTE1a2Vsaw?oc=5"
         }
       ],
       "source_translation": {
@@ -2497,6 +2457,108 @@
       "source_translation": {
         "title_zh": "欧盟发布2027年ETS2修订拍卖日历",
         "translated_at": "2026-12-16T20:35:27Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
+      "id": "436a6ca135110a04ae40",
+      "title_zh": "英国发布UK ETS第二阶段评估，覆盖工业排放、投资与碳泄漏",
+      "title_en": "UK publishes phase-two ETS evaluation covering emissions, investment and leakage",
+      "title_original": "UK Emissions Trading Scheme (UK ETS): reports and scheme reviews",
+      "summary_zh": "UK ETS主管部门12月16日在报告索引加入第二阶段独立评估。受委托团队于2024–2026年开展研究，涵盖工业、航空和电力，评估排放、脱碳投资、市场表现及碳泄漏，并单列能源密集行业和碳成本传导附件。该发布属于既有制度评估。",
+      "summary_en": "The UK ETS Authority added its independent phase-two evaluation on 16 December. Commissioned research conducted in 2024–2026 covers industry, aviation and power, with analysis of emissions, investment, market performance, leakage and carbon-cost pass-through.",
+      "impact_zh": "市场分析可用能源密集行业及成本传导附件评估英国钢厂成本和替代采购。具体热卷、镀层板报价沿用正式UK CBAM税率及合资格抵扣资料。",
+      "impact_en": "Use the energy-intensive industry and pass-through annexes for UK steel cost comparisons. Base individual HRC and coated steel offers on the published UK CBAM rules and evidence for relief.",
+      "url": "https://gov.uk/government/collections/uk-emissions-trading-scheme-uk-ets-reports-and-scheme-reviews",
+      "published_at": "2026-12-16T00:00:00Z",
+      "source_published_date": "2026-12-16",
+      "source": {
+        "id": "govuk",
+        "name": "GOV.UK / 英国政府",
+        "kind": "official-notice",
+        "official": true
+      },
+      "country": "英国",
+      "region": "欧洲",
+      "category": "碳与环保",
+      "status": "英国官方评估索引及报告范围核验",
+      "importance": "中",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-12-16T17:37:36Z",
+      "last_seen": "2026-12-17T13:49:43Z",
+      "source_excerpt": "Scheme or compliance data and other reporting by the UK ETS Authority. This page contains scheme or compliance data and other reporting relating to the functioning of the UK ETS Authority. See also: Participating in the UK ETS for an overview of the scheme and first steps for new participants Policy aims of the UK ETS for an overview of existing policy and next steps for developing the scheme Technical guidance and other tools for current scheme participants Operation of the UK ETS markets for how to take part in auctions and trade on the secondary market We use some essential cookies to make this website work. We’d like to set additional cookies to understand how you use GOV.UK, remember your settings and improve government services. We also use cookies set by other sites to help us deliver content from their services. You have accepted additional cookies. You can change your cookie settings at any time. You have rejected additional cookies. You can change your cookie settings at any…",
+      "source_observation": {
+        "document": "e89c6741197ecf16253ba33d91ed8141db050958f8cf29bdf6731733427ccca8",
+        "govuk:title": "7e57204cf057f6891583161ceb7ace0ec32e02fb6dd202c78462e5514dbe141b",
+        "govuk:excerpt": "d4addc1f61e6ce25f4bf6e08d9fd820d64ef95437b133d54aded958bba9d79f4"
+      },
+      "source_revision_checked_at": "2026-12-16T17:37:36Z",
+      "evidence_url": "https://www.gov.uk/government/publications/evaluation-of-the-uk-emissions-trading-scheme-phase-2",
+      "coverage": "核对GOV.UK报告集合 https://www.gov.uk/government/collections/uk-emissions-trading-scheme-uk-ets-reports-and-scheme-reviews 的更新说明、第二阶段发布页及附件目录。仅记录报告发布和研究范围。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-16T20:35:27Z",
+      "source_translation": {
+        "title_zh": "英国排放交易体系（UK ETS）报告与制度评估",
+        "translated_at": "2026-12-16T20:35:27Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
+      "id": "4392b26e4b5b870c6e20",
+      "title_zh": "韩国请求加拿大扩大部分钢材配额附加税减免，具体新增范围待加方公布",
+      "title_en": "South Korea asks Canada for broader steel TRQ surtax relief",
+      "title_original": "Lee总统请求Carney总理扩大韩国钢铁关税配额豁免范围：“将推动撤销配额措施”",
+      "summary_zh": "韩国青瓦台12月16日通报，李在明在迈阿密当地12月15日会见加拿大总理卡尼，肯定已宣布的部分韩国钢材优惠，并请求扩大减免范围。《亚洲经济》将推动撤销配额归于韩方后续目标。加总理官邸确认会谈和贸易投资合作。加拿大财政部12月7日起实施的既有减免针对满足清单和条件的进口，由产品或企业适用条件界定；已核官方材料没有本次会谈新增的韩国专属税号、额度或生效时间。",
+      "summary_en": "The Korean presidency confirms President Lee asked Prime Minister Carney on 15 Dec. local time to expand steel TRQ relief after welcoming earlier measures. Asiae attributed possible quota withdrawal to South Korea's own objectives. Canada's PMO confirmed the meeting, while its 7 Dec. remission update covers specified product or importer conditions. The official documents reviewed do not identify a newly agreed Korean-specific list, volume or effective date.",
+      "impact_zh": "加拿大市场对韩国和中国热轧、冷轧、涂镀或钢管比价时，请进口商按具体税号、原产地、额度、特别进口许可证和加拿大减免清单逐单确认。客户引用韩国减免报价时，要求提供当前清单条款及证明文件，额外优惠在正式公布后再纳入。",
+      "impact_en": "For Canadian HRC, CRC, coated or tubular steel, check the exact classification, origin quota, permit and applicable Canadian remission criteria. Ask for the precise remission item and evidence if a competing offer assumes relief.",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xamhnbXVCTUR1SnFaU1QwVkJUUE11X1Q4cEdoNzBqeTVSVE1UdE1SQ1lIZFczN1VrNkJtT3pzV3JIclg1UGpzbi1kVUxORUZxM0kxZnQwUkJMZ1hiX3lkRjFtY2U?oc=5",
+      "published_at": "2026-12-16T00:00:00Z",
+      "source_published_date": "2026-12-15",
+      "source": {
+        "id": "rss",
+        "name": "아시아경제",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "配额与关税",
+      "status": "韩方通报与加拿大现行制度核验",
+      "importance": "中",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "zh",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-12-16T02:40:21Z",
+      "last_seen": "2026-12-18T22:28:33Z",
+      "source_excerpt": "Lee总统请求Carney总理扩大韩国钢铁关税配额豁免范围：“将推动撤销配额措施” 아시아경제",
+      "evidence_url": "https://www.president.go.kr/briefings/1Tkbf4zQ",
+      "coverage": "核对韩国总统办公室书面通报、加拿大总理官邸 https://www.pm.gc.ca/en/news/readouts/2026/12/15/prime-minister-carney-meets-president-republic-korea-lee-jae-myung 和加拿大财政部 https://www.canada.ca/en/department-finance/programs/international-trade-finance-policy/canadas-tariff-responses/tariff-relief-canadian-importing-steel-products-trq.html 。《亚洲经济》原题索引 https://www.asiae.co.kr/article/bluehouse/2026121606412960888 ；撤销配额表述按韩方目标归因。队列15日为UTC匹配日，原报道韩国当地为16日，会议当地为15日。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-16T08:03:39Z",
+      "related_sources": [
+        {
+          "name": "아시아경제",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yelVPZFUzLS1sYTVmLTNlMEtlSTBEcm9aOFREVEJMTGQ1aFNFOEpnQmVQTmo4S2t5dloyWHU5Y0taMjlRUTJQRnVEdHFGSGVqdmdXOWhmaE1GbnlQMHg5SmpMcWM?oc=5"
+        }
+      ],
+      "source_translation": {
+        "title_zh": "李在明请求加拿大扩大韩国钢材配额附加税减免，韩方拟继续争取撤销配额措施",
+        "translated_at": "2026-12-16T08:03:39Z",
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
       }
