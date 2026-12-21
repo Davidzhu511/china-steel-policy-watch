@@ -1,10 +1,367 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T21:57:27Z",
-  "pending_count": 26,
-  "actionable_count": 0,
+  "generated_at": "2026-12-21T16:17:52Z",
+  "pending_count": 39,
+  "actionable_count": 13,
   "blocked_count": 26,
-  "items": [],
+  "items": [
+    {
+      "id": "1bf5eb7d545185f45608",
+      "url": "https://federalregister.gov/documents/2026/12/21/2026-25962/heavy-walled-rectangular-welded-carbon-steel-pipes-and-tubes-from-mexico-final-results-of",
+      "published_at": "2026-12-21T00:00:00Z",
+      "title_original": "Heavy-Walled Rectangular Welded Carbon Steel Pipes and Tubes From Mexico: Final Results of Antidumping Duty Changed Circumstances Review",
+      "first_seen": "2026-12-21T16:17:52Z",
+      "last_seen": "2026-12-21T16:17:52Z",
+      "source": {
+        "id": "federal_register",
+        "name": "U.S. Federal Register / 美国联邦公报",
+        "kind": "official-notice",
+        "official": true
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "priority_signal": {
+        "zh": "贸易救济程序 · 待核对",
+        "en": "Trade-remedy procedure · review needed"
+      },
+      "translation_state": "pending",
+      "published_date": "2026-12-21",
+      "source_excerpt": "On October 26, 2026, the U.S. Department of Commerce (Commerce) published the Initiation and Preliminary Results of the changed circumstances review (CCR) of the antidumping duty (AD) order on heavy-walled rectangular welded carbon steel pipes and tubes (HWR) from Mexico. For these final results, Commerce continues to find that Perfiles LM, S.A. de C.V. (PLM) is the successor-in-interest to Perfiles y Herrajes LM, S.A. de C.V. (PyH).",
+      "needs_translation": true,
+      "title_zh": "Heavy-Walled Rectangular Welded Carbon Steel Pipes and Tubes From Mexico: Final Results of Antidumping Duty Changed Circumstances Review",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "241b58f0002745c3",
+      "related_reviews": [
+        {
+          "url": "https://federalregister.gov/documents/2026/10/26/2026-21790/heavy-walled-rectangular-welded-carbon-steel-pipes-and-tubes-from-mexico-initiation-and-expedited",
+          "published_at": "2026-10-26T00:00:00Z",
+          "title_zh": "美国对墨西哥厚壁矩形焊接碳钢管启动情势变更复审并发布快速初裁",
+          "evidence_url": "https://federalregister.gov/documents/2026/10/26/2026-21790/heavy-walled-rectangular-welded-carbon-steel-pipes-and-tubes-from-mexico-initiation-and-expedited"
+        },
+        {
+          "url": "https://federalregister.gov/documents/2026/12/04/2026-24666/heavy-walled-rectangular-welded-carbon-steel-pipes-and-tubes-from-the-republic-of-korea-preliminary",
+          "published_at": "2026-12-04T00:00:00Z",
+          "title_zh": "美国韩国厚壁方矩焊管复审初裁：HiSteel、DOSCO及Kukje均0%，拟终止NEXTEEL复审",
+          "evidence_url": "https://public-inspection.federalregister.gov/2026-24666.pdf"
+        }
+      ]
+    },
+    {
+      "id": "bfcb179019274a944b58",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT?uri=CELEX%3A32025R2083R%2802%29",
+      "published_at": "2026-12-16T00:00:00Z",
+      "title_original": "Regulation (EU) 2025/2083 of the European Parliament and of the Council of 8 October 2025 amending Regulation (EU) 2023/956 as regards simplifying and strengthening the carbon border adjustment mechanism",
+      "first_seen": "2026-12-21T16:17:52Z",
+      "last_seen": "2026-12-21T16:17:52Z",
+      "source": {
+        "id": "eurlex",
+        "name": "EUR-Lex / 欧盟官方公报",
+        "kind": "official-law",
+        "official": true
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-16",
+      "source_excerpt": "",
+      "needs_translation": true,
+      "title_zh": "Regulation (EU) 2025/2083 of the European Parliament and of the Council of 8 October 2025 amending Regulation (EU) 2023/956 as regards simplifying and strengthening the carbon border adjustment mechanism",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "3ce3c92a61314801",
+      "related_reviews": []
+    },
+    {
+      "id": "8d26b1985695adb1dbbc",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5wTWVqaHZ5SUhPWmt2ZmJJN25yd2JTNW9Wem5TM0ZmRk1YdkVpZ2dtcmRCMDlhaGpOUGp6ZWQxS0Y5aFVTLWxPVlN0WWROa1lBSDA5VUJ6aw?oc=5",
+      "published_at": "2026-12-21T13:46:52Z",
+      "title_original": "欧盟明年1月起扩大日本钢铁免关税配额",
+      "first_seen": "2026-12-21T16:17:52Z",
+      "last_seen": "2026-12-21T16:17:52Z",
+      "source": {
+        "id": "rss",
+        "name": "共同网",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-21",
+      "source_excerpt": "欧盟明年1月起扩大日本钢铁免关税配额 共同网",
+      "needs_translation": false,
+      "title_zh": "欧盟明年1月起扩大日本钢铁免关税配额",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "c413855c1caeac04",
+      "related_reviews": []
+    },
+    {
+      "id": "23ac4fce0d8de949c8a3",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVS1JcllfbkhBdjY5WDI3cXhObUVrc3IySjFDcUZ5dEJhbTJ2WDZ0MVUyZFl5MUhiQ3E5cVY0S1dNcUdleF9talozOU03Q25LeVpCM0pGb3dDRldIeHBuOXNKN295aE9rbmhYX2duN2J6UXBWWHNjNnZiUk1Ld0E4Q0VPVDNJX1k0NnJwVWFrelFOak10cHZxNlhta1FDck1aVjZLOGV4cnpFZHBpc2MyTlpGaFc1eEo0UzFr0gHAAUFVX3lxTE9EUFJnVnVpMVdPUEZKaDI1ekJfUmdnZXM2dUJXTjRmdnVzbWVPeUc4cGRiUmxpVzhVeVJuNzE5T1FYb1hYXzZmM0wxZHpkOUNJQkQ3VkRIV1ZWbFQ0OVJSNW5relcxZ3ZQUWpnaVVzRldNZktaaEpxQi16OVlpakppbUVFZElxdWVuUmRxX050Q3VSakxoVnAweDNQczB6aElUU3V0OFFadTJJRjhrcjZnQm11aEtyaGl5dkdvOFpCRA?oc=5",
+      "published_at": "2026-12-21T13:30:46Z",
+      "title_original": "EU maintains anti-dumping duties on hot-rolled stainless steel imports from three countries",
+      "first_seen": "2026-12-21T16:17:52Z",
+      "last_seen": "2026-12-21T16:17:52Z",
+      "source": {
+        "id": "rss",
+        "name": "GMK Center",
+        "kind": "news",
+        "official": false
+      },
+      "category": "贸易救济",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-21",
+      "source_excerpt": "EU maintains anti-dumping duties on hot-rolled stainless steel imports from three countries GMK Center",
+      "needs_translation": true,
+      "title_zh": "EU maintains anti-dumping duties on hot-rolled stainless steel imports from three countries",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "9d262b8ae9badd72",
+      "related_reviews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTFBnTGZuUmV5N0d0eGpUSWhCdmxpVzRzNFB3d0kxcEhvb0xSUjlnVXRRdVZkWnhKcFExcFpMbTk1X1ZUd2kxUUtmTDVkb1pqa0hiQmFMVG82ZjUzc3BrN2x2bi1ZcHo1M3BRVXJ0U0k2QVFWTjRveklfSnU1ZzBxM1FiVzBCVVo5eFRSVmlpVk4zaGdXYV9YR0hqTW5KYi1Ja1FsV3VhVVdRYzJ5dGN6VVp4Qnd4SDZjUHBQQU9sTGtRNDFDSmstNXdB?oc=5",
+          "published_at": "2026-12-18T08:00:00Z",
+          "title_zh": "欧盟续征热轧不锈钢板卷反倾销税，中国大陆税率9.2%至19%",
+          "evidence_url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2756/oj/eng"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMjk1Z25yYmluc1YtM2t0cm4taXJnYlJXLXdDblNXMGZoS1dDYnFNRE9SVWdiS3VlQTZ5QTN5emkwZm1wVlVGd1o4eEo0cFN1NWwzY3dsMFBoaE1hVDAyOFpGcFFhVFBYa190UDJVSEJtbGpfeExQZHdzNWlEWUZ6ellFNTRtVFNvbGctYzVENktFaXk1NV9qRTUzcnBWdFpFaFk1alhvNElyQTRidi1Sa2o0a9IBuAFBVV95cUxQOVU4MHZ0SHFoM19wbFJyVzhiQzJOdW16bTcwemVNVWhlU3ZWNWJmeGxhS0sxVWVUUnFxMmJ1MDV0alBJWkliMXAtUXpTZzdLZlQzR3BDSXQ3WERyNzR5Sm4wMkdUWmJ0OFVBOURkWDlheWtIVUUzdkp5Ymc2UERNcFk0TFJIR013SVB6LUhMSFlMRVY3N3VYdEVLRXFHOFV6TVpRdVM4SUxvc0hLQ1FUOTl6Wk1YMlJx?oc=5",
+          "published_at": "2026-11-16T12:12:51Z",
+          "title_zh": "印尼对哈萨克斯坦和白俄罗斯非合金热轧卷反倾销税启动期中复审",
+          "evidence_url": "https://kadi.kemendag.go.id/berita/kadi-inisiasi-penyelidikan-interim-review-antidumping-impor-hrc-asal-belarus-dan-kazakstan"
+        }
+      ]
+    },
+    {
+      "id": "3ef7d573fa6ded09ce8f",
+      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOSDZMbUpnQXBrWTg0SG1fRTNkeXlTOTBpVnVBdUlXT2NaS3BMR0lCWmRoX2tZalN2RzhaQlBGMXVFckNSeHhfbjlPN3FpbC1NR1MxVVNpT0xYWlNzbng0MWlKVm4xcVBkZnVMTnVxQnoxSmVUN1Rka1AycTZGTmxhYkdmaTJaR1pHYVA0d0FEWGNobmU0dlctZE9Qd1VQTkJCTFZCeTBHV3hQYjlyTHBXMEJkc0Y0YU44REFwdm9CQVBNR0Vla0x1VGRPb0NtTFhXVThtaDJLVDBwaW5oQkk4NnQ1SU1jXzJoaF9qd0pOTFh5V0pqZ0JWdUhpZDNJUFQ3dEI5NDdiaXNKaUJ5OE5RZnR5M3RyMVRoSWw3c0JKSEpNQVl0dkt5a2FZT1hUeFliaTB0S3Rua1VNVXpCaHo1czY3Ulk?oc=5",
+      "published_at": "2026-12-21T10:36:07Z",
+      "title_original": "Less than two weeks to go: HMRC reminds businesses to prepare for UK CBAM",
+      "first_seen": "2026-12-21T16:17:52Z",
+      "last_seen": "2026-12-21T16:17:52Z",
+      "source": {
+        "id": "rss",
+        "name": "Mynewsdesk",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-21",
+      "source_excerpt": "Less than two weeks to go: HMRC reminds businesses to prepare for UK CBAM Mynewsdesk",
+      "needs_translation": true,
+      "title_zh": "Less than two weeks to go: HMRC reminds businesses to prepare for UK CBAM",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "a6c1b6b9e036b89c",
+      "related_reviews": []
+    },
+    {
+      "id": "9e935eae2903cf4c1d10",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQcG1Bb1lOaFZhOXdDYUFzMDJZOUhwS2RSaXc3dDBfMk9BVjVqSDBENUhDWmpIclViSXpLaFJTRFVWTnNkc3lsUS16RFkyVnRtOHZtVjU0aERFSkczbDh3TThibWlTaUlGVS02YjRZUjl2eERVQ0NWaTlwY3BqaGM2ZEplMTdRYVBpdHdBM0hyRVhJWGhJbXRNZy0wTWljZHIyaWViVDZBbVhnOGJSVkpvVTlqOFB5djA4Z2ZwSUs3TDdHbDR1NjAtNmFTYWVCUEdjdEZnT2tMaUNmODZhNGtsa2tXNnRYUlFPM1ZDczdId0J5Zw?oc=5",
+      "published_at": "2026-12-21T09:41:58Z",
+      "title_original": "Indonesia: Tsingshan steel secures approvals from five major classification societies to expand shipbuilding supply",
+      "first_seen": "2026-12-21T16:17:52Z",
+      "last_seen": "2026-12-21T16:17:52Z",
+      "source": {
+        "id": "rss",
+        "name": "BigMint",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-21",
+      "source_excerpt": "Indonesia: Tsingshan steel secures approvals from five major classification societies to expand shipbuilding supply BigMint",
+      "needs_translation": true,
+      "title_zh": "Indonesia: Tsingshan steel secures approvals from five major classification societies to expand shipbuilding supply",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "ca6af804fc41e354",
+      "related_reviews": []
+    },
+    {
+      "id": "0c6da80de9032117da50",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1nOXB2MUtuMml2UTlhamZtbTlrempaYnBiM3pwWVR0SXVSUG9YTUJ4RXJsMld4a1ZZZ0xBbDB0bzZEa3NvWjByRHczWldldU1zRXh2QW5xY0Z0MVgyLW1EWUR3?oc=5",
+      "published_at": "2026-12-21T08:58:59Z",
+      "title_original": "Electrical Steel Safeguard Investigation Extended",
+      "first_seen": "2026-12-21T16:17:52Z",
+      "last_seen": "2026-12-21T16:17:52Z",
+      "source": {
+        "id": "rss",
+        "name": "HKTDC Research",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-21",
+      "source_excerpt": "Electrical Steel Safeguard Investigation Extended HKTDC Research",
+      "needs_translation": true,
+      "title_zh": "Electrical Steel Safeguard Investigation Extended",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "c15cbb5e38e695de",
+      "related_reviews": []
+    },
+    {
+      "id": "365f70c3eebc8c34eddc",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbnFJTGpQb1lzSlIwNDdCczR1UEI5SFk4YzF3SnpCeUpSSDlWUGdfS2VmN2dFZ0lXVFoxcGZJb1pMZnF0NkU1Z0p6TFRCak1xQWI5S1cwTWxBbTkxeHVnb3p4WWVKMnZrc1BTRGthRGRXUEtiRGlINU1vTDQwcEVYeG4tN0JwUUdMY0VZLXFMbG5mZUIwN1E?oc=5",
+      "published_at": "2026-12-21T08:45:21Z",
+      "title_original": "CBAM, EU agreement: the carbon border tax is extended to 417 products",
+      "first_seen": "2026-12-21T16:17:52Z",
+      "last_seen": "2026-12-21T16:17:52Z",
+      "source": {
+        "id": "rss",
+        "name": "Materia Rinnovabile | Renewable Matter",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-21",
+      "source_excerpt": "CBAM, EU agreement: the carbon border tax is extended to 417 products Materia Rinnovabile | Renewable Matter",
+      "needs_translation": true,
+      "title_zh": "CBAM, EU agreement: the carbon border tax is extended to 417 products",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "488e758f5373dc72",
+      "related_reviews": []
+    },
+    {
+      "id": "6362215d267212173214",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQU2xPWGNPNWVTbURIUFQ4QWVYaVo3Q0lnMzlHdHNLWnJlQzdyNUN4Y2NnTllWRlhVc1JGSFBkby13VE1RLTN0SXBFZkdyaDVkZGVMOVJuclFPVU5IS3BhZmQyQWlvTGdSdmhUWkp3WmNHMVIzSmYtbVVKXzJzN21xa0hRY3lwVGp5cDIyaHYxallBTERyUFB5VGpSb21LQmFBbVhjR3pvWjJGSmI1RXBUSWdsYnczU1oyTG93ZFNvSHF0ejRjc0Mxekw2OXRYZWt5Q3NBcmxmSFJBUQ?oc=5",
+      "published_at": "2026-12-21T08:13:00Z",
+      "title_original": "[SMM Steel] China Steel Billet Export Daily Review – 20261221",
+      "first_seen": "2026-12-21T16:17:52Z",
+      "last_seen": "2026-12-21T16:17:52Z",
+      "source": {
+        "id": "rss",
+        "name": "Shanghai Metals Market",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-21",
+      "source_excerpt": "[SMM Steel] China Steel Billet Export Daily Review – 20261221 Shanghai Metals Market",
+      "needs_translation": true,
+      "title_zh": "[SMM Steel] China Steel Billet Export Daily Review – 20261221",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "90d041576da805ab",
+      "related_reviews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUENHSG5DdENYMzBuMWRVLW5YMDBmbGVKZUJ5VVhjQjNvZWRaM3I5NzFzdml4UFQ3ZzhRMGF4cFZZYkVlbFhSQUtITGVocklQemlsdDNVTV83N0JMaGR4cDhiUERCUkJTQ25YWjZFUVZqUy1rd0dmTUF0eHZMdGZudmhZanJZUUdfOGc2WUptdnRFZHlsQW9nTE81S1pfeW5kZkFsZ1gwNURqRVNfckFQNFRoMmRpcG5McmFhYVRUMlkxWV9wcFQwckpoWmllS2FmMXBnMy0wN056UQ?oc=5",
+          "published_at": "2026-12-02T08:46:00Z",
+          "title_zh": "上海有色网：12月2日江阴港方坯出口报价456至460美元/吨FOB",
+          "evidence_url": "https://news.metal.com/newscontent/3TADP3GKSO2ZA425YTDOFJYLLRW4NFQQ27AP34A-smm-steel-china-steel-billet-export-daily-review-%E2%80%93-20261202"
+        }
+      ]
+    },
+    {
+      "id": "cd370628b59e3ee58143",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ySGtnU2tOVFl3TDR1U3ZMYl9tN0NCRGhpV3UxYmdLSkhrX09uYUxkV04teTZQYmJzbUphMGtWMU9LM1FDUmtCZ1V6SDRCX0NFb3lsWmxQZ2wxZ0pvSmFoTFJwcy0?oc=5",
+      "published_at": "2026-12-21T02:50:11Z",
+      "title_original": "钢铁碳配额2027年引入奖惩机制",
+      "first_seen": "2026-12-21T16:17:52Z",
+      "last_seen": "2026-12-21T16:17:52Z",
+      "source": {
+        "id": "rss",
+        "name": "中国煤炭资源网",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-21",
+      "source_excerpt": "钢铁碳配额2027年引入奖惩机制 中国煤炭资源网",
+      "needs_translation": false,
+      "title_zh": "钢铁碳配额2027年引入奖惩机制",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "afbea1320e15449a",
+      "related_reviews": []
+    },
+    {
+      "id": "9f07f932a5e788b8275b",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYZHNqLTMydko3WGFMVlZRUXZ1VWxWejYydVJJaldGVC1aQXdldVRnVnZpanVJT3Q4cTQ1TzhiZTdnOEVlZFZCUko2clFMQ0ctN25jMDBMTzd1Umg4TjJEQkJ4R1JnTldJeEdsRjJRQmd2UQ?oc=5",
+      "published_at": "2026-12-20T06:37:00Z",
+      "title_original": "数智绿色协同发力 中国钢铁产业锚定新质生产力谋变",
+      "first_seen": "2026-12-21T16:17:52Z",
+      "last_seen": "2026-12-21T16:17:52Z",
+      "source": {
+        "id": "rss",
+        "name": "上海新闻",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-20",
+      "source_excerpt": "数智绿色协同发力 中国钢铁产业锚定新质生产力谋变 上海新闻",
+      "needs_translation": false,
+      "title_zh": "数智绿色协同发力 中国钢铁产业锚定新质生产力谋变",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "6bcb24f9e5d8aaa8",
+      "related_reviews": []
+    },
+    {
+      "id": "a12f53022955309156f5",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWjd0dW5kVkd1NHhGRDBmaDRBSUg1dUVWZkV5cjJZLWszUzF6TFhwVC16bFEyVnRyWV9XX2NJUU9jcmliYkdkNHVDempFTk5yTWs3bTloWnNOMHRpNUctaHZqWU1LR0JTVXpxZXltdGx2cjloR2RONXI3VXFtUzRHNjlic0JNdjVMeG5ZNE1GeF9IZllsOF9jX01wbXF1YUpQSmxOLUdQNHBmX2tnWEZsZ0hZRDFiVk1sbDIzSHRULWYwakR3UXB1Rmhn?oc=5",
+      "published_at": "2026-12-19T07:57:36Z",
+      "title_original": "Domestic demand and export pressure to determine the direction of China's steel market in 2027",
+      "first_seen": "2026-12-21T16:17:52Z",
+      "last_seen": "2026-12-21T16:17:52Z",
+      "source": {
+        "id": "rss",
+        "name": "SteelRadar",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-19",
+      "source_excerpt": "Domestic demand and export pressure to determine the direction of China's steel market in 2027 SteelRadar",
+      "needs_translation": true,
+      "title_zh": "Domestic demand and export pressure to determine the direction of China's steel market in 2027",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "bf6849776f86a159",
+      "related_reviews": []
+    },
+    {
+      "id": "9fedc204024c1ff0343d",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UVFJjVlp6RlktQkZvVDdZdThOYllMNS1jaF9kSDcxNVltOG9KN29UcnJMRUlpaUcyUXliSzd6UVJhajVBdjdVWnNld0lja0N6Nll2MjdXaXFDLWtaWWxpbHdOdV9YMWVmb2duS3JSdmFwZW4zbHc?oc=5",
+      "published_at": "2026-12-17T17:11:12Z",
+      "title_original": "China Steel Raises November List Prices by NT$900 Per Ton, Second Consecutive Monthly Increase",
+      "first_seen": "2026-10-07T12:03:28Z",
+      "last_seen": "2026-12-21T16:17:52Z",
+      "source": {
+        "id": "rss",
+        "name": "BigGo Finance",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-17",
+      "source_excerpt": "China Steel Raises November List Prices by NT$900 Per Ton, Second Consecutive Monthly Increase BigGo Finance",
+      "needs_translation": true,
+      "title_zh": "China Steel Raises November List Prices by NT$900 Per Ton, Second Consecutive Monthly Increase",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "a3df1eca9c522858",
+      "related_reviews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UVFJjVlp6RlktQkZvVDdZdThOYllMNS1jaF9kSDcxNVltOG9KN29UcnJMRUlpaUcyUXliSzd6UVJhajVBdjdVWnNld0lja0N6Nll2MjdXaXFDLWtaWWxpbHdOdV9YMWVmb2duS3JSdmFwZW4zbHc?oc=5",
+          "published_at": "2026-10-05T08:25:00Z",
+          "title_zh": "台湾中钢11月月盘调涨NT$900/吨，应与中国大陆钢企区分",
+          "evidence_url": "https://yieh.com/en/News/taiwans-csc-increases-product-prices-by-nt900ton-for-november/162830"
+        }
+      ]
+    }
+  ],
   "blocked_items": [
     {
       "id": "568599b787dc3d837d40",
@@ -12,7 +369,7 @@
       "published_at": "2026-12-17T23:00:00Z",
       "title_original": "Commission Implementing Regulation (EU) 2026/2819 of 17 December 2026 on the distribution of tariff quotas opened under Regulation (EU) 2026/1384 of the European Parliament and of the Council addressing the negative trade-related effects of global overcapacity on the Union steel market and amending Regulation (EU) 2020/2170, amending Commission Implementing Regulation (EU) 2026/1930 and repealing Commission Implementing Regulation (EU) 2026/1457",
       "first_seen": "2026-12-18T13:26:17Z",
-      "last_seen": "2026-12-20T21:57:27Z",
+      "last_seen": "2026-12-21T16:17:52Z",
       "source": {
         "id": "eurlex",
         "name": "EUR-Lex / 欧盟官方公报",
@@ -55,7 +412,7 @@
       "published_at": "2026-12-17T23:00:00Z",
       "title_original": "Commission Notice to importers and national customs authorities concerning imports of EU-originating steel products under Regulation (EU) 2026/1384 (the Steel Regulation) into the EU",
       "first_seen": "2026-12-18T13:26:17Z",
-      "last_seen": "2026-12-20T21:57:27Z",
+      "last_seen": "2026-12-21T16:17:52Z",
       "source": {
         "id": "eurlex",
         "name": "EUR-Lex / 欧盟官方公报",
@@ -128,7 +485,7 @@
       "published_at": "2026-12-18T09:49:59Z",
       "title_original": "Stainless Steel: EU Extends Anti-Dumping Duties Despite Contradictions",
       "first_seen": "2026-12-18T13:26:17Z",
-      "last_seen": "2026-12-20T21:57:27Z",
+      "last_seen": "2026-12-21T16:17:52Z",
       "source": {
         "id": "rss",
         "name": "Steel and Stainless Steel News",
@@ -195,7 +552,7 @@
       "published_at": "2026-12-15T03:46:17Z",
       "title_original": "德国之声｜行业协会：2019年来德国钢铁行业 已流失5万工作岗位",
       "first_seen": "2026-12-15T10:21:05Z",
-      "last_seen": "2026-12-20T21:57:27Z",
+      "last_seen": "2026-12-21T16:17:52Z",
       "source": {
         "id": "rss",
         "name": "China Press",
@@ -826,8 +1183,82 @@
       "retry_policy": "manual"
     }
   ],
-  "retry_items": [],
-  "retry_due_count": 0,
-  "next_retry_at": "2026-12-21T15:16:57Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "retry_items": [
+    {
+      "id": "568599b787dc3d837d40",
+      "url": "https://eur-lex.europa.eu/./legal-content/AUTO?uri=CELEX%3A32026R2819",
+      "published_at": "2026-12-17T23:00:00Z",
+      "title_original": "Commission Implementing Regulation (EU) 2026/2819 of 17 December 2026 on the distribution of tariff quotas opened under Regulation (EU) 2026/1384 of the European Parliament and of the Council addressing the negative trade-related effects of global overcapacity on the Union steel market and amending Regulation (EU) 2020/2170, amending Commission Implementing Regulation (EU) 2026/1930 and repealing Commission Implementing Regulation (EU) 2026/1457",
+      "first_seen": "2026-12-18T13:26:17Z",
+      "last_seen": "2026-12-21T16:17:52Z",
+      "source": {
+        "id": "eurlex",
+        "name": "EUR-Lex / 欧盟官方公报",
+        "kind": "official-law",
+        "official": true
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "review_disposition": "blocked",
+      "review_note_zh": "需核对2027年中国及竞争来源分项吨数、配额号和等待期。",
+      "review_evidence_url": "https://eur-lex.europa.eu/./legal-content/AUTO?uri=CELEX%3A32026R2819",
+      "review_coverage": "EUR-Lex及ELI未取到附件，欧委会新闻稿仅确认总体安排。",
+      "published_date": "2026-12-17",
+      "source_excerpt": "",
+      "needs_translation": false,
+      "title_zh": "欧委会2026年12月17日第2026/2819号实施条例，根据应对全球产能过剩对欧盟钢铁市场贸易冲击并修订第2020/2170号条例的第2026/1384号条例分配关税配额，修订第2026/1930号实施条例并废止第2026/1457号实施条例",
+      "review_attempted_at": "2026-12-18T15:16:57Z",
+      "evidence_fingerprint": "8cc7ede59a47c632",
+      "related_reviews": [
+        {
+          "url": "https://eur-lex.europa.eu/eli/reg/2026/1384/oj/eng",
+          "published_at": "2026-06-24T00:00:00Z",
+          "title_zh": "欧盟钢铁新规2026/1384：10月起须提供熔炼与浇铸国证明",
+          "evidence_url": "https://eur-lex.europa.eu/eli/reg/2026/1384/oj/eng"
+        },
+        {
+          "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/1457/oj/eng",
+          "published_at": "2026-06-30T00:00:00Z",
+          "title_zh": "欧盟2026/1457：钢铁配额按国家和季度分配，现行实施期至12月31日",
+          "evidence_url": "https://eur-lex.europa.eu/eli/reg_impl/2026/1457/oj/eng"
+        }
+      ],
+      "retry_after": "2026-12-21T15:16:57Z",
+      "retry_policy": "scheduled"
+    },
+    {
+      "id": "95d7b925fafcd4161da0",
+      "url": "https://eur-lex.europa.eu/./legal-content/AUTO?uri=CELEX%3A52026XC06654",
+      "published_at": "2026-12-17T23:00:00Z",
+      "title_original": "Commission Notice to importers and national customs authorities concerning imports of EU-originating steel products under Regulation (EU) 2026/1384 (the Steel Regulation) into the EU",
+      "first_seen": "2026-12-18T13:26:17Z",
+      "last_seen": "2026-12-21T16:17:52Z",
+      "source": {
+        "id": "eurlex",
+        "name": "EUR-Lex / 欧盟官方公报",
+        "kind": "official-law",
+        "official": true
+      },
+      "category": "法规与正式文件",
+      "importance": "中",
+      "translation_state": "pending",
+      "review_disposition": "blocked",
+      "review_note_zh": "回流钢材申报代码和凭证要求尚待通知原文。",
+      "review_evidence_url": "https://eur-lex.europa.eu/./legal-content/AUTO?uri=CELEX%3A52026XC06654",
+      "review_coverage": "欧委会新闻稿明确原产地原则，EUR-Lex通知全文未取得。",
+      "published_date": "2026-12-17",
+      "source_excerpt": "",
+      "needs_translation": false,
+      "title_zh": "欧委会就按钢铁条例（EU）2026/1384向欧盟进口欧盟原产钢材致进口商和各国海关的通知",
+      "review_attempted_at": "2026-12-18T15:16:57Z",
+      "evidence_fingerprint": "643de8cc19d111be",
+      "related_reviews": [],
+      "retry_after": "2026-12-21T15:16:57Z",
+      "retry_policy": "scheduled"
+    }
+  ],
+  "retry_due_count": 2,
+  "next_retry_at": "2026-12-21T20:35:03Z",
+  "work_fingerprint": "639bbbba056f9583b477"
 }
