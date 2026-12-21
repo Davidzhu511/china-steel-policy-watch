@@ -1,37 +1,33 @@
 {
-  "generated_at": "2026-12-21T16:17:52Z",
+  "generated_at": "2026-12-21T21:19:21Z",
   "run_ok": true,
   "model": "gpt-4.1-mini",
   "translation_available": false,
   "analysis_status": "unconfigured",
-  "active_items": 621,
+  "active_items": 625,
   "archived_items": 337,
   "verified_items": 594,
-  "pending_analysis": 27,
-  "pending_translation": 0,
+  "pending_analysis": 31,
+  "pending_translation": 4,
   "blocked_items": 27,
-  "actionable_count": 0,
+  "actionable_count": 4,
   "blocked_count": 27,
   "retry_due_count": 0,
   "next_retry_at": "2026-12-22T08:09:48Z",
-  "pending_machine_translation": 0,
-  "chinese_title_coverage": 100.0,
-  "oldest_actionable_hours": 0,
+  "pending_machine_translation": 4,
+  "chinese_title_coverage": 99.4,
+  "oldest_actionable_hours": 0.0,
   "offline_translation": {
-    "status": "unavailable",
+    "status": "queued",
     "translated": 0,
-    "warnings": [
-      "离线翻译加载失败：OSError"
-    ],
-    "attempted_at": "2026-12-21T16:19:22Z",
-    "retry_after": "2026-12-21T22:19:22.424902+00:00"
+    "warnings": []
   },
   "machine_translated_items": 8,
-  "collected_items": 142,
-  "processed_items": 13,
+  "collected_items": 143,
+  "processed_items": 4,
   "deferred_items": 0,
-  "new_items": 12,
-  "total_items": 958,
+  "new_items": 4,
+  "total_items": 962,
   "source_success": 6,
   "source_total": 6,
   "sources": [
@@ -41,22 +37,22 @@
       "ok": true,
       "count": 17,
       "error": "",
-      "duration_ms": 8575,
+      "duration_ms": 9215,
       "warnings": [],
-      "last_success_at": "2026-12-21T16:17:52Z",
-      "last_observed_at": "2026-12-21T16:17:52Z",
+      "last_success_at": "2026-12-21T21:19:21Z",
+      "last_observed_at": "2026-12-21T21:19:21Z",
       "consecutive_failures": 0
     },
     {
       "id": "ec_watch_pages",
       "name": "重点官方页面直采",
       "ok": true,
-      "count": 18,
+      "count": 17,
       "error": "",
-      "duration_ms": 16409,
+      "duration_ms": 17751,
       "warnings": [],
-      "last_success_at": "2026-12-21T16:17:52Z",
-      "last_observed_at": "2026-12-21T16:17:52Z",
+      "last_success_at": "2026-12-21T21:19:21Z",
+      "last_observed_at": "2026-12-21T21:19:21Z",
       "consecutive_failures": 0
     },
     {
@@ -65,13 +61,13 @@
       "ok": true,
       "count": 9,
       "error": "",
-      "duration_ms": 2248,
+      "duration_ms": 1959,
       "warnings": [
         "EUR-Lex RSS unavailable: ValueError: EUR-Lex L RSS contains no dated acts",
         "EUR-Lex daily view unavailable; used official Publications Office CELLAR/SPARQL metadata fallback."
       ],
-      "last_success_at": "2026-12-21T16:17:52Z",
-      "last_observed_at": "2026-12-21T16:17:52Z",
+      "last_success_at": "2026-12-21T21:19:21Z",
+      "last_observed_at": "2026-12-21T21:19:21Z",
       "consecutive_failures": 0
     },
     {
@@ -80,10 +76,10 @@
       "ok": true,
       "count": 34,
       "error": "",
-      "duration_ms": 595,
+      "duration_ms": 865,
       "warnings": [],
-      "last_success_at": "2026-12-21T16:17:52Z",
-      "last_observed_at": "2026-12-21T16:17:52Z",
+      "last_success_at": "2026-12-21T21:19:21Z",
+      "last_observed_at": "2026-12-21T21:19:21Z",
       "consecutive_failures": 0
     },
     {
@@ -92,30 +88,27 @@
       "ok": true,
       "count": 22,
       "error": "",
-      "duration_ms": 5609,
+      "duration_ms": 4853,
       "warnings": [],
-      "last_success_at": "2026-12-21T16:17:52Z",
-      "last_observed_at": "2026-12-21T16:17:52Z",
+      "last_success_at": "2026-12-21T21:19:21Z",
+      "last_observed_at": "2026-12-21T21:19:21Z",
       "consecutive_failures": 0
     },
     {
       "id": "rss",
       "name": "RSS / Google News 新闻发现",
       "ok": true,
-      "count": 45,
+      "count": 47,
       "error": "",
-      "duration_ms": 2752,
+      "duration_ms": 2186,
       "warnings": [],
-      "last_success_at": "2026-12-21T16:17:52Z",
-      "last_observed_at": "2026-12-21T16:17:52Z",
+      "last_success_at": "2026-12-21T21:19:21Z",
+      "last_observed_at": "2026-12-21T21:19:21Z",
       "consecutive_failures": 0
     }
   ],
   "warnings": [
     "EUR-Lex RSS unavailable: ValueError: EUR-Lex L RSS contains no dated acts",
-    "EUR-Lex daily view unavailable; used official Publications Office CELLAR/SPARQL metadata fallback.",
-    "官方版本检查 上海国际能源交易中心 · LME上海热轧卷板合约: ValueError: Refusing a non-public URL"
-  ],
-  "translation_updated_at": "2026-12-21T16:19:22Z",
-  "editorial_updated_at": "2026-12-21T20:38:31Z"
+    "EUR-Lex daily view unavailable; used official Publications Office CELLAR/SPARQL metadata fallback."
+  ]
 }
