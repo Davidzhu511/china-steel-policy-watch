@@ -1,107 +1,10 @@
 {
   "schema_version": 2,
   "generated_at": "2026-12-22T01:02:25Z",
-  "pending_count": 31,
-  "actionable_count": 4,
+  "pending_count": 27,
+  "actionable_count": 0,
   "blocked_count": 27,
-  "items": [
-    {
-      "id": "bce24237d0c72ec19e4a",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPazRVX0VkbE1IRXhrQ08zOTY4ejdpNEVBYXJLTGs0YkZINTRZbDhSbThPejE3TnB1QVpieDJ1enVJbi1aMFdEVUkxQkhXamdxdlZIa1lQb0s3Q214RXNPNUI0M290RDJUd1FNSFRCd3hCLXA3RDBNVGNEUV93WWp2akpqWHMzZ2RXOWlYVXV6OGxDTHpSVUFIeThpeHpGSTgzUjRIRWc3NHF2LUZkd3RYLTVQS2lSZw?oc=5",
-      "published_at": "2026-12-21T20:19:15Z",
-      "title_original": "HBIS Laoting Steel completes hot commissioning of 1,580mm HR line upgrade project",
-      "first_seen": "2026-12-21T21:19:21Z",
-      "last_seen": "2026-12-22T01:02:25Z",
-      "source": {
-        "id": "rss",
-        "name": "https://megaproject.com/",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-21",
-      "source_excerpt": "HBIS Laoting Steel completes hot commissioning of 1,580mm HR line upgrade project https://megaproject.com/",
-      "needs_translation": true,
-      "title_zh": "HBIS Laoting Steel completes hot commissioning of 1,580mm HR line upgrade project",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "bb3ec24aef04f058",
-      "related_reviews": []
-    },
-    {
-      "id": "d4e56755166c93e14184",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY0FQX2lhemJlY2cyLUJUQ09fSVNqMThFd29FNEFSRVUycmpMdEFWU013WkRDQnluSEtPUzlWX181Vkhxb0JlT1Z5azNSajQyeVNZenZxTWVuSFV0RDdUSVJuTTA4MjhlQVJYcFpzU3lubG9BcVRqc29lWVJGSkF2eEJRcjIyMGJ3S0lLOXJ6bm1pV3pIQ1RXQXQxdHkwaTBXaUQ5TlVB?oc=5",
-      "published_at": "2026-12-21T14:00:00Z",
-      "title_original": "CBAM Is a Factory-Data Problem Before It Is a Customs Problem",
-      "first_seen": "2026-12-21T21:19:21Z",
-      "last_seen": "2026-12-22T01:02:25Z",
-      "source": {
-        "id": "rss",
-        "name": "Environment+Energy Leader",
-        "kind": "news",
-        "official": false
-      },
-      "category": "碳与环保",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-21",
-      "source_excerpt": "CBAM Is a Factory-Data Problem Before It Is a Customs Problem Environment+Energy Leader",
-      "needs_translation": true,
-      "title_zh": "CBAM Is a Factory-Data Problem Before It Is a Customs Problem",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "52625abcfafd896d",
-      "related_reviews": []
-    },
-    {
-      "id": "74369ab0071ae1a36804",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQc2w5N19wUEY1M1E5b29sdEQwRG45WVhodGFTUjZGVUdBTkt5Wk52dWlpdThYTVI0S0xBWC1OekJ1dWlhWFNrV1RtNUpvUzR3R3E1UlRUNjUweWpJelUtQzRzYzJKM09IV281X0tzOHZJNW5BTlluVVhoOWE0bVNaNVlwMDlXcDlvRlhoVUNiWmw1al9La196MmZmZEVuQ3FMZi1nQ2dNenNpTlEzQkxESjY3WjdKRG1odFNDR3BWYVZ4MmhhZnlhVVNNVWFlSlNodEJxMXBMS2VGM0d0Y1hqLThR?oc=5",
-      "published_at": "2026-12-21T11:48:00Z",
-      "title_original": "SMM Steel | EU Raises Vietnam's Duty-Free Steel Quota by Nearly 12% from 2027",
-      "first_seen": "2026-12-21T21:19:21Z",
-      "last_seen": "2026-12-22T01:02:25Z",
-      "source": {
-        "id": "rss",
-        "name": "Shanghai Metals Market",
-        "kind": "news",
-        "official": false
-      },
-      "category": "配额与关税",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-21",
-      "source_excerpt": "SMM Steel | EU Raises Vietnam's Duty-Free Steel Quota by Nearly 12% from 2027 Shanghai Metals Market",
-      "needs_translation": true,
-      "title_zh": "SMM Steel | EU Raises Vietnam's Duty-Free Steel Quota by Nearly 12% from 2027",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "cbd3af4e78742921",
-      "related_reviews": []
-    },
-    {
-      "id": "1320c529bccaded2bca1",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GNEIwOWZjY0VZRjNwWG9EUUhlQmJVU0RCQXJTeVo4bUEyeTI1ZlNXTUpjVlJOSmlSak9EVWxxN1d1dDVXeVl1Vkxmb3IxN21kRjJ5aE13cWlSWTNkemN0NVJ4Y1g0aVpYTWlMY0NQbkJ5ZThHcGc?oc=5",
-      "published_at": "2026-12-18T19:32:44Z",
-      "title_original": "China Steel and Chung Hung Steel Raise December Prices for Third Straight Month; Mill Margins Seen Widening in Tandem",
-      "first_seen": "2026-12-21T21:19:21Z",
-      "last_seen": "2026-12-22T01:02:25Z",
-      "source": {
-        "id": "rss",
-        "name": "BigGo Finance",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-18",
-      "source_excerpt": "China Steel and Chung Hung Steel Raise December Prices for Third Straight Month; Mill Margins Seen Widening in Tandem BigGo Finance",
-      "needs_translation": true,
-      "title_zh": "China Steel and Chung Hung Steel Raise December Prices for Third Straight Month; Mill Margins Seen Widening in Tandem",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "a79507490d23c6f7",
-      "related_reviews": []
-    }
-  ],
+  "items": [],
   "blocked_items": [
     {
       "id": "bfcb179019274a944b58",
@@ -943,5 +846,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-12-22T08:09:48Z",
-  "work_fingerprint": "58c7fdb37699a697d5ef"
+  "work_fingerprint": "4f53cda18c2baa0c0354"
 }

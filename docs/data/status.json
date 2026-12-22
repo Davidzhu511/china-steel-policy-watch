@@ -6,17 +6,17 @@
   "analysis_status": "unconfigured",
   "active_items": 625,
   "archived_items": 337,
-  "verified_items": 594,
-  "pending_analysis": 31,
-  "pending_translation": 4,
+  "verified_items": 598,
+  "pending_analysis": 27,
+  "pending_translation": 0,
   "blocked_items": 27,
-  "actionable_count": 4,
+  "actionable_count": 0,
   "blocked_count": 27,
   "retry_due_count": 0,
   "next_retry_at": "2026-12-22T08:09:48Z",
-  "pending_machine_translation": 4,
-  "chinese_title_coverage": 99.4,
-  "oldest_actionable_hours": 3.7,
+  "pending_machine_translation": 0,
+  "chinese_title_coverage": 100.0,
+  "oldest_actionable_hours": 0,
   "offline_translation": {
     "status": "unavailable",
     "translated": 0,
@@ -113,5 +113,6 @@
   "warnings": [
     "EUR-Lex RSS unavailable: ValueError: EUR-Lex L RSS contains no dated acts"
   ],
-  "translation_updated_at": "2026-12-22T01:04:12Z"
+  "translation_updated_at": "2026-12-22T01:04:12Z",
+  "editorial_updated_at": "2026-12-22T08:05:30Z"
 }
