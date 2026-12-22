@@ -3,13 +3,13 @@
   "items": [
     {
       "id": "0823e576968e924579c7",
-      "title_zh": "Outokumpu calls on the EU to safeguard steel scrap supply",
-      "title_en": "Outokumpu calls on the EU to safeguard steel scrap supply",
+      "title_zh": "奥托昆普呼吁欧盟加强废钢供应保障",
+      "title_en": "Outokumpu calls for stronger European scrap supply safeguards",
       "title_original": "Outokumpu calls on the EU to safeguard steel scrap supply",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "奥托昆普12月17日表示支持欧委会《循环经济法》提案，并呼吁加强欧洲废钢供应保障。公司称其原料中再生材料占比超过90%。",
+      "summary_en": "Outokumpu supported the proposed Circular Economy Act on 17 December and put its recycled raw material share above 90%.",
+      "impact_zh": "跟踪欧洲不锈钢厂废钢采购价及合金附加费。企业倡议尚不足以证明欧盟已实施废钢出口限制，无需单凭此消息调整报价。",
+      "impact_en": "Monitor European stainless scrap bids and alloy surcharges. The advocacy alone does not establish export controls.",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNEVZcVJYQTUyc0phUU1IWUV0RTV3clktZE4wdGhtTC16Ti0zSWtjZE9yQ2JOejFwLWN3LThSc3VYNHkzc2JVeG52M1Y2MzQ0MlNQbnRHMFM4MXBGTDV3dEozTkw1cmNRVGl4SDlfMGZiUUlsSjdVeF9MVnloVmdEMm53OThnYTA?oc=5",
       "published_at": "2026-12-22T19:20:34Z",
       "source_published_date": "2026-12-22",
@@ -31,10 +31,20 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-22T19:40:06Z",
       "last_seen": "2026-12-22T19:40:06Z",
-      "source_excerpt": "Outokumpu calls on the EU to safeguard steel scrap supply EUROMETAL"
+      "source_excerpt": "Outokumpu calls on the EU to safeguard steel scrap supply EUROMETAL",
+      "coverage": "核对公司英文及德文新闻稿公开正文，原料占比为企业自述。12月22日为媒体版本日期。",
+      "evidence_url": "https://www.outokumpu.com/en/news/2026/outokumpu-welcomes-the-proposal-for-the-circular-economy-act-%E2%80%93-calls-for-further-strengthening-of-the-scrap-value-chain-in-europe-3825581",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-22T20:35:16Z",
+      "source_translation": {
+        "title_zh": "奥托昆普呼吁欧盟保障废钢供应",
+        "translated_at": "2026-12-22T20:35:16Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "6158d5e13b740b8b9072",
@@ -217,55 +227,14 @@
       }
     },
     {
-      "id": "027883d386b8e29298bb",
-      "title_zh": "UK Emissions Trading Scheme (UK ETS): technical guidance and tools",
-      "title_en": "UK Emissions Trading Scheme (UK ETS): technical guidance and tools",
-      "title_original": "UK Emissions Trading Scheme (UK ETS): technical guidance and tools",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://gov.uk/government/collections/uk-emissions-trading-scheme-uk-ets-technical-guidance-and-tools",
-      "published_at": "2026-12-22T00:00:00Z",
-      "source_published_date": "2026-12-22",
-      "source": {
-        "id": "govuk",
-        "name": "GOV.UK / 英国政府",
-        "kind": "official-notice",
-        "official": true
-      },
-      "country": "英国",
-      "region": "欧洲",
-      "category": "碳与环保",
-      "status": "待核对",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-11-19T16:05:25Z",
-      "last_seen": "2026-12-22T19:40:06Z",
-      "source_excerpt": "Technical guidance, emission factors, and reporting templates to help installations and aircraft operators understand and comply with their obligations under the scheme.",
-      "source_observation": {
-        "document": "2a41e4b003d2555864dd61656fa12207bf01e32963071f9294206df151a98e11",
-        "govuk:title": "8c663cc20114ff01ce9c55951afb29a6890084d000f4c0f086471a4d38777594",
-        "govuk:excerpt": "a8ac7167ff6805cb8ee66d6de228ecd98373aae8cdbbe5b27806ce3fd9c1e1aa"
-      },
-      "source_revision_checked_at": "2026-12-22T19:40:06Z"
-    },
-    {
       "id": "4c2d01624ef258455972",
-      "title_zh": "Participating in the UK Emissions Trading Scheme (UK ETS)",
-      "title_en": "Participating in the UK Emissions Trading Scheme (UK ETS)",
+      "title_zh": "英国确认2027年免费配额不采用跨行业修正系数",
+      "title_en": "UK rules out cross-sectoral correction to 2027 free allocation",
       "title_original": "Participating in the UK Emissions Trading Scheme (UK ETS)",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "英国碳市场主管机构确认，2027至2030年分配期的跨行业修正系数最早于2027年11月1日计算，2027年度不调整。主管机构预计储备充足，后续三年是否触发尚未确定。",
+      "summary_en": "The authority will calculate the factor no earlier than 1 November 2027. It will not apply in 2027. The authority expects a low risk for later years.",
+      "impact_zh": "评估英国钢厂成本时，2027年无需假设跨行业统一削减。仍须考虑单厂活动水平变化，不能据此调整输英钢材CBAM税率。",
+      "impact_en": "Remove a general 2027 haircut from UK mill scenarios while retaining plant-specific changes. Do not reprice UK CBAM on this basis.",
       "url": "https://gov.uk/government/publications/participating-in-the-uk-ets",
       "published_at": "2026-12-22T00:00:00Z",
       "source_published_date": "2026-12-22",
@@ -287,7 +256,7 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-11-20T15:46:33Z",
       "last_seen": "2026-12-22T19:40:06Z",
       "source_excerpt": "This page provides an overview of the UK Emissions Trading Scheme (UK ETS), who it applies to, and the first steps for participants looking to engage with the scheme.",
@@ -296,17 +265,27 @@
         "govuk:title": "889d936f22fd14827eb5687a2cc87a53defba8fddd9c9a3ae447d383b9038b19",
         "govuk:excerpt": "8bfc058f5bed1530e8673e6233112289a0745ed35ef8ae7fec68caa785829e1f"
       },
-      "source_revision_checked_at": "2026-12-22T19:40:06Z"
+      "source_revision_checked_at": "2026-12-22T19:40:06Z",
+      "coverage": "核对参与指南12月22日更新记录及CSCF专节，区分确定安排与主管机构预期。",
+      "evidence_url": "https://www.gov.uk/government/publications/participating-in-the-uk-ets/participating-in-the-uk-ets",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-22T20:35:16Z",
+      "source_translation": {
+        "title_zh": "参与英国碳排放交易体系（UK ETS）",
+        "translated_at": "2026-12-22T20:35:16Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "3674fe0066e0b7fc5373",
-      "title_zh": "UK ETS allocation table for operators of installations",
-      "title_en": "UK ETS allocation table for operators of installations",
+      "title_zh": "英国新增2027年设施免费配额表，沿用现有基准",
+      "title_en": "UK adds 2027 installation allocations using current benchmarks",
       "title_original": "UK ETS allocation table for operators of installations",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "英国本次只公布新分配期首年数据。部分设施2025年永久停运的子设施尚未反映在表内，相关行标星。2028至2030年数值待另行计算。",
+      "summary_en": "Only 2027 values are published for the new period. Asterisks flag unaccounted permanent sub-installation closures in 2025. Later years remain pending.",
+      "impact_zh": "比较英国本土热卷和进口资源成本时，先确认相关生产线是否仍运行，避免将历史配额直接折成当前每吨成本优势。",
+      "impact_en": "Verify operating status before converting historical allocations to per-tonne cost estimates for UK hot coil.",
       "url": "https://gov.uk/government/publications/uk-ets-allocation-table-for-operators-of-installations",
       "published_at": "2026-12-22T00:00:00Z",
       "source_published_date": "2026-12-22",
@@ -328,7 +307,7 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-10-30T18:16:25Z",
       "last_seen": "2026-12-22T19:40:06Z",
       "source_excerpt": "These tables contain a list of each installation’s free allocation for the 2021 to 2026 allocation period, and the 2027 year of the 2027 to 2030 allocation period.",
@@ -337,17 +316,27 @@
         "govuk:title": "cba6028d387550ef49b95334cefd2952158e937acacb8fa3c618f5385bcfc2d7",
         "govuk:excerpt": "e2156a6b94fcb11318ae967fc451fe76bbbc069fb8430e25379affc2b6e89f9d"
       },
-      "source_revision_checked_at": "2026-12-22T19:40:06Z"
+      "source_revision_checked_at": "2026-12-22T19:40:06Z",
+      "coverage": "核对英国政府配额表说明和修订记录。Excel附件未能读取，未核定具体钢厂吨数。",
+      "evidence_url": "https://www.gov.uk/government/publications/uk-ets-allocation-table-for-operators-of-installations",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-22T20:35:16Z",
+      "source_translation": {
+        "title_zh": "英国碳排放交易体系设施运营商配额分配表",
+        "translated_at": "2026-12-22T20:35:16Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "65e86636f56d98d8b841",
-      "title_zh": "UK ETS: Activity level report template",
-      "title_en": "UK ETS: Activity level report template",
+      "title_zh": "英国发布2027年活动水平报告模板，相关设施运营商须于3月31日前提交",
+      "title_en": "UK ETS activity level reports due by 31 March 2027",
       "title_original": "UK ETS: Activity level report template",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "英国政府12月22日发布新版Excel模板，要求相关运营商最迟于2027年3月31日向监管机构提交活动水平报告。",
+      "summary_en": "The UK published the new workbook on 22 December for operators to file with their regulator by 31 March 2027.",
+      "impact_zh": "与英国钢厂核对免费配额资料时使用新版模板。输英钢材供应商仍按进口商要求另备CBAM数据，不能套用此期限。",
+      "impact_en": "Use the current template for UK installations. Keep importer CBAM reporting separate.",
       "url": "https://gov.uk/government/publications/uk-ets-activity-level-report-template",
       "published_at": "2026-12-22T00:00:00Z",
       "source_published_date": "2026-12-22",
@@ -369,7 +358,7 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-22T19:40:06Z",
       "last_seen": "2026-12-22T19:40:06Z",
       "source_excerpt": "For operators to use to submit activity level reports to their regulator. For operators to submit activity level reports to their regulator by 31 March 2027 . We use some essential cookies to make this website work. We’d like to set additional cookies to understand how you use GOV.UK, remember your settings and improve government services. We also use cookies set by other sites to help us deliver content from their services. You have accepted additional cookies. You can change your cookie settings at any time. You have rejected additional cookies. You can change your cookie settings at any time. Data, Freedom of Information releases and corporate reports This file may not be suitable for users of assistive technology. Published the 2027 activity level report template. Added a note confirming that the template for the 2027 activity level report will be released in due course. We've updated the activity level report template due to an error in a formula present in Sheet H.",
@@ -378,7 +367,23 @@
         "govuk:title": "1677f3ef266cd55b1b67b6c7152e73dae7921eba8a5f7afccc3540cb47fafc83",
         "govuk:excerpt": "386a87d6d7b6e8d9a8ce0a68314d597aef4abbad5b3d312f6fafd8ec1bc16de0"
       },
-      "source_revision_checked_at": "2026-12-22T19:40:06Z"
+      "source_revision_checked_at": "2026-12-22T19:40:06Z",
+      "coverage": "核对当日技术目录链接、模板页更新记录及提交期限。未读取工作簿公式。",
+      "evidence_url": "https://www.gov.uk/government/publications/uk-ets-activity-level-report-template",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-22T20:35:16Z",
+      "related_sources": [
+        {
+          "name": "GOV.UK / 英国政府",
+          "url": "https://gov.uk/government/collections/uk-emissions-trading-scheme-uk-ets-technical-guidance-and-tools"
+        }
+      ],
+      "source_translation": {
+        "title_zh": "英国碳排放交易体系（UK ETS）活动水平报告模板",
+        "translated_at": "2026-12-22T20:35:16Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "bce24237d0c72ec19e4a",
@@ -2386,6 +2391,75 @@
       "reviewed_at": "2026-12-17T15:14:35Z",
       "source_translation": {
         "title_zh": "欧盟实施条例（EU）2026/2750：对原产于中国的部分硅锰钢丝征收最终反倾销税并正式收取临时税",
+        "translated_at": "2026-12-17T15:14:35Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
+      "id": "dd0154f6809c1677c805",
+      "title_zh": "英国公布2027年一季度钢铁CBAM税率，每吨二氧化碳当量10.33英镑",
+      "title_en": "UK Q1 2027 iron and steel CBAM rate is £10.33 per tonne of CO2e",
+      "title_original": "Rates for the Carbon Border Adjustment Mechanism (CBAM)",
+      "summary_zh": "HMRC于12月17日更新的税率页已列2027年1月1日至3月31日的首季行业税率，钢铁为10.33英镑/tCO₂e。季度以英国进口日期确定，税率适用于纳入范围钢材的计税嵌入排放量。碳价抵扣另按适用规定和证据计算，10.33英镑并非每吨成品钢材统一征收额。相比10月初版只有计价机制，更新页已有实际首季税率及抵扣汇率入口。",
+      "summary_en": "The HMRC rates page updated on 17 December shows £10.33/tCO2e for iron and steel imported into the UK from 1 January to 31 March 2027. The import quarter determines the sector rate. The cost per tonne of steel also depends on chargeable embedded emissions and any eligible carbon price relief. The October edition described quarterly pricing without the Q1 figure.",
+      "impact_zh": "立即更新1—3月英国涉CBAM热卷、冷卷、涂镀材和钢管成本单和DDP报价。按英国税号确认范围，与进口商核对实测或默认排放强度、实际放行季度、抵扣资格及费用承担；与首季人民币抵扣汇率8.9144分列。",
+      "impact_en": "Update Q1 UK landed-cost and DDP models for covered steel. Verify UK commodity code, emissions basis, import quarter and relief eligibility with the importer. Keep the separately published CNY conversion rate for relief as a separate input.",
+      "url": "https://gov.uk/guidance/rates-for-the-carbon-border-adjustment-mechanism-cbam",
+      "published_at": "2026-12-17T00:00:00Z",
+      "source_published_date": "2026-12-17",
+      "source": {
+        "id": "govuk",
+        "name": "GOV.UK / 英国政府",
+        "kind": "official-notice",
+        "official": true
+      },
+      "country": "英国",
+      "region": "欧洲",
+      "category": "碳与环保",
+      "status": "HMRC现行首季税率及适用季度核验",
+      "importance": "高",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-10-17T09:43:35Z",
+      "last_seen": "2026-12-22T19:40:06Z",
+      "source_excerpt": "Find out about rates for CBAM goods and how they apply to your imports. For example, if you import steel bars in February 2028, the CBAM rate that applies is for iron and steel between 1 January to 31 March 2028.",
+      "source_observation": {
+        "document": "0965fc962fb384f4896b1a974f18565e7de7862c920b8146238720eaf9268459",
+        "govuk:title": "0a0f396bf1f7284bb2d8022826a8ebfe15530cc0eeb00ff0d3b0ed3b5db41e56",
+        "govuk:excerpt": "0c5f40873d551ef009cf0f3eb3d45326f5b0a92d47c2b9855afb6391214e9f5c"
+      },
+      "source_revision_checked_at": "2026-12-20T12:54:14Z",
+      "coverage": "核读HMRC 12月17日版的Current CBAM rates与更新日志（日志注明增加抵扣汇率资料）；核对首季汇率表 https://www.gov.uk/government/publications/currency-exchange-rates-when-claiming-carbon-price-relief-on-carbon-border-adjustment-mechanism-cbam-goods/quarter-1-1-january-to-31-march-2027-carbon-price-relief-currency-exchange-rates 及英国抵扣计价实施法规 https://www.legislation.gov.uk/uksi/2026/1330/contents/made 。",
+      "evidence_url": "https://www.gov.uk/guidance/rates-for-the-carbon-border-adjustment-mechanism-cbam",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-17T15:14:35Z",
+      "related_sources": [
+        {
+          "name": "GOV.UK / 英国政府",
+          "url": "https://gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary"
+        },
+        {
+          "name": "Quantum Commodity Intelligence",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYlk4X2VCMlVhOFk5bjNUTFFON0ZyVTg0Sjh3T2t6aVpkSDVSYkZaUjRCSnNybVBXZEFEMk9XTGZHeVY5YVBsOC14djVwb1dnOUwxamRHVjgxZ1JadmNISVB3Si1kaFg0dG5TUk5hQU9WQ2NOQ25ubnhBaG9ZbmxWalliUXZ6LUp4T1NYYU9xekJYWngwQkJQMkoxTkl3LU0?oc=5"
+        },
+        {
+          "name": "GMK Center",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBva0lPN3dMWUI5QVFrVTFDZ0VRM08yU0pHY2xMWWYxQTNSdzUwcnl0OWgxQk45Y1BELW94OHJEbzIxOXFrRmF5My1odWwtMFZVOUIyYld1X3lXdVV4M1ZPUENmdjB1RTJNZElDTUNwM0XSAXZBVV95cUxQaHBhMWEyNjZoNWRGNDRqeGQ2WHZub1JYRmFMeERfZHdqMDJpYXNjakl5V3pWN05Uc0pjanhBMUctMHZKV2ZFc2M0MVVIcWdhRzJIbWxaQXBkQ2FGUXRGWFktSi1TdWJHdDUweThxZEFjV1lFSDVB?oc=5"
+        },
+        {
+          "name": "EUROMETAL",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JbWRRMkpYVTU4YXhLaWJ6bml3bE9DTVZwclVxa3BKRGlpOVByVGNjbHhKaUkyYWdwUkY0aG05NHJ0Rl9XNEdBTlZtaTRPSjN1aDUxUDlpclZjZVpwMFpNOEtOZzc?oc=5"
+        }
+      ],
+      "source_translation": {
+        "title_zh": "英国碳边境调节机制（CBAM）税率",
         "translated_at": "2026-12-17T15:14:35Z",
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
