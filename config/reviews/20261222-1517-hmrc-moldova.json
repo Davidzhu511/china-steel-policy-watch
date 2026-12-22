@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-22T15:17:47Z",
+  "translations": [
+    {
+      "url": "https://gov.uk/government/publications/currency-exchange-rates-when-claiming-carbon-price-relief-on-carbon-border-adjustment-mechanism-cbam-goods",
+      "published_date": "2026-12-22",
+      "translated_at": "2026-12-22T15:17:47Z",
+      "title_original": "Currency exchange rates when claiming Carbon Price Relief on Carbon Border Adjustment Mechanism (CBAM) goods",
+      "title_zh": "英国碳边境调节机制（CBAM）商品申请碳价减免适用的汇率"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU3NQT0xLeG9XWm1NVlBMbXA4YnJJU1dZWXNHelRhaWtvSHM2OHQxWXhGenVZSE5Rb0d1aExHdHRzV0ZOX2RLaXgwMDZERGx6b3liWGJURUJaLUtRLWhOal9uamxvQ2xuTmFnTGN4SV9vSjZRNGdyZ0NVZzJndHRoSkpiN1dHQU11cUFuVWJlVnVOTFFBa1paYlFSZ1JDOTA?oc=5",
+      "published_date": "2026-12-22",
+      "translated_at": "2026-12-22T15:17:47Z",
+      "title_original": "China fuels steel industry's green shift with hydrogen",
+      "title_zh": "中国以氢能推动钢铁业绿色转型"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjeTlQVHRoZ1hJTk40aXFvMzg4RU9pZ04tb2JoMllRdXRqc0RfWVliUWZZWnJtTTZWd284aHlRZkNBYlpaU2hlYTdtRVZtZkdvV0I4amVqa0lJbmtLekdmQnNZemdEZl9OVFp0aEFQQjFWZGxEMUlscklJV2tGZDg?oc=5",
+      "published_date": "2026-12-22",
+      "translated_at": "2026-12-22T15:17:47Z",
+      "title_original": "HMRC reminds importers to prepare for UK CBAM",
+      "title_zh": "英国税务海关总署提醒进口商做好英国CBAM实施准备"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbDRwNXhfaE1idXJVemlHMVBDWjNtbkxSYmViNFd2OG0xd3lhTW05S01LQ2E4QWl6UDM1Y01pUDZ2bjdIVlAwU0xUOHVfMkhneWZOTlVaQlhhbEUzS3BIakRaeG5nUEhOQ0x0b0szSFBrRFBXYU91anl1QVFvbTNWdE9sTGFxdU9zSjVjOExiNHV3T1V4OFN2QmpnNUVWOUJRY0ZMcVdNbGozYnNPSDJDRno5STVBOEhtamVBQkFn?oc=5",
+      "published_date": "2026-12-16",
+      "translated_at": "2026-12-22T15:17:47Z",
+      "title_original": "COMMENTARY: China's steel output to hit 8-year low, but it could be worse",
+      "title_zh": "路透评论：中国钢产量或降至八年低点，降幅仍较有限"
+    }
+  ],
+  "editorial": [
+    {
+      "url": "https://gov.uk/government/publications/currency-exchange-rates-when-claiming-carbon-price-relief-on-carbon-border-adjustment-mechanism-cbam-goods",
+      "published_date": "2026-12-22",
+      "title_zh": "英国明确2027年一季度进口商品按上季度汇率申报CBAM碳价减免",
+      "title_en": "UK confirms prior-quarter exchange rates for CBAM relief",
+      "summary_zh": "英国税务海关总署12月22日将汇率表标注为2026年第四季度，明确用于2027年1月至3月进口商品。较12月15日版本，人民币汇率仍为1英镑兑8.9144元。列出汇率不代表自动获得减免。",
+      "summary_en": "HMRC relabelled the table as Q4 2026 for Q1 2027 imports. The rate remains CNY 8.9144 per GBP. Eligibility is separate.",
+      "impact_zh": "输英钢材按进口日期选择上一自然季度汇率，符合条件的人民币减免额除以8.9144折英镑。更新表格季度标签，已按该值测算的一季度订单无需调价。",
+      "impact_en": "Select the preceding quarter by import date. Divide eligible yuan relief by 8.9144 for Q1 imports. No repricing is needed if already applied.",
+      "evidence_url": "https://www.gov.uk/government/publications/currency-exchange-rates-when-claiming-carbon-price-relief-on-carbon-border-adjustment-mechanism-cbam-goods/quarter-1-1-january-to-31-march-2027-carbon-price-relief-currency-exchange-rates",
+      "coverage": "对照HMRC更新日志、汇率表第71至75行及人民币行与上一版主条。",
+      "category": "碳与环保",
+      "reviewed_at": "2026-12-22T15:17:47Z",
+      "status": "官方更新已核",
+      "importance": "中"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tbVBmTFpvQ0U3UWZPWWRtQ3NxM2JZWExCelRzU0p2TFZNQkVHMk5jQkhQeXYzM1otM0FfQ0VVZDBLdnAwZmh3YTRtcW1nWXJjOVhEakh3X2JqdlBWWWg0dmdCWkg?oc=5",
+      "published_date": "2026-12-22",
+      "title_zh": "欧盟上调摩尔多瓦螺纹钢和盘条配额，两类每季度合计增加约3982吨",
+      "title_en": "EU raises Moldovan rebar and wire rod quotas by about 3,982 tonnes per quarter",
+      "summary_zh": "2027年1月1日起，摩尔多瓦13类螺纹钢（09.9887）每季度从9,929.78吨增至11,139.80吨，16类盘条（09.9906）从23,959.81吨增至26,732.01吨。按两版附件相减，合计增3,982.22吨，增量来自自贸部分。超配税率仍为50%。",
+      "summary_en": "From January 2027 Moldova’s quarterly rebar allocation rises to 11,139.80 t and wire rod to 26,732.01 t. The combined increase is 3,982.22 t. The out-of-quota duty remains 50%.",
+      "impact_zh": "对欧长材报价时核对摩尔多瓦同规格到岸价和实时余额。其国别增量不能用于中国原产货物，板卷订单无需因此改港。",
+      "impact_en": "Benchmark competing long products against live balances. Chinese origin cannot draw on Moldova’s allocation.",
+      "evidence_url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2819/oj/eng",
+      "coverage": "欧委会 https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852 确认日期。公报直链出现验证页，按 https://regelex.com/legislation/32026R2819 与 https://regelex.com/legislation/32026R1457 附件一转载计算。日本和越南另有主条。",
+      "category": "配额与关税",
+      "reviewed_at": "2026-12-22T15:17:47Z",
+      "status": "附件转载对照测算",
+      "importance": "中"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KbmFXZ2pyYWQ0dTVHT3hKTUF0S2JUb0NyMWI2RDJJeEs1aWVSRVREcnlnUXI3ZUs5V2xXZXFYbGx6cU9FbDVkakxwSW94WGJLQ2d2ZktDMzhvNWs?oc=5",
+      "published_date": "2026-12-22",
+      "title_zh": "韩国市场进口热轧板报价较本土产品低7万韩元每吨",
+      "title_en": "Imported hot-rolled steel trades KRW 70,000 below Korean material",
+      "summary_zh": "《亚洲日报》12月22日报道，上周韩国国产热轧板流通价每吨92万韩元，进口货85万韩元。报道认为低价竞争可能抵消原料成本下降带来的利润改善，未单列中国货成交价。",
+      "summary_en": "Asian Daily reported KRW 920,000/t for domestic and 850,000/t for imported hot-rolled steel. Competition could offset lower input costs.",
+      "impact_zh": "向韩国客户询价时先统一规格、交货地及含税口径，另核生产商适用措施。不可直接把流通价差当作中国钢厂降价空间。",
+      "impact_en": "Align grades, delivery and duties before using this spread in export negotiations.",
+      "evidence_url": "https://www.ajudaily.com/view/20261222073526630",
+      "coverage": "核读亚洲日报正文，价格和盈利预期均为媒体口径。",
+      "category": "市场与产能",
+      "reviewed_at": "2026-12-22T15:17:47Z",
+      "status": "媒体原文核对",
+      "importance": "中"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbDRwNXhfaE1idXJVemlHMVBDWjNtbkxSYmViNFd2OG0xd3lhTW05S01LQ2E4QWl6UDM1Y01pUDZ2bjdIVlAwU0xUOHVfMkhneWZOTlVaQlhhbEUzS3BIakRaeG5nUEhOQ0x0b0szSFBrRFBXYU91anl1QVFvbTNWdE9sTGFxdU9zSjVjOExiNHV3T1V4OFN2QmpnNUVWOUJRY0ZMcVdNbGozYnNPSDJDRno5STVBOEhtamVBQkFn?oc=5",
+      "published_date": "2026-12-16",
+      "title_zh": "前11月中国粗钢产量下降3.1%，路透评论预计全年约9.34亿吨",
+      "title_en": "Reuters commentary projects 934 Mt of Chinese crude steel in 2026",
+      "summary_zh": "国家统计局公布11月粗钢产量6788万吨，同比降2.9%，前11月累计86401万吨。路透评论按12月约7000万吨估算全年产量，若实现将为2018年以来最低。",
+      "summary_en": "Official January–November production was 864.01 Mt, down 3.1%. Reuters assumes about 70 Mt for December in its annual estimate.",
+      "impact_zh": "热卷出口报价前核对钢厂检修及可售资源，全年减产预测不足以证明出口供应收紧。",
+      "impact_en": "Check mill outages and available export lots before raising offers.",
+      "evidence_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html",
+      "coverage": "核对统计局产量表及评论原文 https://www.reuters.com/commentary/reuters-open-interest/chinas-steel-output-hit-8-year-low-it-could-be-worse-2026-12-16/",
+      "category": "市场与产能",
+      "reviewed_at": "2026-12-22T15:17:47Z",
+      "status": "统计与评论分列",
+      "importance": "中"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU3NQT0xLeG9XWm1NVlBMbXA4YnJJU1dZWXNHelRhaWtvSHM2OHQxWXhGenVZSE5Rb0d1aExHdHRzV0ZOX2RLaXgwMDZERGx6b3liWGJURUJaLUtRLWhOal9uamxvQ2xuTmFnTGN4SV9vSjZRNGdyZ0NVZzJndHRoSkpiN1dHQU11cUFuVWJlVnVOTFFBa1paYlFSZ1JDOTA?oc=5",
+      "published_date": "2026-12-22",
+      "title_zh": "鞍钢鲅鱼圈氢冶金万吨级中试线采用风电制氢",
+      "title_en": "Ansteel pilots wind-powered hydrogen ironmaking at Bayuquan",
+      "summary_zh": "中科院大连化物所于2025年公布该中试线已全流程贯通。新华社本次报道介绍流化床还原工艺，称直接还原铁金属化率达到94%以上。",
+      "summary_en": "DICP reported integrated pilot operation in 2025. Xinhua reports at least 94% metallisation for the direct reduced iron.",
+      "impact_zh": "低碳汽车板询价需另索量产供货计划及产品排放核查报告，不能将中试金属化率用作减排比例。",
+      "impact_en": "Request commercial volumes and verified emissions before quoting low-carbon automotive sheet.",
+      "evidence_url": "https://dicp.cas.cn/xwdt/kyjz/202509/t20250901_7950656.html",
+      "coverage": "核对研发机构公告与新华社原稿 https://english.news.cn/20261222/e074b9cc0f704b78abab04e6d072ed5c/c.html 。未核实商业供货量。",
+      "category": "市场与产能",
+      "reviewed_at": "2026-12-22T15:17:47Z",
+      "status": "中试资料核对",
+      "importance": "中"
+    }
+  ],
+  "triage": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjeTlQVHRoZ1hJTk40aXFvMzg4RU9pZ04tb2JoMllRdXRqc0RfWVliUWZZWnJtTTZWd284aHlRZkNBYlpaU2hlYTdtRVZtZkdvV0I4amVqa0lJbmtLekdmQnNZemdEZl9OVFp0aEFQQjFWZGxEMUlscklJV2tGZDg?oc=5",
+      "published_date": "2026-12-22",
+      "attempted_at": "2026-12-22T15:17:47Z",
+      "decision": "duplicate",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOSDZMbUpnQXBrWTg0SG1fRTNkeXlTOTBpVnVBdUlXT2NaS3BMR0lCWmRoX2tZalN2RzhaQlBGMXVFckNSeHhfbjlPN3FpbC1NR1MxVVNpT0xYWlNzbng0MWlKVm4xcVBkZnVMTnVxQnoxSmVUN1Rka1AycTZGTmxhYkdmaTJaR1pHYVA0d0FEWGNobmU0dlctZE9Qd1VQTkJCTFZCeTBHV3hQYjlyTHBXMEJkc0Y0YU44REFwdm9CQVBNR0Vla0x1VGRPb0NtTFhXVThtaDJLVDBwaW5oQkk4NnQ1SU1jXzJoaF9qd0pOTFh5V0pqZ0JWdUhpZDNJUFQ3dEI5NDdiaXNKaUJ5OE5RZnR5M3RyMVRoSWw3c0JKSEpNQVl0dkt5a2FZT1hUeFliaTB0S3Rua1VNVXpCaHo1czY3Ulk?oc=5",
+      "evidence_url": "https://hm-revenue-customs-hmrc.mynewsdesk.com/pressreleases/less-than-two-weeks-to-go-hmrc-reminds-businesses-to-prepare-for-uk-cbam-3490939",
+      "reason_zh": "同一英国税务海关总署进口准备提醒，已收录留档义务。",
+      "coverage": "比对Agg-Net报道和既有官方主条。"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9OZnJCcGduczlIbzA5Sy16UFY4UWdlUWdKU0FiNXlaaGJaemctSWljQXpKb0dTYl84bW93OGFwSW9FcGFwRVJlT1htOFo2Yk5WU1VISDVaQmRpVlAzS1BVV293?oc=5",
+      "published_date": "2026-12-08",
+      "attempted_at": "2026-12-22T15:17:47Z",
+      "decision": "blocked",
+      "reason_zh": "未取得原稿，无法确认近90美元所指合约、品位及报价日期。",
+      "coverage": "复查原始聚合链接、原题和来源域名，未定位同一篇正文。",
+      "retry_policy": "scheduled",
+      "retry_after": "2026-12-29T15:17:47Z",
+      "evidence_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9OZnJCcGduczlIbzA5Sy16UFY4UWdlUWdKU0FiNXlaaGJaemctSWljQXpKb0dTYl84bW93OGFwSW9FcGFwRVJlT1htOFo2Yk5WU1VISDVaQmRpVlAzS1BVV293?oc=5"
+    }
+  ]
+}
