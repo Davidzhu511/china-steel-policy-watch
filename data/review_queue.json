@@ -1,175 +1,10 @@
 {
   "schema_version": 2,
   "generated_at": "2026-12-22T14:39:33Z",
-  "pending_count": 33,
-  "actionable_count": 6,
+  "pending_count": 27,
+  "actionable_count": 0,
   "blocked_count": 27,
-  "items": [
-    {
-      "id": "851da486360e11fb6530",
-      "url": "https://gov.uk/government/publications/currency-exchange-rates-when-claiming-carbon-price-relief-on-carbon-border-adjustment-mechanism-cbam-goods",
-      "published_at": "2026-12-22T00:00:00Z",
-      "title_original": "Currency exchange rates when claiming Carbon Price Relief on Carbon Border Adjustment Mechanism (CBAM) goods",
-      "first_seen": "2026-12-15T10:21:05Z",
-      "last_seen": "2026-12-22T14:39:33Z",
-      "source": {
-        "id": "govuk",
-        "name": "GOV.UK / 英国政府",
-        "kind": "official-notice",
-        "official": true
-      },
-      "category": "碳与环保",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-22",
-      "source_excerpt": "Find out about exchange rates for CBAM goods and how they apply to your imports. Carbon Price Relief must be claimed on CBAM goods in sterling (GBP). Where any Carbon Price Relief being claimed is based on an amount calculated in any other currency, you must use the relevant Carbon Price Relief exchange rate to convert that amount into sterling. You must use the exchange rate for the calendar quarter prior to the date of import. For example, if your good was imported into the UK on 1 June 2030, you must use the exchange rate published for the period January to March 2030. Read about convertin…",
-      "needs_translation": true,
-      "title_zh": "Currency exchange rates when claiming Carbon Price Relief on Carbon Border Adjustment Mechanism (CBAM) goods",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "925a8ef8f898f906",
-      "related_reviews": [
-        {
-          "url": "https://gov.uk/government/publications/currency-exchange-rates-when-claiming-carbon-price-relief-on-carbon-border-adjustment-mechanism-cbam-goods",
-          "published_at": "2026-12-15T00:00:00Z",
-          "title_zh": "英国公布2027年首季CBAM碳价抵扣汇率，1英镑兑8.9144元人民币",
-          "evidence_url": "https://www.gov.uk/government/publications/currency-exchange-rates-when-claiming-carbon-price-relief-on-carbon-border-adjustment-mechanism-cbam-goods/quarter-1-1-january-to-31-march-2027-carbon-price-relief-currency-exchange-rates"
-        },
-        {
-          "url": "https://gov.uk/government/collections/claiming-carbon-price-relief-for-carbon-border-adjustment-mechanism-cbam",
-          "published_at": "2026-12-15T00:00:00Z",
-          "title_zh": "英国CBAM明确生产和进口环节两条碳价抵扣路径，1月1日起原则上适用",
-          "evidence_url": "https://www.legislation.gov.uk/uksi/2026/1330/made"
-        }
-      ]
-    },
-    {
-      "id": "6158d5e13b740b8b9072",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU3NQT0xLeG9XWm1NVlBMbXA4YnJJU1dZWXNHelRhaWtvSHM2OHQxWXhGenVZSE5Rb0d1aExHdHRzV0ZOX2RLaXgwMDZERGx6b3liWGJURUJaLUtRLWhOal9uamxvQ2xuTmFnTGN4SV9vSjZRNGdyZ0NVZzJndHRoSkpiN1dHQU11cUFuVWJlVnVOTFFBa1paYlFSZ1JDOTA?oc=5",
-      "published_at": "2026-12-22T14:17:00Z",
-      "title_original": "China fuels steel industry's green shift with hydrogen",
-      "first_seen": "2026-12-22T14:39:33Z",
-      "last_seen": "2026-12-22T14:39:33Z",
-      "source": {
-        "id": "rss",
-        "name": "Big News Network.com",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-22",
-      "source_excerpt": "China fuels steel industry's green shift with hydrogen Big News Network.com",
-      "needs_translation": true,
-      "title_zh": "China fuels steel industry's green shift with hydrogen",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "d83e714d158635d8",
-      "related_reviews": []
-    },
-    {
-      "id": "0cf17c0c96d0995d83af",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjeTlQVHRoZ1hJTk40aXFvMzg4RU9pZ04tb2JoMllRdXRqc0RfWVliUWZZWnJtTTZWd284aHlRZkNBYlpaU2hlYTdtRVZtZkdvV0I4amVqa0lJbmtLekdmQnNZemdEZl9OVFp0aEFQQjFWZGxEMUlscklJV2tGZDg?oc=5",
-      "published_at": "2026-12-22T08:34:29Z",
-      "title_original": "HMRC reminds importers to prepare for UK CBAM",
-      "first_seen": "2026-12-22T14:39:33Z",
-      "last_seen": "2026-12-22T14:39:33Z",
-      "source": {
-        "id": "rss",
-        "name": "Agg-Net",
-        "kind": "news",
-        "official": false
-      },
-      "category": "碳与环保",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-22",
-      "source_excerpt": "HMRC reminds importers to prepare for UK CBAM Agg-Net",
-      "needs_translation": true,
-      "title_zh": "HMRC reminds importers to prepare for UK CBAM",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "a6d1fc276beb3636",
-      "related_reviews": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOSDZMbUpnQXBrWTg0SG1fRTNkeXlTOTBpVnVBdUlXT2NaS3BMR0lCWmRoX2tZalN2RzhaQlBGMXVFckNSeHhfbjlPN3FpbC1NR1MxVVNpT0xYWlNzbng0MWlKVm4xcVBkZnVMTnVxQnoxSmVUN1Rka1AycTZGTmxhYkdmaTJaR1pHYVA0d0FEWGNobmU0dlctZE9Qd1VQTkJCTFZCeTBHV3hQYjlyTHBXMEJkc0Y0YU44REFwdm9CQVBNR0Vla0x1VGRPb0NtTFhXVThtaDJLVDBwaW5oQkk4NnQ1SU1jXzJoaF9qd0pOTFh5V0pqZ0JWdUhpZDNJUFQ3dEI5NDdiaXNKaUJ5OE5RZnR5M3RyMVRoSWw3c0JKSEpNQVl0dkt5a2FZT1hUeFliaTB0S3Rua1VNVXpCaHo1czY3Ulk?oc=5",
-          "published_at": "2026-12-21T10:36:07Z",
-          "title_zh": "英国税务海关总署提醒：明年1月起进口CBAM覆盖商品须留存六年记录",
-          "evidence_url": "https://hm-revenue-customs-hmrc.mynewsdesk.com/pressreleases/less-than-two-weeks-to-go-hmrc-reminds-businesses-to-prepare-for-uk-cbam-3490939"
-        }
-      ]
-    },
-    {
-      "id": "ba754560c92f8a7a8cf9",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KbmFXZ2pyYWQ0dTVHT3hKTUF0S2JUb0NyMWI2RDJJeEs1aWVSRVREcnlnUXI3ZUs5V2xXZXFYbGx6cU9FbDVkakxwSW94WGJLQ2d2ZktDMzhvNWs?oc=5",
-      "published_at": "2026-12-22T08:02:00Z",
-      "title_original": "中国钢材出口维持高位 韩国钢铁业明年盈利复苏承压",
-      "first_seen": "2026-12-22T14:39:33Z",
-      "last_seen": "2026-12-22T14:39:33Z",
-      "source": {
-        "id": "rss",
-        "name": "亚洲日报",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-22",
-      "source_excerpt": "中国钢材出口维持高位 韩国钢铁业明年盈利复苏承压 亚洲日报",
-      "needs_translation": false,
-      "title_zh": "中国钢材出口维持高位 韩国钢铁业明年盈利复苏承压",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "f218ec592e951524",
-      "related_reviews": []
-    },
-    {
-      "id": "0c282a5a9366bc103e8e",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tbVBmTFpvQ0U3UWZPWWRtQ3NxM2JZWExCelRzU0p2TFZNQkVHMk5jQkhQeXYzM1otM0FfQ0VVZDBLdnAwZmh3YTRtcW1nWXJjOVhEakh3X2JqdlBWWWg0dmdCWkg?oc=5",
-      "published_at": "2026-12-22T01:25:07Z",
-      "title_original": "欧盟委员会更新钢铁关税配额分配 日本越南摩尔多瓦获增额",
-      "first_seen": "2026-12-22T14:39:33Z",
-      "last_seen": "2026-12-22T14:39:33Z",
-      "source": {
-        "id": "rss",
-        "name": "中国煤炭资源网",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-22",
-      "source_excerpt": "欧盟委员会更新钢铁关税配额分配 日本越南摩尔多瓦获增额 中国煤炭资源网",
-      "needs_translation": false,
-      "title_zh": "欧盟委员会更新钢铁关税配额分配 日本越南摩尔多瓦获增额",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "985862d9180d15a9",
-      "related_reviews": []
-    },
-    {
-      "id": "9685d62d742fa09e2223",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbDRwNXhfaE1idXJVemlHMVBDWjNtbkxSYmViNFd2OG0xd3lhTW05S01LQ2E4QWl6UDM1Y01pUDZ2bjdIVlAwU0xUOHVfMkhneWZOTlVaQlhhbEUzS3BIakRaeG5nUEhOQ0x0b0szSFBrRFBXYU91anl1QVFvbTNWdE9sTGFxdU9zSjVjOExiNHV3T1V4OFN2QmpnNUVWOUJRY0ZMcVdNbGozYnNPSDJDRno5STVBOEhtamVBQkFn?oc=5",
-      "published_at": "2026-12-16T06:43:12Z",
-      "title_original": "COMMENTARY: China's steel output to hit 8-year low, but it could be worse",
-      "first_seen": "2026-12-22T14:39:33Z",
-      "last_seen": "2026-12-22T14:39:33Z",
-      "source": {
-        "id": "rss",
-        "name": "Reuters",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-16",
-      "source_excerpt": "COMMENTARY: China's steel output to hit 8-year low, but it could be worse Reuters",
-      "needs_translation": true,
-      "title_zh": "COMMENTARY: China's steel output to hit 8-year low, but it could be worse",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "00c3591abcddd0ad",
-      "related_reviews": []
-    }
-  ],
+  "items": [],
   "blocked_items": [
     {
       "id": "bfcb179019274a944b58",
@@ -448,17 +283,17 @@
       "importance": "中",
       "translation_state": "pending",
       "review_disposition": "blocked",
-      "review_note_zh": "未取得可归属队列报道的全文。90美元的品位、交付地、合约、计价日期和现货或期货口径待核。",
-      "review_evidence_url": "https://cwibc.co.id/",
-      "review_coverage": "尝试打开队列Google RSS原始链接、CWIBC官网，并按英语原题和印尼语关键词搜索。检得11月其他近90美元行情，无法确认与12月8日队列版本同源。仅翻译原标题，保留待核。",
+      "review_note_zh": "未取得原稿，无法确认近90美元所指合约、品位及报价日期。",
+      "review_evidence_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9OZnJCcGduczlIbzA5Sy16UFY4UWdlUWdKU0FiNXlaaGJaemctSWljQXpKb0dTYl84bW93OGFwSW9FcGFwRVJlT1htOFo2Yk5WU1VISDVaQmRpVlAzS1BVV293?oc=5",
+      "review_coverage": "复查原始聚合链接、原题和来源域名，未定位同一篇正文。",
       "published_date": "2026-12-08",
       "source_excerpt": "Iron Ore Falls Near US$90 as Chinese Steel Demand Weakens cwibc.co.id",
       "needs_translation": false,
       "title_zh": "中国钢材需求走弱，铁矿石价格跌近90美元",
-      "review_attempted_at": "2026-12-15T08:09:48Z",
+      "review_attempted_at": "2026-12-22T15:17:47Z",
       "evidence_fingerprint": "7ba5581c1b88cbaa",
       "related_reviews": [],
-      "retry_after": "2026-12-22T08:09:48.000Z",
+      "retry_after": "2026-12-29T15:17:47Z",
       "retry_policy": "scheduled"
     },
     {
@@ -1008,39 +843,8 @@
       "retry_policy": "manual"
     }
   ],
-  "retry_items": [
-    {
-      "id": "ab718c76037858cf3fb1",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9OZnJCcGduczlIbzA5Sy16UFY4UWdlUWdKU0FiNXlaaGJaemctSWljQXpKb0dTYl84bW93OGFwSW9FcGFwRVJlT1htOFo2Yk5WU1VISDVaQmRpVlAzS1BVV293?oc=5",
-      "published_at": "2026-12-08T08:35:39Z",
-      "title_original": "Iron Ore Falls Near US$90 as Chinese Steel Demand Weakens",
-      "first_seen": "2026-12-15T02:49:50Z",
-      "last_seen": "2026-12-15T02:49:50Z",
-      "source": {
-        "id": "rss",
-        "name": "cwibc.co.id",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "review_disposition": "blocked",
-      "review_note_zh": "未取得可归属队列报道的全文。90美元的品位、交付地、合约、计价日期和现货或期货口径待核。",
-      "review_evidence_url": "https://cwibc.co.id/",
-      "review_coverage": "尝试打开队列Google RSS原始链接、CWIBC官网，并按英语原题和印尼语关键词搜索。检得11月其他近90美元行情，无法确认与12月8日队列版本同源。仅翻译原标题，保留待核。",
-      "published_date": "2026-12-08",
-      "source_excerpt": "Iron Ore Falls Near US$90 as Chinese Steel Demand Weakens cwibc.co.id",
-      "needs_translation": false,
-      "title_zh": "中国钢材需求走弱，铁矿石价格跌近90美元",
-      "review_attempted_at": "2026-12-15T08:09:48Z",
-      "evidence_fingerprint": "7ba5581c1b88cbaa",
-      "related_reviews": [],
-      "retry_after": "2026-12-22T08:09:48.000Z",
-      "retry_policy": "scheduled"
-    }
-  ],
-  "retry_due_count": 1,
+  "retry_items": [],
+  "retry_due_count": 0,
   "next_retry_at": "2026-12-22T15:23:37Z",
-  "work_fingerprint": "c9ab9ff4cf7047046bfd"
+  "work_fingerprint": "4f53cda18c2baa0c0354"
 }
