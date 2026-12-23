@@ -1,37 +1,33 @@
 {
-  "generated_at": "2026-12-23T19:21:07Z",
+  "generated_at": "2026-12-23T23:33:11Z",
   "run_ok": true,
   "model": "gpt-4.1-mini",
   "translation_available": false,
   "analysis_status": "unconfigured",
-  "active_items": 643,
+  "active_items": 645,
   "archived_items": 345,
   "verified_items": 618,
-  "pending_analysis": 25,
-  "pending_translation": 0,
+  "pending_analysis": 27,
+  "pending_translation": 1,
   "blocked_items": 25,
-  "actionable_count": 0,
+  "actionable_count": 2,
   "blocked_count": 25,
   "retry_due_count": 0,
   "next_retry_at": "2026-12-24T20:30:00Z",
-  "pending_machine_translation": 0,
-  "chinese_title_coverage": 100.0,
-  "oldest_actionable_hours": 0,
+  "pending_machine_translation": 1,
+  "chinese_title_coverage": 99.8,
+  "oldest_actionable_hours": 24.0,
   "offline_translation": {
-    "status": "unavailable",
+    "status": "queued",
     "translated": 0,
-    "warnings": [
-      "离线翻译加载失败：OSError"
-    ],
-    "attempted_at": "2026-12-23T19:22:28Z",
-    "retry_after": "2026-12-24T01:22:28.876510+00:00"
+    "warnings": []
   },
   "machine_translated_items": 6,
-  "collected_items": 132,
-  "processed_items": 10,
+  "collected_items": 136,
+  "processed_items": 2,
   "deferred_items": 0,
-  "new_items": 10,
-  "total_items": 988,
+  "new_items": 1,
+  "total_items": 990,
   "source_success": 6,
   "source_total": 6,
   "sources": [
@@ -41,10 +37,10 @@
       "ok": true,
       "count": 17,
       "error": "",
-      "duration_ms": 7832,
+      "duration_ms": 7488,
       "warnings": [],
-      "last_success_at": "2026-12-23T19:21:07Z",
-      "last_observed_at": "2026-12-23T19:21:07Z",
+      "last_success_at": "2026-12-23T23:33:11Z",
+      "last_observed_at": "2026-12-23T23:33:11Z",
       "consecutive_failures": 0
     },
     {
@@ -53,10 +49,10 @@
       "ok": true,
       "count": 18,
       "error": "",
-      "duration_ms": 14136,
+      "duration_ms": 14850,
       "warnings": [],
-      "last_success_at": "2026-12-23T19:21:07Z",
-      "last_observed_at": "2026-12-23T19:21:07Z",
+      "last_success_at": "2026-12-23T23:33:11Z",
+      "last_observed_at": "2026-12-23T23:33:11Z",
       "consecutive_failures": 0
     },
     {
@@ -65,10 +61,10 @@
       "ok": true,
       "count": 3,
       "error": "",
-      "duration_ms": 542,
+      "duration_ms": 318,
       "warnings": [],
-      "last_success_at": "2026-12-23T19:21:07Z",
-      "last_observed_at": "2026-12-23T19:21:07Z",
+      "last_success_at": "2026-12-23T23:33:11Z",
+      "last_observed_at": "2026-12-23T23:33:11Z",
       "consecutive_failures": 0
     },
     {
@@ -77,10 +73,10 @@
       "ok": true,
       "count": 35,
       "error": "",
-      "duration_ms": 549,
+      "duration_ms": 516,
       "warnings": [],
-      "last_success_at": "2026-12-23T19:21:07Z",
-      "last_observed_at": "2026-12-23T19:21:07Z",
+      "last_success_at": "2026-12-23T23:33:11Z",
+      "last_observed_at": "2026-12-23T23:33:11Z",
       "consecutive_failures": 0
     },
     {
@@ -89,30 +85,26 @@
       "ok": true,
       "count": 22,
       "error": "",
-      "duration_ms": 6574,
+      "duration_ms": 3574,
       "warnings": [],
-      "last_success_at": "2026-12-23T19:21:07Z",
-      "last_observed_at": "2026-12-23T19:21:07Z",
+      "last_success_at": "2026-12-23T23:33:11Z",
+      "last_observed_at": "2026-12-23T23:33:11Z",
       "consecutive_failures": 0
     },
     {
       "id": "rss",
       "name": "RSS / Google News 新闻发现",
       "ok": true,
-      "count": 40,
+      "count": 44,
       "error": "",
-      "duration_ms": 2738,
-      "warnings": [
-        "https://news.google.com/rss/search?q=%28Shougang%20OR%20Baowu%20OR%20Baosteel%20OR%20Ansteel%20OR%20HBIS%20OR%20Tsingshan%29%20steel%20when%3A7d&hl=en-GB&gl=GB&ceid=GB%3Aen: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28Shougang%20OR%20Baowu%20OR%20Baoste"
-      ],
-      "last_success_at": "2026-12-23T19:21:07Z",
-      "last_observed_at": "2026-12-23T19:21:07Z",
+      "duration_ms": 2117,
+      "warnings": [],
+      "last_success_at": "2026-12-23T23:33:11Z",
+      "last_observed_at": "2026-12-23T23:33:11Z",
       "consecutive_failures": 0
     }
   ],
   "warnings": [
-    "https://news.google.com/rss/search?q=%28Shougang%20OR%20Baowu%20OR%20Baosteel%20OR%20Ansteel%20OR%20HBIS%20OR%20Tsingshan%29%20steel%20when%3A7d&hl=en-GB&gl=GB&ceid=GB%3Aen: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28Shougang%20OR%20Baowu%20OR%20Baoste"
-  ],
-  "translation_updated_at": "2026-12-23T19:22:28Z",
-  "editorial_updated_at": "2026-12-23T20:31:39Z"
+    "官方版本检查 上海国际能源交易中心 · LME上海热轧卷板合约: ValueError: Refusing a non-public URL"
+  ]
 }
