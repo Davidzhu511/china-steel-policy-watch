@@ -1,59 +1,10 @@
 {
   "schema_version": 2,
   "generated_at": "2026-12-23T14:25:09Z",
-  "pending_count": 26,
-  "actionable_count": 2,
+  "pending_count": 24,
+  "actionable_count": 0,
   "blocked_count": 24,
-  "items": [
-    {
-      "id": "2a6d655b74c9bf7e0d23",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqcHk0aTdCb3lldTU0bDgxRks2R2JGZzdVeGE4WG8zeEJXYkQ2VWdXQlZYZHZmbXcxR0hXOG5RRTQ5OEZZMm9OVzcyYkJtcU5D?oc=5",
-      "published_at": "2026-12-23T03:22:22Z",
-      "title_original": "关税又要涨？川普威胁加拿大汽车钢铁税到50%",
-      "first_seen": "2026-12-23T14:25:09Z",
-      "last_seen": "2026-12-23T14:25:09Z",
-      "source": {
-        "id": "rss",
-        "name": "VanPeople",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-23",
-      "source_excerpt": "关税又要涨？川普威胁加拿大汽车钢铁税到50% VanPeople",
-      "needs_translation": false,
-      "title_zh": "关税又要涨？川普威胁加拿大汽车钢铁税到50%",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "b15562ed4d2edc0f",
-      "related_reviews": []
-    },
-    {
-      "id": "0f20e4681dd5edec7085",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR08zZjFvQXNfdHVfbzlwdTR3S1llUEltam9NSVJpWDRCSHFlR3N0bEUtLVNjN0p1eWNyUnd3MzROY2FiTTNMSk53SWx0WWxnMWFIdnV2MVNLWTZDMWNQN1lTUW8xVFNLVm9ZX1E2ZjUySzhLNUVIbnh4eGViaFRWWS1YZTJTc1YyZTlYejNkT3ZKMkpwZ2NnRF8zMDhNeTUxX1pCekZLSFA4RnFvd3c?oc=5",
-      "published_at": "2026-12-22T21:09:37Z",
-      "title_original": "Ansteel's high-end product sales up 9.3 percentage points by November 2026",
-      "first_seen": "2026-12-23T14:25:09Z",
-      "last_seen": "2026-12-23T14:25:09Z",
-      "source": {
-        "id": "rss",
-        "name": "https://megaproject.com/",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-22",
-      "source_excerpt": "Ansteel's high-end product sales up 9.3 percentage points by November 2026 https://megaproject.com/",
-      "needs_translation": true,
-      "title_zh": "Ansteel's high-end product sales up 9.3 percentage points by November 2026",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "45aa158be52bb11a",
-      "related_reviews": []
-    }
-  ],
+  "items": [],
   "blocked_items": [
     {
       "id": "bfcb179019274a944b58",
@@ -805,5 +756,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-12-24T20:30:00Z",
-  "work_fingerprint": "4ac90c1462998a7fa48d"
+  "work_fingerprint": "4f53cda18c2baa0c0354"
 }

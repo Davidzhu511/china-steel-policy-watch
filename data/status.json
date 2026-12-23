@@ -6,17 +6,17 @@
   "analysis_status": "unconfigured",
   "active_items": 635,
   "archived_items": 343,
-  "verified_items": 609,
-  "pending_analysis": 26,
-  "pending_translation": 1,
+  "verified_items": 611,
+  "pending_analysis": 24,
+  "pending_translation": 0,
   "blocked_items": 24,
-  "actionable_count": 2,
+  "actionable_count": 0,
   "blocked_count": 24,
   "retry_due_count": 0,
   "next_retry_at": "2026-12-24T20:30:00Z",
-  "pending_machine_translation": 1,
-  "chinese_title_coverage": 99.8,
-  "oldest_actionable_hours": 0.0,
+  "pending_machine_translation": 0,
+  "chinese_title_coverage": 100.0,
+  "oldest_actionable_hours": 0,
   "offline_translation": {
     "status": "unavailable",
     "translated": 0,
@@ -117,5 +117,6 @@
     "https://news.google.com/rss/search?q=%22China%20steel%22%20%28tariff%20OR%20antidumping%20OR%20safeguard%20OR%20quota%29%20when%3A7d&hl=en-GB&gl=GB&ceid=GB%3Aen: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22China%20steel%22%20%28tariff%20OR%2",
     "https://news.google.com/rss/search?q=steel%20%28antidumping%20OR%20%22anti-dumping%22%20OR%20countervailing%20OR%20safeguard%20OR%20tariff%20OR%20quota%20OR%20circumvention%29%20when%3A7d&hl=en-GB&gl=GB&ceid=GB%3Aen: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=steel%20%28antidumping%20OR%20%22anti-"
   ],
-  "translation_updated_at": "2026-12-23T14:26:52Z"
+  "translation_updated_at": "2026-12-23T14:26:52Z",
+  "editorial_updated_at": "2026-12-23T15:20:44Z"
 }
