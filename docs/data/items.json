@@ -11990,6 +11990,12 @@
       "evidence_url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2819/oj",
       "review_method": "source_checked",
       "reviewed_at": "2026-12-21T20:37:07Z",
+      "related_sources": [
+        {
+          "name": "EUROMETAL",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45dXJaeGZwOTZzY0RCaWE2MUZjVHY4bUdpMjN3OFZmSnJSWG84S3dySUpUOHRPZkZULUhTSzRkWG95SkN2NVZnbV9UMkVTTllPOF8zdEFKRmJuaURVN2RzU2ZSU3hPV01nTXlaeWhNYkQ3NGI5Rm52YUQ5SGxxdw?oc=5"
+        }
+      ],
       "source_translation": {
         "title_zh": "欧委会2026年12月17日第2026/2819号实施条例，根据应对全球产能过剩对欧盟钢铁市场贸易冲击并修订第2020/2170号条例的第2026/1384号条例分配关税配额，修订第2026/1930号实施条例并废止第2026/1457号实施条例",
         "translated_at": "2026-12-18T15:15:33Z",
@@ -12397,13 +12403,13 @@
     },
     {
       "id": "64fe371e09cded5fc294",
-      "title_zh": "Certain Steel Nails from Socialist Republic of Vietnam: Rescission of Countervailing Duty Administrative Review; 2025",
-      "title_en": "Certain Steel Nails from Socialist Republic of Vietnam: Rescission of Countervailing Duty Administrative Review; 2025",
+      "title_zh": "美国终止越南部分钢钉2025年度反补贴复审，原税令继续有效",
+      "title_en": "US rescinds 2025 review of Vietnamese nails without revoking the CVD order",
       "title_original": "Certain Steel Nails from Socialist Republic of Vietnam: Rescission of Countervailing Duty Administrative Review; 2025",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "美国商务部查无2025年可供复审的暂停清算进口记录，终止C-552-819年度复审。适用进口按入境或出仓供消费时的保证金率计征，清算指令最早在公告发布35天后发出。",
+      "summary_en": "Commerce found no reviewable suspended entries in 2025. Applicable entries retain the deposit rate at entry. Assessment instructions follow no sooner than 35 days after publication.",
+      "impact_zh": "此前日落复审已续令。越南货源仍须核对7317项下公称钉杆长不超过12英寸的钢钉及组合包装、火药驱动工具用钉等排除条件，不应按免税比价。",
+      "impact_en": "Check the 12-inch limit and packaging and powder-actuated tool exclusions before comparing Vietnamese offers.",
       "url": "https://federalregister.gov/documents/2026/12/23/2026-26095/certain-steel-nails-from-socialist-republic-of-vietnam-rescission-of-countervailing-duty",
       "published_at": "2026-12-23T00:00:00Z",
       "source_published_date": "2026-12-23",
@@ -12425,7 +12431,7 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-23T19:21:07Z",
       "last_seen": "2026-12-23T19:21:07Z",
       "source_excerpt": "The U.S. Department of Commerce (Commerce) is rescinding the administrative review of the countervailing duty (CVD) order on certain steel nails (steel nails) from the Socialist Republic of Vietnam (Vietnam). The period of review (POR) January 1, 2025, through December 31, 2025.",
@@ -12437,17 +12443,27 @@
       "priority_signal": {
         "zh": "贸易救济程序 · 待核对",
         "en": "Trade-remedy procedure · review needed"
+      },
+      "evidence_url": "https://public-inspection.federalregister.gov/2026-26095.pdf",
+      "coverage": "核对美国商务部预刊公告及ITA税令范围 https://beta.trade.gov/adcvd?adcvdcase=C-552-819",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-23T20:30:18Z",
+      "source_translation": {
+        "title_zh": "美国终止越南部分钢钉2025年度反补贴行政复审",
+        "translated_at": "2026-12-23T20:30:18Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
       "id": "40a5665329a3c0f8fe61",
-      "title_zh": "Circular Welded Non-Alloy Steel Pipe From the Republic of Korea: Preliminary Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2024-2025",
-      "title_en": "Circular Welded Non-Alloy Steel Pipe From the Republic of Korea: Preliminary Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2024-2025",
+      "title_zh": "美国对韩国圆形非合金焊管复审初裁，现代钢管0.73%、Husteel 8.05%",
+      "title_en": "US preliminary Korean pipe margins range from 0.73% to 8.05%",
       "title_original": "Circular Welded Non-Alloy Steel Pipe From the Republic of Korea: Preliminary Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2024-2025",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "A-580-809复审期为2024年11月至2025年10月。现代钢管、Husteel初裁倾销幅度分别为0.73%、8.05%，附件二六家企业含NEXTEEL、SeAH Steel为4.39%。附件三13家因无可复审进口记录终止复审。自12月23日公告发布后21日内提交案情陈述，反驳期为陈述截止后5日，听证申请限公告后30日内美东时间17时前。",
+      "summary_en": "The November 2024–October 2025 review assigns preliminary margins of 0.73% to HSP, 8.05% to Husteel and 4.39% to six others. Thirteen reviews were rescinded. Briefs and hearing requests are due in 21 and 30 days respectively.",
+      "impact_zh": "美国买方应按生产商核对7306.30项下外径不超过406.4毫米的圆形焊管，排除管线管、油井管、锅炉管、机械管、再拉拔管坯、成品脚手架和成品导管。初裁幅度用于测算终裁风险，现行保证金暂不按此调整。",
+      "impact_en": "Confirm producer and exclusions for circular welded pipe up to 406.4 mm OD. Await final results before changing deposit assumptions.",
       "url": "https://federalregister.gov/documents/2026/12/23/2026-26207/circular-welded-non-alloy-steel-pipe-from-the-republic-of-korea-preliminary-results-and-rescission",
       "published_at": "2026-12-23T00:00:00Z",
       "source_published_date": "2026-12-23",
@@ -12469,7 +12485,7 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-23T19:21:07Z",
       "last_seen": "2026-12-23T19:21:07Z",
       "source_excerpt": "The U.S. Department of Commerce (Commerce) preliminarily determines that Hyundai Steel Pipe Co., Ltd. (HSP) and Husteel Co., Ltd. (Husteel) made sales of subject merchandise at less than normal value (NV) during the period of review (POR), November 1, 2024, through October 31, 2025. In addition, we are rescinding the review with respect to 13 companies. Interested parties are invited to comment on these preliminary results of review.",
@@ -12481,17 +12497,27 @@
       "priority_signal": {
         "zh": "贸易救济程序 · 待核对",
         "en": "Trade-remedy procedure · review needed"
+      },
+      "evidence_url": "https://public-inspection.federalregister.gov/2026-26207.pdf",
+      "coverage": "核对美国商务部预刊公告及ITA税令范围 https://beta.trade.gov/adcvd?adcvdcase=A-580-809，核对附件二、三及陈述、听证期限。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-23T20:30:18Z",
+      "source_translation": {
+        "title_zh": "美国公布韩国圆形非合金焊管2024—2025年度反倾销行政复审初裁并部分终止复审",
+        "translated_at": "2026-12-23T20:30:18Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
       "id": "5ee4501150dd21afe790",
-      "title_zh": "Steel Concrete Reinforcing Bar From the Republic of Türkiye: Preliminary Results and Intent to Rescind, in Part, of Countervailing Duty Administrative Review; 2024",
-      "title_en": "Steel Concrete Reinforcing Bar From the Republic of Türkiye: Preliminary Results and Intent to Rescind, in Part, of Countervailing Duty Administrative Review; 2024",
+      "title_zh": "美国对土耳其螺纹钢反补贴复审初裁，Colakoglu为1.70%",
+      "title_en": "US preliminarily finds 1.70% subsidy for Turkish rebar producer Colakoglu",
       "title_original": "Steel Concrete Reinforcing Bar From the Republic of Türkiye: Preliminary Results and Intent to Rescind, in Part, of Countervailing Duty Administrative Review; 2024",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "C-489-819案2024年度复审初裁认定Colakoglu补贴率1.70%。Icdas和Kaptan因无可复审暂停清算记录拟终止复审。案情陈述截止于最后一份核查报告出具后7日，反驳期为陈述截止后5日，听证申请须在公告后30日内美东时间17时前提交。",
+      "summary_en": "Commerce proposes 1.70% for Colakoglu and intends to rescind for Icdas and Kaptan. Briefs are due seven days after the last verification report, hearing requests within 30 days of publication.",
+      "impact_zh": "对美直条或盘卷螺纹钢主要核对7213.10、7214.20及7228.30，排除光圆钢及符合特定无标记、未作延伸率测试条件的ASTM A1064/A1064M变形钢丝。暂不将初裁率作为新保证金或全行业税率。",
+      "impact_en": "Screen straight and coiled rebar for plain round and qualifying wire exclusions. Do not apply the preliminary rate to all Turkish suppliers.",
       "url": "https://federalregister.gov/documents/2026/12/23/2026-26094/steel-concrete-reinforcing-bar-from-the-republic-of-trkiye-preliminary-results-and-intent-to-rescind",
       "published_at": "2026-12-23T00:00:00Z",
       "source_published_date": "2026-12-23",
@@ -12513,7 +12539,7 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-23T19:21:07Z",
       "last_seen": "2026-12-23T19:21:07Z",
       "source_excerpt": "The U.S. Department of Commerce (Commerce) preliminarily determines that countervailable subsidies were provided to Colakoglu Metalurji A.S. (Colakoglu), and producers and exporters of steel concrete reinforcing bar (rebar) from the Republic of T[uuml]rkiye (T[uuml]rkiye). The period of review (POR) is January 1, 2024, through December 31, 2024. Further, Commerce intends to rescind this review, in part, with respect to two companies. Interested parties are invited to comment on these preliminary results.",
@@ -12525,6 +12551,16 @@
       "priority_signal": {
         "zh": "贸易救济程序 · 待核对",
         "en": "Trade-remedy procedure · review needed"
+      },
+      "evidence_url": "https://public-inspection.federalregister.gov/2026-26094.pdf",
+      "coverage": "核对美国商务部预刊公告及ITA税令范围 https://beta.trade.gov/adcvd?adcvdcase=C-489-819",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-23T20:30:18Z",
+      "source_translation": {
+        "title_zh": "美国公布土耳其混凝土用钢筋2024年度反补贴行政复审初裁并拟部分终止复审",
+        "translated_at": "2026-12-23T20:30:18Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
@@ -19984,17 +20020,31 @@
       "translation_state": "pending",
       "first_seen": "2026-12-23T19:21:07Z",
       "last_seen": "2026-12-23T19:21:07Z",
-      "source_excerpt": "UK CBAM: Preparing automotive supply chains for January 2027 Browne Jacobson"
+      "source_excerpt": "UK CBAM: Preparing automotive supply chains for January 2027 Browne Jacobson",
+      "review_disposition": "blocked",
+      "review_note_zh": "未取得Browne Jacobson同题原文，不能推断汽车零部件具体适用范围。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-23T20:30:18Z",
+      "retry_after": "2026-12-30T20:30:18Z",
+      "retry_policy": "scheduled",
+      "review_evidence_url": "https://www.gov.uk/government/publications/check-which-goods-are-in-scope-of-carbon-border-adjustment-mechanism-cbam/goods-within-the-iron-and-steel-sector",
+      "review_coverage": "检索律所官网及英文全题，英国政府清单仅用于单独核对紧固件。",
+      "source_translation": {
+        "title_zh": "英国CBAM：汽车供应链如何为2027年1月实施做好准备",
+        "translated_at": "2026-12-23T20:30:18Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "fd307f44e17cc35a69e2",
-      "title_zh": "UK CBAM is coming – are you ready?",
-      "title_en": "UK CBAM is coming – are you ready?",
+      "title_zh": "英国CBAM覆盖7318项下钢铁紧固件，进口商须按编码核对",
+      "title_en": "UK CBAM includes iron and steel fasteners under heading 7318",
       "title_original": "UK CBAM is coming – are you ready?",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "英国政府钢铁清单列入7318项下钢铁制螺钉、螺栓、螺母、铆钉和垫圈等。",
+      "summary_en": "The HMRC list includes iron and steel screws, bolts, nuts, rivets and washers under 7318.",
+      "impact_zh": "2027年1月起进口的汽车用紧固件应按成品归类核对，单独进口的螺栓不能仅凭汽车用途排除。向进口商确认净重、税号和生产设施。",
+      "impact_en": "For January imports, verify classification, net mass and mill. Automotive use alone does not exclude separately imported bolts.",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kTG9IMG1LckZ1dUJDT1JPRUttR0xuSWR5RnZTSDU0VmxMYzROSi1WbHZQUVhBN1FsOW5yQXBXOVA0V1VabFVrUjNZME9RNjhIVFk1WHc1SGNFb2VBX0s0SmY2dVlydFhIVGN4Zkd2eXNpakJRZFV1VU13?oc=5",
       "published_at": "2026-12-23T09:00:21Z",
       "source_published_date": "2026-12-23",
@@ -20016,20 +20066,30 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-23T19:21:07Z",
       "last_seen": "2026-12-23T19:21:07Z",
-      "source_excerpt": "UK CBAM is coming – are you ready? Fastener + Fixing Magazine"
+      "source_excerpt": "UK CBAM is coming – are you ready? Fastener + Fixing Magazine",
+      "evidence_url": "https://www.gov.uk/government/publications/check-which-goods-are-in-scope-of-carbon-border-adjustment-mechanism-cbam/goods-within-the-iron-and-steel-sector",
+      "coverage": "杂志正文受限，仅按GOV.UK钢铁范围表核对7318，未采用杂志观点。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-23T20:30:18Z",
+      "source_translation": {
+        "title_zh": "英国CBAM实施在即，您准备好了吗？",
+        "translated_at": "2026-12-23T20:30:18Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "09f80b422fa688e52720",
-      "title_zh": "European quotas and CBAM could seriously harm Ukraine’s steel industry – Metinvest CEO",
-      "title_en": "European quotas and CBAM could seriously harm Ukraine’s steel industry – Metinvest CEO",
+      "title_zh": "Metinvest首席执行官警告欧盟配额和碳成本可能削弱乌克兰钢铁生产",
+      "title_en": "Metinvest CEO warns quotas and CBAM could weaken Ukrainian production",
       "title_original": "European quotas and CBAM could seriously harm Ukraine’s steel industry – Metinvest CEO",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "据GMK转述，Metinvest首席执行官认为欧盟市场准入受限会影响乌克兰钢厂持续生产和融入欧洲市场的能力。",
+      "summary_en": "GMK reports that Metinvest’s CEO sees restricted EU access as a threat to Ukrainian production and integration.",
+      "impact_zh": "对比乌克兰热卷报价时向买方核查交期及配额余量，企业判断不足以证明已减产或中国供应商取得新增配额。",
+      "impact_en": "Verify lead times and quotas for Ukrainian coil. The warning confirms neither output cuts nor additional Chinese quota.",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS2F2Q0pTd1NBalpuR1BacUJUX2FrRUFRS2dueEZhczFMTnV2MHVYZ3FvdXdmWlhudDRTX0tzbTZCaWZBWUoxcTVqWW0wMVZ3cnVlVklPNEZ3WFAzUkV3SVFiSmJiWkhIMUhuaFBhMk5Yai14ajB5WG1HZFVlN0l5N21lZHJHQS1taGFvN1Vrd0czXzg0dE5zUGFNaGxjTU9BM2lWcExXRWhwN0t2RDQtTUd30gG3AUFVX3lxTE10UnVIclJEYmcybXB3QnZldFpmaXRUdVZOYnlzNjR5Vk1PRlk3QzJSc3VwVEIyVlhSeUxreHZqejNvb2JBQTVWLWtaYTJjQmxSYVQ1SXozd3ItbWdFdGlGeWs0VHFSMXItclR6QnJsemJSWl9iNGFwLTBsMGxTcS1HWjFBYVB6LS1SN09DdkJmQjdJazU1alpieXJfOVk3XzJycVBKY2F4MndRa3hkekttZjc2cDFFcw?oc=5",
       "published_at": "2026-12-23T08:57:41Z",
       "source_published_date": "2026-12-23",
@@ -20051,20 +20111,30 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-23T19:21:07Z",
       "last_seen": "2026-12-23T19:21:07Z",
-      "source_excerpt": "European quotas and CBAM could seriously harm Ukraine’s steel industry – Metinvest CEO GMK Center"
+      "source_excerpt": "European quotas and CBAM could seriously harm Ukraine’s steel industry – Metinvest CEO GMK Center",
+      "evidence_url": "https://gmk.center/news/evropejskie-kvoty-i-cbam-mogut-serezno-navredit-ukrainskoj-metallurgii-ceo-metinvesta/",
+      "coverage": "核对GMK俄文原稿对EU Perspectives采访的引述，仅记录企业观点。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-23T20:30:18Z",
+      "source_translation": {
+        "title_zh": "Metinvest首席执行官：欧盟配额和CBAM可能重创乌克兰钢铁业",
+        "translated_at": "2026-12-23T20:30:18Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "efcc822473df03b57a3c",
-      "title_zh": "CBAM: New Default Values and Transitional Registry",
-      "title_en": "CBAM: New Default Values and Transitional Registry",
+      "title_zh": "欧盟CBAM过渡期门户1月4日关闭，建议1月3日前完成季度报告备份",
+      "title_en": "EU transitional CBAM portal closes on 4 January 2027",
       "title_original": "CBAM: New Default Values and Transitional Registry",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "欧委会12月22日建议申报人最迟于2027年1月3日下载季度报告。1月4日关闭后历史数据归档，需向成员国主管机关申请访问。",
+      "summary_en": "The Commission recommends saving quarterly reports by 3 January 2027. After closure, contact the national competent authority for archived data.",
+      "impact_zh": "请欧洲进口商导出历史季报并与钢厂排放底稿对应。报道所称埃及钢材默认值调整尚缺正式附件，暂不改动中国产钢材报价参数。",
+      "impact_en": "Ask EU declarants to archive reports against mill records. Do not change Chinese steel assumptions on the basis of reported Egyptian defaults.",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5vdkN0UVlmMkgtUjc1bVlKbENWM1hKNzlqSTZFRE5LTkhncjVWeWZsWnVydEVGTkJlTlF6QlQtUW9qVkMxSnprTjhmZUt0LXVtaDBXUEpiR2Z6RHhnQWtNWmZ0WWdiTWx4OEZ3SjhZeHE3V2J0dU4wMlBTTmM?oc=5",
       "published_at": "2026-12-23T08:43:32Z",
       "source_published_date": "2026-12-23",
@@ -20086,10 +20156,20 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-23T19:21:07Z",
       "last_seen": "2026-12-23T19:21:07Z",
-      "source_excerpt": "CBAM: New Default Values and Transitional Registry Steel and Stainless Steel News"
+      "source_excerpt": "CBAM: New Default Values and Transitional Registry Steel and Stainless Steel News",
+      "evidence_url": "https://taxation-customs.ec.europa.eu/news/cbam-transitional-declarant-portal-closes-4-january-2027-2026-12-22_en",
+      "coverage": "核实欧委会关停通知。另读 https://ec.europa.eu/transparency/comitology-register/core/api/integration/ers/560979/120220/1/attachment 标注draft，未核定国别数值。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-23T20:30:18Z",
+      "source_translation": {
+        "title_zh": "欧盟CBAM：新默认值与过渡期登记系统",
+        "translated_at": "2026-12-23T20:30:18Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "44876b581060ea0e2096",
@@ -20124,7 +20204,18 @@
       "translation_state": "pending",
       "first_seen": "2026-12-23T19:21:07Z",
       "last_seen": "2026-12-23T19:21:07Z",
-      "source_excerpt": "EU tightens shared steel quota access for partners EUROMETAL"
+      "source_excerpt": "EU tightens shared steel quota access for partners EUROMETAL",
+      "review_disposition": "duplicate",
+      "review_note_zh": "同一FTA追加配额10个工作日等待期及欧盟原产回流规则。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-23T20:30:18Z",
+      "duplicate_of": "https://eur-lex.europa.eu/./legal-content/AUTO?uri=CELEX%3A32026R2819",
+      "source_translation": {
+        "title_zh": "欧盟收紧贸易伙伴使用钢铁共享配额的条件",
+        "translated_at": "2026-12-23T20:30:18Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "2a6d655b74c9bf7e0d23",
@@ -20167,13 +20258,13 @@
     },
     {
       "id": "e8871c97f0f7a0c28d03",
-      "title_zh": "India Beats US, Japan Combined In Steel Output. Is China Next?",
-      "title_en": "India Beats US, Japan Combined In Steel Output. Is China Next?",
+      "title_zh": "世界钢协：11月印度粗钢产量1440万吨，高于美日合计约40万吨",
+      "title_en": "India produced 14.4 Mt of crude steel in November, above the US and Japan combined",
       "title_original": "India Beats US, Japan Combined In Steel Output. Is China Next?",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "世界钢协公布11月印度粗钢产量同比增5%，美国估计720万吨，日本680万吨，中国6790万吨。印度前11个月累计1.586亿吨，中国8.64亿吨。",
+      "summary_en": "Worldsteel reports 14.4 Mt for India, 7.2 Mt estimated for the US, 6.8 Mt for Japan and 67.9 Mt for China in November.",
+      "impact_zh": "关注印度钢厂热卷出口排产和中东到岸报价。粗钢产量不能直接折算出口余量，不宜据此下调报价。",
+      "impact_en": "Check Indian coil export schedules and Gulf offers before repricing. Crude output does not establish export availability.",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcUNpR0M5UzdQR0FWNlFhcEdlUFRjMWRqVjVWT2x2dl9yNTA2aXpLUFoxTFBheWRIRFRZYl8yb1owMUl4VDRJSXdOOWQ5RkFDZl9TV1BkdGhWU2hzZjBkVWFrVEZ3ci1WOFFadWxRUDRHRjlmMWlfa3B0SHRya1RSc0dDOFBkcGpSalJNTFlTcVE1U0F1MThFeVY3ZVhwTFZqQkthcDFtWFBRMGwxVF9yaW93LVNyZ9IBvgFBVV95cUxQcEFSczVyN2E1S0traU9iZzNXUndUSWxrY09vQnBoS1pKNDBhZ0tJUWRveXVRR2JXRldtQ2psN0FRcGt6QkMtemFNQURRdUZOei05dkhpcVZTS2NsQi1SeTAzaXdwTTFfVEh2Vy1mbWp6VTlwYmxqVXhHTFJrWUc3MjZySUVTMkR1NUJ3d09LbUhES2xrcTkzZnFRWTFKdWpJSE9KUEZMSnRtM0tVRFB4MjAtOUtZVkszZnljcDZB?oc=5",
       "published_at": "2026-12-23T01:48:03Z",
       "source_published_date": "2026-12-23",
@@ -20195,10 +20286,20 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-23T19:21:07Z",
       "last_seen": "2026-12-23T19:21:07Z",
-      "source_excerpt": "India Beats US, Japan Combined In Steel Output. Is China Next? NDTV"
+      "source_excerpt": "India Beats US, Japan Combined In Steel Output. Is China Next? NDTV",
+      "evidence_url": "https://worldsteel.org/media/press-releases/2026/november-2026-crude-steel-production/",
+      "coverage": "按世界钢协11月分国数据计算差额，按公布精度取近似值。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-23T20:30:18Z",
+      "source_translation": {
+        "title_zh": "印度粗钢产量超过美日之和，下一个赶超目标是中国吗？",
+        "translated_at": "2026-12-23T20:30:18Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "0f20e4681dd5edec7085",
@@ -21125,6 +21226,10 @@
         {
           "name": "共同网",
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5wTWVqaHZ5SUhPWmt2ZmJJN25yd2JTNW9Wem5TM0ZmRk1YdkVpZ2dtcmRCMDlhaGpOUGp6ZWQxS0Y5aFVTLWxPVlN0WWROa1lBSDA5VUJ6aw?oc=5"
+        },
+        {
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAyT2xPVlNBVHEtZWd4ZEVLaWZ4X3FYTkd6OFQtakdFOFN5eDRHcy03d3cza2twZHZyRGJBdzQyeG9QTk55Ty1IM3V0dUJLU0kwOFJRVXN2RkRoUzB4NDV2a3JadU85THNVX2xDdUxvTVU1TlFmR2c?oc=5"
         }
       ],
       "source_translation": {
@@ -21566,7 +21671,18 @@
       "translation_state": "pending",
       "first_seen": "2026-12-23T19:21:07Z",
       "last_seen": "2026-12-23T19:21:07Z",
-      "source_excerpt": "EU to Expand Duty-Free Quota for Japanese Steel to About 890,000 Tons, Up 10% from January Next Year BigGo Finance"
+      "source_excerpt": "EU to Expand Duty-Free Quota for Japanese Steel to About 890,000 Tons, Up 10% from January Next Year BigGo Finance",
+      "review_disposition": "duplicate",
+      "review_note_zh": "同一日本配额上调事件，采用主条逐项核算结果。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-23T20:30:18Z",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeWM4Q2VmeWF6bmxNYVdlTDBYMTljcnFVMllJdFVNZ29HUEdtaVQ5ZjJxWllwQTZ2S1AwZkwwOWpNWFhaSDVRNk02RC1Yb3RhQXVrOS1XdXkxQ3M5eXBDeVV5a3ZWN2gwWmN6MHZYSDhYT3FkS1dDUzFnRVJMWmgtZ1pPMlFFWFllUENNZkxvbUtSU3pXT1I1UGR2NDd6X2pIa29RMnRFd0tSUUZTT0E1ZTdfR0x1bW1Z?oc=5",
+      "source_translation": {
+        "title_zh": "欧盟明年1月起拟将日本钢材免税配额扩大约一成至约89万吨",
+        "translated_at": "2026-12-23T20:30:18Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "1320c529bccaded2bca1",

@@ -4,19 +4,19 @@
   "model": "gpt-4.1-mini",
   "translation_available": false,
   "analysis_status": "unconfigured",
-  "active_items": 645,
-  "archived_items": 343,
-  "verified_items": 611,
-  "pending_analysis": 34,
-  "pending_translation": 10,
-  "blocked_items": 24,
-  "actionable_count": 10,
-  "blocked_count": 24,
+  "active_items": 643,
+  "archived_items": 345,
+  "verified_items": 618,
+  "pending_analysis": 25,
+  "pending_translation": 0,
+  "blocked_items": 25,
+  "actionable_count": 0,
+  "blocked_count": 25,
   "retry_due_count": 0,
   "next_retry_at": "2026-12-24T20:30:00Z",
-  "pending_machine_translation": 10,
-  "chinese_title_coverage": 98.4,
-  "oldest_actionable_hours": 0.0,
+  "pending_machine_translation": 0,
+  "chinese_title_coverage": 100.0,
+  "oldest_actionable_hours": 0,
   "offline_translation": {
     "status": "unavailable",
     "translated": 0,
@@ -113,5 +113,6 @@
   "warnings": [
     "https://news.google.com/rss/search?q=%28Shougang%20OR%20Baowu%20OR%20Baosteel%20OR%20Ansteel%20OR%20HBIS%20OR%20Tsingshan%29%20steel%20when%3A7d&hl=en-GB&gl=GB&ceid=GB%3Aen: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28Shougang%20OR%20Baowu%20OR%20Baoste"
   ],
-  "translation_updated_at": "2026-12-23T19:22:28Z"
+  "translation_updated_at": "2026-12-23T19:22:28Z",
+  "editorial_updated_at": "2026-12-23T20:31:39Z"
 }
