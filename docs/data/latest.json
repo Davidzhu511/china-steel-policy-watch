@@ -48,13 +48,13 @@
     },
     {
       "id": "242385e1734a00b81c78",
-      "title_zh": "Steel Exports Up 3.8% Despite 50% Tariffs; Petrochemicals See Higher Exports but Losses",
-      "title_en": "Steel Exports Up 3.8% Despite 50% Tariffs; Petrochemicals See Higher Exports but Losses",
+      "title_zh": "韩国前11个月钢铁出口额增长3.8%，11月数据中心用螺纹钢出口扩大",
+      "title_en": "Korean steel export value rises 3.8% in January–November as data-centre rebar shipments grow",
       "title_original": "Steel Exports Up 3.8% Despite 50% Tariffs; Petrochemicals See Higher Exports but Losses",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "韩国iNews24援引产业通商部数据称，2026年前11个月钢铁出口额235.92亿美元，同比增长3.8%。产业通商部确认11月出口额22.4亿美元，同比增长22.8%，连续六个月增长，人工智能数据中心用螺纹钢等出口扩大。上述增幅均按金额统计。",
+      "summary_en": "iNews24 reports January–November steel exports of US$23.592 billion, up 3.8%. The ministry confirms November exports of US$2.24 billion, up 22.8%, with growth in rebar for AI data centres.",
+      "impact_zh": "跟踪韩国钢厂对数据中心项目的螺纹钢报价与交货期。出口金额增长不能直接推算热卷或镀锌卷出口量，板材报价仍应比对同规格成交。",
+      "impact_en": "Track Korean rebar offers for data centres. Aggregate export value does not establish growth in coil volumes or justify repricing sheet.",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QVVpYQTZ5V1pxTkZFTjkyNkdJQTdQbTZkM3ZUanh5WG1OWU1Pc1BnTDVQRWdHbXp6UzFBRmk1bHNxem4wVV9laXhSS0R2eS0wVi1pX1NZUnBMUXZuX3cwaTJad2I2U3VsTHdXR3JIRWlmUHhBbHc?oc=5",
       "published_at": "2026-12-22T18:01:12Z",
       "source_published_date": "2026-12-22",
@@ -66,8 +66,8 @@
       },
       "country": "全球",
       "region": "全球",
-      "category": "配额与关税",
-      "status": "新闻",
+      "category": "市场动态",
+      "status": "月度数据核对",
       "importance": "中",
       "products": [],
       "products_en": [],
@@ -76,10 +76,20 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-22T23:35:16Z",
       "last_seen": "2026-12-22T23:35:16Z",
-      "source_excerpt": "Steel Exports Up 3.8% Despite 50% Tariffs; Petrochemicals See Higher Exports but Losses BigGo Finance"
+      "source_excerpt": "Steel Exports Up 3.8% Despite 50% Tariffs; Petrochemicals See Higher Exports but Losses BigGo Finance",
+      "coverage": "核对韩国主管部门11月快报。累计金额据韩国当地12月23日iNews24原文 https://www.inews24.com/view/9990354，保留聚合来源队列日期。",
+      "evidence_url": "https://www.motir.go.kr/kor/article/ATCL8764a1224/155119266/view",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-23T08:07:24.000Z",
+      "source_translation": {
+        "title_zh": "韩国钢铁出口额在50%关税压力下增长3.8%，石化出口额增长但企业亏损",
+        "translated_at": "2026-12-23T08:07:24.000Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "6158d5e13b740b8b9072",
@@ -548,6 +558,12 @@
       "coverage": "对照旧表 https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-80992 与新规转录 https://regelex.com/legislation/32026R2819 正文及附件一、二，逐行加总。EUR-Lex未直接显示全文，西班牙公报 https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-82034 检索文本交叉核对1A、4A。",
       "review_method": "source_checked",
       "reviewed_at": "2026-12-22T08:04:18.000Z",
+      "related_sources": [
+        {
+          "name": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLUdIMUZNVV9LbnowY1BTNUtWNU15Q1dFdDVqdjhzd1FsQWFKMndHbW5JTms5MkRpQ1p2bVFXYm9iNjc3cHpKd2Y4MnBSOFZuRHpiMHl3b0JGS1kwZHNNb0hxam5RYTUwXy1WRGc5RmxndU5CakNIR1pod0VxUmhmMHZn?oc=5"
+        }
+      ],
       "source_translation": {
         "title_zh": "上海有色网：欧盟自2027年起将越南钢材免配额外关税额度提高近12%",
         "translated_at": "2026-12-22T08:04:18.000Z",
@@ -1119,41 +1135,6 @@
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
       }
-    },
-    {
-      "id": "31d0a5e6e74fc34f3de1",
-      "title_zh": "欧盟将越南钢铁的进口配额提高了11.55%。",
-      "title_en": "欧盟将越南钢铁的进口配额提高了11.55%。",
-      "title_original": "欧盟将越南钢铁的进口配额提高了11.55%。",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLUdIMUZNVV9LbnowY1BTNUtWNU15Q1dFdDVqdjhzd1FsQWFKMndHbW5JTms5MkRpQ1p2bVFXYm9iNjc3cHpKd2Y4MnBSOFZuRHpiMHl3b0JGS1kwZHNNb0hxam5RYTUwXy1WRGc5RmxndU5CakNIR1pod0VxUmhmMHZn?oc=5",
-      "published_at": "2026-12-19T02:24:05Z",
-      "source_published_date": "2026-12-19",
-      "source": {
-        "id": "rss",
-        "name": "Vietnam.vn",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "市场与产能",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "zh",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-22T23:35:16Z",
-      "last_seen": "2026-12-22T23:35:16Z",
-      "source_excerpt": "欧盟将越南钢铁的进口配额提高了11.55%。 Vietnam.vn"
     },
     {
       "id": "1320c529bccaded2bca1",
@@ -2412,6 +2393,55 @@
       "reviewed_at": "2026-12-17T15:14:35Z",
       "source_translation": {
         "title_zh": "欧盟实施条例（EU）2026/2756：日落复审后延续对印尼、中国大陆和台湾地区部分热轧不锈钢板卷的反倾销税及对土耳其发运货物的扩围措施",
+        "translated_at": "2026-12-17T15:14:35Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
+      "id": "6a07836e48ccf7f688a9",
+      "title_zh": "欧盟对华硅锰焊丝12月18日起征最终反倾销税，75.2%—102.4%",
+      "title_en": "EU definitive duties of 75.2%–102.4% on Chinese silico-manganese welding wire from 18 December",
+      "title_original": "Commission Implementing Regulation (EU) 2026/2750 of 16 December 2026 imposing a definitive anti-dumping duty and definitively collecting the provisional duty imposed on imports of certain wires of silico-manganese steel originating in the People’s Republic of China",
+      "summary_zh": "欧委会(EU) 2026/2750于12月17日刊登，按第4条于18日生效。中国原产硅锰钢丝范围为直径0.6—4毫米、碳≤0.2%、硅0.6%—1.4%、锰0.9%—1.9%，且其他元素不足以赋予另一类合金钢特性。镀铜、镀青铜或涂蜡油润滑的均可能覆盖。CN ex 7229 20 00，TARIC 7229 20 00 10。Changzhou City Yunhe Welding Material（88FZ）75.2%，较临时税75.3%降0.1个百分点。Juli New Material Technology (Rizhao)和Shandong Juli Welding组成的Juli集团（88GA）102.4%，附件十家合作企业93.1%（如德州利尊88FU），其余102.4%（8999）。临时担保按终裁税率正式收取，超额释放。欧委会认定登记期间临时措施实施前的货物不满足追溯征税条件。",
+      "summary_en": "Regulation 2026/2750 was published on 17 December and takes effect on 18 December. It covers specified Chinese silico-manganese steel wire of 0.6–4 mm diameter, including coated wire where chemistry meets the scope, under ex 7229 20 00 / 7229 20 00 10. Changzhou City Yunhe (88FZ) moves from 75.3% to 75.2%; Juli Group (88GA) remains at 102.4%, Annex cooperators at 93.1% and all others (8999) at 102.4%. Provisional security is collected up to the final amount. Registration alone does not trigger retroactive collection.",
+      "impact_zh": "立即按生产厂核对欧盟在途订单、产品直径和炉批成分，按最终税率复核DDP报价及税费归属；为特定企业税率准备有日期、签名、签署人姓名职务及生产商和TARIC附加码的发票声明。请进口商逐票对照临时担保，办理可能的差额释放。",
+      "impact_en": "Check in-transit EU orders by mill, diameter and chemistry, and revise DDP duty assumptions as required. Confirm the valid signed invoice declaration and TARIC additional code with the importer, and reconcile provisional security and any release of excess.",
+      "url": "https://eur-lex.europa.eu/./legal-content/AUTO?uri=CELEX%3A32026R2750",
+      "published_at": "2026-12-17T00:00:00Z",
+      "source_published_date": "2026-12-16",
+      "source": {
+        "id": "eurlex",
+        "name": "EUR-Lex / 欧盟官方公报",
+        "kind": "official-law",
+        "official": true
+      },
+      "country": "欧盟",
+      "region": "欧洲",
+      "category": "贸易救济",
+      "status": "终裁条款及附件交叉核验／EUR-Lex直链待补",
+      "importance": "高",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-12-17T13:49:43Z",
+      "last_seen": "2026-12-22T23:35:16Z",
+      "source_excerpt": "",
+      "source_observation": {
+        "eurlex:title": "30035aa3e8b5936cf5b105172a4c865862f2f9c79be85285564202b0da5f1ba5"
+      },
+      "source_revision_checked_at": "2026-12-20T12:54:14Z",
+      "coverage": "核对公报公开全文存档 https://epvotes.com/documents/32026R2750 所载第1—4条、序言84—91及合作企业附件，并与临时条例 https://eur-lex.europa.eu/eli/reg_impl/2026/1929/oj/eng/pdf 、登记条例 https://eur-lex.europa.eu/eli/reg_impl/2026/297/oj 对读。EUR-Lex新正文入口在本轮无法直接读取，终裁条款取自公报存档。12月16日为签署和队列匹配日，17日为刊登日。",
+      "evidence_url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2750/oj",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-17T15:14:35Z",
+      "source_translation": {
+        "title_zh": "欧盟实施条例（EU）2026/2750：对原产于中国的部分硅锰钢丝征收最终反倾销税并正式收取临时税",
         "translated_at": "2026-12-17T15:14:35Z",
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"

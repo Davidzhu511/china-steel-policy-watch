@@ -1,97 +1,10 @@
 {
   "schema_version": 2,
   "generated_at": "2026-12-22T23:35:16Z",
-  "pending_count": 27,
-  "actionable_count": 3,
+  "pending_count": 24,
+  "actionable_count": 0,
   "blocked_count": 24,
-  "items": [
-    {
-      "id": "c86ac4237b31906d2d87",
-      "url": "https://gov.uk/government/collections/carbon-border-adjustment-mechanism",
-      "published_at": "2026-12-15T00:00:00Z",
-      "title_original": "Prepare for the Carbon Border Adjustment Mechanism (CBAM)",
-      "first_seen": "2026-12-22T23:35:16Z",
-      "last_seen": "2026-12-22T23:35:16Z",
-      "source": {
-        "id": "govuk",
-        "name": "GOV.UK / 英国政府",
-        "kind": "official-notice",
-        "official": true
-      },
-      "category": "碳与环保",
-      "importance": "中",
-      "translation_state": "pending",
-      "source_revision": "fbe1a6d773a1c77d",
-      "published_date": "2026-12-15",
-      "source_excerpt": "Find out what to do if you import specific goods from the aluminium, cement, fertiliser, hydrogen, and iron and steel sectors into the UK from 1 January 2027. The Carbon Border Adjustment Mechanism ( CBAM ) comes into effect on 1 January 2027. It will tax embodied emissions in specific carbon intensive goods imported into the UK. If you import CBAM goods into the UK from the aluminium, cement, fertiliser, hydrogen, iron and steel sectors: you’ll have to keep records — from 1 January 2027 you may need to register — registration opens on 1 January 2028 If you import CBAM goods into the UK from…",
-      "needs_translation": true,
-      "title_zh": "Prepare for the Carbon Border Adjustment Mechanism (CBAM)",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "1aada7720540ddee",
-      "related_reviews": [
-        {
-          "url": "https://gov.uk/government/collections/carbon-border-adjustment-mechanism",
-          "published_at": "2026-11-10T00:00:00Z",
-          "title_zh": "英国CBAM：2027年起保存进口记录，2028年开放注册",
-          "evidence_url": "https://www.gov.uk/government/collections/carbon-border-adjustment-mechanism"
-        },
-        {
-          "url": "https://gov.uk/government/collections/carbon-border-adjustment-mechanism",
-          "published_at": "2026-11-23T00:00:00Z",
-          "title_zh": "英国CBAM准备指南11月23日增列欧盟、EEA及瑞士原产豁免立法草案",
-          "evidence_url": "https://www.gov.uk/government/collections/carbon-border-adjustment-mechanism"
-        }
-      ]
-    },
-    {
-      "id": "242385e1734a00b81c78",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QVVpYQTZ5V1pxTkZFTjkyNkdJQTdQbTZkM3ZUanh5WG1OWU1Pc1BnTDVQRWdHbXp6UzFBRmk1bHNxem4wVV9laXhSS0R2eS0wVi1pX1NZUnBMUXZuX3cwaTJad2I2U3VsTHdXR3JIRWlmUHhBbHc?oc=5",
-      "published_at": "2026-12-22T18:01:12Z",
-      "title_original": "Steel Exports Up 3.8% Despite 50% Tariffs; Petrochemicals See Higher Exports but Losses",
-      "first_seen": "2026-12-22T23:35:16Z",
-      "last_seen": "2026-12-22T23:35:16Z",
-      "source": {
-        "id": "rss",
-        "name": "BigGo Finance",
-        "kind": "news",
-        "official": false
-      },
-      "category": "配额与关税",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-22",
-      "source_excerpt": "Steel Exports Up 3.8% Despite 50% Tariffs; Petrochemicals See Higher Exports but Losses BigGo Finance",
-      "needs_translation": true,
-      "title_zh": "Steel Exports Up 3.8% Despite 50% Tariffs; Petrochemicals See Higher Exports but Losses",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "ee59fcf878b1cdb6",
-      "related_reviews": []
-    },
-    {
-      "id": "31d0a5e6e74fc34f3de1",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLUdIMUZNVV9LbnowY1BTNUtWNU15Q1dFdDVqdjhzd1FsQWFKMndHbW5JTms5MkRpQ1p2bVFXYm9iNjc3cHpKd2Y4MnBSOFZuRHpiMHl3b0JGS1kwZHNNb0hxam5RYTUwXy1WRGc5RmxndU5CakNIR1pod0VxUmhmMHZn?oc=5",
-      "published_at": "2026-12-19T02:24:05Z",
-      "title_original": "欧盟将越南钢铁的进口配额提高了11.55%。",
-      "first_seen": "2026-12-22T23:35:16Z",
-      "last_seen": "2026-12-22T23:35:16Z",
-      "source": {
-        "id": "rss",
-        "name": "Vietnam.vn",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-19",
-      "source_excerpt": "欧盟将越南钢铁的进口配额提高了11.55%。 Vietnam.vn",
-      "needs_translation": false,
-      "title_zh": "欧盟将越南钢铁的进口配额提高了11.55%。",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "1b6f72d016b9106f",
-      "related_reviews": []
-    }
-  ],
+  "items": [],
   "blocked_items": [
     {
       "id": "bfcb179019274a944b58",
@@ -843,5 +756,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-12-24T20:30:00Z",
-  "work_fingerprint": "9ca4686dd1910c5f4bea"
+  "work_fingerprint": "4f53cda18c2baa0c0354"
 }

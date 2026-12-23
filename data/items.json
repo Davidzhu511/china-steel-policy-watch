@@ -7792,6 +7792,12 @@
       "coverage": "对照旧表 https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-80992 与新规转录 https://regelex.com/legislation/32026R2819 正文及附件一、二，逐行加总。EUR-Lex未直接显示全文，西班牙公报 https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-82034 检索文本交叉核对1A、4A。",
       "review_method": "source_checked",
       "reviewed_at": "2026-12-22T08:04:18.000Z",
+      "related_sources": [
+        {
+          "name": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLUdIMUZNVV9LbnowY1BTNUtWNU15Q1dFdDVqdjhzd1FsQWFKMndHbW5JTms5MkRpQ1p2bVFXYm9iNjc3cHpKd2Y4MnBSOFZuRHpiMHl3b0JGS1kwZHNNb0hxam5RYTUwXy1WRGc5RmxndU5CakNIR1pod0VxUmhmMHZn?oc=5"
+        }
+      ],
       "source_translation": {
         "title_zh": "上海有色网：欧盟自2027年起将越南钢材免配额外关税额度提高近12%",
         "translated_at": "2026-12-22T08:04:18.000Z",
@@ -14075,13 +14081,13 @@
     },
     {
       "id": "c86ac4237b31906d2d87",
-      "title_zh": "Prepare for the Carbon Border Adjustment Mechanism (CBAM)",
-      "title_en": "Prepare for the Carbon Border Adjustment Mechanism (CBAM)",
+      "title_zh": "英国CBAM准备指南复核：海外钢厂使用实测值须按自然年监测并独立核查",
+      "title_en": "UK CBAM guidance confirms calendar-year monitoring and independent verification",
       "title_original": "Prepare for the Carbon Border Adjustment Mechanism (CBAM)",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "英国政府指南集合的更新记录仍以12月15日增列碳价减免汇率为最新事项。海外设施指引要求按1月1日至12月31日监测排放，进口商采用实测数据前须由符合要求的独立获认可核查机构核查。未按英国要求监测时，进口商须使用英国税务海关总署默认值。",
+      "summary_en": "The collection still lists the 15 December exchange-rate update. HMRC requires calendar-year monitoring and independent accredited verification for actual data. Non-compliant monitoring requires default values.",
+      "impact_zh": "输英板材订单按生产设施确认监测期和核查报告交付时间，与进口商约定默认值与实测值的成本差额如何承担。本次页面变化无需调整清关日期。",
+      "impact_en": "For UK sheet orders, agree monitoring periods, report delivery and default-value cost allocation with the importer. No clearance change follows from this page refresh.",
       "url": "https://gov.uk/government/collections/carbon-border-adjustment-mechanism",
       "published_at": "2026-12-15T00:00:00Z",
       "source_published_date": "2026-12-15",
@@ -14094,7 +14100,7 @@
       "country": "英国",
       "region": "欧洲",
       "category": "碳与环保",
-      "status": "待核对",
+      "status": "指引复核",
       "importance": "中",
       "products": [],
       "products_en": [],
@@ -14103,7 +14109,7 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-22T23:35:16Z",
       "last_seen": "2026-12-22T23:35:16Z",
       "source_excerpt": "Find out what to do if you import specific goods from the aluminium, cement, fertiliser, hydrogen, and iron and steel sectors into the UK from 1 January 2027. The Carbon Border Adjustment Mechanism ( CBAM ) comes into effect on 1 January 2027. It will tax embodied emissions in specific carbon intensive goods imported into the UK. If you import CBAM goods into the UK from the aluminium, cement, fertiliser, hydrogen, iron and steel sectors: you’ll have to keep records — from 1 January 2027 you may need to register — registration opens on 1 January 2028 If you import CBAM goods into the UK from the aluminium, cement, fertiliser, hydrogen, iron and steel sectors: 'Legislation, policy and consultations' section has been updated to include 'Draft legislation: exemption for EU, EEA and Swiss-origin goods from CBAM '.",
@@ -14113,7 +14119,17 @@
         "document": "bd42f13c3637970352a424cba336c7f4e5529cdc4c0166caaf00cd1c2ae6522e"
       },
       "source_revision_checked_at": "2026-12-22T23:35:16Z",
-      "source_revision": "fbe1a6d773a1c77d"
+      "source_revision": "fbe1a6d773a1c77d",
+      "coverage": "复核集合更新日志及海外设施监测、核查章节。12月21日日期对应税务代理培训链接，未据此认定规则变更。",
+      "evidence_url": "https://www.gov.uk/guidance/monitoring-emissions-asan-overseas-installation-producing-carbon-border-adjustment-mechanism-cbam-goods-exported-to-the-uk",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-23T08:07:24.000Z",
+      "source_translation": {
+        "title_zh": "英国碳边境调节机制（CBAM）准备指南",
+        "translated_at": "2026-12-23T08:07:24.000Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "c86ac4237b31906d2d87-2026-12-15-927aff62d8b499cf",
@@ -19850,13 +19866,13 @@
     },
     {
       "id": "242385e1734a00b81c78",
-      "title_zh": "Steel Exports Up 3.8% Despite 50% Tariffs; Petrochemicals See Higher Exports but Losses",
-      "title_en": "Steel Exports Up 3.8% Despite 50% Tariffs; Petrochemicals See Higher Exports but Losses",
+      "title_zh": "韩国前11个月钢铁出口额增长3.8%，11月数据中心用螺纹钢出口扩大",
+      "title_en": "Korean steel export value rises 3.8% in January–November as data-centre rebar shipments grow",
       "title_original": "Steel Exports Up 3.8% Despite 50% Tariffs; Petrochemicals See Higher Exports but Losses",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "韩国iNews24援引产业通商部数据称，2026年前11个月钢铁出口额235.92亿美元，同比增长3.8%。产业通商部确认11月出口额22.4亿美元，同比增长22.8%，连续六个月增长，人工智能数据中心用螺纹钢等出口扩大。上述增幅均按金额统计。",
+      "summary_en": "iNews24 reports January–November steel exports of US$23.592 billion, up 3.8%. The ministry confirms November exports of US$2.24 billion, up 22.8%, with growth in rebar for AI data centres.",
+      "impact_zh": "跟踪韩国钢厂对数据中心项目的螺纹钢报价与交货期。出口金额增长不能直接推算热卷或镀锌卷出口量，板材报价仍应比对同规格成交。",
+      "impact_en": "Track Korean rebar offers for data centres. Aggregate export value does not establish growth in coil volumes or justify repricing sheet.",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QVVpYQTZ5V1pxTkZFTjkyNkdJQTdQbTZkM3ZUanh5WG1OWU1Pc1BnTDVQRWdHbXp6UzFBRmk1bHNxem4wVV9laXhSS0R2eS0wVi1pX1NZUnBMUXZuX3cwaTJad2I2U3VsTHdXR3JIRWlmUHhBbHc?oc=5",
       "published_at": "2026-12-22T18:01:12Z",
       "source_published_date": "2026-12-22",
@@ -19868,8 +19884,8 @@
       },
       "country": "全球",
       "region": "全球",
-      "category": "配额与关税",
-      "status": "新闻",
+      "category": "市场动态",
+      "status": "月度数据核对",
       "importance": "中",
       "products": [],
       "products_en": [],
@@ -19878,10 +19894,20 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-22T23:35:16Z",
       "last_seen": "2026-12-22T23:35:16Z",
-      "source_excerpt": "Steel Exports Up 3.8% Despite 50% Tariffs; Petrochemicals See Higher Exports but Losses BigGo Finance"
+      "source_excerpt": "Steel Exports Up 3.8% Despite 50% Tariffs; Petrochemicals See Higher Exports but Losses BigGo Finance",
+      "coverage": "核对韩国主管部门11月快报。累计金额据韩国当地12月23日iNews24原文 https://www.inews24.com/view/9990354，保留聚合来源队列日期。",
+      "evidence_url": "https://www.motir.go.kr/kor/article/ATCL8764a1224/155119266/view",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-23T08:07:24.000Z",
+      "source_translation": {
+        "title_zh": "韩国钢铁出口额在50%关税压力下增长3.8%，石化出口额增长但企业亏损",
+        "translated_at": "2026-12-23T08:07:24.000Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "6158d5e13b740b8b9072",
@@ -21068,7 +21094,18 @@
       "translation_state": "pending",
       "first_seen": "2026-12-22T23:35:16Z",
       "last_seen": "2026-12-22T23:35:16Z",
-      "source_excerpt": "欧盟将越南钢铁的进口配额提高了11.55%。 Vietnam.vn"
+      "source_excerpt": "欧盟将越南钢铁的进口配额提高了11.55%。 Vietnam.vn",
+      "review_disposition": "duplicate",
+      "review_note_zh": "同一条例下越南六类钢材季度配额增幅及分项已由主条核算。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-23T08:07:24.000Z",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQc2w5N19wUEY1M1E5b29sdEQwRG45WVhodGFTUjZGVUdBTkt5Wk52dWlpdThYTVI0S0xBWC1OekJ1dWlhWFNrV1RtNUpvUzR3R3E1UlRUNjUweWpJelUtQzRzYzJKM09IV281X0tzOHZJNW5BTlluVVhoOWE0bVNaNVlwMDlXcDlvRlhoVUNiWmw1al9La196MmZmZEVuQ3FMZi1nQ2dNenNpTlEzQkxESjY3WjdKRG1odFNDR3BWYVZ4MmhhZnlhVVNNVWFlSlNodEJxMXBMS2VGM0d0Y1hqLThR?oc=5",
+      "source_translation": {
+        "title_zh": "欧盟将越南钢材国别配额提高11.55%",
+        "translated_at": "2026-12-23T08:07:24.000Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "1320c529bccaded2bca1",
