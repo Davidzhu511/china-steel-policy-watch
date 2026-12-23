@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-23T15:19:12Z",
+  "translations": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR08zZjFvQXNfdHVfbzlwdTR3S1llUEltam9NSVJpWDRCSHFlR3N0bEUtLVNjN0p1eWNyUnd3MzROY2FiTTNMSk53SWx0WWxnMWFIdnV2MVNLWTZDMWNQN1lTUW8xVFNLVm9ZX1E2ZjUySzhLNUVIbnh4eGViaFRWWS1YZTJTc1YyZTlYejNkT3ZKMkpwZ2NnRF8zMDhNeTUxX1pCekZLSFA4RnFvd3c?oc=5",
+      "published_date": "2026-12-22",
+      "title_original": "Ansteel's high-end product sales up 9.3 percentage points by November 2026",
+      "title_zh": "据报道，截至2026年11月鞍钢高端产品销量占比同比提高9.3个百分点",
+      "translated_at": "2026-12-23T15:19:12Z"
+    }
+  ],
+  "editorial": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqcHk0aTdCb3lldTU0bDgxRks2R2JGZzdVeGE4WG8zeEJXYkQ2VWdXQlZYZHZmbXcxR0hXOG5RRTQ5OEZZMm9OVzcyYkJtcU5D?oc=5",
+      "published_date": "2026-12-23",
+      "reviewed_at": "2026-12-23T15:19:12Z",
+      "title_zh": "美国对加拿大汽车加税仍待正式文件，钢卷已有50%税率安排",
+      "title_en": "US tariff threat on Canadian autos remains unconfirmed, steel coils already face a 50% regime",
+      "summary_zh": "Global News于12月22日回顾美国总统8月提出的2027年1月1日加税计划，涉及加拿大汽车、零部件及钢铁。白宫4月已将钢卷列为按全值征收50%的示例，7月另行公布的对加第338条措施明确排除已适用第232条关税的货物。截至12月23日未查到落实上述元旦威胁的新公告。",
+      "summary_en": "Global News revisited an August threat for 1 January 2027. The White House already cited steel coils at 50% in April. Its July Section 338 measures excluded goods subject to Section 232. No new implementing order was located by 23 December.",
+      "impact_zh": "涉及加拿大汽车供应链的钢卷订单，先请美国进口商按成品税号、原产地及美墨加协定资格核对适用税负。现有钢卷报价不要重复叠加50%，跨年合同应明确税率变化由谁承担。",
+      "impact_en": "Confirm classification, origin and USMCA treatment with the US importer. Avoid adding another 50% to steel coil quotes and agree who bears any future change.",
+      "category": "配额与关税",
+      "importance": "中",
+      "status": "既有政策已核，新增措施待核",
+      "evidence_url": "https://www.whitehouse.gov/presidential-actions/2026/06/further-adjusting-the-tariff-regimes-for-imports-of-aluminum-steel-and-copper-into-the-united-states/",
+      "coverage": "核对Global News https://globalnews.ca/news/12198682/donald-trump-tariffs-jan-1/ 、白宫6月公告、4月说明 https://www.whitehouse.gov/fact-sheets/2026/04/fact-sheet-president-donald-j-trump-strengthens-tariffs-on-steel-aluminum-and-copper-imports/ 和7月说明 https://www.whitehouse.gov/fact-sheets/2026/07/fact-sheet-president-donald-j-trump-imposes-additional-tariffs-on-canada/ 。未取得元旦新税号表，保留转载日期。"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR08zZjFvQXNfdHVfbzlwdTR3S1llUEltam9NSVJpWDRCSHFlR3N0bEUtLVNjN0p1eWNyUnd3MzROY2FiTTNMSk53SWx0WWxnMWFIdnV2MVNLWTZDMWNQN1lTUW8xVFNLVm9ZX1E2ZjUySzhLNUVIbnh4eGViaFRWWS1YZTJTc1YyZTlYejNkT3ZKMkpwZ2NnRF8zMDhNeTUxX1pCekZLSFA4RnFvd3c?oc=5",
+      "published_date": "2026-12-22",
+      "reviewed_at": "2026-12-23T15:19:12Z",
+      "title_zh": "鞍钢股份高端产品销量占比提高9.3个百分点可核至半年报，前11个月数据待核",
+      "title_en": "Angang Steel confirms a 9.3-point gain in H1 high-end sales share, November figures unverified",
+      "summary_zh": "鞍钢股份2026年半年报披露，高端产品销量占比同比提高9.3个百分点，重大工程用钢销量增长44.59%，并已向吉利、奇瑞供应薄铝硅产品。SteelOrbis将相同两项数字列为前11个月业绩，尚未找到对应公司披露。",
+      "summary_en": "Angang Steel reported a 9.3 percentage point increase in the high-end sales mix and 44.59% growth in major-project volumes for H1. The same figures reported for January–November remain unconfirmed.",
+      "impact_zh": "汽车板业务可跟踪薄铝硅产品的客户认证和批量供货。不要将占比变化当作销量增速，也不要据此推算年底可出口资源或调整报价。",
+      "impact_en": "Track automotive Al-Si qualifications and supply. The mix change does not establish volume growth or export availability.",
+      "category": "市场与产能",
+      "importance": "中",
+      "status": "半年报已核，前11个月待核",
+      "evidence_url": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225522913.PDF#page=11",
+      "coverage": "核对鞍钢股份半年报产品经营及研发段与 https://www.steelorbis.com/steel-news/latest-news/ansteels-high-end-product-sales-up-93-percentage-points-by-november-2026-1499596.htm 。未核实集团前11个月同口径统计。"
+    }
+  ],
+  "triage": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqcHk0aTdCb3lldTU0bDgxRks2R2JGZzdVeGE4WG8zeEJXYkQ2VWdXQlZYZHZmbXcxR0hXOG5RRTQ5OEZZMm9OVzcyYkJtcU5D?oc=5",
+      "published_date": "2026-12-23",
+      "decision": "blocked",
+      "attempted_at": "2026-12-23T15:19:12Z",
+      "retry_policy": "scheduled",
+      "retry_after": "2026-12-30T15:19:12Z",
+      "reason_zh": "元旦加税尚缺正式实施文件和税则附件，需复核是否延期及适用范围。",
+      "coverage": "检索白宫、USTR和CBP，核对既有税制与媒体报道。",
+      "evidence_url": "https://globalnews.ca/news/12198682/donald-trump-tariffs-jan-1/"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR08zZjFvQXNfdHVfbzlwdTR3S1llUEltam9NSVJpWDRCSHFlR3N0bEUtLVNjN0p1eWNyUnd3MzROY2FiTTNMSk53SWx0WWxnMWFIdnV2MVNLWTZDMWNQN1lTUW8xVFNLVm9ZX1E2ZjUySzhLNUVIbnh4eGViaFRWWS1YZTJTc1YyZTlYejNkT3ZKMkpwZ2NnRF8zMDhNeTUxX1pCekZLSFA4RnFvd3c?oc=5",
+      "published_date": "2026-12-22",
+      "decision": "blocked",
+      "attempted_at": "2026-12-23T15:19:12Z",
+      "retry_policy": "scheduled",
+      "retry_after": "2026-12-30T15:19:12Z",
+      "reason_zh": "两项数据与半年报一致，仍缺前11个月公司原始披露。",
+      "coverage": "对照SteelOrbis、鞍钢公告及巨潮资讯披露。",
+      "evidence_url": "https://www.steelorbis.com/steel-news/latest-news/ansteels-high-end-product-sales-up-93-percentage-points-by-november-2026-1499596.htm"
+    }
+  ]
+}
