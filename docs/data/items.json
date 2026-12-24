@@ -20026,13 +20026,13 @@
     },
     {
       "id": "242385e1734a00b81c78",
-      "title_zh": "Steel Exports Up 3.8% Despite 50% Tariffs; Petrochemicals See Higher Exports but Losses",
-      "title_en": "Steel Exports Up 3.8% Despite 50% Tariffs; Petrochemicals See Higher Exports but Losses",
+      "title_zh": "韩国前11个月钢铁出口额增长3.8%，11月数据中心用螺纹钢出口扩大",
+      "title_en": "Korean steel export value rises 3.8% in January–November as data-centre rebar shipments grow",
       "title_original": "Steel Exports Up 3.8% Despite 50% Tariffs; Petrochemicals See Higher Exports but Losses",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "韩国iNews24援引产业通商部数据称，2026年前11个月钢铁出口额235.92亿美元，同比增长3.8%。产业通商部确认11月出口额22.4亿美元，同比增长22.8%，连续六个月增长，人工智能数据中心用螺纹钢等出口扩大。上述增幅均按金额统计。",
+      "summary_en": "iNews24 reports January–November steel exports of US$23.592 billion, up 3.8%. The ministry confirms November exports of US$2.24 billion, up 22.8%, with growth in rebar for AI data centres.",
+      "impact_zh": "跟踪韩国钢厂对数据中心项目的螺纹钢报价与交货期。出口金额增长不能直接推算热卷或镀锌卷出口量，板材报价仍应比对同规格成交。",
+      "impact_en": "Track Korean rebar offers for data centres. Aggregate export value does not establish growth in coil volumes or justify repricing sheet.",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QVVpYQTZ5V1pxTkZFTjkyNkdJQTdQbTZkM3ZUanh5WG1OWU1Pc1BnTDVQRWdHbXp6UzFBRmk1bHNxem4wVV9laXhSS0R2eS0wVi1pX1NZUnBMUXZuX3cwaTJad2I2U3VsTHdXR3JIRWlmUHhBbHc?oc=5",
       "published_at": "2026-12-23T09:25:13Z",
       "source_published_date": "2026-12-23",
@@ -20044,8 +20044,8 @@
       },
       "country": "全球",
       "region": "全球",
-      "category": "配额与关税",
-      "status": "新闻",
+      "category": "市场动态",
+      "status": "月度数据核对",
       "importance": "中",
       "products": [],
       "products_en": [],
@@ -20054,10 +20054,20 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-22T23:35:16Z",
       "last_seen": "2026-12-23T23:33:11Z",
-      "source_excerpt": "Steel Exports Up 3.8% Despite 50% Tariffs; Petrochemicals See Higher Exports but Losses BigGo Finance"
+      "source_excerpt": "Steel Exports Up 3.8% Despite 50% Tariffs; Petrochemicals See Higher Exports but Losses BigGo Finance",
+      "evidence_url": "https://www.motir.go.kr/kor/article/ATCL8764a1224/155119266/view",
+      "coverage": "同一网址日期由12月22日更新为23日，与韩国原稿当地发布日期一致。复核 https://www.inews24.com/view/9990354 累计金额与增速，11月数据沿用前次产业通商部核验。未发现新增统计期。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-24T08:00:55.000Z",
+      "source_translation": {
+        "title_zh": "韩国钢铁出口额在50%关税压力下增长3.8%，石化出口额增长但企业亏损",
+        "translated_at": "2026-12-24T08:00:55.000Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "fd307f44e17cc35a69e2",
@@ -21112,7 +21122,17 @@
       "translation_state": "pending",
       "first_seen": "2026-12-23T23:33:11Z",
       "last_seen": "2026-12-23T23:33:11Z",
-      "source_excerpt": "【何以中国·长城脊梁丨视频】古长城与钢铁魂，续写脊梁新篇 凤凰网"
+      "source_excerpt": "【何以中国·长城脊梁丨视频】古长城与钢铁魂，续写脊梁新篇 凤凰网",
+      "review_disposition": "excluded",
+      "review_note_zh": "长城文化主题宣传视频，未见钢材产销、产能或进出口政策信息。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-24T08:00:55.000Z",
+      "source_translation": {
+        "title_zh": "【何以中国·长城脊梁丨视频】古长城与钢铁魂，续写脊梁新篇",
+        "translated_at": "2026-12-24T08:00:55.000Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "3e453ad13b1a979ac7e0",

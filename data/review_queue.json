@@ -1,66 +1,10 @@
 {
   "schema_version": 2,
   "generated_at": "2026-12-23T23:33:11Z",
-  "pending_count": 27,
-  "actionable_count": 2,
+  "pending_count": 25,
+  "actionable_count": 0,
   "blocked_count": 25,
-  "items": [
-    {
-      "id": "29a8ea56cae1f4c312d1",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5uY2hJcWJESUpvYWxyRElFSDJSYkZQM1NKSkEyQ1Z2VG9iQVhsbnFILTVwUEctT3lab05NSUdWamZZYkxabnJPNV8tNE8?oc=5",
-      "published_at": "2026-12-21T02:34:34Z",
-      "title_original": "【何以中国·长城脊梁丨视频】古长城与钢铁魂，续写脊梁新篇",
-      "first_seen": "2026-12-23T23:33:11Z",
-      "last_seen": "2026-12-23T23:33:11Z",
-      "source": {
-        "id": "rss",
-        "name": "凤凰网",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-21",
-      "source_excerpt": "【何以中国·长城脊梁丨视频】古长城与钢铁魂，续写脊梁新篇 凤凰网",
-      "needs_translation": false,
-      "title_zh": "【何以中国·长城脊梁丨视频】古长城与钢铁魂，续写脊梁新篇",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "fc7fdd372bf60eef",
-      "related_reviews": []
-    },
-    {
-      "id": "242385e1734a00b81c78",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QVVpYQTZ5V1pxTkZFTjkyNkdJQTdQbTZkM3ZUanh5WG1OWU1Pc1BnTDVQRWdHbXp6UzFBRmk1bHNxem4wVV9laXhSS0R2eS0wVi1pX1NZUnBMUXZuX3cwaTJad2I2U3VsTHdXR3JIRWlmUHhBbHc?oc=5",
-      "published_at": "2026-12-23T09:25:13Z",
-      "title_original": "Steel Exports Up 3.8% Despite 50% Tariffs; Petrochemicals See Higher Exports but Losses",
-      "first_seen": "2026-12-22T23:35:16Z",
-      "last_seen": "2026-12-23T23:33:11Z",
-      "source": {
-        "id": "rss",
-        "name": "BigGo Finance",
-        "kind": "news",
-        "official": false
-      },
-      "category": "配额与关税",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-23",
-      "source_excerpt": "Steel Exports Up 3.8% Despite 50% Tariffs; Petrochemicals See Higher Exports but Losses BigGo Finance",
-      "needs_translation": true,
-      "title_zh": "Steel Exports Up 3.8% Despite 50% Tariffs; Petrochemicals See Higher Exports but Losses",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "ee59fcf878b1cdb6",
-      "related_reviews": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QVVpYQTZ5V1pxTkZFTjkyNkdJQTdQbTZkM3ZUanh5WG1OWU1Pc1BnTDVQRWdHbXp6UzFBRmk1bHNxem4wVV9laXhSS0R2eS0wVi1pX1NZUnBMUXZuX3cwaTJad2I2U3VsTHdXR3JIRWlmUHhBbHc?oc=5",
-          "published_at": "2026-12-22T18:01:12Z",
-          "title_zh": "韩国前11个月钢铁出口额增长3.8%，11月数据中心用螺纹钢出口扩大",
-          "evidence_url": "https://www.motir.go.kr/kor/article/ATCL8764a1224/155119266/view"
-        }
-      ]
-    }
-  ],
+  "items": [],
   "blocked_items": [
     {
       "id": "bfcb179019274a944b58",
@@ -842,5 +786,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-12-24T20:30:00Z",
-  "work_fingerprint": "bb89358e5964ab90ea01"
+  "work_fingerprint": "4f53cda18c2baa0c0354"
 }
