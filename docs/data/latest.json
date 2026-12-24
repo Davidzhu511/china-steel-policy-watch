@@ -670,18 +670,18 @@
       "coverage": "核对韩国主管部门11月快报。累计金额据韩国当地12月23日iNews24原文 https://www.inews24.com/view/9990354，保留聚合来源队列日期。",
       "review_method": "source_checked",
       "reviewed_at": "2026-12-23T08:07:24.000Z",
-      "source_translation": {
-        "title_zh": "韩国钢铁出口额在50%关税压力下增长3.8%，石化出口额增长但企业亏损",
-        "translated_at": "2026-12-23T08:07:24.000Z",
-        "method": "editor_translation",
-        "coverage": "标题翻译，不代表全文核验"
-      },
       "related_sources": [
         {
           "name": "BigGo Finance",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QVVpYQTZ5V1pxTkZFTjkyNkdJQTdQbTZkM3ZUanh5WG1OWU1Pc1BnTDVQRWdHbXp6UzFBRmk1bHNxem4wVV9laXhSS0R2eS0wVi1pX1NZUnBMUXZuX3cwaTJad2I2U3VsTHdXR3JIRWlmUHhBbHc?oc=5"
         }
-      ]
+      ],
+      "source_translation": {
+        "title_zh": "韩国钢铁出口额在50%关税压力下增长3.8%，石化出口额增长但企业亏损",
+        "translated_at": "2026-12-23T08:07:24.000Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "0f20e4681dd5edec7085",
