@@ -170,6 +170,51 @@
       "reviewed_at": "2026-12-24T15:20:03Z"
     },
     {
+      "id": "1df46d9857be55da1ff3",
+      "title_zh": "钢材贸易商质疑欧盟CBAM申报纠错窗口过窄",
+      "title_en": "Steel trader questions proposed EU CBAM correction window",
+      "title_original": "Steel Trading: EU has double standards in correcting CBAM",
+      "summary_zh": "据EUROMETAL报道，Gerber Group认为草案将自主更正限制在9月30日截止且尚未交回证书的阶段。其以500吨韩国冷轧不锈钢举例说明核查错误可能放大罚款，属于企业情景测算。",
+      "summary_en": "Gerber Group says the draft would allow voluntary corrections only up to 30 September and before surrender. Its example involving 500 tonnes of Korean cold-rolled stainless steel is hypothetical.",
+      "impact_zh": "输欧钢厂宜在进口商交回证书前逐批核对排放报告版本和核查数据，合同写明错误通知与费用分担。勿将示例罚款计入报价。",
+      "impact_en": "Reconcile verified mill data with importers before surrender and agree on error notices and cost sharing. Exclude illustrative penalties from quotes.",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZTk3MHZzTHc3blp2XzNjWXNqRmJpWi1TVE4wb0gzSnB1bGdqcGd3S2IzRHB2WXFwVEJjTUhtMUg5RnNFNWV2RHJZcjRKWXF6WGJwSElLYWFWUUtkeFgxQTlLazhMdWNkdkp5UUJwSUZlMHdvaEpOYlc2SmV2amZnRGV1aF9OZw?oc=5",
+      "published_at": "2026-12-24T00:00:00Z",
+      "source_published_date": "2026-12-22",
+      "source": {
+        "id": "rss",
+        "name": "EUROMETAL",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "碳与环保",
+      "status": "新闻",
+      "importance": "中",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-12-24T19:16:48Z",
+      "last_seen": "2026-12-24T19:16:48Z",
+      "source_excerpt": "Steel Trading: EU has double standards in correcting CBAM EUROMETAL",
+      "coverage": "核对EUROMETAL 12月24日全文，仅记录企业对草案的意见，未确认最终法规。",
+      "evidence_url": "https://eurometal.net/steel-trading-eu-has-double-standards-in-correcting-cbam/",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-24T20:37:56Z",
+      "source_translation": {
+        "title_zh": "钢材贸易商质疑欧盟在CBAM纠错上采用双重标准",
+        "translated_at": "2026-12-24T20:37:56Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
       "id": "4cbe1726611aee90aa7f",
       "title_zh": "UK CBAM: Preparing automotive supply chains for January 2027",
       "title_en": "UK CBAM: Preparing automotive supply chains for January 2027",
@@ -772,41 +817,6 @@
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
       }
-    },
-    {
-      "id": "1df46d9857be55da1ff3",
-      "title_zh": "Steel Trading: EU has double standards in correcting CBAM",
-      "title_en": "Steel Trading: EU has double standards in correcting CBAM",
-      "title_original": "Steel Trading: EU has double standards in correcting CBAM",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZTk3MHZzTHc3blp2XzNjWXNqRmJpWi1TVE4wb0gzSnB1bGdqcGd3S2IzRHB2WXFwVEJjTUhtMUg5RnNFNWV2RHJZcjRKWXF6WGJwSElLYWFWUUtkeFgxQTlLazhMdWNkdkp5UUJwSUZlMHdvaEpOYlc2SmV2amZnRGV1aF9OZw?oc=5",
-      "published_at": "2026-12-22T18:47:34Z",
-      "source_published_date": "2026-12-22",
-      "source": {
-        "id": "rss",
-        "name": "EUROMETAL",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "碳与环保",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-24T19:16:48Z",
-      "last_seen": "2026-12-24T19:16:48Z",
-      "source_excerpt": "Steel Trading: EU has double standards in correcting CBAM EUROMETAL"
     },
     {
       "id": "6158d5e13b740b8b9072",
@@ -1701,6 +1711,10 @@
         {
           "name": "GMK Center",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ01pSHlacTVwSXJLX2Z2SThockl4aVIwbWpfNXdVc2JjS2pTblFncEVtTmpFblkyMFAwNENENlFXcjZzMl9lVm9PUV80STB3RmZzQXVaNnhCNmxqT0Y1Sm11SlFMQ3NGY1A4aS1sMHBFY3F5SjhlWmNoRHJQQ3JZckx0R1R1YTRhWVNnM2hEb25GeFV6dmRnYmQwOFRkVXdUVnhBM2N5SkHSAa4BQVVfeXFMTy1UZ19xclNBdFUySUJ4X1czbjU0MXlCSHUyQWNDd1FMSHpoMXBDNTdvMlQ1U1pPdzBNaFpzS25IeWROUHJiRE1uQ2gzR3VDNGF3amdYc2hzdGRqUG5qSy1FOWRYVC1ZVjRpX1RxRUpuNTB2eG02MVdGemxlRzRaRkxYR0g0cWo4MWNGS3BoTEZBdkI3eFpoWE1wajVvNVl5MzF3T3psVWlUQ2JBMzl3?oc=5"
+        },
+        {
+          "name": "Nippon.com",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNaFJPUU5uOHViLUxMMk90eFQ1NkJKanVRQ2lOVnBDMDlDZ1dmZGd6NUQtM2xkMVhzWXZTYjZkaVctelFsMXk5RFktSzhOYndVTWJSNQ?oc=5"
         }
       ],
       "source_translation": {
@@ -1815,41 +1829,6 @@
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
       }
-    },
-    {
-      "id": "a6513da90bfc607fd07c",
-      "title_zh": "Japan's Tariff-Free Steel Quota for EU to Rise 10 Pct",
-      "title_en": "Japan's Tariff-Free Steel Quota for EU to Rise 10 Pct",
-      "title_original": "Japan's Tariff-Free Steel Quota for EU to Rise 10 Pct",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNaFJPUU5uOHViLUxMMk90eFQ1NkJKanVRQ2lOVnBDMDlDZ1dmZGd6NUQtM2xkMVhzWXZTYjZkaVctelFsMXk5RFktSzhOYndVTWJSNQ?oc=5",
-      "published_at": "2026-12-19T09:43:26Z",
-      "source_published_date": "2026-12-19",
-      "source": {
-        "id": "rss",
-        "name": "Nippon.com",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "配额与关税",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-24T19:16:48Z",
-      "last_seen": "2026-12-24T19:16:48Z",
-      "source_excerpt": "Japan's Tariff-Free Steel Quota for EU to Rise 10 Pct Nippon.com"
     },
     {
       "id": "a12f53022955309156f5",
@@ -2320,6 +2299,56 @@
       "source_revision_checked_at": "2026-12-24T14:25:49Z",
       "source_translation": {
         "title_zh": "英国碳边境调节机制具有法律效力的通知及参考文件",
+        "translated_at": "2026-12-18T15:15:33Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
+      "id": "2d70abb7dbe798673c7d",
+      "title_zh": "美国对华钢制货架新一轮复审初裁，Nova为36.31%、JISE为55.12%",
+      "title_en": "US rack review preliminarily assigns 36.31% to Nova and 55.12% to JISE",
+      "title_original": "Certain Steel Racks and Parts Thereof From the People's Republic of China: Preliminary Results and Rescission, in Part, of the Antidumping Duty Administrative Review; 2024-2025",
+      "summary_zh": "2024年9月至2025年8月复审中，Jiangsu Nova、Hebei Nova与Nanjing Jinshidai合并实体初裁倾销幅度36.31%，江苏JISE为55.12%，均高于上期终裁10.34%。江苏Kingmore归入中国全国实体，税率维持144.50%。另有六家终止复审。",
+      "summary_en": "Preliminary margins for September 2024 to August 2025 exceed the previous 10.34% for both respondents. Kingmore falls under the unchanged 144.50% China-wide rate. Six reviews were rescinded.",
+      "impact_zh": "先按出口实体重算旧单清算风险，新报价暂按现行保证金另列终裁风险。末份核查报告出具后7天内交意见，反驳期再加5天，听证申请期为刊登后30天。",
+      "impact_en": "Model retrospective exposure separately from current deposits. Briefs are due seven days after the last verification report, rebuttals five days later. Request a hearing within 30 days of publication.",
+      "url": "https://federalregister.gov/documents/2026/12/18/2026-25749/certain-steel-racks-and-parts-thereof-from-the-peoples-republic-of-china-preliminary-results-and",
+      "published_at": "2026-12-18T00:00:00Z",
+      "source_published_date": "2026-12-18",
+      "source": {
+        "id": "federal_register",
+        "name": "U.S. Federal Register / 美国联邦公报",
+        "kind": "official-notice",
+        "official": true
+      },
+      "country": "美国",
+      "region": "北美",
+      "category": "贸易救济",
+      "status": "官方资料核验",
+      "importance": "高",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-12-18T13:26:17Z",
+      "last_seen": "2026-12-24T19:16:48Z",
+      "source_excerpt": "The U.S. Department of Commerce (Commerce) preliminarily determines that Jiangsu JISE Intelligent Storage Equipment Co., Ltd. (JISE) and the collapsed entity Jiangsu Nova Intelligent Logistics Equipment Co., Ltd./Nanjing Jinshidai Storage Equipment Co., Ltd./Hebei Nova Intelligent Logistics Equipment Co., Ltd. (collectively, Nova) sold subject merchandise at less than normal value during the period of review (POR), September 1, 2024, through August 31, 2025. In addition, Commerce is rescinding the review with respect to six companies. Interested parties are invited to comment on these preliminary results of review.",
+      "source_observation": {
+        "federal_register:title": "de4ab96550eb26b5e0ad98e2fe0c66499a0a56e1664a262827cddc4a727fdb1e",
+        "federal_register:excerpt": "00375586bb86f2d4bcf36749f98edc8af03101dba07f92b5c79eae6e4915d95b"
+      },
+      "source_revision_checked_at": "2026-12-23T23:33:11Z",
+      "evidence_url": "https://public-inspection.federalregister.gov/2026-25749.pdf",
+      "coverage": "核对初裁税率表、全国实体及程序段，上期对照 https://federalregister.gov/documents/2026/09/15/2026-18791/certain-steel-racks-and-parts-thereof-from-the-peoples-republic-of-china-final-results-and 。未重核原令规格。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-18T15:16:57Z",
+      "source_translation": {
+        "title_zh": "美国公布对华部分钢制货架及零部件2024—2025年度反倾销复审初裁并终止部分复审",
         "translated_at": "2026-12-18T15:15:33Z",
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"

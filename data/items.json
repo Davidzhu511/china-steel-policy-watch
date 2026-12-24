@@ -7929,6 +7929,10 @@
         {
           "name": "GMK Center",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ01pSHlacTVwSXJLX2Z2SThockl4aVIwbWpfNXdVc2JjS2pTblFncEVtTmpFblkyMFAwNENENlFXcjZzMl9lVm9PUV80STB3RmZzQXVaNnhCNmxqT0Y1Sm11SlFMQ3NGY1A4aS1sMHBFY3F5SjhlWmNoRHJQQ3JZckx0R1R1YTRhWVNnM2hEb25GeFV6dmRnYmQwOFRkVXdUVnhBM2N5SkHSAa4BQVVfeXFMTy1UZ19xclNBdFUySUJ4X1czbjU0MXlCSHUyQWNDd1FMSHpoMXBDNTdvMlQ1U1pPdzBNaFpzS25IeWROUHJiRE1uQ2gzR3VDNGF3amdYc2hzdGRqUG5qSy1FOWRYVC1ZVjRpX1RxRUpuNTB2eG02MVdGemxlRzRaRkxYR0g0cWo4MWNGS3BoTEZBdkI3eFpoWE1wajVvNVl5MzF3T3psVWlUQ2JBMzl3?oc=5"
+        },
+        {
+          "name": "Nippon.com",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNaFJPUU5uOHViLUxMMk90eFQ1NkJKanVRQ2lOVnBDMDlDZ1dmZGd6NUQtM2xkMVhzWXZTYjZkaVctelFsMXk5RFktSzhOYndVTWJSNQ?oc=5"
         }
       ],
       "source_translation": {
@@ -12186,13 +12190,13 @@
     },
     {
       "id": "bfcb179019274a944b58",
-      "title_zh": "Regulation (EU) 2025/2083 of the European Parliament and of the Council of 8 October 2025 amending Regulation (EU) 2023/956 as regards simplifying and strengthening the carbon border adjustment mechanism",
-      "title_en": "Regulation (EU) 2025/2083 of the European Parliament and of the Council of 8 October 2025 amending Regulation (EU) 2023/956 as regards simplifying and strengthening the carbon border adjustment mechanism",
+      "title_zh": "欧盟更正保加利亚语版CBAM条文，补回海关“不得放行”的否定词",
+      "title_en": "EU corrects missing negative in Bulgarian CBAM import provision",
       "title_original": "Regulation (EU) 2025/2083 of the European Parliament and of the Council of 8 October 2025 amending Regulation (EU) 2023/956 as regards simplifying and strengthening the carbon border adjustment mechanism",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "12月16日欧盟公报2026/91072更正法规2025/2083第1条第21点。在不影响第2a条适用的情况下，2023/956第25条第1款保加利亚语文本由海关允许非授权CBAM申报人进口改为不得允许。",
+      "summary_en": "Corrigendum 2026/91072 reverses the Bulgarian wording of Article 25(1) to prohibit imports by persons without authorised CBAM declarant status, without prejudice to Article 2a.",
+      "impact_zh": "经保加利亚进口的CBAM范围内钢材，装运前请进口商确认授权申报人身份或第2a条例外依据，更新沿用旧译文的清关指引。此次更正未调整税率或产品范围。",
+      "impact_en": "For covered steel entering via Bulgaria, confirm authorisation or the Article 2a exception before shipment and update clearance instructions. No rate or scope change.",
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT?uri=CELEX%3A32025R2083R%2802%29",
       "published_at": "2026-12-16T00:00:00Z",
       "source_published_date": "2026-12-16",
@@ -12214,7 +12218,7 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-21T16:17:52Z",
       "last_seen": "2026-12-21T21:19:21Z",
       "source_excerpt": "",
@@ -12222,14 +12226,10 @@
         "eurlex:title": "80153828358151d00baae19788c3c9528820a4803133d2794d71591fa889c8fe"
       },
       "source_revision_checked_at": "2026-12-21T16:17:52Z",
-      "review_disposition": "blocked",
-      "review_note_zh": "确认12月16日为保加利亚文勘误2026/91072，未取得完整更正前后条文，不能推断进口条件变化。",
-      "review_note_en": "",
-      "review_attempted_at": "2026-12-21T20:37:07Z",
-      "retry_after": "2026-12-24T20:37:07Z",
-      "retry_policy": "scheduled",
-      "review_evidence_url": "https://eur-lex.europa.eu/legal-content/EN/TXT?uri=CELEX%3A32025R2083R%2802%29",
-      "review_coverage": "核对CELEX、保加利亚文公报索引及土耳其语评论，EUR-Lex正文验证页受限。",
+      "coverage": "核对欧盟公报保加利亚语更正全文及第17页新旧措辞，限本次文字更正。",
+      "evidence_url": "https://eur-lex.europa.eu/legal-content/BG/TXT/?uri=CELEX%3A32025R2083R%2802%29",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-24T20:37:56Z",
       "source_translation": {
         "title_zh": "欧洲议会和理事会2025年10月8日关于修订（欧盟）2023/956号条例以简化和加强碳边境调节机制的（欧盟）2025/2083号条例",
         "translated_at": "2026-12-21T20:37:07Z",
@@ -18680,13 +18680,13 @@
     },
     {
       "id": "5b038f2baea57e2c9994",
-      "title_zh": "Resolución No. 00695 de 16 de octubre de 2026 - investigación antidumping sobre perfiles de hierro o acero en L y U",
-      "title_en": "Resolución No. 00695 de 16 de octubre de 2026 - investigación antidumping sobre perfiles de hierro o acero en L y U",
+      "title_zh": "哥伦比亚对中国和土耳其角钢、槽钢反倾销调查初裁期限延至2027年2月5日",
+      "title_en": "Colombia extends preliminary decision deadline on Chinese and Turkish angles and channels to 5 February 2027",
       "title_original": "Resolución No. 00695 de 16 de octubre de 2026 - investigación antidumping sobre perfiles de hierro o acero en L y U",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "哥伦比亚第695号决议于10月19日公布立案，涉及中、土两国原产、高度不超过101.60毫米、仅经热轧或热挤压的合金或非合金L形和U形钢铁型材。税号为7216.10.00.00、7216.21.00.00、7216.31.00.00、7216.40.00.00和7228.70.00.00。12月7日第1118号决议将各方答卷截止日从12月9日延至16日，初裁期限从12月21日延至2027年2月5日。",
+      "summary_en": "Resolution 695 opened the case on 19 October covering hot-rolled or hot-extruded alloy and non-alloy L and U sections up to 101.60 mm high. Resolution 1118 moved the questionnaire deadline from 9 to 16 December and the preliminary deadline from 21 December to 5 February 2027.",
+      "impact_zh": "答卷期已过，涉案企业应立即核对提交回执，漏报请当地代理确认补救途径。按截面、高度和工艺筛查在途及跨期订单，与进口商约定潜在临时税负担。延期决议未设企业税率，勿按申请幅度加价。",
+      "impact_en": "Verify filing receipts and consult local counsel on missed filings. Screen orders by section, height and process and allocate potential provisional duties with importers. The extension sets no duty rates.",
       "url": "https://defensoriadian.gov.co/al-dia-con-la-normativa",
       "published_at": "2026-10-19T00:00:00Z",
       "source_published_date": "2026-10-19",
@@ -18708,7 +18708,7 @@
       "language": "es",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-24T19:16:48Z",
       "last_seen": "2026-12-24T19:16:48Z",
       "source_excerpt": "Al día con la normativa | Defensoría del Contribuyente y del Usuario Aduanero Ir al contenido Buscar: Inicio Nosotros Solicita la intervención Derechos y deberes Educación fiscal Al día con la normativa Inicio Nosotros Solicita la intervención Derechos y deberes Educación fiscal Al día con la normativa Al día con la normativa  Inicio 9 Al día con la normativa Al día con la normativa Consulta la agenda regulatoria de las entidades que, en razón a sus competencias, expiden normas que tienen incidencia directa o indirecta en el cumplimiento de tus obligaciones tributarias, aduaneras o cambiarias. 2026 Ministerio de Hacienda y Crédito Público – MINHACIENDA Ministerio de Comercio, Industria y Turismo – MINCIT Dirección de Impuestos y Aduanas Nacionales – DIAN Otras entidades 2025 Ministerio de Hacienda y Crédito Público – MINHACIENDA Ministerio de Comercio, Industria y Turismo – MINCIT Dirección de Impuestos y Aduanas Nacionales – DIAN Otras entidades 2024 Ministerio de Hacienda y Crédito…",
@@ -18720,6 +18720,16 @@
       "priority_signal": {
         "zh": "贸易救济程序 · 待核对",
         "en": "Trade-remedy procedure · review needed"
+      },
+      "coverage": "核对哥伦比亚官方公报第53715期第33至34页延期决议及第53663期立案文本 https://www.akib.org.tr/files/downloads/2026/11/63bda81c88954663bda81c88954663bda81c88954663bda81c.pdf#page=12",
+      "evidence_url": "https://abcrepecev.com/hubfs/Avance%20Normativo/2026/RESOLUCI%C3%93N%201118%20PRORROGA%20APERTURA%20DE%20INVESTIGACI%C3%93N%20ANTIDUMPING%20PERFILES%20DE%20HIERRO%20O%20ACERO.pdf",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-24T20:37:56Z",
+      "source_translation": {
+        "title_zh": "哥伦比亚2026年10月16日第00695号决议涉及L形和U形钢铁型材反倾销调查",
+        "translated_at": "2026-12-24T20:37:56Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
@@ -20193,6 +20203,51 @@
       }
     },
     {
+      "id": "1df46d9857be55da1ff3",
+      "title_zh": "钢材贸易商质疑欧盟CBAM申报纠错窗口过窄",
+      "title_en": "Steel trader questions proposed EU CBAM correction window",
+      "title_original": "Steel Trading: EU has double standards in correcting CBAM",
+      "summary_zh": "据EUROMETAL报道，Gerber Group认为草案将自主更正限制在9月30日截止且尚未交回证书的阶段。其以500吨韩国冷轧不锈钢举例说明核查错误可能放大罚款，属于企业情景测算。",
+      "summary_en": "Gerber Group says the draft would allow voluntary corrections only up to 30 September and before surrender. Its example involving 500 tonnes of Korean cold-rolled stainless steel is hypothetical.",
+      "impact_zh": "输欧钢厂宜在进口商交回证书前逐批核对排放报告版本和核查数据，合同写明错误通知与费用分担。勿将示例罚款计入报价。",
+      "impact_en": "Reconcile verified mill data with importers before surrender and agree on error notices and cost sharing. Exclude illustrative penalties from quotes.",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZTk3MHZzTHc3blp2XzNjWXNqRmJpWi1TVE4wb0gzSnB1bGdqcGd3S2IzRHB2WXFwVEJjTUhtMUg5RnNFNWV2RHJZcjRKWXF6WGJwSElLYWFWUUtkeFgxQTlLazhMdWNkdkp5UUJwSUZlMHdvaEpOYlc2SmV2amZnRGV1aF9OZw?oc=5",
+      "published_at": "2026-12-24T00:00:00Z",
+      "source_published_date": "2026-12-22",
+      "source": {
+        "id": "rss",
+        "name": "EUROMETAL",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "碳与环保",
+      "status": "新闻",
+      "importance": "中",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-12-24T19:16:48Z",
+      "last_seen": "2026-12-24T19:16:48Z",
+      "source_excerpt": "Steel Trading: EU has double standards in correcting CBAM EUROMETAL",
+      "coverage": "核对EUROMETAL 12月24日全文，仅记录企业对草案的意见，未确认最终法规。",
+      "evidence_url": "https://eurometal.net/steel-trading-eu-has-double-standards-in-correcting-cbam/",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-24T20:37:56Z",
+      "source_translation": {
+        "title_zh": "钢材贸易商质疑欧盟在CBAM纠错上采用双重标准",
+        "translated_at": "2026-12-24T20:37:56Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
       "id": "4cbe1726611aee90aa7f",
       "title_zh": "UK CBAM: Preparing automotive supply chains for January 2027",
       "title_en": "UK CBAM: Preparing automotive supply chains for January 2027",
@@ -20691,41 +20746,6 @@
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
       }
-    },
-    {
-      "id": "1df46d9857be55da1ff3",
-      "title_zh": "Steel Trading: EU has double standards in correcting CBAM",
-      "title_en": "Steel Trading: EU has double standards in correcting CBAM",
-      "title_original": "Steel Trading: EU has double standards in correcting CBAM",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZTk3MHZzTHc3blp2XzNjWXNqRmJpWi1TVE4wb0gzSnB1bGdqcGd3S2IzRHB2WXFwVEJjTUhtMUg5RnNFNWV2RHJZcjRKWXF6WGJwSElLYWFWUUtkeFgxQTlLazhMdWNkdkp5UUJwSUZlMHdvaEpOYlc2SmV2amZnRGV1aF9OZw?oc=5",
-      "published_at": "2026-12-22T18:47:34Z",
-      "source_published_date": "2026-12-22",
-      "source": {
-        "id": "rss",
-        "name": "EUROMETAL",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "碳与环保",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-24T19:16:48Z",
-      "last_seen": "2026-12-24T19:16:48Z",
-      "source_excerpt": "Steel Trading: EU has double standards in correcting CBAM EUROMETAL"
     },
     {
       "id": "6158d5e13b740b8b9072",
@@ -21916,7 +21936,18 @@
       "translation_state": "pending",
       "first_seen": "2026-12-24T19:16:48Z",
       "last_seen": "2026-12-24T19:16:48Z",
-      "source_excerpt": "Japan's Tariff-Free Steel Quota for EU to Rise 10 Pct Nippon.com"
+      "source_excerpt": "Japan's Tariff-Free Steel Quota for EU to Rise 10 Pct Nippon.com",
+      "review_disposition": "duplicate",
+      "review_note_zh": "日本报道的11.7%增幅与既有日本输欧配额调整主条为同一事件，未见新分配。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-24T20:37:56Z",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbUlwYTdLOEEyTXkzbkFrWVQ3LXlIUmZzeHB2UUdRR3lwYWlGcm5oWkJfbmtBOHhzeV9MclVSWVVETGNyT2ZTY3pZVGNlS0tTRmt1bDRFRDE1c2Y2MWtzNnhoZjBYVGczdHpqc3FZX285Y3dEQWNYZzZFRHBDSVpnczRVcEVyVzBhbF9mMlQzYw?oc=5",
+      "source_translation": {
+        "title_zh": "日本输欧钢材免税配额将增加约一成",
+        "translated_at": "2026-12-24T20:37:56Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "a12f53022955309156f5",
@@ -29693,13 +29724,13 @@
       "last_seen": "2026-12-05T15:57:04Z",
       "source_excerpt": "从钢铁到制造业：欧盟碳关税规则正在改变中国企业的出口竞争逻辑 风闻",
       "review_disposition": "blocked",
-      "review_note_zh": "12月17日复查仍未找到可归属于12月3日风闻版本的正文，无法确认有无新增业务信息。",
+      "review_note_zh": "聚合链接未能还原风闻原帖，按完整标题及站内域名检索仍未取得正文。",
       "review_note_en": "",
-      "review_attempted_at": "2026-12-17T20:29:39Z",
-      "retry_after": "2026-12-24T20:30:00Z",
+      "review_attempted_at": "2026-12-24T20:37:56Z",
+      "retry_after": "2026-12-31T20:37:56Z",
       "retry_policy": "scheduled",
       "review_evidence_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qMTZmZnpzQllqVU5ibjZueUl5VVMtbDBuLW5FZzJWTU1WRWg5V2xsQW9LbHVXcGwtUlFxNlJrb3JLTVFEakJzZEF3dnJKaXM3ZjB4VHpuMVhaQ3c?oc=5",
-      "review_coverage": "尝试原RSS入口、精确标题和风闻站内域名检索，仅有队列标题可用，其他CBAM综述不能代替原文。"
+      "review_coverage": "仅有标题，无法核对企业案例和测算依据。"
     },
     {
       "id": "8b04cea176a6c4a1dfc9",
