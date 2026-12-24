@@ -1,37 +1,33 @@
 {
-  "generated_at": "2026-12-24T14:25:49Z",
+  "generated_at": "2026-12-24T19:16:48Z",
   "run_ok": true,
   "model": "gpt-4.1-mini",
   "translation_available": false,
   "analysis_status": "unconfigured",
-  "active_items": 650,
-  "archived_items": 347,
-  "verified_items": 625,
-  "pending_analysis": 25,
-  "pending_translation": 0,
+  "active_items": 652,
+  "archived_items": 348,
+  "verified_items": 624,
+  "pending_analysis": 28,
+  "pending_translation": 3,
   "blocked_items": 25,
-  "actionable_count": 0,
+  "actionable_count": 3,
   "blocked_count": 25,
   "retry_due_count": 0,
   "next_retry_at": "2026-12-24T20:30:00Z",
-  "pending_machine_translation": 0,
-  "chinese_title_coverage": 100.0,
-  "oldest_actionable_hours": 0,
+  "pending_machine_translation": 2,
+  "chinese_title_coverage": 99.5,
+  "oldest_actionable_hours": 0.0,
   "offline_translation": {
-    "status": "unavailable",
+    "status": "queued",
     "translated": 0,
-    "warnings": [
-      "离线翻译加载失败：OSError"
-    ],
-    "attempted_at": "2026-12-24T14:27:16Z",
-    "retry_after": "2026-12-24T20:27:16.151177+00:00"
+    "warnings": []
   },
   "machine_translated_items": 6,
   "collected_items": 132,
-  "processed_items": 7,
+  "processed_items": 4,
   "deferred_items": 0,
-  "new_items": 7,
-  "total_items": 997,
+  "new_items": 3,
+  "total_items": 1000,
   "source_success": 6,
   "source_total": 6,
   "sources": [
@@ -41,22 +37,22 @@
       "ok": true,
       "count": 17,
       "error": "",
-      "duration_ms": 10321,
+      "duration_ms": 8744,
       "warnings": [],
-      "last_success_at": "2026-12-24T14:25:49Z",
-      "last_observed_at": "2026-12-24T14:25:49Z",
+      "last_success_at": "2026-12-24T19:16:48Z",
+      "last_observed_at": "2026-12-24T19:16:48Z",
       "consecutive_failures": 0
     },
     {
       "id": "ec_watch_pages",
       "name": "重点官方页面直采",
       "ok": true,
-      "count": 17,
+      "count": 18,
       "error": "",
-      "duration_ms": 13686,
+      "duration_ms": 16834,
       "warnings": [],
-      "last_success_at": "2026-12-24T14:25:49Z",
-      "last_observed_at": "2026-12-24T14:25:49Z",
+      "last_success_at": "2026-12-24T19:16:48Z",
+      "last_observed_at": "2026-12-24T19:16:48Z",
       "consecutive_failures": 0
     },
     {
@@ -65,10 +61,10 @@
       "ok": true,
       "count": 3,
       "error": "",
-      "duration_ms": 593,
+      "duration_ms": 715,
       "warnings": [],
-      "last_success_at": "2026-12-24T14:25:49Z",
-      "last_observed_at": "2026-12-24T14:25:49Z",
+      "last_success_at": "2026-12-24T19:16:48Z",
+      "last_observed_at": "2026-12-24T19:16:48Z",
       "consecutive_failures": 0
     },
     {
@@ -77,10 +73,10 @@
       "ok": true,
       "count": 33,
       "error": "",
-      "duration_ms": 660,
+      "duration_ms": 848,
       "warnings": [],
-      "last_success_at": "2026-12-24T14:25:49Z",
-      "last_observed_at": "2026-12-24T14:25:49Z",
+      "last_success_at": "2026-12-24T19:16:48Z",
+      "last_observed_at": "2026-12-24T19:16:48Z",
       "consecutive_failures": 0
     },
     {
@@ -89,26 +85,26 @@
       "ok": true,
       "count": 22,
       "error": "",
-      "duration_ms": 3252,
+      "duration_ms": 6590,
       "warnings": [],
-      "last_success_at": "2026-12-24T14:25:49Z",
-      "last_observed_at": "2026-12-24T14:25:49Z",
+      "last_success_at": "2026-12-24T19:16:48Z",
+      "last_observed_at": "2026-12-24T19:16:48Z",
       "consecutive_failures": 0
     },
     {
       "id": "rss",
       "name": "RSS / Google News 新闻发现",
       "ok": true,
-      "count": 43,
+      "count": 42,
       "error": "",
-      "duration_ms": 2392,
+      "duration_ms": 2280,
       "warnings": [],
-      "last_success_at": "2026-12-24T14:25:49Z",
-      "last_observed_at": "2026-12-24T14:25:49Z",
+      "last_success_at": "2026-12-24T19:16:48Z",
+      "last_observed_at": "2026-12-24T19:16:48Z",
       "consecutive_failures": 0
     }
   ],
-  "warnings": [],
-  "translation_updated_at": "2026-12-24T14:27:16Z",
-  "editorial_updated_at": "2026-12-24T15:21:23Z"
+  "warnings": [
+    "官方版本检查 EUR-Lex / 欧盟官方公报: HTTPError: 404 Client Error: Not Found for url: https://eur-lex.europa.eu/legal-content/AUTO?uri=CELEX%3A32026R"
+  ]
 }

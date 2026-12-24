@@ -1,10 +1,95 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T14:25:49Z",
-  "pending_count": 25,
-  "actionable_count": 0,
+  "generated_at": "2026-12-24T19:16:48Z",
+  "pending_count": 28,
+  "actionable_count": 3,
   "blocked_count": 25,
-  "items": [],
+  "items": [
+    {
+      "id": "5b038f2baea57e2c9994",
+      "url": "https://defensoriadian.gov.co/al-dia-con-la-normativa",
+      "published_at": "2026-10-19T00:00:00Z",
+      "title_original": "Resolución No. 00695 de 16 de octubre de 2026 - investigación antidumping sobre perfiles de hierro o acero en L y U",
+      "first_seen": "2026-12-24T19:16:48Z",
+      "last_seen": "2026-12-24T19:16:48Z",
+      "source": {
+        "id": "ec_watch_pages",
+        "name": "哥伦比亚官方法规汇总 · L/U型钢铁型材反倾销",
+        "kind": "official-notice",
+        "official": true
+      },
+      "category": "贸易救济",
+      "importance": "中",
+      "priority_signal": {
+        "zh": "贸易救济程序 · 待核对",
+        "en": "Trade-remedy procedure · review needed"
+      },
+      "translation_state": "pending",
+      "source_revision": "71c0dfdc54ab6d2e",
+      "published_date": "2026-10-19",
+      "source_excerpt": "Al día con la normativa | Defensoría del Contribuyente y del Usuario Aduanero Ir al contenido Buscar: Inicio Nosotros Solicita la intervención Derechos y deberes Educación fiscal Al día con la normativa Inicio Nosotros Solicita la intervención Derechos y deberes Educación fiscal Al día con la normativa Al día con la normativa  Inicio 9 Al día con la normativa Al día con la normativa Consulta la agenda regulatoria de las entidades que, en razón a sus competencias, expiden normas que tienen incidencia directa o indirecta en el cumplimiento de tus obligaciones tributarias, aduaneras o cambiaria…",
+      "needs_translation": true,
+      "title_zh": "Resolución No. 00695 de 16 de octubre de 2026 - investigación antidumping sobre perfiles de hierro o acero en L y U",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "d5c71e6030c31b9c",
+      "related_reviews": []
+    },
+    {
+      "id": "1df46d9857be55da1ff3",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZTk3MHZzTHc3blp2XzNjWXNqRmJpWi1TVE4wb0gzSnB1bGdqcGd3S2IzRHB2WXFwVEJjTUhtMUg5RnNFNWV2RHJZcjRKWXF6WGJwSElLYWFWUUtkeFgxQTlLazhMdWNkdkp5UUJwSUZlMHdvaEpOYlc2SmV2amZnRGV1aF9OZw?oc=5",
+      "published_at": "2026-12-22T18:47:34Z",
+      "title_original": "Steel Trading: EU has double standards in correcting CBAM",
+      "first_seen": "2026-12-24T19:16:48Z",
+      "last_seen": "2026-12-24T19:16:48Z",
+      "source": {
+        "id": "rss",
+        "name": "EUROMETAL",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-22",
+      "source_excerpt": "Steel Trading: EU has double standards in correcting CBAM EUROMETAL",
+      "needs_translation": true,
+      "title_zh": "Steel Trading: EU has double standards in correcting CBAM",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "caff5bba3dc21348",
+      "related_reviews": []
+    },
+    {
+      "id": "a6513da90bfc607fd07c",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNaFJPUU5uOHViLUxMMk90eFQ1NkJKanVRQ2lOVnBDMDlDZ1dmZGd6NUQtM2xkMVhzWXZTYjZkaVctelFsMXk5RFktSzhOYndVTWJSNQ?oc=5",
+      "published_at": "2026-12-19T09:43:26Z",
+      "title_original": "Japan's Tariff-Free Steel Quota for EU to Rise 10 Pct",
+      "first_seen": "2026-12-24T19:16:48Z",
+      "last_seen": "2026-12-24T19:16:48Z",
+      "source": {
+        "id": "rss",
+        "name": "Nippon.com",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-19",
+      "source_excerpt": "Japan's Tariff-Free Steel Quota for EU to Rise 10 Pct Nippon.com",
+      "needs_translation": true,
+      "title_zh": "Japan's Tariff-Free Steel Quota for EU to Rise 10 Pct",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "6885bd36095b09ae",
+      "related_reviews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbUlwYTdLOEEyTXkzbkFrWVQ3LXlIUmZzeHB2UUdRR3lwYWlGcm5oWkJfbmtBOHhzeV9MclVSWVVETGNyT2ZTY3pZVGNlS0tTRmt1bDRFRDE1c2Y2MWtzNnhoZjBYVGczdHpqc3FZX285Y3dEQWNYZzZFRHBDSVpnczRVcEVyVzBhbF9mMlQzYw?oc=5",
+          "published_at": "2026-12-20T03:41:00Z",
+          "title_zh": "日本输欧钢材国别年配额增加9.31万吨，约三分之二增量来自1A热卷",
+          "evidence_url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2819/oj/eng"
+        }
+      ]
+    }
+  ],
   "blocked_items": [
     {
       "id": "bfcb179019274a944b58",
@@ -72,7 +157,7 @@
       "published_at": "2026-12-21T09:41:58Z",
       "title_original": "Indonesia: Tsingshan steel secures approvals from five major classification societies to expand shipbuilding supply",
       "first_seen": "2026-12-21T16:17:52Z",
-      "last_seen": "2026-12-24T14:25:49Z",
+      "last_seen": "2026-12-24T19:16:48Z",
       "source": {
         "id": "rss",
         "name": "BigMint",
@@ -175,7 +260,7 @@
       "published_at": "2026-12-18T09:49:59Z",
       "title_original": "Stainless Steel: EU Extends Anti-Dumping Duties Despite Contradictions",
       "first_seen": "2026-12-18T13:26:17Z",
-      "last_seen": "2026-12-24T14:25:49Z",
+      "last_seen": "2026-12-24T19:16:48Z",
       "source": {
         "id": "rss",
         "name": "Steel and Stainless Steel News",
@@ -786,5 +871,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-12-24T20:30:00Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "work_fingerprint": "39306ab16484035701ad"
 }
