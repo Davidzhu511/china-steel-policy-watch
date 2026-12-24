@@ -1,10 +1,192 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T23:33:11Z",
-  "pending_count": 25,
-  "actionable_count": 0,
+  "generated_at": "2026-12-24T14:25:49Z",
+  "pending_count": 32,
+  "actionable_count": 7,
   "blocked_count": 25,
-  "items": [],
+  "items": [
+    {
+      "id": "6a55339fac56e9cbc7f2",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT0k0dFYtd3hUM3NPWm11d2J4V1laVlZ5R0tPVHlxekNaRzEwY1hjTjVZeUpUOC1oQWd6NW1iaS1iNkhnZXA2b3dQekF1b2Y0b1l0b2FsazNFOWMzMXp5QWcteEFjN0FlYjNja2x5ZHJBaGZ5cmZ3a04zTnVSNjcwM0ZJTG1hMkduVjZGQkV0N1lOQk1odVFubTJEMUtMQdIBowFBVV95cUxNZTNXbWYxTFlWQU0wa1BjTUhEcENtM1JubTB0OU0tMUtGVG83M2dKYUVuRW5Yc21ISDRfQ2Z3RlozcS1UcDZDcDRidFctM3VaRHhfSjlLSm5FR1U4dnlGUXhjSkliZWJNcmJpSjk0Y0t1ZF9VM0Y4bjA1ZHhVNkZoWnFXVXY3dE5CdWVtZGFtaEVGVmVZc2hzMmNjR2VObVhybFVz?oc=5",
+      "published_at": "2026-12-24T12:03:57Z",
+      "title_original": "CISA forecasts a decline in China’s steel demand over the next decade",
+      "first_seen": "2026-12-24T14:25:49Z",
+      "last_seen": "2026-12-24T14:25:49Z",
+      "source": {
+        "id": "rss",
+        "name": "GMK Center",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-24",
+      "source_excerpt": "CISA forecasts a decline in China’s steel demand over the next decade GMK Center",
+      "needs_translation": true,
+      "title_zh": "CISA forecasts a decline in China’s steel demand over the next decade",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "961fe99b5e3032e0",
+      "related_reviews": []
+    },
+    {
+      "id": "b4a7030414a3ae57f986",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CRzlqemN0QXNhZW5LSWM1SlVOM25NRHJPaUlrT1MteVpnYkppZkpoQmpkSy00WHVOSWhHUGhjMUVIRVN0ZTV5Ujc4dm1jRTdudzZ0dS12NXRqVzFVbERvRQ?oc=5",
+      "published_at": "2026-12-24T11:30:00Z",
+      "title_original": "中国质量认证中心成为中国首家CBAM核查机构",
+      "first_seen": "2026-12-24T14:25:49Z",
+      "last_seen": "2026-12-24T14:25:49Z",
+      "source": {
+        "id": "rss",
+        "name": "ThePaper.cn",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-24",
+      "source_excerpt": "中国质量认证中心成为中国首家CBAM核查机构 ThePaper.cn",
+      "needs_translation": false,
+      "title_zh": "中国质量认证中心成为中国首家CBAM核查机构",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "c8adb2c2d67e939e",
+      "related_reviews": []
+    },
+    {
+      "id": "d26ec23da4145ef636e2",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWTdKSUhpVjg3MGJDeGQwMFpQZnBSNkU2d1hrbnZqV05fWjBSbkhoa2tXcjFIQU93QUJRTzJDeUZtOFo4N18zSXJDR3NOSWdqSS1Fb3BydmQxM0U1cThiWEhsMmcxVmZZUFRCaF9VWDI2Qjd1TDFveXQtdjBJeU1scEJzdEJFamIwX1U2UVpqMWJMSFZidjUwUE90b09LSWZaYzB2bVNhS21HWW5GY21BeTNfTzZ1ako5cGJ3Y1VMOENmXzNHbEE?oc=5",
+      "published_at": "2026-12-24T08:15:00Z",
+      "title_original": "[SMM Steel] China Rebar Export Daily Review - 20261224",
+      "first_seen": "2026-12-24T14:25:49Z",
+      "last_seen": "2026-12-24T14:25:49Z",
+      "source": {
+        "id": "rss",
+        "name": "Shanghai Metals Market",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-24",
+      "source_excerpt": "[SMM Steel] China Rebar Export Daily Review - 20261224 Shanghai Metals Market",
+      "needs_translation": true,
+      "title_zh": "[SMM Steel] China Rebar Export Daily Review - 20261224",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "8192303e5811d84b",
+      "related_reviews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQU2xPWGNPNWVTbURIUFQ4QWVYaVo3Q0lnMzlHdHNLWnJlQzdyNUN4Y2NnTllWRlhVc1JGSFBkby13VE1RLTN0SXBFZkdyaDVkZGVMOVJuclFPVU5IS3BhZmQyQWlvTGdSdmhUWkp3WmNHMVIzSmYtbVVKXzJzN21xa0hRY3lwVGp5cDIyaHYxallBTERyUFB5VGpSb21LQmFBbVhjR3pvWjJGSmI1RXBUSWdsYnczU1oyTG93ZFNvSHF0ejRjc0Mxekw2OXRYZWt5Q3NBcmxmSFJBUQ?oc=5",
+          "published_at": "2026-12-21T08:13:00Z",
+          "title_zh": "SMM：鲅鱼圈港150毫米方坯出口报价442美元/吨FOB",
+          "evidence_url": "https://news.metal.com/newscontent/C7RKAEJ3T6W5H2STNR2Y7TBOIKQBG6JBUDSBNLI-smm-steel-china-steel-billet-export-daily-review-%E2%80%93-20261221"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUENHSG5DdENYMzBuMWRVLW5YMDBmbGVKZUJ5VVhjQjNvZWRaM3I5NzFzdml4UFQ3ZzhRMGF4cFZZYkVlbFhSQUtITGVocklQemlsdDNVTV83N0JMaGR4cDhiUERCUkJTQ25YWjZFUVZqUy1rd0dmTUF0eHZMdGZudmhZanJZUUdfOGc2WUptdnRFZHlsQW9nTE81S1pfeW5kZkFsZ1gwNURqRVNfckFQNFRoMmRpcG5McmFhYVRUMlkxWV9wcFQwckpoWmllS2FmMXBnMy0wN056UQ?oc=5",
+          "published_at": "2026-12-02T08:46:00Z",
+          "title_zh": "上海有色网：12月2日江阴港方坯出口报价456至460美元/吨FOB",
+          "evidence_url": "https://news.metal.com/newscontent/3TADP3GKSO2ZA425YTDOFJYLLRW4NFQQ27AP34A-smm-steel-china-steel-billet-export-daily-review-%E2%80%93-20261202"
+        }
+      ]
+    },
+    {
+      "id": "df90759019f8f8ac6f3a",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnd0hyR0g2eFpzR0JJbGtETzdZU09uOHotYThzV0hVMWZDRUd2a0pmSnZZa19yc1huUXU3NnlZcUQtLXFfZVB3a3lKQ3hFaW4tRTVHQXgxQk84LWs?oc=5",
+      "published_at": "2026-12-24T06:16:00Z",
+      "title_original": "印尼对武钢热轧板材征4.87%反倾销税",
+      "first_seen": "2026-12-24T14:25:49Z",
+      "last_seen": "2026-12-24T14:25:49Z",
+      "source": {
+        "id": "rss",
+        "name": "每日印尼",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-24",
+      "source_excerpt": "印尼对武钢热轧板材征4.87%反倾销税 每日印尼",
+      "needs_translation": false,
+      "title_zh": "印尼对武钢热轧板材征4.87%反倾销税",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "24688d4c32f5a0e7",
+      "related_reviews": []
+    },
+    {
+      "id": "107f1c9490a9357a5b30",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5SaHNHa0RDX0ZuME8wcGZ4SGVTZmo1LUx4OERUcjhHU19MUWJwazZacmIydWl4MnJmYlpTcUhrRHhUSTI5MV9fWg?oc=5",
+      "published_at": "2026-12-23T22:57:55Z",
+      "title_original": "热点地区中国钢材出口情况及影响分析",
+      "first_seen": "2026-12-24T14:25:49Z",
+      "last_seen": "2026-12-24T14:25:49Z",
+      "source": {
+        "id": "rss",
+        "name": "财联社",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-23",
+      "source_excerpt": "热点地区中国钢材出口情况及影响分析 财联社",
+      "needs_translation": false,
+      "title_zh": "热点地区中国钢材出口情况及影响分析",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "1e4e73f87e008edd",
+      "related_reviews": []
+    },
+    {
+      "id": "5da85af62b386fe276de",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWGROT0c5SUZ3V1hseTNrclQtQWo3QzZDRTBCRVhXM2RpLUgzbmVVZy1YYm9MRXBacjVfQTV0SEpVcXlFcjlaSWt4VUduNzNZM0RFNDQ1MF9DZ1JQUWJ0NEJMMmZhdk9KZ3l0WEVNa3NwUGJQVE82MXE0MTJLeExyTlJPQUJWT0xYMjN3TGpLVQ?oc=5",
+      "published_at": "2026-12-21T15:05:00Z",
+      "title_original": "Global Stainless Steel Seamless Pipes Market Report 2026-2031 | A $13 Billion Opportunity, Featuring Profiles of Tubacex, Alleima, Baowu (Baosteel Special Tubes), Marcegaglia, Jindal Saw and Other Key Players",
+      "first_seen": "2026-12-24T14:25:49Z",
+      "last_seen": "2026-12-24T14:25:49Z",
+      "source": {
+        "id": "rss",
+        "name": "Yahoo Finance UK",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-21",
+      "source_excerpt": "Global Stainless Steel Seamless Pipes Market Report 2026-2031 | A $13 Billion Opportunity, Featuring Profiles of Tubacex, Alleima, Baowu (Baosteel Special Tubes), Marcegaglia, Jindal Saw and Other Key Players Yahoo Finance UK",
+      "needs_translation": true,
+      "title_zh": "Global Stainless Steel Seamless Pipes Market Report 2026-2031 | A $13 Billion Opportunity, Featuring Profiles of Tubacex, Alleima, Baowu (Baosteel Special Tubes), Marcegaglia, Jindal Saw and Other Key Players",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "d11091868ab6e92a",
+      "related_reviews": []
+    },
+    {
+      "id": "e8fb77b1c4fcde39a290",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ01pSHlacTVwSXJLX2Z2SThockl4aVIwbWpfNXdVc2JjS2pTblFncEVtTmpFblkyMFAwNENENlFXcjZzMl9lVm9PUV80STB3RmZzQXVaNnhCNmxqT0Y1Sm11SlFMQ3NGY1A4aS1sMHBFY3F5SjhlWmNoRHJQQ3JZckx0R1R1YTRhWVNnM2hEb25GeFV6dmRnYmQwOFRkVXdUVnhBM2N5SkHSAa4BQVVfeXFMTy1UZ19xclNBdFUySUJ4X1czbjU0MXlCSHUyQWNDd1FMSHpoMXBDNTdvMlQ1U1pPdzBNaFpzS25IeWROUHJiRE1uQ2gzR3VDNGF3amdYc2hzdGRqUG5qSy1FOWRYVC1ZVjRpX1RxRUpuNTB2eG02MVdGemxlRzRaRkxYR0g0cWo4MWNGS3BoTEZBdkI3eFpoWE1wajVvNVl5MzF3T3psVWlUQ2JBMzl3?oc=5",
+      "published_at": "2026-12-21T12:56:35Z",
+      "title_original": "Japan and European Commission agree to increase EU steel export quota by 11.7%",
+      "first_seen": "2026-12-24T14:25:49Z",
+      "last_seen": "2026-12-24T14:25:49Z",
+      "source": {
+        "id": "rss",
+        "name": "GMK Center",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-21",
+      "source_excerpt": "Japan and European Commission agree to increase EU steel export quota by 11.7% GMK Center",
+      "needs_translation": true,
+      "title_zh": "Japan and European Commission agree to increase EU steel export quota by 11.7%",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "cee930266f2f8399",
+      "related_reviews": []
+    }
+  ],
   "blocked_items": [
     {
       "id": "bfcb179019274a944b58",
@@ -42,7 +224,7 @@
       "published_at": "2026-12-23T11:12:14Z",
       "title_original": "UK CBAM: Preparing automotive supply chains for January 2027",
       "first_seen": "2026-12-23T19:21:07Z",
-      "last_seen": "2026-12-23T23:33:11Z",
+      "last_seen": "2026-12-24T14:25:49Z",
       "source": {
         "id": "rss",
         "name": "Browne Jacobson",
@@ -72,7 +254,7 @@
       "published_at": "2026-12-21T09:41:58Z",
       "title_original": "Indonesia: Tsingshan steel secures approvals from five major classification societies to expand shipbuilding supply",
       "first_seen": "2026-12-21T16:17:52Z",
-      "last_seen": "2026-12-23T23:33:11Z",
+      "last_seen": "2026-12-24T14:25:49Z",
       "source": {
         "id": "rss",
         "name": "BigMint",
@@ -175,7 +357,7 @@
       "published_at": "2026-12-18T09:49:59Z",
       "title_original": "Stainless Steel: EU Extends Anti-Dumping Duties Despite Contradictions",
       "first_seen": "2026-12-18T13:26:17Z",
-      "last_seen": "2026-12-23T23:33:11Z",
+      "last_seen": "2026-12-24T14:25:49Z",
       "source": {
         "id": "rss",
         "name": "Steel and Stainless Steel News",
@@ -786,5 +968,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-12-24T20:30:00Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "work_fingerprint": "44d03148e1673cca210b"
 }
