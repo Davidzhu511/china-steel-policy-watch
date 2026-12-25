@@ -7933,6 +7933,10 @@
         {
           "name": "Nippon.com",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNaFJPUU5uOHViLUxMMk90eFQ1NkJKanVRQ2lOVnBDMDlDZ1dmZGd6NUQtM2xkMVhzWXZTYjZkaVctelFsMXk5RFktSzhOYndVTWJSNQ?oc=5"
+        },
+        {
+          "name": "Yieh Corp.",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQXzEtSjVWd0dvazRDNVFsQlV4Y3pzUnNNU3NSTHY4b09vb1g3Z3p5bXRGaDBraGFoM3hUX25FT1lMMUtrZk5aSXo4WHRkbXBzdUdLdkZuWlBBR0lSa3FITDU2R1ZjV1RiNWM1WXdaLUFTUzFwRFVhQTdjakExN085cGw3X0U1cW1wQzVyUnpCM3ZrUTBBaWJz?oc=5"
         }
       ],
       "source_translation": {
@@ -12080,6 +12084,10 @@
         {
           "name": "EUROMETAL",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45dXJaeGZwOTZzY0RCaWE2MUZjVHY4bUdpMjN3OFZmSnJSWG84S3dySUpUOHRPZkZULUhTSzRkWG95SkN2NVZnbV9UMkVTTllPOF8zdEFKRmJuaURVN2RzU2ZSU3hPV01nTXlaeWhNYkQ3NGI5Rm52YUQ5SGxxdw?oc=5"
+        },
+        {
+          "name": "Steel and Stainless Steel News",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAzUDBSUEJ3MklaVktVTlRGQXJyY05ScjU4TEp0VWdVMDJydVJmYjhTdnAzbUxSaVFUME5UaC02T3M0M1o0RlFCM3E0dVhSNk9hZU13RVpVMTZnSlhTZ3hLMHprdFl3b3l6RkdCNlM4X1JnblNTRzRkazlqWQ?oc=5"
         }
       ],
       "source_translation": {
@@ -20142,7 +20150,18 @@
       "translation_state": "pending",
       "first_seen": "2026-12-25T14:19:40Z",
       "last_seen": "2026-12-25T14:19:40Z",
-      "source_excerpt": "EU to close CBAM Transitional Reporting Portal in January 2027 Torque-Expo"
+      "source_excerpt": "EU to close CBAM Transitional Reporting Portal in January 2027 Torque-Expo",
+      "review_disposition": "duplicate",
+      "review_note_zh": "过渡期门户关闭和备份建议已有主条。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-25T15:12:24Z",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5vdkN0UVlmMkgtUjc1bVlKbENWM1hKNzlqSTZFRE5LTkhncjVWeWZsWnVydEVGTkJlTlF6QlQtUW9qVkMxSnprTjhmZUt0LXVtaDBXUEpiR2Z6RHhnQWtNWmZ0WWdiTWx4OEZ3SjhZeHE3V2J0dU4wMlBTTmM?oc=5",
+      "source_translation": {
+        "title_zh": "欧盟将于2027年1月关闭CBAM过渡期申报门户",
+        "translated_at": "2026-12-25T15:12:24Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "6a55339fac56e9cbc7f2",
@@ -20312,7 +20331,18 @@
       "translation_state": "pending",
       "first_seen": "2026-12-25T14:19:40Z",
       "last_seen": "2026-12-25T14:19:40Z",
-      "source_excerpt": "European Commission to close CBAM transitional period reporting portal on January 4, 2027 GMK Center"
+      "source_excerpt": "European Commission to close CBAM transitional period reporting portal on January 4, 2027 GMK Center",
+      "review_disposition": "duplicate",
+      "review_note_zh": "1月4日关闭安排已收录。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-25T15:12:24Z",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5vdkN0UVlmMkgtUjc1bVlKbENWM1hKNzlqSTZFRE5LTkhncjVWeWZsWnVydEVGTkJlTlF6QlQtUW9qVkMxSnprTjhmZUt0LXVtaDBXUEpiR2Z6RHhnQWtNWmZ0WWdiTWx4OEZ3SjhZeHE3V2J0dU4wMlBTTmM?oc=5",
+      "source_translation": {
+        "title_zh": "欧委会将于2027年1月4日关闭CBAM过渡期申报门户",
+        "translated_at": "2026-12-25T15:12:24Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "4cbe1726611aee90aa7f",
@@ -20536,6 +20566,16 @@
       "coverage": "核实欧委会关停通知。另读 https://ec.europa.eu/transparency/comitology-register/core/api/integration/ers/560979/120220/1/attachment 标注draft，未核定国别数值。",
       "review_method": "source_checked",
       "reviewed_at": "2026-12-23T20:30:18Z",
+      "related_sources": [
+        {
+          "name": "Torque-Expo",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT0NtMUphVjByTGJ2NUl5Wl9tM2thNTlCa3VaV0wzUWx0T3N1dlM2ME5QcW5vLV9IaDVaaFQxU3Y4QVEzOEFBNjNnbllKWVdraXAwcGd4QXlvUkJ1QnMwMTNvM29ockN6Wk1SXzVWUGJLTFNoUGtndEtLOWt1N0xvZlk1S2ZycGZwREJkZ0NESmp4UFVuczdDOTQwa3ZNblRh?oc=5"
+        },
+        {
+          "name": "GMK Center",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeTEzMk9NaU9KTkZSRVpUVjNwWjZSZEJIbFZBVTJWcGUwckhNeENVTE9NaEFWVXFKZWNHMUxaV0x2NDZNcTBvZjd6eGk0a29nZVJ2VjNEWFdzeTZTN0JkWEE5ajNPUXk4QlVRdE1XdjdOOTdwNTM1X1NaS1dqWkZmWXpEbHZaZWNGbFpDWmRmcUVaV3FraGFtVUtwUG9EaGNlcmwzVldaYnkyUlh0YXE0cGtmMzhPeEHSAbwBQVVfeXFMUG9fb3JHX2ltQUNWbFZ1STBoVFJwMXNLSEZVdmtnY0g4STN3SzJCYi1IOGNnb2gxTkYyZVdwd1JodzRJTmVrNFFYUDR0aDdQR2NnMXQ0X1N5bHhNSU1YcTZtNXIybEtZZVpzWllUNDIxeFpYZmlCRXltcXBfNkE4WHlyMlNtdkFMV1dacW5xdlRKcDcyMDdtRnhGNHNyc0RXcXpqOXVJbmhVaWFwcWJwUW1tVjJHZEZtWjMyUkY?oc=5"
+        }
+      ],
       "source_translation": {
         "title_zh": "欧盟CBAM：新默认值与过渡期登记系统",
         "translated_at": "2026-12-23T20:30:18Z",
@@ -20946,13 +20986,13 @@
     },
     {
       "id": "b30794b41c59b408a0e1",
-      "title_zh": "UK to launch CBAM in January 2027, Taiwan’s carbon fee eligible for deduction",
-      "title_en": "UK to launch CBAM in January 2027, Taiwan’s carbon fee eligible for deduction",
+      "title_zh": "英国CBAM减免清单列入台湾碳费和中国全国碳市场，抵扣额取决于实际负担",
+      "title_en": "UK CBAM lists Taiwan’s carbon fee and China’s national ETS for potential relief",
       "title_original": "UK to launch CBAM in January 2027, Taiwan’s carbon fee eligible for deduction",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "英国政府12月15日更新的清单列有台湾碳费及中国全国碳排放权交易体系。清单依据11月27日可得信息编制。免费配额覆盖的排放不享受减免，退款和返还也会降低可抵金额。进口纳税人负责判断资格、申领和留档。",
+      "summary_en": "The UK list updated on 15 December includes both schemes. Free allowances do not generate relief and rebates reduce it. The liable person must assess eligibility, claim and keep records.",
+      "impact_zh": "输英钢材比价时按生产设施分别核算实际碳价。申请生产环节减免前，请钢厂向进口商提供合资格核查方填妥的碳定价核查表。资料不齐时，报价先按未抵扣情景测算。",
+      "impact_en": "Compare effective carbon costs by installation. Obtain the completed carbon pricing verification form before claiming production-based relief. Model the gross cost until documentation is available.",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZnBScmFVVnBnYUpIWGk0WG1Cb3llSkZJT09aNjE2SHdCeVR2cmtTb21uLWFEYWt4eXpmTndyTWx2MjJnc1RxdmpJRldXQ0FGQlVQWFdKXzlEMGdXVkNsTkJyT0xnTlUwYlBka2k1TGozTXpNRXlGSkZEeUYyTFk4dEZnbTVIekpydU1ldjJOQVhHeVdOYlB6TDU0RUIweUdDX3I5NXRNRG54aUU?oc=5",
       "published_at": "2026-12-22T02:01:39Z",
       "source_published_date": "2026-12-22",
@@ -20965,7 +21005,7 @@
       "country": "全球",
       "region": "全球",
       "category": "碳与环保",
-      "status": "新闻",
+      "status": "英国官方清单及申领指引核验",
       "importance": "中",
       "products": [],
       "products_en": [],
@@ -20974,10 +21014,20 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-25T14:19:40Z",
       "last_seen": "2026-12-25T14:19:40Z",
-      "source_excerpt": "UK to launch CBAM in January 2027, Taiwan’s carbon fee eligible for deduction Yieh Corp."
+      "source_excerpt": "UK to launch CBAM in January 2027, Taiwan’s carbon fee eligible for deduction Yieh Corp.",
+      "coverage": "核对英国政府清单第90、110行及 https://www.gov.uk/guidance/get-a-carbon-pricing-verification-form 。保留Yieh报道日期，未认定任何单一钢厂的减免金额。",
+      "evidence_url": "https://www.gov.uk/government/publications/uk-cbam-current-qualifying-carbon-pricing-schemes/carbon-border-adjustment-mechanism-list-of-current-qualifying-carbon-pricing-schemes",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-25T15:12:24Z",
+      "source_translation": {
+        "title_zh": "英国将于2027年1月实施CBAM，台湾碳费符合申请抵扣的条件",
+        "translated_at": "2026-12-25T15:12:24Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "0c282a5a9366bc103e8e",
@@ -21318,7 +21368,18 @@
       "translation_state": "pending",
       "first_seen": "2026-12-25T14:19:40Z",
       "last_seen": "2026-12-25T14:19:40Z",
-      "source_excerpt": "EU expands Japan steel quota, revises tariff allocation rules Yieh Corp."
+      "source_excerpt": "EU expands Japan steel quota, revises tariff allocation rules Yieh Corp.",
+      "review_disposition": "duplicate",
+      "review_note_zh": "日本输欧国别额度上调及新旧表对照已收录。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-25T15:12:24Z",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbUlwYTdLOEEyTXkzbkFrWVQ3LXlIUmZzeHB2UUdRR3lwYWlGcm5oWkJfbmtBOHhzeV9MclVSWVVETGNyT2ZTY3pZVGNlS0tTRmt1bDRFRDE1c2Y2MWtzNnhoZjBYVGczdHpqc3FZX285Y3dEQWNYZzZFRHBDSVpnczRVcEVyVzBhbF9mMlQzYw?oc=5",
+      "source_translation": {
+        "title_zh": "欧盟上调日本钢材配额并修订关税配额分配规则",
+        "translated_at": "2026-12-25T15:12:24Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "3ef7d573fa6ded09ce8f",
@@ -21544,7 +21605,18 @@
       "translation_state": "pending",
       "first_seen": "2026-12-25T14:19:40Z",
       "last_seen": "2026-12-25T14:19:40Z",
-      "source_excerpt": "EU steel quotas 2027 published at the last minute again Steel and Stainless Steel News"
+      "source_excerpt": "EU steel quotas 2027 published at the last minute again Steel and Stainless Steel News",
+      "review_disposition": "duplicate",
+      "review_note_zh": "新配额表公布与适用日期已收录。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-25T15:12:24Z",
+      "duplicate_of": "https://eur-lex.europa.eu/./legal-content/AUTO?uri=CELEX%3A32026R2819",
+      "source_translation": {
+        "title_zh": "欧盟2027年钢铁配额再度临近实施才公布",
+        "translated_at": "2026-12-25T15:12:24Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "6362215d267212173214",
