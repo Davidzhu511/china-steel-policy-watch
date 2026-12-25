@@ -1,10 +1,131 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T23:16:58Z",
-  "pending_count": 24,
-  "actionable_count": 0,
+  "generated_at": "2026-12-25T14:19:40Z",
+  "pending_count": 29,
+  "actionable_count": 5,
   "blocked_count": 24,
-  "items": [],
+  "items": [
+    {
+      "id": "b12750b9c78941fe61ae",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT0NtMUphVjByTGJ2NUl5Wl9tM2thNTlCa3VaV0wzUWx0T3N1dlM2ME5QcW5vLV9IaDVaaFQxU3Y4QVEzOEFBNjNnbllKWVdraXAwcGd4QXlvUkJ1QnMwMTNvM29ockN6Wk1SXzVWUGJLTFNoUGtndEtLOWt1N0xvZlk1S2ZycGZwREJkZ0NESmp4UFVuczdDOTQwa3ZNblRh?oc=5",
+      "published_at": "2026-12-24T13:06:02Z",
+      "title_original": "EU to close CBAM Transitional Reporting Portal in January 2027",
+      "first_seen": "2026-12-25T14:19:40Z",
+      "last_seen": "2026-12-25T14:19:40Z",
+      "source": {
+        "id": "rss",
+        "name": "Torque-Expo",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-24",
+      "source_excerpt": "EU to close CBAM Transitional Reporting Portal in January 2027 Torque-Expo",
+      "needs_translation": true,
+      "title_zh": "EU to close CBAM Transitional Reporting Portal in January 2027",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "1df1b85f9eafa572",
+      "related_reviews": []
+    },
+    {
+      "id": "0fcd4d63774953ec6fb6",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeTEzMk9NaU9KTkZSRVpUVjNwWjZSZEJIbFZBVTJWcGUwckhNeENVTE9NaEFWVXFKZWNHMUxaV0x2NDZNcTBvZjd6eGk0a29nZVJ2VjNEWFdzeTZTN0JkWEE5ajNPUXk4QlVRdE1XdjdOOTdwNTM1X1NaS1dqWkZmWXpEbHZaZWNGbFpDWmRmcUVaV3FraGFtVUtwUG9EaGNlcmwzVldaYnkyUlh0YXE0cGtmMzhPeEHSAbwBQVVfeXFMUG9fb3JHX2ltQUNWbFZ1STBoVFJwMXNLSEZVdmtnY0g4STN3SzJCYi1IOGNnb2gxTkYyZVdwd1JodzRJTmVrNFFYUDR0aDdQR2NnMXQ0X1N5bHhNSU1YcTZtNXIybEtZZVpzWllUNDIxeFpYZmlCRXltcXBfNkE4WHlyMlNtdkFMV1dacW5xdlRKcDcyMDdtRnhGNHNyc0RXcXpqOXVJbmhVaWFwcWJwUW1tVjJHZEZtWjMyUkY?oc=5",
+      "published_at": "2026-12-23T12:11:06Z",
+      "title_original": "European Commission to close CBAM transitional period reporting portal on January 4, 2027",
+      "first_seen": "2026-12-25T14:19:40Z",
+      "last_seen": "2026-12-25T14:19:40Z",
+      "source": {
+        "id": "rss",
+        "name": "GMK Center",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-23",
+      "source_excerpt": "European Commission to close CBAM transitional period reporting portal on January 4, 2027 GMK Center",
+      "needs_translation": true,
+      "title_zh": "European Commission to close CBAM transitional period reporting portal on January 4, 2027",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "02d04f15f0c10630",
+      "related_reviews": []
+    },
+    {
+      "id": "b30794b41c59b408a0e1",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZnBScmFVVnBnYUpIWGk0WG1Cb3llSkZJT09aNjE2SHdCeVR2cmtTb21uLWFEYWt4eXpmTndyTWx2MjJnc1RxdmpJRldXQ0FGQlVQWFdKXzlEMGdXVkNsTkJyT0xnTlUwYlBka2k1TGozTXpNRXlGSkZEeUYyTFk4dEZnbTVIekpydU1ldjJOQVhHeVdOYlB6TDU0RUIweUdDX3I5NXRNRG54aUU?oc=5",
+      "published_at": "2026-12-22T02:01:39Z",
+      "title_original": "UK to launch CBAM in January 2027, Taiwan’s carbon fee eligible for deduction",
+      "first_seen": "2026-12-25T14:19:40Z",
+      "last_seen": "2026-12-25T14:19:40Z",
+      "source": {
+        "id": "rss",
+        "name": "Yieh Corp.",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-22",
+      "source_excerpt": "UK to launch CBAM in January 2027, Taiwan’s carbon fee eligible for deduction Yieh Corp.",
+      "needs_translation": true,
+      "title_zh": "UK to launch CBAM in January 2027, Taiwan’s carbon fee eligible for deduction",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "e2a4127f623362d5",
+      "related_reviews": []
+    },
+    {
+      "id": "edcd3f3191a3474dc0b5",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQXzEtSjVWd0dvazRDNVFsQlV4Y3pzUnNNU3NSTHY4b09vb1g3Z3p5bXRGaDBraGFoM3hUX25FT1lMMUtrZk5aSXo4WHRkbXBzdUdLdkZuWlBBR0lSa3FITDU2R1ZjV1RiNWM1WXdaLUFTUzFwRFVhQTdjakExN085cGw3X0U1cW1wQzVyUnpCM3ZrUTBBaWJz?oc=5",
+      "published_at": "2026-12-21T12:12:23Z",
+      "title_original": "EU expands Japan steel quota, revises tariff allocation rules",
+      "first_seen": "2026-12-25T14:19:40Z",
+      "last_seen": "2026-12-25T14:19:40Z",
+      "source": {
+        "id": "rss",
+        "name": "Yieh Corp.",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-21",
+      "source_excerpt": "EU expands Japan steel quota, revises tariff allocation rules Yieh Corp.",
+      "needs_translation": true,
+      "title_zh": "EU expands Japan steel quota, revises tariff allocation rules",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "ec849b406117c038",
+      "related_reviews": []
+    },
+    {
+      "id": "4e6000933e7186682ff5",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAzUDBSUEJ3MklaVktVTlRGQXJyY05ScjU4TEp0VWdVMDJydVJmYjhTdnAzbUxSaVFUME5UaC02T3M0M1o0RlFCM3E0dVhSNk9hZU13RVpVMTZnSlhTZ3hLMHprdFl3b3l6RkdCNlM4X1JnblNTRzRkazlqWQ?oc=5",
+      "published_at": "2026-12-21T08:40:15Z",
+      "title_original": "EU steel quotas 2027 published at the last minute again",
+      "first_seen": "2026-12-25T14:19:40Z",
+      "last_seen": "2026-12-25T14:19:40Z",
+      "source": {
+        "id": "rss",
+        "name": "Steel and Stainless Steel News",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-21",
+      "source_excerpt": "EU steel quotas 2027 published at the last minute again Steel and Stainless Steel News",
+      "needs_translation": true,
+      "title_zh": "EU steel quotas 2027 published at the last minute again",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "6b055b227f73a431",
+      "related_reviews": []
+    }
+  ],
   "blocked_items": [
     {
       "id": "4cbe1726611aee90aa7f",
@@ -42,7 +163,7 @@
       "published_at": "2026-12-21T09:41:58Z",
       "title_original": "Indonesia: Tsingshan steel secures approvals from five major classification societies to expand shipbuilding supply",
       "first_seen": "2026-12-21T16:17:52Z",
-      "last_seen": "2026-12-24T23:16:58Z",
+      "last_seen": "2026-12-25T14:19:40Z",
       "source": {
         "id": "rss",
         "name": "BigMint",
@@ -756,5 +877,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-12-25T15:16:57Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "work_fingerprint": "4cb50a621fd766eaf208"
 }
