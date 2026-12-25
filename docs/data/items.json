@@ -7992,6 +7992,10 @@
         {
           "name": "UA.NEWS",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMXZOcTNncmtDU0FsOE5RMW5BR2xLY24tTjlyZzBtZ2RmaXpxUGRENEpOQkdEZkZGWlNJWk5EZEZ1eXhKQ001NWJoaERUSm4tQXdkazJMa0toS3JOclVucmJqcDd4aFpYdkRjUkR0elNKb05jaVZONmxDcGthbHdJMS1GRU52TVZLeGN1ejMzWlA0a3lNOFhQMVl6TENJTG90WEM2Qm5yUkJxblBnRDdCUVVCVVpKczRCXzJr?oc=5"
+        },
+        {
+          "name": "Kyiv Post",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWc1ZfNGZ4NmVOSDVObDdXeXJUTHJXTkFrRjB1RnBOR1pJamQ0SjhMNzdWN25ENEVJeWZ5WDZvWnc2ZzN4Ul9vZXYyVQ?oc=5"
         }
       ],
       "source_translation": {
@@ -22140,7 +22144,18 @@
       "translation_state": "pending",
       "first_seen": "2026-12-25T19:04:21Z",
       "last_seen": "2026-12-25T19:04:21Z",
-      "source_excerpt": "Canada Imposes 25% Tariff on Select Imports Containing Russian Steel or Aluminum Kyiv Post"
+      "source_excerpt": "Canada Imposes 25% Tariff on Select Imports Containing Russian Steel or Aluminum Kyiv Post",
+      "review_disposition": "duplicate",
+      "review_note_zh": "Kyiv Post报道与已核加拿大12月17日扩围措施相同，无新增税率或时间节点。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-25T20:35:32Z",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc19wbDczeVNMeFRBWjBkQmRSMlNsNDRNN0tnTVVEWmdaeDlIcWVrVjVCcHJZV1N4bzhNVkoweG8zcnNMMlMyWlNPVUloR0gxTmROVHhyNk9KTU1pZzdZVDV3SWFaV1ZzeFo5T1FGTkpUVTVfMGFleVZnQUdJaVdTTG5RVGZXeEg5RHRZVUpiQURab1BUTTZOSDE0X09iOUd1X05HbkIzZTJRU2hEVmF3bTd6TUVHSXU3VEJQdWNldw?oc=5",
+      "source_translation": {
+        "title_zh": "加拿大对含俄罗斯钢或铝的部分进口商品加征25%附加税",
+        "translated_at": "2026-12-25T20:35:32Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "6b80210534f989e318ba",
@@ -22870,13 +22885,13 @@
     },
     {
       "id": "841aa6fe028bf3929af7",
-      "title_zh": "Stainless Steel: EU Extends Anti-Dumping Duties Despite Contradictions",
-      "title_en": "Stainless Steel: EU Extends Anti-Dumping Duties Despite Contradictions",
+      "title_zh": "Gerber集团质疑欧盟热轧不锈钢反倾销日落复审的价格分析",
+      "title_en": "Gerber Group questions pricing analysis in EU hot-rolled stainless steel expiry review",
       "title_original": "Stainless Steel: EU Extends Anti-Dumping Duties Despite Contradictions",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "Gerber集团12月18日发表评论，质疑欧盟对中国大陆、印度尼西亚和中国台湾热轧不锈钢的复审结论。该集团认为，中国大陆产品未出现价格削低，印尼复审倾销幅度与原税率也有差异，并称部分理由段落经修订后结论未变。",
+      "summary_en": "Gerber Group questioned the lack of price undercutting it reported for China and the gap between Indonesia’s review margin and existing duty. It said revisions to recitals did not alter the outcome for China, Indonesia and Taiwan.",
+      "impact_zh": "企业异议不构成减免依据。输欧热轧不锈钢报价应让进口商按生产商和产品核对现行TARIC税率，不可用复审测算幅度替代清关税率，也不要套用于普通冷轧板。",
+      "impact_en": "Ask importers to verify the applicable TARIC rate by producer and product. Do not substitute a review margin for the duty or apply this commentary to carbon cold-rolled sheet.",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnSFlWRTV5RUJzVFZGUGZ0aHhCUGJrT0dkUDVIX09nbFpiZGNZbU9LZ2s0aWlCclA1UE9KTmZfZnlTS21ZODlBdnZtaW5sS1J3NFJET1BPU3N1Qk5yU3E2ckN0Y1Y3Ni1fUEVDU3U0STBkMXhUSE5aSA?oc=5",
       "published_at": "2026-12-18T09:49:59Z",
       "source_published_date": "2026-12-18",
@@ -22898,18 +22913,14 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-18T13:26:17Z",
       "last_seen": "2026-12-24T23:16:58Z",
       "source_excerpt": "Stainless Steel: EU Extends Anti-Dumping Duties Despite Contradictions Steel and Stainless Steel News",
-      "review_disposition": "blocked",
-      "review_note_zh": "尚不能确定评论所涉不锈钢品类及案件。",
-      "review_note_en": "",
-      "review_attempted_at": "2026-12-18T15:16:57Z",
-      "retry_after": "2026-12-25T15:16:57Z",
-      "retry_policy": "scheduled",
-      "review_evidence_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnSFlWRTV5RUJzVFZGUGZ0aHhCUGJrT0dkUDVIX09nbFpiZGNZbU9LZ2s0aWlCclA1UE9KTmZfZnlTS21ZODlBdnZtaW5sS1J3NFJET1BPU3N1Qk5yU3E2ckN0Y1Y3Ni1fUEVDU3U0STBkMXhUSE5aSA?oc=5",
-      "review_coverage": "按标题及媒体检索未获正文，暂不并入热轧不锈钢复审。",
+      "coverage": "已核企业评论全文及其指向的欧盟立案公告C/2025/5293。仅记录企业意见，所引https://eur-lex.europa.eu/eli/reg_impl/2026/2756/oj/eng 正文未能读取，不据此确认税率或法规更正。",
+      "evidence_url": "https://steelnews.biz/stainless-steel-eu-extends-anti-dumping-duties/",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-25T20:35:32Z",
       "source_translation": {
         "title_zh": "不锈钢行业媒体质疑欧盟延长反倾销税的依据",
         "translated_at": "2026-12-18T15:15:33Z",
@@ -22998,13 +23009,13 @@
       "last_seen": "2026-12-19T12:48:26Z",
       "source_excerpt": "一周钢铁业要闻回顾（2026.12.18） 中国煤炭资源网",
       "review_disposition": "blocked",
-      "review_note_zh": "中国煤炭资源网摘要称12月上旬重点钢企库存环比增2.2%，社会库存连续六旬下降，宝钢次年1月内销价格持平。尚缺周报全文及分品种价格依据，暂不据此调整出口报价。",
+      "review_note_zh": "仍缺12月18日周报正文，无法核对库存口径和宝钢分品种价格。",
       "review_note_en": "",
-      "review_attempted_at": "2026-12-18T20:33:29Z",
-      "retry_after": "2026-12-25T20:33:29Z",
+      "review_attempted_at": "2026-12-25T20:35:32Z",
+      "retry_after": "2027-01-01T20:35:32Z",
       "retry_policy": "scheduled",
       "review_evidence_url": "https://www.sxcoal.com/",
-      "review_coverage": "原RSS未返回正文，按标题查到发布方首页12月18日同题摘要，未核实品种明细。"
+      "review_coverage": "复查RSS及煤炭资源网原题，检索命中其他期次，保留前次摘要。"
     },
     {
       "id": "8bb9733ae4d3222b5b7d",
@@ -33395,13 +33406,13 @@
         "translated_at": "2026-11-26T17:22:07Z"
       },
       "review_disposition": "blocked",
-      "review_note_zh": "需核清关税计划所涉钢材及风电产品和政策阶段。",
+      "review_note_zh": "未能确定报道所指的美国关税方案及风电钢材范围，不能据此调整报价。",
       "review_note_en": "",
-      "review_attempted_at": "2026-12-18T15:16:57Z",
-      "retry_after": "2026-12-25T15:16:57Z",
+      "review_attempted_at": "2026-12-25T20:35:32Z",
+      "retry_after": "2027-01-01T20:35:32Z",
       "retry_policy": "scheduled",
       "review_evidence_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc3dKTU5vLTdMc3lNNG5EN29NT1U1bDNjbzFudlZfa0Ywb2xRLTcxcl9ZeGItQUZKUTFHMmxyN2ZoRFRKYUI5bjZpeTNnV3JSYnJNUVhDdFZfakltRHdVYkRFbVdRQnc1el8zQzBuMHRER1VESEFsVV9QVTFfWnladDNta3J1c01nQmJqcG5wOGh5Y0haY2JtZzJLc1J0dWt0MmxXUGFva24?oc=5",
-      "review_coverage": "按原题及出版机构网站复查，未取得正文或唯一对应公告。",
+      "review_coverage": "复查RSS和出版方英文原题，仅有标题。",
       "source_translation": {
         "title_zh": "特朗普关税计划波及钢铁和风电",
         "translated_at": "2026-11-26T20:37:03Z",
