@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-25T20:35:32Z",
+  "translations": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWc1ZfNGZ4NmVOSDVObDdXeXJUTHJXTkFrRjB1RnBOR1pJamQ0SjhMNzdWN25ENEVJeWZ5WDZvWnc2ZzN4Ul9vZXYyVQ?oc=5",
+      "published_date": "2026-12-19",
+      "title_original": "Canada Imposes 25% Tariff on Select Imports Containing Russian Steel or Aluminum",
+      "title_zh": "加拿大对含俄罗斯钢或铝的部分进口商品加征25%附加税",
+      "translated_at": "2026-12-25T20:35:32Z"
+    }
+  ],
+  "editorial": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnSFlWRTV5RUJzVFZGUGZ0aHhCUGJrT0dkUDVIX09nbFpiZGNZbU9LZ2s0aWlCclA1UE9KTmZfZnlTS21ZODlBdnZtaW5sS1J3NFJET1BPU3N1Qk5yU3E2ckN0Y1Y3Ni1fUEVDU3U0STBkMXhUSE5aSA?oc=5",
+      "published_date": "2026-12-18",
+      "reviewed_at": "2026-12-25T20:35:32Z",
+      "title_zh": "Gerber集团质疑欧盟热轧不锈钢反倾销日落复审的价格分析",
+      "title_en": "Gerber Group questions pricing analysis in EU hot-rolled stainless steel expiry review",
+      "summary_zh": "Gerber集团12月18日发表评论，质疑欧盟对中国大陆、印度尼西亚和中国台湾热轧不锈钢的复审结论。该集团认为，中国大陆产品未出现价格削低，印尼复审倾销幅度与原税率也有差异，并称部分理由段落经修订后结论未变。",
+      "summary_en": "Gerber Group questioned the lack of price undercutting it reported for China and the gap between Indonesia’s review margin and existing duty. It said revisions to recitals did not alter the outcome for China, Indonesia and Taiwan.",
+      "impact_zh": "企业异议不构成减免依据。输欧热轧不锈钢报价应让进口商按生产商和产品核对现行TARIC税率，不可用复审测算幅度替代清关税率，也不要套用于普通冷轧板。",
+      "impact_en": "Ask importers to verify the applicable TARIC rate by producer and product. Do not substitute a review margin for the duty or apply this commentary to carbon cold-rolled sheet.",
+      "evidence_url": "https://steelnews.biz/stainless-steel-eu-extends-anti-dumping-duties/",
+      "coverage": "已核企业评论全文及其指向的欧盟立案公告C/2025/5293。仅记录企业意见，所引https://eur-lex.europa.eu/eli/reg_impl/2026/2756/oj/eng 正文未能读取，不据此确认税率或法规更正。"
+    }
+  ],
+  "triage": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWc1ZfNGZ4NmVOSDVObDdXeXJUTHJXTkFrRjB1RnBOR1pJamQ0SjhMNzdWN25ENEVJeWZ5WDZvWnc2ZzN4Ul9vZXYyVQ?oc=5",
+      "published_date": "2026-12-19",
+      "attempted_at": "2026-12-25T20:35:32Z",
+      "decision": "duplicate",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc19wbDczeVNMeFRBWjBkQmRSMlNsNDRNN0tnTVVEWmdaeDlIcWVrVjVCcHJZV1N4bzhNVkoweG8zcnNMMlMyWlNPVUloR0gxTmROVHhyNk9KTU1pZzdZVDV3SWFaV1ZzeFo5T1FGTkpUVTVfMGFleVZnQUdJaVdTTG5RVGZXeEg5RHRZVUpiQURab1BUTTZOSDE0X09iOUd1X05HbkIzZTJRU2hEVmF3bTd6TUVHSXU3VEJQdWNldw?oc=5",
+      "evidence_url": "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn25-28-eng.html",
+      "reason_zh": "Kyiv Post报道与已核加拿大12月17日扩围措施相同，无新增税率或时间节点。",
+      "coverage": "核对报道摘要及加拿大边境服务局公告25-28第6至8段。"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaaWFEZlVBMEFFOFZtZTB6Tm5lRER1bGJycjFpMk5aaklSQmVEcUUzSnhjMlZVUHFiZXk4aE9hc3dZODgwUUx1UTd2UnFuVU9BZ1dLSmZjNTU1Q2FOVmdya1B1bkY?oc=5",
+      "published_date": "2026-12-18",
+      "attempted_at": "2026-12-25T20:35:32Z",
+      "decision": "blocked",
+      "retry_policy": "scheduled",
+      "retry_after": "2027-01-01T20:35:32Z",
+      "reason_zh": "仍缺12月18日周报正文，无法核对库存口径和宝钢分品种价格。",
+      "coverage": "复查RSS及煤炭资源网原题，检索命中其他期次，保留前次摘要。",
+      "evidence_url": "https://www.sxcoal.com/"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc3dKTU5vLTdMc3lNNG5EN29NT1U1bDNjbzFudlZfa0Ywb2xRLTcxcl9ZeGItQUZKUTFHMmxyN2ZoRFRKYUI5bjZpeTNnV3JSYnJNUVhDdFZfakltRHdVYkRFbVdRQnc1el8zQzBuMHRER1VESEFsVV9QVTFfWnladDNta3J1c01nQmJqcG5wOGh5Y0haY2JtZzJLc1J0dWt0MmxXUGFva24?oc=5",
+      "published_date": "2026-11-26",
+      "attempted_at": "2026-12-25T20:35:32Z",
+      "decision": "blocked",
+      "retry_policy": "scheduled",
+      "retry_after": "2027-01-01T20:35:32Z",
+      "reason_zh": "未能确定报道所指的美国关税方案及风电钢材范围，不能据此调整报价。",
+      "coverage": "复查RSS和出版方英文原题，仅有标题。",
+      "evidence_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc3dKTU5vLTdMc3lNNG5EN29NT1U1bDNjbzFudlZfa0Ywb2xRLTcxcl9ZeGItQUZKUTFHMmxyN2ZoRFRKYUI5bjZpeTNnV3JSYnJNUVhDdFZfakltRHdVYkRFbVdRQnc1el8zQzBuMHRER1VESEFsVV9QVTFfWnladDNta3J1c01nQmJqcG5wOGh5Y0haY2JtZzJLc1J0dWt0MmxXUGFva24?oc=5"
+    }
+  ]
+}
