@@ -1,37 +1,33 @@
 {
-  "generated_at": "2026-12-25T14:19:40Z",
+  "generated_at": "2026-12-25T19:04:21Z",
   "run_ok": true,
   "model": "gpt-4.1-mini",
   "translation_available": false,
   "analysis_status": "unconfigured",
-  "active_items": 652,
+  "active_items": 653,
   "archived_items": 353,
   "verified_items": 628,
-  "pending_analysis": 24,
-  "pending_translation": 0,
+  "pending_analysis": 25,
+  "pending_translation": 1,
   "blocked_items": 24,
-  "actionable_count": 0,
+  "actionable_count": 1,
   "blocked_count": 24,
-  "retry_due_count": 0,
-  "next_retry_at": "2026-12-25T15:16:57Z",
-  "pending_machine_translation": 0,
-  "chinese_title_coverage": 100.0,
-  "oldest_actionable_hours": 0,
+  "retry_due_count": 2,
+  "next_retry_at": "2026-12-25T20:33:29Z",
+  "pending_machine_translation": 1,
+  "chinese_title_coverage": 99.8,
+  "oldest_actionable_hours": 0.0,
   "offline_translation": {
-    "status": "unavailable",
+    "status": "queued",
     "translated": 0,
-    "warnings": [
-      "离线翻译加载失败：OSError"
-    ],
-    "attempted_at": "2026-12-25T14:21:02Z",
-    "retry_after": "2026-12-25T20:21:02.077076+00:00"
+    "warnings": []
   },
   "machine_translated_items": 6,
-  "collected_items": 127,
-  "processed_items": 5,
+  "collected_items": 125,
+  "processed_items": 1,
   "deferred_items": 0,
-  "new_items": 5,
-  "total_items": 1005,
+  "new_items": 1,
+  "total_items": 1006,
   "source_success": 6,
   "source_total": 6,
   "sources": [
@@ -41,10 +37,10 @@
       "ok": true,
       "count": 17,
       "error": "",
-      "duration_ms": 8401,
+      "duration_ms": 7421,
       "warnings": [],
-      "last_success_at": "2026-12-25T14:19:40Z",
-      "last_observed_at": "2026-12-25T14:19:40Z",
+      "last_success_at": "2026-12-25T19:04:21Z",
+      "last_observed_at": "2026-12-25T19:04:21Z",
       "consecutive_failures": 0
     },
     {
@@ -53,10 +49,10 @@
       "ok": true,
       "count": 17,
       "error": "",
-      "duration_ms": 14866,
+      "duration_ms": 12727,
       "warnings": [],
-      "last_success_at": "2026-12-25T14:19:40Z",
-      "last_observed_at": "2026-12-25T14:19:40Z",
+      "last_success_at": "2026-12-25T19:04:21Z",
+      "last_observed_at": "2026-12-25T19:04:21Z",
       "consecutive_failures": 0
     },
     {
@@ -65,10 +61,10 @@
       "ok": true,
       "count": 3,
       "error": "",
-      "duration_ms": 398,
+      "duration_ms": 455,
       "warnings": [],
-      "last_success_at": "2026-12-25T14:19:40Z",
-      "last_observed_at": "2026-12-25T14:19:40Z",
+      "last_success_at": "2026-12-25T19:04:21Z",
+      "last_observed_at": "2026-12-25T19:04:21Z",
       "consecutive_failures": 0
     },
     {
@@ -77,10 +73,10 @@
       "ok": true,
       "count": 30,
       "error": "",
-      "duration_ms": 515,
+      "duration_ms": 551,
       "warnings": [],
-      "last_success_at": "2026-12-25T14:19:40Z",
-      "last_observed_at": "2026-12-25T14:19:40Z",
+      "last_success_at": "2026-12-25T19:04:21Z",
+      "last_observed_at": "2026-12-25T19:04:21Z",
       "consecutive_failures": 0
     },
     {
@@ -89,28 +85,24 @@
       "ok": true,
       "count": 22,
       "error": "",
-      "duration_ms": 3966,
+      "duration_ms": 3937,
       "warnings": [],
-      "last_success_at": "2026-12-25T14:19:40Z",
-      "last_observed_at": "2026-12-25T14:19:40Z",
+      "last_success_at": "2026-12-25T19:04:21Z",
+      "last_observed_at": "2026-12-25T19:04:21Z",
       "consecutive_failures": 0
     },
     {
       "id": "rss",
       "name": "RSS / Google News 新闻发现",
       "ok": true,
-      "count": 41,
+      "count": 39,
       "error": "",
-      "duration_ms": 2095,
+      "duration_ms": 2042,
       "warnings": [],
-      "last_success_at": "2026-12-25T14:19:40Z",
-      "last_observed_at": "2026-12-25T14:19:40Z",
+      "last_success_at": "2026-12-25T19:04:21Z",
+      "last_observed_at": "2026-12-25T19:04:21Z",
       "consecutive_failures": 0
     }
   ],
-  "warnings": [
-    "官方版本检查 DG TAXUD · CBAM News: HTTPError: 429 Client Error: Too Many Requests for url: https://taxation-customs.ec.europa.eu/document/download"
-  ],
-  "translation_updated_at": "2026-12-25T14:21:02Z",
-  "editorial_updated_at": "2026-12-25T15:13:43Z"
+  "warnings": []
 }

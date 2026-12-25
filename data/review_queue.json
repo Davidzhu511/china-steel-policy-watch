@@ -1,10 +1,42 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T14:19:40Z",
-  "pending_count": 24,
-  "actionable_count": 0,
+  "generated_at": "2026-12-25T19:04:21Z",
+  "pending_count": 25,
+  "actionable_count": 1,
   "blocked_count": 24,
-  "items": [],
+  "items": [
+    {
+      "id": "b3459261c7b535dd7d01",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWc1ZfNGZ4NmVOSDVObDdXeXJUTHJXTkFrRjB1RnBOR1pJamQ0SjhMNzdWN25ENEVJeWZ5WDZvWnc2ZzN4Ul9vZXYyVQ?oc=5",
+      "published_at": "2026-12-19T12:51:58Z",
+      "title_original": "Canada Imposes 25% Tariff on Select Imports Containing Russian Steel or Aluminum",
+      "first_seen": "2026-12-25T19:04:21Z",
+      "last_seen": "2026-12-25T19:04:21Z",
+      "source": {
+        "id": "rss",
+        "name": "Kyiv Post",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-19",
+      "source_excerpt": "Canada Imposes 25% Tariff on Select Imports Containing Russian Steel or Aluminum Kyiv Post",
+      "needs_translation": true,
+      "title_zh": "Canada Imposes 25% Tariff on Select Imports Containing Russian Steel or Aluminum",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "3b0573ab9edc7972",
+      "related_reviews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc19wbDczeVNMeFRBWjBkQmRSMlNsNDRNN0tnTVVEWmdaeDlIcWVrVjVCcHJZV1N4bzhNVkoweG8zcnNMMlMyWlNPVUloR0gxTmROVHhyNk9KTU1pZzdZVDV3SWFaV1ZzeFo5T1FGTkpUVTVfMGFleVZnQUdJaVdTTG5RVGZXeEg5RHRZVUpiQURab1BUTTZOSDE0X09iOUd1X05HbkIzZTJRU2hEVmF3bTd6TUVHSXU3VEJQdWNldw?oc=5",
+          "published_at": "2026-12-18T18:37:16Z",
+          "title_zh": "加拿大将25%钢铝附加税扩至俄罗斯原料，12月17日起适用",
+          "evidence_url": "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn25-28-eng.html"
+        }
+      ]
+    }
+  ],
   "blocked_items": [
     {
       "id": "4cbe1726611aee90aa7f",
@@ -42,7 +74,7 @@
       "published_at": "2026-12-21T09:41:58Z",
       "title_original": "Indonesia: Tsingshan steel secures approvals from five major classification societies to expand shipbuilding supply",
       "first_seen": "2026-12-21T16:17:52Z",
-      "last_seen": "2026-12-25T14:19:40Z",
+      "last_seen": "2026-12-25T19:04:21Z",
       "source": {
         "id": "rss",
         "name": "BigMint",
@@ -753,8 +785,76 @@
       "retry_policy": "manual"
     }
   ],
-  "retry_items": [],
-  "retry_due_count": 0,
-  "next_retry_at": "2026-12-25T15:16:57Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "retry_items": [
+    {
+      "id": "841aa6fe028bf3929af7",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnSFlWRTV5RUJzVFZGUGZ0aHhCUGJrT0dkUDVIX09nbFpiZGNZbU9LZ2s0aWlCclA1UE9KTmZfZnlTS21ZODlBdnZtaW5sS1J3NFJET1BPU3N1Qk5yU3E2ckN0Y1Y3Ni1fUEVDU3U0STBkMXhUSE5aSA?oc=5",
+      "published_at": "2026-12-18T09:49:59Z",
+      "title_original": "Stainless Steel: EU Extends Anti-Dumping Duties Despite Contradictions",
+      "first_seen": "2026-12-18T13:26:17Z",
+      "last_seen": "2026-12-24T23:16:58Z",
+      "source": {
+        "id": "rss",
+        "name": "Steel and Stainless Steel News",
+        "kind": "news",
+        "official": false
+      },
+      "category": "贸易救济",
+      "importance": "中",
+      "translation_state": "pending",
+      "review_disposition": "blocked",
+      "review_note_zh": "尚不能确定评论所涉不锈钢品类及案件。",
+      "review_evidence_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnSFlWRTV5RUJzVFZGUGZ0aHhCUGJrT0dkUDVIX09nbFpiZGNZbU9LZ2s0aWlCclA1UE9KTmZfZnlTS21ZODlBdnZtaW5sS1J3NFJET1BPU3N1Qk5yU3E2ckN0Y1Y3Ni1fUEVDU3U0STBkMXhUSE5aSA?oc=5",
+      "review_coverage": "按标题及媒体检索未获正文，暂不并入热轧不锈钢复审。",
+      "published_date": "2026-12-18",
+      "source_excerpt": "Stainless Steel: EU Extends Anti-Dumping Duties Despite Contradictions Steel and Stainless Steel News",
+      "needs_translation": false,
+      "title_zh": "不锈钢行业媒体质疑欧盟延长反倾销税的依据",
+      "review_attempted_at": "2026-12-18T15:16:57Z",
+      "evidence_fingerprint": "d0a4890083e30e00",
+      "related_reviews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYmNYd1Y1X3Z0alpxRkY5QzVRTzFDbmtRdW9qN2V6WVdZZS1jOXVkSEUxaU1NT3JzaDl5S0E3WFk1b2tDeGc1TFY1eFIyTHhrRWxrcVBPZUVoMDJYN3ppLWlrZ0dlZW9rajJkOHl6Y3dFT1Y2XzN3TUFSbUxVM21sOGpXMktEYnB1cUZtd1c3TlcyY09haXZLcDdzb0NBWlc1SDExeFh5R2U?oc=5",
+          "published_at": "2026-11-17T04:11:00Z",
+          "title_zh": "印度钢铁协会质疑欧盟冷轧板反倾销终裁中的特殊市场状况认定",
+          "evidence_url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/indian-steel-association-calls-eus-anti-dumping-duty-assessment-unfair/articleshow/135900514.cms"
+        }
+      ],
+      "retry_after": "2026-12-25T15:16:57Z",
+      "retry_policy": "scheduled"
+    },
+    {
+      "id": "1277c42e36ec14cd056b",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc3dKTU5vLTdMc3lNNG5EN29NT1U1bDNjbzFudlZfa0Ywb2xRLTcxcl9ZeGItQUZKUTFHMmxyN2ZoRFRKYUI5bjZpeTNnV3JSYnJNUVhDdFZfakltRHdVYkRFbVdRQnc1el8zQzBuMHRER1VESEFsVV9QVTFfWnladDNta3J1c01nQmJqcG5wOGh5Y0haY2JtZzJLc1J0dWt0MmxXUGFva24?oc=5",
+      "published_at": "2026-11-26T11:22:04Z",
+      "title_original": "Trump tariff plan hits steel and wind",
+      "first_seen": "2026-11-26T17:20:43Z",
+      "last_seen": "2026-12-01T08:45:27Z",
+      "source": {
+        "id": "rss",
+        "name": "Heavy Lift & Project Forwarding International",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "review_disposition": "blocked",
+      "review_note_zh": "需核清关税计划所涉钢材及风电产品和政策阶段。",
+      "review_evidence_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc3dKTU5vLTdMc3lNNG5EN29NT1U1bDNjbzFudlZfa0Ywb2xRLTcxcl9ZeGItQUZKUTFHMmxyN2ZoRFRKYUI5bjZpeTNnV3JSYnJNUVhDdFZfakltRHdVYkRFbVdRQnc1el8zQzBuMHRER1VESEFsVV9QVTFfWnladDNta3J1c01nQmJqcG5wOGh5Y0haY2JtZzJLc1J0dWt0MmxXUGFva24?oc=5",
+      "review_coverage": "按原题及出版机构网站复查，未取得正文或唯一对应公告。",
+      "published_date": "2026-11-26",
+      "source_excerpt": "Trump tariff plan hits steel and wind Heavy Lift & Project Forwarding International",
+      "needs_translation": false,
+      "title_zh": "特朗普关税计划波及钢铁和风电",
+      "review_attempted_at": "2026-12-18T15:16:57Z",
+      "evidence_fingerprint": "d0566dda82d90d23",
+      "related_reviews": [],
+      "retry_after": "2026-12-25T15:16:57Z",
+      "retry_policy": "scheduled"
+    }
+  ],
+  "retry_due_count": 2,
+  "next_retry_at": "2026-12-25T20:33:29Z",
+  "work_fingerprint": "9c931f3afadb563193d2"
 }
