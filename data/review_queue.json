@@ -1,10 +1,90 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T17:52:04Z",
-  "pending_count": 25,
-  "actionable_count": 0,
+  "generated_at": "2026-12-26T22:28:16Z",
+  "pending_count": 28,
+  "actionable_count": 3,
   "blocked_count": 25,
-  "items": [],
+  "items": [
+    {
+      "id": "35e13c68e9d8fe4a3685",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOXNXUnhRZHVsQ2x5bS1FRXVOR25oSEFUcGY2d0xpMllzZWZUODNUc3dORWVTODlxTVpic1RiVHpEVVluWUtaal9HRGNqWktrZVYzb3ZwdElGaDZNOURCYy1EZ2FNUGtkSlNQU0lpWHR0TDg0ZDBraDNsTlk0RDE3elFjS2J6ZEd3X3c1LS1iWWlRbk5jYW1MTDlOTlRnUGZqX1JrT3JzVXhKV2ZndXhB0gGwAUFVX3lxTE1nUTYtREM0b2dzTGZCMDhWeUFVcjFJMmxaa0FnMEloNmwyRUpnRTdITzA0OVFLZEdyUmRNN1VFZmhvTHl3di0xS0Q3SlJfV2NBdG1GZzRzYzg1bVZZWnVqZ3hza2FsN2ttZk1jY2hsSnM1UWZqQlM1Q2JnWC13aElVV1RQZzFlSFNYMmR4bF9ZNjk5d0ZveGMtYVJNUzJSbG1MUllhVldxUGVZWmJFM0lE?oc=5",
+      "published_at": "2026-12-25T19:36:00Z",
+      "title_original": "European quotas and CBAM could seriously harm Ukraine’s steel industry",
+      "first_seen": "2026-12-26T22:28:16Z",
+      "last_seen": "2026-12-26T22:28:16Z",
+      "source": {
+        "id": "rss",
+        "name": "MY.UA",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-25",
+      "source_excerpt": "European quotas and CBAM could seriously harm Ukraine’s steel industry MY.UA",
+      "needs_translation": true,
+      "title_zh": "European quotas and CBAM could seriously harm Ukraine’s steel industry",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "73d516800ba1a8ab",
+      "related_reviews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS2F2Q0pTd1NBalpuR1BacUJUX2FrRUFRS2dueEZhczFMTnV2MHVYZ3FvdXdmWlhudDRTX0tzbTZCaWZBWUoxcTVqWW0wMVZ3cnVlVklPNEZ3WFAzUkV3SVFiSmJiWkhIMUhuaFBhMk5Yai14ajB5WG1HZFVlN0l5N21lZHJHQS1taGFvN1Vrd0czXzg0dE5zUGFNaGxjTU9BM2lWcExXRWhwN0t2RDQtTUd30gG3AUFVX3lxTE10UnVIclJEYmcybXB3QnZldFpmaXRUdVZOYnlzNjR5Vk1PRlk3QzJSc3VwVEIyVlhSeUxreHZqejNvb2JBQTVWLWtaYTJjQmxSYVQ1SXozd3ItbWdFdGlGeWs0VHFSMXItclR6QnJsemJSWl9iNGFwLTBsMGxTcS1HWjFBYVB6LS1SN09DdkJmQjdJazU1alpieXJfOVk3XzJycVBKY2F4MndRa3hkekttZjc2cDFFcw?oc=5",
+          "published_at": "2026-12-23T08:57:41Z",
+          "title_zh": "Metinvest首席执行官警告欧盟配额和碳成本可能削弱乌克兰钢铁生产",
+          "evidence_url": "https://gmk.center/news/evropejskie-kvoty-i-cbam-mogut-serezno-navredit-ukrainskoj-metallurgii-ceo-metinvesta/"
+        }
+      ]
+    },
+    {
+      "id": "8c38fb8dec3895c82247",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNmk2eEF0TDNOY0xXWmE3cEhBMzVJemFsRWtaa3NrMWdLRE5pdDhTOXluYlcyZnNnZDMtekFtOFg3TFNsS1ZrNnpWRU5abEpvV3I1Vk9ET2Z0UkYtTl9uTW5ucFpEQnNDTkI0cW1YX29GZlBBX2xuQVVWVEQ1Zm15QVZpS0Jfa1A1R1VXdnRKV2lFX0RRblg3VU5Jb1hqeUZPX1JNNExoVdIBrAFBVV95cUxPbThzVE5TY293dFJGZHNlbFRiRnVMUDNuSjVmRkZTMDc2TFM1WTA2Sm5URXV6bTZOOHVBdE1NbEgzUk5KbXY4Mm5wUkVXUlJqTGNfaE1IR1NaLVhQZXJzTmtIYkFyTy1fSU5MSzJZWmttNzBicEdTc25DS3FhZmpULXprMS1lNm41d0RvTUczOXF2eHZOSjRaNllFb19ONnNsUm1Ob21tTWpGWk0t?oc=5",
+      "published_at": "2026-12-21T11:05:17Z",
+      "title_original": "Brazil imposes anti-dumping duties on wire rod imports from China and Russia",
+      "first_seen": "2026-12-26T22:28:16Z",
+      "last_seen": "2026-12-26T22:28:16Z",
+      "source": {
+        "id": "rss",
+        "name": "GMK Center",
+        "kind": "news",
+        "official": false
+      },
+      "category": "贸易救济",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-21",
+      "source_excerpt": "Brazil imposes anti-dumping duties on wire rod imports from China and Russia GMK Center",
+      "needs_translation": true,
+      "title_zh": "Brazil imposes anti-dumping duties on wire rod imports from China and Russia",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "4c9e7e903c90c5fc",
+      "related_reviews": []
+    },
+    {
+      "id": "d2271be43d9b1f71cd81",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQYVpzRHU4c01peHlhQjd0STRnM21aTmxOb29PRGFCVXdoSHJxYUxjM0VuV2hvYjZHSnBhRG1rN09WT2NEYXYtckdhVXFVZmlkSVUwUkRlbmVmRHZhekRIcEFvQnpUMXFsTy05SW15NVU0Y09IQnczaHN3SjM1TDgwS3R4bGlxMXJwUmlwY05NMzVCX2NKTjNEaW9aQXhuejUxSlFBd1dtRXI2ejVBb0pMbFhrTjFzWm1zOVQ5eVJJRW9iQlhyM3R1blBJeU52NGJ0N1lkSW9ERTFrY2NfeU1JQ0dmWGM2c1JmVVMtTG1qWG5UTTMyZDhYTXFPMHdIdkFMc21hMDRhTTNFeWxJTG5MQnRiV2Q?oc=5",
+      "published_at": "2026-12-21T05:32:00Z",
+      "title_original": "SMM Stainless Steel Flash | EU revises steel quotas, expanding stainless steel market access for Vietnam and Japan",
+      "first_seen": "2026-12-26T22:28:16Z",
+      "last_seen": "2026-12-26T22:28:16Z",
+      "source": {
+        "id": "rss",
+        "name": "Shanghai Metals Market",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-21",
+      "source_excerpt": "SMM Stainless Steel Flash | EU revises steel quotas, expanding stainless steel market access for Vietnam and Japan Shanghai Metals Market",
+      "needs_translation": true,
+      "title_zh": "SMM Stainless Steel Flash | EU revises steel quotas, expanding stainless steel market access for Vietnam and Japan",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "f8b80b17acf10f0a",
+      "related_reviews": []
+    }
+  ],
   "blocked_items": [
     {
       "id": "2475781996be149c5060",
@@ -42,7 +122,7 @@
       "published_at": "2026-12-23T15:00:00Z",
       "title_original": "China's Steel Export Competition Reshapes Regional Flat and Long Product Markets",
       "first_seen": "2026-12-26T13:46:18Z",
-      "last_seen": "2026-12-26T17:52:04Z",
+      "last_seen": "2026-12-26T22:28:16Z",
       "source": {
         "id": "rss",
         "name": "kalkine.ca",
@@ -102,7 +182,7 @@
       "published_at": "2026-12-21T09:41:58Z",
       "title_original": "Indonesia: Tsingshan steel secures approvals from five major classification societies to expand shipbuilding supply",
       "first_seen": "2026-12-21T16:17:52Z",
-      "last_seen": "2026-12-26T17:52:04Z",
+      "last_seen": "2026-12-26T22:28:16Z",
       "source": {
         "id": "rss",
         "name": "BigMint",
@@ -779,5 +859,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-12-27T15:15:07Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "work_fingerprint": "2fda111f92b87604527d"
 }
