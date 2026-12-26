@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T13:46:18Z",
+  "generated_at": "2026-12-26T17:52:04Z",
   "pending_count": 25,
   "actionable_count": 0,
   "blocked_count": 25,
@@ -12,7 +12,7 @@
       "published_at": "2026-12-24T09:04:47Z",
       "title_original": "CBAM: From reporting system to financial obligation",
       "first_seen": "2026-12-26T13:46:18Z",
-      "last_seen": "2026-12-26T13:46:18Z",
+      "last_seen": "2026-12-26T17:52:04Z",
       "source": {
         "id": "rss",
         "name": "Fastener + Fixing Magazine",
@@ -42,7 +42,7 @@
       "published_at": "2026-12-23T15:00:00Z",
       "title_original": "China's Steel Export Competition Reshapes Regional Flat and Long Product Markets",
       "first_seen": "2026-12-26T13:46:18Z",
-      "last_seen": "2026-12-26T13:46:18Z",
+      "last_seen": "2026-12-26T17:52:04Z",
       "source": {
         "id": "rss",
         "name": "kalkine.ca",
@@ -102,7 +102,7 @@
       "published_at": "2026-12-21T09:41:58Z",
       "title_original": "Indonesia: Tsingshan steel secures approvals from five major classification societies to expand shipbuilding supply",
       "first_seen": "2026-12-21T16:17:52Z",
-      "last_seen": "2026-12-26T13:46:18Z",
+      "last_seen": "2026-12-26T17:52:04Z",
       "source": {
         "id": "rss",
         "name": "BigMint",
