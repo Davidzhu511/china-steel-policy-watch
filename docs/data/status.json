@@ -4,19 +4,19 @@
   "model": "gpt-4.1-mini",
   "translation_available": false,
   "analysis_status": "unconfigured",
-  "active_items": 659,
-  "archived_items": 354,
-  "verified_items": 629,
-  "pending_analysis": 30,
-  "pending_translation": 7,
-  "blocked_items": 23,
-  "actionable_count": 7,
-  "blocked_count": 23,
+  "active_items": 657,
+  "archived_items": 356,
+  "verified_items": 632,
+  "pending_analysis": 25,
+  "pending_translation": 0,
+  "blocked_items": 25,
+  "actionable_count": 0,
+  "blocked_count": 25,
   "retry_due_count": 0,
   "next_retry_at": "2026-12-27T15:15:07Z",
-  "pending_machine_translation": 7,
-  "chinese_title_coverage": 98.9,
-  "oldest_actionable_hours": 0.0,
+  "pending_machine_translation": 0,
+  "chinese_title_coverage": 100.0,
+  "oldest_actionable_hours": 0,
   "offline_translation": {
     "status": "unavailable",
     "translated": 0,
@@ -115,5 +115,6 @@
     "EUR-Lex RSS unavailable: ValueError: EUR-Lex L RSS is unavailable or access-checked",
     "EUR-Lex daily view unavailable; used official Publications Office CELLAR/SPARQL metadata fallback."
   ],
-  "translation_updated_at": "2026-12-26T13:47:48Z"
+  "translation_updated_at": "2026-12-26T13:47:48Z",
+  "editorial_updated_at": "2026-12-26T15:21:26Z"
 }

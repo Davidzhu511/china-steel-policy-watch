@@ -3,13 +3,13 @@
   "items": [
     {
       "id": "26072e38d6c4e37720d9",
-      "title_zh": "Stainless steel deep processing cluster emerges as pillar industry in Zhouning County of China's Fujian",
-      "title_en": "Stainless steel deep processing cluster emerges as pillar industry in Zhouning County of China's Fujian",
+      "title_zh": "福建周宁前11个月不锈钢企业产值同比增长25.39%",
+      "title_en": "Zhouning stainless steel output value rises 25.39% in January–November",
       "title_original": "Stainless steel deep processing cluster emerges as pillar industry in Zhouning County of China's Fujian",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "新华社报道，周宁县不锈钢企业前11个月产值38.02亿元。当地深加工园区集聚31家规模以上企业，产品包括无缝管、焊管、管件、医用针管和水管。",
+      "summary_en": "Xinhua reported output value of RMB 3.802 billion in January–November. The park hosts 31 industrial firms above the designated size threshold producing seamless and welded tubes, fittings, medical tubing and water pipes.",
+      "impact_zh": "承接海外不锈钢管及管件配套询盘时，可向园区企业分项询价，逐厂核实目标市场认证、材质证明和排产。产值增长不能用来推算可出口吨位。",
+      "impact_en": "For export packages, seek separate tube and fitting quotes and verify each mill’s certifications, material records and delivery slots. Output value does not measure export availability.",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WdTE0LXZNWldPbFVYeDRlcV9IeXBMQzBxYllTT0ZtYko2QWlDbEtYM19tUjZSS29qbUJYZVkxaVJycXFUZjJobVFuNVNqekF1ZWYxcjNqUktSd2QzemhQLU5R?oc=5",
       "published_at": "2026-12-26T01:28:00Z",
       "source_published_date": "2026-12-26",
@@ -31,10 +31,20 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-26T13:46:18Z",
       "last_seen": "2026-12-26T13:46:18Z",
-      "source_excerpt": "Stainless steel deep processing cluster emerges as pillar industry in Zhouning County of China's Fujian Global Times"
+      "source_excerpt": "Stainless steel deep processing cluster emerges as pillar industry in Zhouning County of China's Fujian Global Times",
+      "coverage": "已核新华社12月25日中文原稿，园区企业数与全县产值分列。队列日期为外媒转载日。",
+      "evidence_url": "https://www.xinhuanet.com/photo/20261225/5f8cd2823cf94b88a49d1af141c5fc64/c.html",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-26T15:19:55Z",
+      "source_translation": {
+        "title_zh": "不锈钢深加工产业集群成为福建周宁县支柱产业",
+        "translated_at": "2026-12-26T15:19:55Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "6a55339fac56e9cbc7f2",
@@ -153,7 +163,21 @@
       "translation_state": "pending",
       "first_seen": "2026-12-26T13:46:18Z",
       "last_seen": "2026-12-26T13:46:18Z",
-      "source_excerpt": "CBAM: From reporting system to financial obligation Fastener + Fixing Magazine"
+      "source_excerpt": "CBAM: From reporting system to financial obligation Fastener + Fixing Magazine",
+      "review_disposition": "blocked",
+      "review_note_zh": "杂志网站限制访问，尚无法核对研讨会所述碳成本管理方法及适用条件。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-26T15:19:55Z",
+      "retry_after": "2027-01-02T15:19:55Z",
+      "retry_policy": "scheduled",
+      "review_evidence_url": "https://muckrack.com/claire-aldridge/articles",
+      "review_coverage": "仅见作者索引中10月1日Aither研讨会简介，未确认任何法规变化。",
+      "source_translation": {
+        "title_zh": "碳边境调节机制（CBAM）从申报制度转向缴费义务",
+        "translated_at": "2026-12-26T15:19:55Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "d26ec23da4145ef636e2",
@@ -317,7 +341,21 @@
       "translation_state": "pending",
       "first_seen": "2026-12-26T13:46:18Z",
       "last_seen": "2026-12-26T13:46:18Z",
-      "source_excerpt": "China's Steel Export Competition Reshapes Regional Flat and Long Product Markets kalkine.ca"
+      "source_excerpt": "China's Steel Export Competition Reshapes Regional Flat and Long Product Markets kalkine.ca",
+      "review_disposition": "blocked",
+      "review_note_zh": "原文页面无法读取，区域、品种及价格比较依据待核。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-26T15:19:55Z",
+      "retry_after": "2027-01-02T15:19:55Z",
+      "retry_policy": "scheduled",
+      "review_evidence_url": "https://kalkine.ca/news/general-news/chinas-steel-export-competition-reshapes-regional-flat-and-long-product-markets",
+      "review_coverage": "仅核对Kalkine题名和作者简介，未取得分析正文。",
+      "source_translation": {
+        "title_zh": "中国钢材出口竞争重塑区域板材和长材市场",
+        "translated_at": "2026-12-26T15:19:55Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "4cbe1726611aee90aa7f",
@@ -560,13 +598,13 @@
     },
     {
       "id": "ce3cd513c17bfaff2eaf",
-      "title_zh": "Taiwan's China Steel Posts NT$881 Million November Pretax Profit as Steel Unit Margins Recover",
-      "title_en": "Taiwan's China Steel Posts NT$881 Million November Pretax Profit as Steel Unit Margins Recover",
+      "title_zh": "台湾中钢钢品单位毛利回升，11月税前利润达新台币8.81亿元",
+      "title_en": "Taiwan CSC reports November pretax profit of NT$881 million",
       "title_original": "Taiwan's China Steel Posts NT$881 Million November Pretax Profit as Steel Unit Margins Recover",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "中钢自结合并税前净利由10月的6.12亿元升至11月的8.81亿元新台币。公司将营业利润改善主要归因于钢品单位毛利增加。11月母公司钢品销量为69.09万吨。",
+      "summary_en": "CSC reported consolidated pretax profit of NT$881 million, up from NT$612 million in October, attributing operating gains mainly to higher steel unit margins. Parent-only sales were 690,866 tonnes.",
+      "impact_zh": "亚洲板卷竞标时，向买方核实台湾中钢同规格冷轧及镀面卷的最新实盘和交期。合并利润未披露分品种出口价格，暂不据此上调报价。",
+      "impact_en": "Check competing CSC cold-rolled and coated coil offers and lead times in Asia. Consolidated earnings alone do not justify raising offers.",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uQlFTUWh1c0dlNldqN2RVZExQMmdfOVJReG9PZWZ1Q3lxN2VweUMyNWN4TTJxbUlsODhIbWJObUQzQ0h4dHl2YVhmUEJPLU1lYV93ZFhZbl92dmtRSWNnX1NwaHVuNnppdnBua1BXLUI3R3hLNkE?oc=5",
       "published_at": "2026-12-23T08:25:00Z",
       "source_published_date": "2026-12-23",
@@ -588,10 +626,20 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-26T13:46:18Z",
       "last_seen": "2026-12-26T13:46:18Z",
-      "source_excerpt": "Taiwan's China Steel Posts NT$881 Million November Pretax Profit as Steel Unit Margins Recover finance.biggo.com"
+      "source_excerpt": "Taiwan's China Steel Posts NT$881 Million November Pretax Profit as Steel Unit Margins Recover finance.biggo.com",
+      "coverage": "已核中钢2026年11月自结合并损益表、母公司销量及月度说明，日期沿用报道日。",
+      "evidence_url": "https://www.csc.com.tw/csc_c/ss/fin/fin.html",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-26T15:19:55Z",
+      "source_translation": {
+        "title_zh": "台湾中钢钢品单位毛利回升，11月税前利润达新台币8.81亿元",
+        "translated_at": "2026-12-26T15:19:55Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "2a6d655b74c9bf7e0d23",
@@ -1354,15 +1402,15 @@
     },
     {
       "id": "46d3b977e5a66d9e382c",
-      "title_zh": "China's Steel Exports Hit a Yearly High Despite Output Cuts... K-Steel Faces 'Low-Price Offensive' Pressure Next Year Too",
-      "title_en": "China's Steel Exports Hit a Yearly High Despite Output Cuts... K-Steel Faces 'Low-Price Offensive' Pressure Next Year Too",
+      "title_zh": "韩国市场进口热轧板每吨比国产低7万韩元",
+      "title_en": "Imported hot-rolled sheet undercuts Korean domestic material by KRW 70,000/t",
       "title_original": "China's Steel Exports Hit a Yearly High Despite Output Cuts... K-Steel Faces 'Low-Price Offensive' Pressure Next Year Too",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "韩国《金融新闻》12月22日报道，上周韩国流通市场国产热轧板每吨92万韩元，进口货85万韩元。报道援引中国海关数据称，11月中国钢材出口1072.2万吨，环比增长8.8%，创年内单月新高。",
+      "summary_en": "Financial News reported prior-week Korean sheet prices of KRW 920,000/t domestic and 850,000/t imported. It cited Chinese customs figures showing a 2026 monthly high of 10.722 Mt exported in November, up 8.8% month on month.",
+      "impact_zh": "报道未区分进口货产地。对韩热卷报价前，请进口商按同牌号、厚度和交期核对含税到仓价及适用反倾销税，不能把7万韩元价差当作中国货的降价幅度。",
+      "impact_en": "Ask Korean buyers to compare duty-paid delivered prices by grade, thickness and delivery date and check applicable duties. The import series does not isolate Chinese supply.",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VM19pWTc2YjVyX2EwRm9pNnFOU2cyU3hNeDZIT0VzR3QxYThjRGxNX09zbi1UUTRGY2dGTDBHX2NHVEhzNXRGT294UEhTcmdzM25RaHZFQk8?oc=5",
-      "published_at": "2026-12-21T22:29:00Z",
+      "published_at": "2026-12-22T00:00:00Z",
       "source_published_date": "2026-12-21",
       "source": {
         "id": "rss",
@@ -1382,10 +1430,20 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-26T13:46:18Z",
       "last_seen": "2026-12-26T13:46:18Z",
-      "source_excerpt": "China's Steel Exports Hit a Yearly High Despite Output Cuts... K-Steel Faces 'Low-Price Offensive' Pressure Next Year Too 파이낸셜뉴스"
+      "source_excerpt": "China's Steel Exports Hit a Yearly High Despite Output Cuts... K-Steel Faces 'Low-Price Offensive' Pressure Next Year Too 파이낸셜뉴스",
+      "coverage": "已核韩媒英文全文及韩文发布日期。出口数据为报道转引，价差为韩国流通市场口径，未据此确认税率。",
+      "evidence_url": "https://en.fnnews.com/news/202612211454562640",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-26T15:19:55Z",
+      "source_translation": {
+        "title_zh": "中国钢材减产之际出口量创年内新高，韩国钢企明年仍面临低价竞争压力",
+        "translated_at": "2026-12-26T15:19:55Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "bce24237d0c72ec19e4a",
@@ -1523,41 +1581,6 @@
       }
     },
     {
-      "id": "8e559e11af2baacc804a",
-      "title_zh": "[SMM Steel] EU to Raise Duty-Free Quota for Vietnamese Steel by Nearly 12% from 2027",
-      "title_en": "[SMM Steel] EU to Raise Duty-Free Quota for Vietnamese Steel by Nearly 12% from 2027",
-      "title_original": "[SMM Steel] EU to Raise Duty-Free Quota for Vietnamese Steel by Nearly 12% from 2027",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRHVQMU5GcFZodGx0Qno4cWVjUFlYdVgzUmxLalRHb2dyMnF4aUU0UHlrUWVHSTNncXpiam9pRnRqQnJSb0NsU0pJeVFaWERIaUIzdEN6WjByTHgwM3lDenNxb1BwN1pwOFRpazBRRjM0MVM4c0FFRkJBR19RZVRnanlna2I1SGg5ZnRhTDNXc0lYNDEyNF83VXVsWnNudkpFcG1JbmtDR2VaWUdRTXVrZlZNN3FTbHA3VWR4bDdFN2RrOFVBcWQxMml0WXJXTllCUldweUVxRnhpVUZQWTUydEU4U19BaDdYNUd3WA?oc=5",
-      "published_at": "2026-12-21T12:15:00Z",
-      "source_published_date": "2026-12-21",
-      "source": {
-        "id": "rss",
-        "name": "Shanghai Metals Market",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "配额与关税",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-26T13:46:18Z",
-      "last_seen": "2026-12-26T13:46:18Z",
-      "source_excerpt": "[SMM Steel] EU to Raise Duty-Free Quota for Vietnamese Steel by Nearly 12% from 2027 Shanghai Metals Market"
-    },
-    {
       "id": "74369ab0071ae1a36804",
       "title_zh": "越南输欧六类钢材季度配额增11.55%，4A类金属镀层板增约1.35万吨",
       "title_en": "EU raises Vietnam’s six quarterly steel allocations by 11.55% from January",
@@ -1599,6 +1622,10 @@
         {
           "name": "Vietnam.vn",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLUdIMUZNVV9LbnowY1BTNUtWNU15Q1dFdDVqdjhzd1FsQWFKMndHbW5JTms5MkRpQ1p2bVFXYm9iNjc3cHpKd2Y4MnBSOFZuRHpiMHl3b0JGS1kwZHNNb0hxam5RYTUwXy1WRGc5RmxndU5CakNIR1pod0VxUmhmMHZn?oc=5"
+        },
+        {
+          "name": "Shanghai Metals Market",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRHVQMU5GcFZodGx0Qno4cWVjUFlYdVgzUmxLalRHb2dyMnF4aUU0UHlrUWVHSTNncXpiam9pRnRqQnJSb0NsU0pJeVFaWERIaUIzdEN6WjByTHgwM3lDenNxb1BwN1pwOFRpazBRRjM0MVM4c0FFRkJBR19RZVRnanlna2I1SGg5ZnRhTDNXc0lYNDEyNF83VXVsWnNudkpFcG1JbmtDR2VaWUdRTXVrZlZNN3FTbHA3VWR4bDdFN2RrOFVBcWQxMml0WXJXTllCUldweUVxRnhpVUZQWTUydEU4U19BaDdYNUd3WA?oc=5"
         }
       ],
       "source_translation": {
@@ -2049,41 +2076,6 @@
       }
     },
     {
-      "id": "9ee5ec16c7ce0f465c4d",
-      "title_zh": "Canada imposes 25% tariff on imports containing Russian steel, aluminum",
-      "title_en": "Canada imposes 25% tariff on imports containing Russian steel, aluminum",
-      "title_original": "Canada imposes 25% tariff on imports containing Russian steel, aluminum",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQS1kzWU5rRFVhNE9TUk54OVFlRWpQbVloQXJZNkVRQnBYbGZNSTRMX2dod1VCclNRUm10SEVBTnN3NUVFRExUZGl2R0E3QTVXd2FJRVNHOWRlRm53ZFNzQ1hxZ2cwdXBlZ3F4Z0lkT1U1YVYwbEFjd2ZxY2I1RElmRkZIMlUySHRSVWhOczVWOEdpNTctcEpDY3ljYnJiQnZ4RGZrWkdtQk5NZE8wN2RkNA?oc=5",
-      "published_at": "2026-12-19T19:17:56Z",
-      "source_published_date": "2026-12-19",
-      "source": {
-        "id": "rss",
-        "name": "Anadolu Ajansı",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "配额与关税",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-26T13:46:18Z",
-      "last_seen": "2026-12-26T13:46:18Z",
-      "source_excerpt": "Canada imposes 25% tariff on imports containing Russian steel, aluminum Anadolu Ajansı"
-    },
-    {
       "id": "406f996613b84859a6f1",
       "title_zh": "欧盟钢铁配额新表中乌克兰九项国别年配额合计约105万吨，较旧表不变",
       "title_en": "Ukraine retains about 1.05 million tonnes across nine EU steel country quotas",
@@ -2265,6 +2257,114 @@
       "source_translation": {
         "title_zh": "台湾中钢和中鸿连续第三个月上调12月盘价，钢厂利润率有望同步回升",
         "translated_at": "2026-12-22T08:04:18.000Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
+      "id": "598961e592b201be81d0",
+      "title_zh": "加拿大将25%钢铝附加税扩至俄罗斯原料，12月17日起适用",
+      "title_en": "Canada extends 25% steel and aluminum surtax to Russian inputs from 17 December",
+      "title_original": "Canada slaps tariff on some imports containing Russian steel, aluminum",
+      "summary_zh": "加拿大财政部12月18日宣布，原自2025年7月31日起适用于中国钢铝原料的措施，自2026年12月17日起扩至俄罗斯。列名钢材只要有部分粗钢在中国或俄罗斯首次熔炼并浇铸成固态，即使在第三国加工，也可能按整件货物完税价格加征25%。涉及热轧板卷、镀锌板和彩涂板等，税号示例为7208.36.00、7210.49.00、7210.70.00。列名铝品另按原铝产量来源和最后熔铸地判断。仅本次新纳入且生效日已由承运人控制、在途运往加拿大的货物可用此次过渡例外。",
+      "summary_en": "The 25% surtax on listed goods using Chinese inputs since July 2025 now covers Russian inputs from 17 December 2026. Any share of steel first melted and poured in either country can trigger duty on the full customs value despite third-country processing. Aluminum has separate tests. The new transit exception covers only newly affected goods already in carrier custody en route to Canada that day.",
+      "impact_zh": "立即复核输加板卷及第三国轧制订单，按炉号追溯板坯和基板，向进口商提供注明熔炼浇铸地的材质证书。仅凭发票不能证明，海关要求时无法提供合格证明将按含中俄钢料处理。在途货留存提单。先核对美国原产、单份商业报关单内涉税货物合计完税价不超过5000加元等例外；已适用2024年中国附加税令的货物不重复计征本税。其余适用订单按25%重算到岸成本并核对合同税负归属。",
+      "impact_en": "Trace slab and substrate heats and send mill certificates to the importer. Invoices alone do not suffice. Keep bills of lading for transit claims. Check US origin, the CAD 5,000 threshold for covered goods per declaration and exclusion for goods subject to the 2024 China surtax before repricing and reviewing duty clauses.",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc19wbDczeVNMeFRBWjBkQmRSMlNsNDRNN0tnTVVEWmdaeDlIcWVrVjVCcHJZV1N4bzhNVkoweG8zcnNMMlMyWlNPVUloR0gxTmROVHhyNk9KTU1pZzdZVDV3SWFaV1ZzeFo5T1FGTkpUVTVfMGFleVZnQUdJaVdTTG5RVGZXeEg5RHRZVUpiQURab1BUTTZOSDE0X09iOUd1X05HbkIzZTJRU2hEVmF3bTd6TUVHSXU3VEJQdWNldw?oc=5",
+      "published_at": "2026-12-18T18:37:16Z",
+      "source_published_date": "2026-12-18",
+      "source": {
+        "id": "rss",
+        "name": "Reuters",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "配额与关税",
+      "status": "修订令已生效",
+      "importance": "高",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-12-18T22:28:33Z",
+      "last_seen": "2026-12-23T19:21:07Z",
+      "source_excerpt": "Canada slaps tariff on some imports containing Russian steel, aluminum Reuters",
+      "coverage": "核对加拿大财政部12月18日公告、修订令SOR/2026-0281（https://orders-in-council.canada.ca/attachment.php?attach=49480&lang=en&pc-number=2026-1269）、海关通知25-28第7至29段相关条款及原令附表所列示例税号（https://orders-in-council.canada.ca/attachment.php?attach=47486&lang=en）。",
+      "evidence_url": "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn25-28-eng.html",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-19T08:02:33.000Z",
+      "related_sources": [
+        {
+          "name": "CryptoRank",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtVWdOSXU5ZUxpT3FXVzdya1ZWWTJKbUZXd19zQW5vQXVTM0JHM09ac0ZWVnpVV2pGVFFhMzB4TGxHODc3WWVTZkpxeXlGTHVaT09wc0s3c20wVzct?oc=5"
+        },
+        {
+          "name": "UA.NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMXZOcTNncmtDU0FsOE5RMW5BR2xLY24tTjlyZzBtZ2RmaXpxUGRENEpOQkdEZkZGWlNJWk5EZEZ1eXhKQ001NWJoaERUSm4tQXdkazJMa0toS3JOclVucmJqcDd4aFpYdkRjUkR0elNKb05jaVZONmxDcGthbHdJMS1GRU52TVZLeGN1ejMzWlA0a3lNOFhQMVl6TENJTG90WEM2Qm5yUkJxblBnRDdCUVVCVVpKczRCXzJr?oc=5"
+        },
+        {
+          "name": "Kyiv Post",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWc1ZfNGZ4NmVOSDVObDdXeXJUTHJXTkFrRjB1RnBOR1pJamQ0SjhMNzdWN25ENEVJeWZ5WDZvWnc2ZzN4Ul9vZXYyVQ?oc=5"
+        },
+        {
+          "name": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQS1kzWU5rRFVhNE9TUk54OVFlRWpQbVloQXJZNkVRQnBYbGZNSTRMX2dod1VCclNRUm10SEVBTnN3NUVFRExUZGl2R0E3QTVXd2FJRVNHOWRlRm53ZFNzQ1hxZ2cwdXBlZ3F4Z0lkT1U1YVYwbEFjd2ZxY2I1RElmRkZIMlUySHRSVWhOczVWOEdpNTctcEpDY3ljYnJiQnZ4RGZrWkdtQk5NZE8wN2RkNA?oc=5"
+        }
+      ],
+      "source_translation": {
+        "title_zh": "加拿大对部分含俄罗斯钢铝原料的进口商品加征关税",
+        "translated_at": "2026-12-19T08:02:33.000Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
+      "id": "c43e4f78df2e06803367",
+      "title_zh": "欧盟讨论向出口钢材等产品提供额外免费碳配额，理事会尚未达成一致",
+      "title_en": "EU export allowance proposal remains unresolved",
+      "title_original": "EU considers extra free carbon allowances for steel and CBAM-listed exports",
+      "summary_zh": "欧盟理事会讨论稿提出以额外配额缓解欧盟企业向第三国出口时的碳泄漏风险。12月环境理事会未就排放交易体系改革达成一致。Yieh将钢铁列为潜在受益行业。",
+      "summary_en": "A Council draft addresses carbon leakage on exports. Ministers failed to agree on ETS reform in December. Yieh identifies steel as potentially affected.",
+      "impact_zh": "在第三国与欧盟钢厂竞标时可单列成本情景，暂不据此下调对手成本或中国输欧CBAM预算。",
+      "impact_en": "Model potential competition in third markets separately and keep current import CBAM assumptions.",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOEVHUlRJZy1sVmp0bWZLdHNxMFVxYkRvU3drMlRCUExOVTJLRzVqeEFBaWxSbjE5NDA2WWk2ZWhrQjhhRzhYWmF4VXVhN0JqR0g3bFpxZ0lmcERrbjI3M2Q5dTZRTTlNazdkTjJ3QVo0YnAxbmVLNWw3Y0FDWUNUZjY2V3hPY1Zwa3M3dTZMYVdpZHBlUTdRWnN0ajFoeE1LdzkyWEl2ZTZDeE5HUDhKNA?oc=5",
+      "published_at": "2026-12-18T12:20:48Z",
+      "source_published_date": "2026-12-18",
+      "source": {
+        "id": "rss",
+        "name": "Yieh Corp.",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "碳与环保",
+      "status": "理事会未达成一致",
+      "importance": "中",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-12-18T13:26:17Z",
+      "last_seen": "2026-12-21T16:17:52Z",
+      "source_excerpt": "EU considers extra free carbon allowances for steel and CBAM-listed exports Yieh Corp.",
+      "evidence_url": "https://www.consilium.europa.eu/en/meetings/env/2026/12/11/",
+      "coverage": "对照Yieh报道、理事会讨论文件及会议结果 https://www.yieh.com/en/News/eu-considers-extra-free-carbon-allowances-for-steel-and-cbam-listed-exports/163945",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-18T15:16:57Z",
+      "source_translation": {
+        "title_zh": "欧盟考虑向钢铁及其他CBAM清单产品出口商额外免费分配碳配额",
+        "translated_at": "2026-12-18T15:15:33Z",
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
       }
