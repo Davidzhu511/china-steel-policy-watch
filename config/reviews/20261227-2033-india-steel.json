@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-27T20:33:14Z",
+  "translations": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KM2tDYTBSLXUwNW1JdlRpbGE0R25obmxYOGgzOF94anN2UGpwX1N1ZHBaeTBzeGhTSkFEXzZVNm5DU2RPQ0VwaWhnOWRWa3dTS0ZsemdDcjFuR0EtbWpQQk9NYUk5cGdibUNYSVRWR0tHdzE3cDVnOFd1dEVLWGc?oc=5",
+      "published_date": "2026-12-25",
+      "title_original": "From BRSR to CBAM: India's Carbon-Accounting Gap",
+      "title_zh": "从BRSR到CBAM：印度碳核算能力的缺口",
+      "translated_at": "2026-12-27T20:33:14Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb2dKc25zeWVJYWd4ekp5MDlSS0REVHJwZUFOSWpoZWhJUHNJT2dUb0tSSEw0LVBZcDViSTlDVVBlZ1oxNV8xanRPamdndFJuT2lfaENoaVdtOU5FMi1sWkVYelhNZlh5SDcyXzRhUU9JaHhUZmI0SFJ5NkZyZnF4Wk9uTTU4QmdRaGh6VVBqLVhpSzdUZUVPbEhnLUtzaWRpQTJBeTFCSQ?oc=5",
+      "published_date": "2026-12-26",
+      "title_original": "Fears for Welsh steel plant after India handed expanded import quota",
+      "title_zh": "印度获增英国进口配额，威尔士钢厂前景引发担忧",
+      "translated_at": "2026-12-27T20:33:14Z"
+    }
+  ],
+  "editorial": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KM2tDYTBSLXUwNW1JdlRpbGE0R25obmxYOGgzOF94anN2UGpwX1N1ZHBaeTBzeGhTSkFEXzZVNm5DU2RPQ0VwaWhnOWRWa3dTS0ZsemdDcjFuR0EtbWpQQk9NYUk5cGdibUNYSVRWR0tHdzE3cDVnOFd1dEVLWGc?oc=5",
+      "published_date": "2026-12-25",
+      "reviewed_at": "2026-12-27T20:33:14Z",
+      "title_zh": "印度研究者以汽车螺栓为例解析钢材供应链碳核算需求",
+      "title_en": "Indian researcher illustrates supply-chain carbon data needs with automotive bolts",
+      "summary_zh": "独立研究者Oorja Agrawal以向欧洲汽车零部件厂供应螺栓的印度锻造企业为例，说明客户可能要求提供燃料、电力和钢材投入的排放数据。该案例为假设情景。",
+      "summary_en": "Oorja Agrawal uses a hypothetical Indian bolt supplier to illustrate how European automotive buyers may request emissions data for fuel, electricity and steel inputs.",
+      "impact_zh": "向印度紧固件厂供应线材时，可在询价阶段确认客户所需的钢厂、报告期和排放数据口径，区分采购方要求与法定申报范围。仅凭该案例无需调整报价。",
+      "impact_en": "For wire rod sales to Indian fastener makers, agree on mill identification, reporting periods and data boundaries. A buyer request alone does not justify a CBAM surcharge.",
+      "evidence_url": "https://www.policyedge.in/p/from-brsr-to-cbam-indias-carbon-accounting-gap",
+      "coverage": "仅核对12月25日署名、导语及锻造厂示例，全文待核。"
+    }
+  ],
+  "triage": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb2dKc25zeWVJYWd4ekp5MDlSS0REVHJwZUFOSWpoZWhJUHNJT2dUb0tSSEw0LVBZcDViSTlDVVBlZ1oxNV8xanRPamdndFJuT2lfaENoaVdtOU5FMi1sWkVYelhNZlh5SDcyXzRhUU9JaHhUZmI0SFJ5NkZyZnF4Wk9uTTU4QmdRaGh6VVBqLVhpSzdUZUVPbEhnLUtzaWRpQTJBeTFCSQ?oc=5",
+      "published_date": "2026-12-26",
+      "attempted_at": "2026-12-27T20:33:14Z",
+      "decision": "duplicate",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb2dKc25zeWVJYWd4ekp5MDlSS0REVHJwZUFOSWpoZWhJUHNJT2dUb0tSSEw0LVBZcDViSTlDVVBlZ1oxNV8xanRPamdndFJuT2lfaENoaVdtOU5FMi1sWkVYelhNZlh5SDcyXzRhUU9JaHhUZmI0SFJ5NkZyZnF4Wk9uTTU4QmdRaGh6VVBqLVhpSzdUZUVPbEhnLUtzaWRpQTJBeTFCSQ?oc=5",
+      "evidence_url": "https://www.gov.uk/government/publications/uks-steel-trade-measure-from-1-july-2026/uks-steel-trade-measure-from-1-july-2026",
+      "reason_zh": "同题7月报道约12.5万吨与已核主条一致，英国第4类印度年配额125,796吨，未见新一轮扩额。",
+      "coverage": "核对Pembrokeshire Herald同题报道和英国政府配额表第4类印度行。"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTFVYakJheW1ySEdnOFVJRW9WSFRfT2JhSEkxLVoxYnI3b19sNGoyVlJEbmN0Mm1CYUtodjVDRnVmajlTVEgxZTVyT0JRVGJfbjNkZHlxMDRZcF9CQXczWGVnY2FPQVBJa2lfMXhtd1BLQjVqYi0zZGNiNUt4YnZpQ0ZFWU9HN3dfcmw3ZGxaSmZTNVQ5WnNXdVQ2U2hJUkRlSmhhVDFn?oc=5",
+      "published_date": "2026-12-27",
+      "attempted_at": "2026-12-27T20:33:14Z",
+      "decision": "blocked",
+      "retry_policy": "scheduled",
+      "retry_after": "2026-12-28T20:33:14Z",
+      "reason_zh": "未查到确认1月1日起加拿大钢材新增50%关税的总统公告或税号附件。不能将汽车谈判条件套用于钢材，暂不调整清关。",
+      "coverage": "复查聚合链接、同题中文报道、白宫及USTR，白宫10月文件仅作背景。",
+      "evidence_url": "https://www.whitehouse.gov/fact-sheets/2026/10/fact-sheet-president-donald-j-trump-further-modifies-canadian-products-subject-to-tariffs-under-section-338/"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KM2tDYTBSLXUwNW1JdlRpbGE0R25obmxYOGgzOF94anN2UGpwX1N1ZHBaeTBzeGhTSkFEXzZVNm5DU2RPQ0VwaWhnOWRWa3dTS0ZsemdDcjFuR0EtbWpQQk9NYUk5cGdibUNYSVRWR0tHdzE3cDVnOFd1dEVLWGc?oc=5",
+      "published_date": "2026-12-25",
+      "attempted_at": "2026-12-27T20:33:14Z",
+      "decision": "blocked",
+      "retry_policy": "scheduled",
+      "retry_after": "2027-01-03T20:33:14Z",
+      "reason_zh": "公开摘录仅覆盖螺栓案例，待核全文中的核算方法及政策比较。",
+      "coverage": "核对发布方公开摘要和开篇，未取得其余正文。",
+      "evidence_url": "https://www.policyedge.in/p/from-brsr-to-cbam-indias-carbon-accounting-gap"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jRW9mU2Q4YlFXT2dDX0s2dmhjSmVlaTVXZ1JTRGZubTFKSlRRRDVhUmZ2VTB0V0EwYTFXZTV5SGwxV2JwdkZNRjlWeVBQczZNXzM4?oc=5",
+      "published_date": "2026-12-11",
+      "attempted_at": "2026-12-27T20:33:14Z",
+      "decision": "blocked",
+      "retry_policy": "scheduled",
+      "retry_after": "2027-01-03T20:33:14Z",
+      "reason_zh": "报道未能对应印度主管部门的具体税号、案号和征税公告。",
+      "coverage": "复查RSS、网易原题及印度CBIC公告检索，仍仅有标题。",
+      "evidence_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jRW9mU2Q4YlFXT2dDX0s2dmhjSmVlaTVXZ1JTRGZubTFKSlRRRDVhUmZ2VTB0V0EwYTFXZTV5SGwxV2JwdkZNRjlWeVBQczZNXzM4?oc=5"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qMTZmZnpzQllqVU5ibjZueUl5VVMtbDBuLW5FZzJWTU1WRWg5V2xsQW9LbHVXcGwtUlFxNlJrb3JLTVFEakJzZEF3dnJKaXM3ZjB4VHpuMVhaQ3c?oc=5",
+      "published_date": "2026-12-01",
+      "attempted_at": "2026-12-27T20:33:14Z",
+      "decision": "blocked",
+      "retry_policy": "scheduled",
+      "retry_after": "2027-01-03T20:33:14Z",
+      "reason_zh": "未取得风闻作者原文及成本测算依据。",
+      "coverage": "复查RSS、完整标题及观察者网风闻站内索引，未找到同文。",
+      "evidence_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qMTZmZnpzQllqVU5ibjZueUl5VVMtbDBuLW5FZzJWTU1WRWg5V2xsQW9LbHVXcGwtUlFxNlJrb3JLTVFEakJzZEF3dnJKaXM3ZjB4VHpuMVhaQ3c?oc=5"
+    }
+  ]
+}
