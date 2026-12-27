@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T18:15:37Z",
+  "generated_at": "2026-12-27T22:40:35Z",
   "pending_count": 26,
   "actionable_count": 0,
   "blocked_count": 26,
@@ -12,7 +12,7 @@
       "published_at": "2026-12-27T06:27:38Z",
       "title_original": "特朗普面临1月1日大限：对加拿大汽车、零部件及钢铁加征50%关税",
       "first_seen": "2026-12-27T18:15:37Z",
-      "last_seen": "2026-12-27T18:15:37Z",
+      "last_seen": "2026-12-27T22:40:35Z",
       "source": {
         "id": "rss",
         "name": "CEO Economy",
@@ -42,7 +42,7 @@
       "published_at": "2026-12-24T09:04:47Z",
       "title_original": "CBAM: From reporting system to financial obligation",
       "first_seen": "2026-12-26T13:46:18Z",
-      "last_seen": "2026-12-27T14:01:17Z",
+      "last_seen": "2026-12-27T22:40:35Z",
       "source": {
         "id": "rss",
         "name": "Fastener + Fixing Magazine",
@@ -72,7 +72,7 @@
       "published_at": "2026-12-23T15:00:00Z",
       "title_original": "China's Steel Export Competition Reshapes Regional Flat and Long Product Markets",
       "first_seen": "2026-12-26T13:46:18Z",
-      "last_seen": "2026-12-27T18:15:37Z",
+      "last_seen": "2026-12-27T22:40:35Z",
       "source": {
         "id": "rss",
         "name": "kalkine.ca",
@@ -132,7 +132,7 @@
       "published_at": "2026-12-21T09:41:58Z",
       "title_original": "Indonesia: Tsingshan steel secures approvals from five major classification societies to expand shipbuilding supply",
       "first_seen": "2026-12-21T16:17:52Z",
-      "last_seen": "2026-12-27T18:15:37Z",
+      "last_seen": "2026-12-27T22:40:35Z",
       "source": {
         "id": "rss",
         "name": "BigMint",
