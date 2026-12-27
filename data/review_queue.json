@@ -1,10 +1,90 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T14:01:17Z",
-  "pending_count": 25,
-  "actionable_count": 0,
+  "generated_at": "2026-12-27T18:15:37Z",
+  "pending_count": 28,
+  "actionable_count": 3,
   "blocked_count": 25,
-  "items": [],
+  "items": [
+    {
+      "id": "dcac4d895a67d8a62738",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTFVYakJheW1ySEdnOFVJRW9WSFRfT2JhSEkxLVoxYnI3b19sNGoyVlJEbmN0Mm1CYUtodjVDRnVmajlTVEgxZTVyT0JRVGJfbjNkZHlxMDRZcF9CQXczWGVnY2FPQVBJa2lfMXhtd1BLQjVqYi0zZGNiNUt4YnZpQ0ZFWU9HN3dfcmw3ZGxaSmZTNVQ5WnNXdVQ2U2hJUkRlSmhhVDFn?oc=5",
+      "published_at": "2026-12-27T06:27:38Z",
+      "title_original": "特朗普面临1月1日大限：对加拿大汽车、零部件及钢铁加征50%关税",
+      "first_seen": "2026-12-27T18:15:37Z",
+      "last_seen": "2026-12-27T18:15:37Z",
+      "source": {
+        "id": "rss",
+        "name": "CEO Economy",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-27",
+      "source_excerpt": "特朗普面临1月1日大限：对加拿大汽车、零部件及钢铁加征50%关税 CEO Economy",
+      "needs_translation": false,
+      "title_zh": "特朗普面临1月1日大限：对加拿大汽车、零部件及钢铁加征50%关税",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "5290ff07e8bd70bb",
+      "related_reviews": []
+    },
+    {
+      "id": "1f8ae02a8802c2d318b6",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KM2tDYTBSLXUwNW1JdlRpbGE0R25obmxYOGgzOF94anN2UGpwX1N1ZHBaeTBzeGhTSkFEXzZVNm5DU2RPQ0VwaWhnOWRWa3dTS0ZsemdDcjFuR0EtbWpQQk9NYUk5cGdibUNYSVRWR0tHdzE3cDVnOFd1dEVLWGc?oc=5",
+      "published_at": "2026-12-25T08:07:51Z",
+      "title_original": "From BRSR to CBAM: India's Carbon-Accounting Gap",
+      "first_seen": "2026-12-27T18:15:37Z",
+      "last_seen": "2026-12-27T18:15:37Z",
+      "source": {
+        "id": "rss",
+        "name": "The Policy Edge",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-25",
+      "source_excerpt": "From BRSR to CBAM: India's Carbon-Accounting Gap The Policy Edge",
+      "needs_translation": true,
+      "title_zh": "From BRSR to CBAM: India's Carbon-Accounting Gap",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "337c67936a41d747",
+      "related_reviews": []
+    },
+    {
+      "id": "78283eeb6f95ca6b7727",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb2dKc25zeWVJYWd4ekp5MDlSS0REVHJwZUFOSWpoZWhJUHNJT2dUb0tSSEw0LVBZcDViSTlDVVBlZ1oxNV8xanRPamdndFJuT2lfaENoaVdtOU5FMi1sWkVYelhNZlh5SDcyXzRhUU9JaHhUZmI0SFJ5NkZyZnF4Wk9uTTU4QmdRaGh6VVBqLVhpSzdUZUVPbEhnLUtzaWRpQTJBeTFCSQ?oc=5",
+      "published_at": "2026-12-26T12:06:26Z",
+      "title_original": "Fears for Welsh steel plant after India handed expanded import quota",
+      "first_seen": "2026-11-27T16:59:48Z",
+      "last_seen": "2026-12-27T18:15:37Z",
+      "source": {
+        "id": "rss",
+        "name": "Herald.Wales",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-26",
+      "source_excerpt": "Fears for Welsh steel plant after India handed expanded import quota Herald.Wales",
+      "needs_translation": true,
+      "title_zh": "Fears for Welsh steel plant after India handed expanded import quota",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "3d46e8d4603cd5a8",
+      "related_reviews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb2dKc25zeWVJYWd4ekp5MDlSS0REVHJwZUFOSWpoZWhJUHNJT2dUb0tSSEw0LVBZcDViSTlDVVBlZ1oxNV8xanRPamdndFJuT2lfaENoaVdtOU5FMi1sWkVYelhNZlh5SDcyXzRhUU9JaHhUZmI0SFJ5NkZyZnF4Wk9uTTU4QmdRaGh6VVBqLVhpSzdUZUVPbEhnLUtzaWRpQTJBeTFCSQ?oc=5",
+          "published_at": "2026-07-19T00:00:00Z",
+          "title_zh": "英国第4类金属涂镀钢配额旧文日期更正：印度年配额125,796吨",
+          "evidence_url": "https://www.gov.uk/government/publications/uks-steel-trade-measure-from-1-july-2026/uks-steel-trade-measure-from-1-july-2026"
+        }
+      ]
+    }
+  ],
   "blocked_items": [
     {
       "id": "2475781996be149c5060",
@@ -42,7 +122,7 @@
       "published_at": "2026-12-23T15:00:00Z",
       "title_original": "China's Steel Export Competition Reshapes Regional Flat and Long Product Markets",
       "first_seen": "2026-12-26T13:46:18Z",
-      "last_seen": "2026-12-27T14:01:17Z",
+      "last_seen": "2026-12-27T18:15:37Z",
       "source": {
         "id": "rss",
         "name": "kalkine.ca",
@@ -102,7 +182,7 @@
       "published_at": "2026-12-21T09:41:58Z",
       "title_original": "Indonesia: Tsingshan steel secures approvals from five major classification societies to expand shipbuilding supply",
       "first_seen": "2026-12-21T16:17:52Z",
-      "last_seen": "2026-12-27T14:01:17Z",
+      "last_seen": "2026-12-27T18:15:37Z",
       "source": {
         "id": "rss",
         "name": "BigMint",
@@ -776,8 +856,69 @@
       "retry_policy": "manual"
     }
   ],
-  "retry_items": [],
-  "retry_due_count": 0,
-  "next_retry_at": "2026-12-27T15:15:07Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "retry_items": [
+    {
+      "id": "39e7b94b4534ff17f5b2",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jRW9mU2Q4YlFXT2dDX0s2dmhjSmVlaTVXZ1JTRGZubTFKSlRRRDVhUmZ2VTB0V0EwYTFXZTV5SGwxV2JwdkZNRjlWeVBQczZNXzM4?oc=5",
+      "published_at": "2026-12-11T07:19:01Z",
+      "title_original": "印度宣布对东大钢铁加征关税，国外网友：这就是不听话的后果",
+      "first_seen": "2026-12-12T09:56:55Z",
+      "last_seen": "2026-12-15T14:28:07Z",
+      "source": {
+        "id": "rss",
+        "name": "网易新闻客户端",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "review_disposition": "blocked",
+      "review_note_zh": "缺少可唯一匹配的印度公告、品种及案号。",
+      "review_evidence_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jRW9mU2Q4YlFXT2dDX0s2dmhjSmVlaTVXZ1JTRGZubTFKSlRRRDVhUmZ2VTB0V0EwYTFXZTV5SGwxV2JwdkZNRjlWeVBQczZNXzM4?oc=5",
+      "review_coverage": "按中文原题、网易和印度贸易救济总局检索，无法判明是否为旧措施。",
+      "published_date": "2026-12-11",
+      "source_excerpt": "印度宣布对东大钢铁加征关税，国外网友：这就是不听话的后果 网易新闻客户端",
+      "needs_translation": false,
+      "title_zh": "报道声称印度对中国钢材加征关税",
+      "review_attempted_at": "2026-12-20T15:15:07Z",
+      "evidence_fingerprint": "9d3c89f7f6caf2c9",
+      "related_reviews": [],
+      "retry_after": "2026-12-27T15:15:07Z",
+      "retry_policy": "scheduled"
+    },
+    {
+      "id": "ac95d5ba13c7d09754fe",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qMTZmZnpzQllqVU5ibjZueUl5VVMtbDBuLW5FZzJWTU1WRWg5V2xsQW9LbHVXcGwtUlFxNlJrb3JLTVFEakJzZEF3dnJKaXM3ZjB4VHpuMVhaQ3c?oc=5",
+      "published_at": "2026-12-01T08:00:00Z",
+      "title_original": "从钢铁到制造业：欧盟碳关税规则正在改变中国企业的出口竞争逻辑",
+      "first_seen": "2026-12-03T08:19:24Z",
+      "last_seen": "2026-12-06T00:36:40Z",
+      "source": {
+        "id": "rss",
+        "name": "风闻",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "review_disposition": "blocked",
+      "review_note_zh": "未找到可核对的作者原文及具体测算。",
+      "review_evidence_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qMTZmZnpzQllqVU5ibjZueUl5VVMtbDBuLW5FZzJWTU1WRWg5V2xsQW9LbHVXcGwtUlFxNlJrb3JLTVFEakJzZEF3dnJKaXM3ZjB4VHpuMVhaQ3c?oc=5",
+      "review_coverage": "按标题及风闻站点复查，仅有队列题名，无法判断企业案例。",
+      "published_date": "2026-12-01",
+      "source_excerpt": "从钢铁到制造业：欧盟碳关税规则正在改变中国企业的出口竞争逻辑 风闻",
+      "needs_translation": false,
+      "title_zh": "从钢铁到制造业：欧盟碳关税规则正在改变中国企业的出口竞争逻辑",
+      "review_attempted_at": "2026-12-20T15:15:07Z",
+      "evidence_fingerprint": "91498a8df5a9cce9",
+      "related_reviews": [],
+      "retry_after": "2026-12-27T15:15:07Z",
+      "retry_policy": "scheduled"
+    }
+  ],
+  "retry_due_count": 2,
+  "next_retry_at": "2026-12-28T20:37:07Z",
+  "work_fingerprint": "9f3a2fb9e36888826205"
 }
