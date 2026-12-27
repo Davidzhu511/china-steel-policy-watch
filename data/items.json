@@ -20207,7 +20207,15 @@
       "translation_state": "pending",
       "first_seen": "2026-12-27T18:15:37Z",
       "last_seen": "2026-12-27T18:15:37Z",
-      "source_excerpt": "特朗普面临1月1日大限：对加拿大汽车、零部件及钢铁加征50%关税 CEO Economy"
+      "source_excerpt": "特朗普面临1月1日大限：对加拿大汽车、零部件及钢铁加征50%关税 CEO Economy",
+      "review_disposition": "blocked",
+      "review_note_zh": "未查到确认1月1日起加拿大钢材新增50%关税的总统公告或税号附件。不能将汽车谈判条件套用于钢材，暂不调整清关。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-27T20:33:14Z",
+      "retry_after": "2026-12-28T20:33:14Z",
+      "retry_policy": "scheduled",
+      "review_evidence_url": "https://www.whitehouse.gov/fact-sheets/2026/10/fact-sheet-president-donald-j-trump-further-modifies-canadian-products-subject-to-tariffs-under-section-338/",
+      "review_coverage": "复查聚合链接、同题中文报道、白宫及USTR，白宫10月文件仅作背景。"
     },
     {
       "id": "78283eeb6f95ca6b7727",
@@ -20242,7 +20250,18 @@
       "translation_state": "pending",
       "first_seen": "2026-11-27T16:59:48Z",
       "last_seen": "2026-12-27T18:15:37Z",
-      "source_excerpt": "Fears for Welsh steel plant after India handed expanded import quota Herald.Wales"
+      "source_excerpt": "Fears for Welsh steel plant after India handed expanded import quota Herald.Wales",
+      "review_disposition": "duplicate",
+      "review_note_zh": "同题7月报道约12.5万吨与已核主条一致，英国第4类印度年配额125,796吨，未见新一轮扩额。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-27T20:33:14Z",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb2dKc25zeWVJYWd4ekp5MDlSS0REVHJwZUFOSWpoZWhJUHNJT2dUb0tSSEw0LVBZcDViSTlDVVBlZ1oxNV8xanRPamdndFJuT2lfaENoaVdtOU5FMi1sWkVYelhNZlh5SDcyXzRhUU9JaHhUZmI0SFJ5NkZyZnF4Wk9uTTU4QmdRaGh6VVBqLVhpSzdUZUVPbEhnLUtzaWRpQTJBeTFCSQ?oc=5",
+      "source_translation": {
+        "title_zh": "印度获增英国进口配额，威尔士钢厂前景引发担忧",
+        "translated_at": "2026-12-27T20:33:14Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "26072e38d6c4e37720d9",
@@ -20337,13 +20356,13 @@
     },
     {
       "id": "1f8ae02a8802c2d318b6",
-      "title_zh": "From BRSR to CBAM: India's Carbon-Accounting Gap",
-      "title_en": "From BRSR to CBAM: India's Carbon-Accounting Gap",
+      "title_zh": "印度研究者以汽车螺栓为例解析钢材供应链碳核算需求",
+      "title_en": "Indian researcher illustrates supply-chain carbon data needs with automotive bolts",
       "title_original": "From BRSR to CBAM: India's Carbon-Accounting Gap",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "独立研究者Oorja Agrawal以向欧洲汽车零部件厂供应螺栓的印度锻造企业为例，说明客户可能要求提供燃料、电力和钢材投入的排放数据。该案例为假设情景。",
+      "summary_en": "Oorja Agrawal uses a hypothetical Indian bolt supplier to illustrate how European automotive buyers may request emissions data for fuel, electricity and steel inputs.",
+      "impact_zh": "向印度紧固件厂供应线材时，可在询价阶段确认客户所需的钢厂、报告期和排放数据口径，区分采购方要求与法定申报范围。仅凭该案例无需调整报价。",
+      "impact_en": "For wire rod sales to Indian fastener makers, agree on mill identification, reporting periods and data boundaries. A buyer request alone does not justify a CBAM surcharge.",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KM2tDYTBSLXUwNW1JdlRpbGE0R25obmxYOGgzOF94anN2UGpwX1N1ZHBaeTBzeGhTSkFEXzZVNm5DU2RPQ0VwaWhnOWRWa3dTS0ZsemdDcjFuR0EtbWpQQk9NYUk5cGdibUNYSVRWR0tHdzE3cDVnOFd1dEVLWGc?oc=5",
       "published_at": "2026-12-25T08:07:51Z",
       "source_published_date": "2026-12-25",
@@ -20365,10 +20384,20 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-27T18:15:37Z",
       "last_seen": "2026-12-27T18:15:37Z",
-      "source_excerpt": "From BRSR to CBAM: India's Carbon-Accounting Gap The Policy Edge"
+      "source_excerpt": "From BRSR to CBAM: India's Carbon-Accounting Gap The Policy Edge",
+      "coverage": "仅核对12月25日署名、导语及锻造厂示例，全文待核。",
+      "evidence_url": "https://www.policyedge.in/p/from-brsr-to-cbam-indias-carbon-accounting-gap",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-27T20:33:14Z",
+      "source_translation": {
+        "title_zh": "从BRSR到CBAM：印度碳核算能力的缺口",
+        "translated_at": "2026-12-27T20:33:14Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "b12750b9c78941fe61ae",
@@ -26958,13 +26987,13 @@
       "last_seen": "2026-12-15T14:28:07Z",
       "source_excerpt": "印度宣布对东大钢铁加征关税，国外网友：这就是不听话的后果 网易新闻客户端",
       "review_disposition": "blocked",
-      "review_note_zh": "缺少可唯一匹配的印度公告、品种及案号。",
+      "review_note_zh": "报道未能对应印度主管部门的具体税号、案号和征税公告。",
       "review_note_en": "",
-      "review_attempted_at": "2026-12-20T15:15:07Z",
-      "retry_after": "2026-12-27T15:15:07Z",
+      "review_attempted_at": "2026-12-27T20:33:14Z",
+      "retry_after": "2027-01-03T20:33:14Z",
       "retry_policy": "scheduled",
       "review_evidence_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jRW9mU2Q4YlFXT2dDX0s2dmhjSmVlaTVXZ1JTRGZubTFKSlRRRDVhUmZ2VTB0V0EwYTFXZTV5SGwxV2JwdkZNRjlWeVBQczZNXzM4?oc=5",
-      "review_coverage": "按中文原题、网易和印度贸易救济总局检索，无法判明是否为旧措施。",
+      "review_coverage": "复查RSS、网易原题及印度CBIC公告检索，仍仅有标题。",
       "source_translation": {
         "title_zh": "报道声称印度对中国钢材加征关税",
         "translated_at": "2026-12-13T08:07:48Z",
@@ -32063,13 +32092,13 @@
       "last_seen": "2026-12-06T00:36:40Z",
       "source_excerpt": "从钢铁到制造业：欧盟碳关税规则正在改变中国企业的出口竞争逻辑 风闻",
       "review_disposition": "blocked",
-      "review_note_zh": "未找到可核对的作者原文及具体测算。",
+      "review_note_zh": "未取得风闻作者原文及成本测算依据。",
       "review_note_en": "",
-      "review_attempted_at": "2026-12-20T15:15:07Z",
-      "retry_after": "2026-12-27T15:15:07Z",
+      "review_attempted_at": "2026-12-27T20:33:14Z",
+      "retry_after": "2027-01-03T20:33:14Z",
       "retry_policy": "scheduled",
       "review_evidence_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qMTZmZnpzQllqVU5ibjZueUl5VVMtbDBuLW5FZzJWTU1WRWg5V2xsQW9LbHVXcGwtUlFxNlJrb3JLTVFEakJzZEF3dnJKaXM3ZjB4VHpuMVhaQ3c?oc=5",
-      "review_coverage": "按标题及风闻站点复查，仅有队列题名，无法判断企业案例。",
+      "review_coverage": "复查RSS、完整标题及观察者网风闻站内索引，未找到同文。",
       "source_translation": {
         "title_zh": "从钢铁到制造业：欧盟碳关税规则正在改变中国企业的出口竞争逻辑",
         "translated_at": "2026-12-04T20:36:49Z",
@@ -50659,6 +50688,52 @@
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
       }
+    },
+    {
+      "id": "78283eeb6f95ca6b7727-review-2026-11-26",
+      "title_zh": "英国第4类金属涂镀板配额复核：印度年配额125,796吨",
+      "title_en": "UK Category 4 metallic-coated sheet quota check: 125,796 tonnes for India",
+      "title_original": "UK Category 4 metallic-coated sheet quota check: 125,796 tonnes for India",
+      "summary_zh": "队列为11月26日版本，同名可读报道在7月19日已刊登，关注威尔士Llanwern钢厂的竞争压力。英国现行钢铁措施的表3明确，2026年7月1日至2027年6月30日，第4类印度国别配额125,796吨，每季31,449吨，配额号058605。韩国和越南分别为100,753吨和174,367吨。英国第4类金属涂镀板税号包括72104100、72104900、72106100等，超配额税率50%。现行表中该品类的中国货需按适用的剩余配额及其准入条件核查。该内容对应7月措施，未发现11月另行扩大印度配额的公告。",
+      "summary_en": "The matching Welsh report was published on 19 July and discusses Llanwern. The UK measure for 1 July 2026–30 June 2027 gives India 125,796 tonnes of Category 4 metallic-coated sheet quota, 31,449 tonnes per quarter under order 058605. Korea and Vietnam receive 100,753 and 174,367 tonnes. The out-of-quota duty is 50%. No later November increase was identified.",
+      "impact_zh": "比较英国镀锌和部分合金镀层板订单时，分别按印度国别配额和中国货适用配额核查可用性。让英国进口商在报关前按完整税号与配额号确认适用资格和实时余额，再确定含税报价。",
+      "impact_en": "For UK galvanised and other metallic-coated sheet orders, check India's country quota and the applicable residual quota and availability for Chinese-origin goods. Ask the importer to verify the full commodity and quota order numbers at entry.",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb2dKc25zeWVJYWd4ekp5MDlSS0REVHJwZUFOSWpoZWhJUHNJT2dUb0tSSEw0LVBZcDViSTlDVVBlZ1oxNV8xanRPamdndFJuT2lfaENoaVdtOU5FMi1sWkVYelhNZlh5SDcyXzRhUU9JaHhUZmI0SFJ5NkZyZnF4Wk9uTTU4QmdRaGh6VVBqLVhpSzdUZUVPbEhnLUtzaWRpQTJBeTFCSQ?oc=5",
+      "published_at": "2026-07-19T00:00:00Z",
+      "source_published_date": "2026-11-26",
+      "source": {
+        "id": "rss",
+        "name": "Herald.Wales",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "配额与关税",
+      "status": "新闻",
+      "importance": "中",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-11-27T16:59:48Z",
+      "last_seen": "2026-12-27T18:15:37Z",
+      "source_excerpt": "",
+      "restored_from_editorial": true,
+      "coverage": "核对英国政府第4类范围及表3、表4。7月19日可读同名原报道 https://pembrokeshire-herald.com/143761/fears-for-welsh-steel-plant-after-india-handed-expanded-import-quota/ 。按可核实的同名公开报道日期更正展示，保留11月26日队列匹配日期。",
+      "evidence_url": "https://www.gov.uk/government/publications/uks-steel-trade-measure-from-1-july-2026/uks-steel-trade-measure-from-1-july-2026",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-11-27T20:32:03Z",
+      "related_sources": [
+        {
+          "name": "Herald.Wales",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb2dKc25zeWVJYWd4ekp5MDlSS0REVHJwZUFOSWpoZWhJUHNJT2dUb0tSSEw0LVBZcDViSTlDVVBlZ1oxNV8xanRPamdndFJuT2lfaENoaVdtOU5FMi1sWkVYelhNZlh5SDcyXzRhUU9JaHhUZmI0SFJ5NkZyZnF4Wk9uTTU4QmdRaGh6VVBqLVhpSzdUZUVPbEhnLUtzaWRpQTJBeTFCSQ?oc=5"
+        }
+      ]
     },
     {
       "id": "6ec32a4fbfff24f7f0a9-2026-12-12",
