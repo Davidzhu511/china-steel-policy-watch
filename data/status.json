@@ -4,19 +4,19 @@
   "model": "gpt-4.1-mini",
   "translation_available": false,
   "analysis_status": "unconfigured",
-  "active_items": 660,
-  "archived_items": 356,
-  "verified_items": 632,
-  "pending_analysis": 28,
-  "pending_translation": 3,
+  "active_items": 659,
+  "archived_items": 357,
+  "verified_items": 634,
+  "pending_analysis": 25,
+  "pending_translation": 0,
   "blocked_items": 25,
-  "actionable_count": 3,
+  "actionable_count": 0,
   "blocked_count": 25,
   "retry_due_count": 0,
   "next_retry_at": "2026-12-27T15:15:07Z",
-  "pending_machine_translation": 3,
-  "chinese_title_coverage": 99.5,
-  "oldest_actionable_hours": 0.0,
+  "pending_machine_translation": 0,
+  "chinese_title_coverage": 100.0,
+  "oldest_actionable_hours": 0,
   "offline_translation": {
     "status": "unavailable",
     "translated": 0,
@@ -119,5 +119,6 @@
     "EUR-Lex daily view unavailable; used official Publications Office CELLAR/SPARQL metadata fallback.",
     "官方版本检查 上海国际能源交易中心 · LME上海热轧卷板合约: ValueError: Refusing a non-public URL"
   ],
-  "translation_updated_at": "2026-12-26T22:29:40Z"
+  "translation_updated_at": "2026-12-26T22:29:40Z",
+  "editorial_updated_at": "2026-12-27T08:00:44Z"
 }
