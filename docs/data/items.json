@@ -8145,6 +8145,10 @@
         {
           "name": "GMK Center",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVS1JcllfbkhBdjY5WDI3cXhObUVrc3IySjFDcUZ5dEJhbTJ2WDZ0MVUyZFl5MUhiQ3E5cVY0S1dNcUdleF9talozOU03Q25LeVpCM0pGb3dDRldIeHBuOXNKN295aE9rbmhYX2duN2J6UXBWWHNjNnZiUk1Ld0E4Q0VPVDNJX1k0NnJwVWFrelFOak10cHZxNlhta1FDck1aVjZLOGV4cnpFZHBpc2MyTlpGaFc1eEo0UzFr0gHAAUFVX3lxTE9EUFJnVnVpMVdPUEZKaDI1ekJfUmdnZXM2dUJXTjRmdnVzbWVPeUc4cGRiUmxpVzhVeVJuNzE5T1FYb1hYXzZmM0wxZHpkOUNJQkQ3VkRIV1ZWbFQ0OVJSNW5relcxZ3ZQUWpnaVVzRldNZktaaEpxQi16OVlpakppbUVFZElxdWVuUmRxX050Q3VSakxoVnAweDNQczB6aElUU3V0OFFadTJJRjhrcjZnQm11aEtyaGl5dkdvOFpCRA?oc=5"
+        },
+        {
+          "name": "ChemAnalyst",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1JrcnhzUHMxaTl0YVVxaUJxdTN0RFZjb0ZlWmx2LUlMOE5sMVl5ZzhFemRUWnBoM1NFTWVhbnpXTUVpM3RoazZvd2Z6eDltZVZndl9QRTJSdkx4WjlWZjlDX200U1FxcFM1ZGdaN01HUDNhSUF2UmljZ1JNank5Z0hhUWNIQVVNSWFXYXBQS21mVFNOc3JGeVp3a3ptZUtOa3NMRVJ2Q2k2M1kybWZnVVNuekpHX28?oc=5"
         }
       ],
       "source_translation": {
@@ -12550,13 +12554,13 @@
     },
     {
       "id": "452d34c386480acd05cf",
-      "title_zh": "Forged Steel Fluid End Blocks From Germany: Notice of Court Decision Not in Harmony With the Final Determination of Antidumping Investigation; Notice of Amended Final Determination; Notice of Amended Order",
+      "title_zh": "美国修订德国锻钢液力端模块反倾销终裁，BGH现行保证金不变",
       "title_en": "Forged Steel Fluid End Blocks From Germany: Notice of Court Decision Not in Harmony With the Final Determination of Antidumping Investigation; Notice of Amended Final Determination; Notice of Amended Order",
       "title_original": "Forged Steel Fluid End Blocks From Germany: Notice of Court Decision Not in Harmony With the Final Determination of Antidumping Investigation; Notice of Amended Final Determination; Notice of Amended Order",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "12月21日起适用的修订终裁将BGH Edelstahl Siegen调查幅度从4.79%降至2.46%，其他企业为2.46%。BGH涉及的2022年进口记录仍受法院禁令限制。",
+      "summary_en": "The amended determination effective 21 December sets BGH and all others at 2.46%, down from 4.79% for BGH. Covered 2022 BGH entries remain enjoined.",
+      "impact_zh": "比较德国锻件到岸成本时，BGH沿用现行保证金，其他供应商先查是否有后续税率。",
+      "impact_en": "Check superseding rates for other suppliers. BGH deposits remain unchanged.",
       "url": "https://federalregister.gov/documents/2026/12/28/2026-26339/forged-steel-fluid-end-blocks-from-germany-notice-of-court-decision-not-in-harmony-with-the-final",
       "published_at": "2026-12-28T00:00:00Z",
       "source_published_date": "2026-12-28",
@@ -12578,7 +12582,7 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-28T17:17:42Z",
       "last_seen": "2026-12-28T17:17:42Z",
       "source_excerpt": "On December 11, 2026, the U.S. Court of International Trade (CIT) issued its final judgment in Ellwood City Forge Co., et al. v. United States, Consol. Court No. 21-00077, sustaining the Department of Commerce's (Commerce) third remand redetermination pertaining to the antidumping duty (AD) investigation of forged steel fluid end blocks from Germany covering the period of investigation (POI) October 1, 2018, through September 30, 2019. Commerce is notifying the public that the CIT's final judgment is not in harmony with Commerce's final determination in that investigation, and that Commerce is amending the final determination and the resulting AD order with respect to the dumping margin assigned to BGH Edelstahl Siegen GmbH (BGH).",
@@ -12590,6 +12594,16 @@
       "priority_signal": {
         "zh": "贸易救济程序 · 待核对",
         "en": "Trade-remedy procedure · review needed"
+      },
+      "evidence_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/html/2026-26339.htm",
+      "coverage": "核对2026-26339号公告修订表、保证金和清算段。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-28T20:31:47Z",
+      "source_translation": {
+        "title_zh": "美国法院判决与德国锻钢液力端模块反倾销原终裁不一致，商务部修订终裁及征税令",
+        "translated_at": "2026-12-28T20:32:34Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
       }
     },
     {
@@ -20220,13 +20234,13 @@
     },
     {
       "id": "174c528f4c95ccdbcb4a",
-      "title_zh": "China Rebar Futures Near CNY 2,950 as Construction Demand Stays Weak",
+      "title_zh": "中国螺纹钢期货徘徊于2950元附近，建筑需求偏弱",
       "title_en": "China Rebar Futures Near CNY 2,950 as Construction Demand Stays Weak",
       "title_original": "China Rebar Futures Near CNY 2,950 as Construction Demand Stays Weak",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "Trading Economics 12月28日称，钢厂提前检修，但高库存及下游需求不足限制涨幅。",
+      "summary_en": "Trading Economics reported rebar near CNY 2,950/t on 28 December as inventories offset mill maintenance cuts.",
+      "impact_zh": "螺纹钢出口询价先核现货基差和港杂费，不直接按期货价换算FOB。",
+      "impact_en": "Check spot basis and port costs before converting futures into export offers.",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVnVPZGJqYjlUbzR6LXhqeVpQdlAzLWJNcUNpWkM0YUo5LVpwNXdnU2h3cktXU09NRTdnRU5hTmszVmtfLW1GTmZmTUdzOVJUSmlKV0czYVVaRHBuRzcwSjNSNHI1Z1RLZDNac01vT0dDanhtcDZoYnREZm1FMkpGOHhvMGpyeExua21pS3p3?oc=5",
       "published_at": "2026-12-28T12:12:31Z",
       "source_published_date": "2026-12-28",
@@ -20248,20 +20262,30 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-28T17:17:42Z",
       "last_seen": "2026-12-28T17:17:42Z",
-      "source_excerpt": "China Rebar Futures Near CNY 2,950 as Construction Demand Stays Weak - News and Statistics IndexBox"
+      "source_excerpt": "China Rebar Futures Near CNY 2,950 as Construction Demand Stays Weak - News and Statistics IndexBox",
+      "evidence_url": "https://tradingeconomics.com/commodity/steel/news/612791",
+      "coverage": "交叉核对同日市场快讯，非交易所结算价。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-28T20:31:47Z",
+      "source_translation": {
+        "title_zh": "建筑需求疲弱，中国螺纹钢期货接近每吨2950元",
+        "translated_at": "2026-12-28T20:32:34Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "726bb4e528b9ac183fcc",
-      "title_zh": "Brazil imposes anti-dumping duties on stainless steel from Asia",
+      "title_zh": "巴西对中国热轧不锈钢扁平材征收1070.85美元/吨最终反倾销税",
       "title_en": "Brazil imposes anti-dumping duties on stainless steel from Asia",
       "title_original": "Brazil imposes anti-dumping duties on stainless steel from Asia",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "第1003号决议自12月23日起生效，最长五年。覆盖厚2至50.8毫米（含）的热轧不锈钢板卷，排除双相钢。中国全部企业1070.85美元/吨，印尼709.44美元/吨，印度Jindal Stainless Limited、Neon Alloys、R Pipe Overseas和Siddhagiri Metal & Tubes为742.61美元/吨，印度其他企业799.23美元/吨。",
+      "summary_en": "From 23 December for up to five years, hot-rolled stainless flats 2–50.8 mm excluding duplex face USD/t 1,070.85 for China, 709.44 for Indonesia and 742.61 or 799.23 for India.",
+      "impact_zh": "按材质证明、厚度和形态筛查NCM 7219.11至14、7219.21至24、7220.11和7220.12项下订单。税号仅供参考。立即让进口商复核在途货税负，重算含税报价及与印尼货的价差。",
+      "impact_en": "Check grades and dimensions with Brazilian importers and recost duty-paid offers against Indonesian supply. Tariff codes are indicative.",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNElvNFVvYTlOM2phaG9aNjFGUWtxdkxJb1J4WFp4U1ZlNVVRYXlHWkd5MXYyOWwxbEpYS2FvMzczWWtiQVl3cXdQeVhYeUE4Zk9Xckk0VEpsVWtnekp0N2U5Tjltd0ZKWnVwUFlCZUF3S2JnRHk4M3ZGRThBY0xHSG5pTHFVenlsQW9ReUZjM3I0bXVGUVHSAZsBQVVfeXFMTjJqNC01UHJzOEkxbEhIWXhTYUtCaXZQdVB2SUd5NWxBTEtLSUEybV9zS2V0b2czb09IVmxZRVJmVG0wTzkzTjdKejlWek1jTmV5REN3Y3lFVnZicVhEOEw1LUVsdERkeWRxZjhBRThrc0h0MGJHandMNElueVVfZHpPYkhtLXBPRlRWeW1mZ0d6REU4OHd1TERUb0k?oc=5",
       "published_at": "2026-12-28T11:46:49Z",
       "source_published_date": "2026-12-28",
@@ -20283,20 +20307,30 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-28T17:17:42Z",
       "last_seen": "2026-12-28T17:17:42Z",
-      "source_excerpt": "Brazil imposes anti-dumping duties on stainless steel from Asia GMK Center"
+      "source_excerpt": "Brazil imposes anti-dumping duties on stainless steel from Asia GMK Center",
+      "evidence_url": "https://www.tributeca.com.br/normas/res-gecex-1003-2026/",
+      "coverage": "核对决议转载第1至4条和LegisWeb税表。7219.24末位转载异常，应查原刊。未核调查理由附件。公报入口 https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23%2F12%2F2026&jornal=515&pagina=40",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-28T20:31:47Z",
+      "source_translation": {
+        "title_zh": "巴西对亚洲部分来源不锈钢征收反倾销税",
+        "translated_at": "2026-12-28T20:32:34Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "acbb0f8f9fcee019de81",
-      "title_zh": "New Regulation Published on Steel Quota Allocations for 2027",
+      "title_zh": "欧盟1月起调整钢材配额，日本1A热卷季度额度增加约1.53万吨",
       "title_en": "New Regulation Published on Steel Quota Allocations for 2027",
       "title_original": "New Regulation Published on Steel Quota Allocations for 2027",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "2027年1月1日起，实施条例2026/2819将日本1A季度额度从137884.78吨调至153173.42吨。普通其他国家09.9600仍为5564.01吨，与自贸协定余量分列。",
+      "summary_en": "From 1 January 2027 Japan’s quarterly 1A quota rises from 137,884.78 to 153,173.42 tonnes. Order 09.9600 stays at 5,564.01 tonnes.",
+      "impact_zh": "中国热卷与日本货分开测算。让进口商按原产地和配额编号确认可用余额，配额外按50%附加税做压力测试。",
+      "impact_en": "Verify quota order and origin before quoting and stress-test a 50% out-of-quota duty.",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVUWhDOHpzbkpnVUxGWFdHcE41T2VWcEtEd2pBLTAtM3RrRlBicFRUYURqS3NsQkFnWF9XUUJubjFaUFljcnhVTnp0SFBwdlQ0RVZ5NEE2bDVGNTZORTYycnl3?oc=5",
       "published_at": "2026-12-28T09:52:11Z",
       "source_published_date": "2026-12-28",
@@ -20318,10 +20352,20 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-28T17:17:42Z",
       "last_seen": "2026-12-28T17:17:42Z",
-      "source_excerpt": "New Regulation Published on Steel Quota Allocations for 2027 HKTDC Research"
+      "source_excerpt": "New Regulation Published on Steel Quota Allocations for 2027 HKTDC Research",
+      "evidence_url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2819/oj/eng",
+      "coverage": "比对2026/1457和2026/2819附件一1A及新附件二，分配量不代表实时余额。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-28T20:31:47Z",
+      "source_translation": {
+        "title_zh": "2027年钢材配额分配新规公布",
+        "translated_at": "2026-12-28T20:32:34Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "152fb07a528635205e42",
@@ -20356,17 +20400,31 @@
       "translation_state": "pending",
       "first_seen": "2026-12-28T17:17:42Z",
       "last_seen": "2026-12-28T17:17:42Z",
-      "source_excerpt": "SMM Steel | EU shared HRC quota to shrink 22% from January; limited import relief to keep prices firm Shanghai Metals Market"
+      "source_excerpt": "SMM Steel | EU shared HRC quota to shrink 22% from January; limited import relief to keep prices firm Shanghai Metals Market",
+      "review_disposition": "blocked",
+      "review_note_zh": "无法复现22%的降幅，不能据此调整清关或锁价。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-28T20:31:47Z",
+      "retry_after": "2027-01-04T20:31:47Z",
+      "retry_policy": "scheduled",
+      "review_evidence_url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2819/oj/eng",
+      "review_coverage": "比对新旧法规09.9600季度量一致，未取得SMM合并统计范围及基期。",
+      "source_translation": {
+        "title_zh": "SMM预计欧盟热卷共享配额1月起缩减22%，进口压力有限或支撑价格",
+        "translated_at": "2026-12-28T20:32:34Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "8ace05f2a1d0bad790d9",
-      "title_zh": "Indonesia imposes 4.87% antidumping duty on Wuhan Iron and Steel's HRC products",
+      "title_zh": "印尼对武钢热卷正式征税三年，税率由临时17.50%降至4.87%",
       "title_en": "Indonesia imposes 4.87% antidumping duty on Wuhan Iron and Steel's HRC products",
       "title_original": "Indonesia imposes 4.87% antidumping duty on Wuhan Iron and Steel's HRC products",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "印尼财长令90/2026适用期为2026年12月22日至2029年12月21日。武钢宽度不小于600毫米、未经包覆或镀涂的铁或非合金钢热轧卷适用4.87%从价税。此前调查机构建议五年，并列出28.06美元/吨备选方案。",
+      "summary_en": "Indonesia adopted 4.87% for Wuhan non-alloy or iron uncoated HRC at least 600 mm wide for three years from 22 December, versus 17.50% provisional and a proposed five-year term.",
+      "impact_zh": "报价比较武钢与其他中国钢厂时分列税率，武钢较临时税率低12.63个百分点。请进口商逐项核对生产商英文名称、7208子目和报关登记日，其他钢厂不得套用。",
+      "impact_en": "Benchmark Wuhan separately. Confirm producer identity, 7208 subheading and entry registration date with the importer.",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNkdDMkZ3MUxXSXR2ZllzbV94Q3VwMURfcWZuMGtiS1lhSkhWVDluTEotVjRXS0VHUGZhSWFWREM2M2lFaVNCM2xtejZyeW5oel9EZlpVcU1xMlh2akZmSzV0cVUxNkExSXRVZUFSRURQYjFJeF9iTG94X3VHT0JMeHJ5dFk1ZWE4bi1MWlhIZEpLZWcwUFRVbjNTU1l2cllTVVQ0QkxIUlRQTDdUT1d0YVNrUQ?oc=5",
       "published_at": "2026-12-28T08:14:25Z",
       "source_published_date": "2026-12-28",
@@ -20388,10 +20446,26 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-28T17:17:42Z",
       "last_seen": "2026-12-28T17:17:42Z",
-      "source_excerpt": "Indonesia imposes 4.87% antidumping duty on Wuhan Iron and Steel's HRC products SteelRadar"
+      "source_excerpt": "Indonesia imposes 4.87% antidumping duty on Wuhan Iron and Steel's HRC products SteelRadar",
+      "evidence_url": "https://jdih.kemenkeu.go.id/dok/pmk-90-tahun-2026",
+      "coverage": "财政部核对企业与有效期，税表据法令转载 https://rrtc.id/peraturan/pmk-90-tahun-2026-pengenaan-bea-masuk-antidumping-atas-impor-produk-canai-lantaian-dari-besi-atau-baja-bukan-paduan-dari-wuhan-iron-and-steel-co-ltd-republik-rakyat-tiongkok?lang=en。前期建议及临时措施见 https://sw.beijing.gov.cn/zt/mymcyd/ajyd/202610/t20261016_4905389.html。未逐项核对最终子目。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-28T20:32:34Z",
+      "related_sources": [
+        {
+          "name": "Shanghai Metals Market",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNMXhJek5ubnk0OEVNbHZIVGliSEY3Z2x0enZYd3Z4Yi1GdTA1TTBRRTc2T0FJUVJ3WkFydW5iN25MamJYU2xqR1AwZHBtVGh4dU5zRUI0NG9IZDFoTVg1UjlQZkkwMlBidmIzN0swbm1HcjJUU3FlSDBzZGJRZjhMSHJJSFVTUUxGNkFqSHE0QzI1eG0xMzJJdWIzR1lyMXZDUkh4dUpaWDZwdUV3VnNnbmFXNDhFVVkzeEo1ZnB4TWl3U1UxQlljQTNfOGUxVTVFU1NsUmx2WnNLSm1fZWtpMXc4NEExcjFCamJXV1RGSk1oYmRnQ21XZg?oc=5"
+        }
+      ],
+      "source_translation": {
+        "title_zh": "印尼对武钢热卷征收4.87%反倾销税",
+        "translated_at": "2026-12-28T20:32:34Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "370647740f658cd0a970",
@@ -20426,7 +20500,18 @@
       "translation_state": "pending",
       "first_seen": "2026-12-28T17:17:42Z",
       "last_seen": "2026-12-28T17:17:42Z",
-      "source_excerpt": "SMM Steel | Indonesia Issues New PMK 90/2026 on Anti-Dumping Duty for Chinese Hot Rolled Coil Shanghai Metals Market"
+      "source_excerpt": "SMM Steel | Indonesia Issues New PMK 90/2026 on Anti-Dumping Duty for Chinese Hot Rolled Coil Shanghai Metals Market",
+      "review_disposition": "duplicate",
+      "review_note_zh": "同批武钢财长令90/2026，合并至明确企业税率的主条。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-28T20:32:34Z",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNkdDMkZ3MUxXSXR2ZllzbV94Q3VwMURfcWZuMGtiS1lhSkhWVDluTEotVjRXS0VHUGZhSWFWREM2M2lFaVNCM2xtejZyeW5oel9EZlpVcU1xMlh2akZmSzV0cVUxNkExSXRVZUFSRURQYjFJeF9iTG94X3VHT0JMeHJ5dFk1ZWE4bi1MWlhIZEpLZWcwUFRVbjNTU1l2cllTVVQ0QkxIUlRQTDdUT1d0YVNrUQ?oc=5",
+      "source_translation": {
+        "title_zh": "印尼发布第90/2026号财长令，涉及中国热卷反倾销税",
+        "translated_at": "2026-12-28T20:32:34Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "7854077fe7e19e152c56",
@@ -20461,7 +20546,21 @@
       "translation_state": "pending",
       "first_seen": "2026-12-28T17:17:42Z",
       "last_seen": "2026-12-28T17:17:42Z",
-      "source_excerpt": "U.S. Steel Prices Hit Four-Year High—Up 52% in a Year on Trump Tariffs BigGo Finance"
+      "source_excerpt": "U.S. Steel Prices Hit Four-Year High—Up 52% in a Year on Trump Tariffs BigGo Finance",
+      "review_disposition": "blocked",
+      "review_note_zh": "可追溯的52%涨幅来自10月16日报道，不能作为12月美国热卷现价。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-28T20:32:34Z",
+      "retry_after": "2027-01-04T20:32:34Z",
+      "retry_policy": "scheduled",
+      "review_evidence_url": "https://news.bloomberglaw.com/environment-and-energy/us-steel-prices-climb-to-four-year-high-as-trumps-tariffs-bite",
+      "review_coverage": "Bloomberg Law摘录为1255美元/短吨，未取得BigGo原文核对是否另有更新。",
+      "source_translation": {
+        "title_zh": "美国钢价创四年新高，特朗普关税背景下同比上涨52%",
+        "translated_at": "2026-12-28T20:32:34Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "dcac4d895a67d8a62738",
@@ -20498,13 +20597,13 @@
       "last_seen": "2026-12-28T17:17:42Z",
       "source_excerpt": "特朗普面临1月1日大限：对加拿大汽车、零部件及钢铁加征50%关税 CEO Economy",
       "review_disposition": "blocked",
-      "review_note_zh": "未查到确认1月1日起加拿大钢材新增50%关税的总统公告或税号附件。不能将汽车谈判条件套用于钢材，暂不调整清关。",
+      "review_note_zh": "仍缺1月1日对加拿大钢材新增50%税率的正式公告，暂勿据标题叠加税负。",
       "review_note_en": "",
-      "review_attempted_at": "2026-12-27T20:33:14Z",
-      "retry_after": "2026-12-28T20:33:14Z",
+      "review_attempted_at": "2026-12-28T20:33:34Z",
+      "retry_after": "2026-12-29T20:33:34Z",
       "retry_policy": "scheduled",
-      "review_evidence_url": "https://www.whitehouse.gov/fact-sheets/2026/10/fact-sheet-president-donald-j-trump-further-modifies-canadian-products-subject-to-tariffs-under-section-338/",
-      "review_coverage": "复查聚合链接、同题中文报道、白宫及USTR，白宫10月文件仅作背景。"
+      "review_evidence_url": "https://www.help.cbp.gov/s/article/Article-1134?language=en_US",
+      "review_coverage": "复查原链接、白宫及CBP，检索到的既有钢材税务说明未能证实新增措施。"
     },
     {
       "id": "78283eeb6f95ca6b7727",
@@ -20906,7 +21005,18 @@
       "translation_state": "pending",
       "first_seen": "2026-12-28T17:17:42Z",
       "last_seen": "2026-12-28T17:17:42Z",
-      "source_excerpt": "EU Extends Anti-Dumping Duties on Stainless Steel Imports From Asia ChemAnalyst"
+      "source_excerpt": "EU Extends Anti-Dumping Duties on Stainless Steel Imports From Asia ChemAnalyst",
+      "review_disposition": "duplicate",
+      "review_note_zh": "同一欧盟亚洲三地热轧不锈钢续税决定。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-28T20:32:34Z",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTFBnTGZuUmV5N0d0eGpUSWhCdmxpVzRzNFB3d0kxcEhvb0xSUjlnVXRRdVZkWnhKcFExcFpMbTk1X1ZUd2kxUUtmTDVkb1pqa0hiQmFMVG82ZjUzc3BrN2x2bi1ZcHo1M3BRVXJ0U0k2QVFWTjRveklfSnU1ZzBxM1FiVzBCVVo5eFRSVmlpVk4zaGdXYV9YR0hqTW5KYi1Ja1FsV3VhVVdRYzJ5dGN6VVp4Qnd4SDZjUHBQQU9sTGtRNDFDSmstNXdB?oc=5",
+      "source_translation": {
+        "title_zh": "欧盟延长对亚洲部分来源不锈钢的反倾销措施",
+        "translated_at": "2026-12-28T20:32:34Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "1df46d9857be55da1ff3",
@@ -21004,13 +21114,13 @@
     },
     {
       "id": "6b4f81c7ed74e5ed9461",
-      "title_zh": "Canada launches anti-dumping review of steel pipe imports from three countries, including Türkiye",
+      "title_zh": "加拿大复查泰国、土耳其和越南五家碳钢焊管供应商正常价值",
       "title_en": "Canada launches anti-dumping review of steel pipe imports from three countries, including Türkiye",
       "title_original": "Canada launches anti-dumping review of steel pipe imports from three countries, including Türkiye",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "加拿大边境服务局12月22日启动CSWP 2026 UP1，重核泰国Saha Thai、土耳其Borusan及Cayirova、越南Hoa Phat及SeAH Steel Vina的正常价值和出口价格。进口商答卷截至2027年1月12日，出口商及政府截至1月28日，均为东部时间17时。",
+      "summary_en": "CBSA opened a normal value and export price review for five welded pipe suppliers on 22 December. Importer responses are due 12 January 2027 and exporter and government responses 28 January at 5 pm ET.",
+      "impact_zh": "有涉案货源的进口商应立即索取销售和成本记录。复查尚未确定新税负，中国焊管报价仍须单独核查适用措施。",
+      "impact_en": "Collect sales and cost records now. No new rate is set by initiation. Check Chinese pipe separately.",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOanU5SVJJYUlCM0lrdXVwQjdSZTJwazFKX0V6NGZTa19uaWhGbmFWQl9WdF9BNHlOeEp3UUdpUUZydFF6eWl6NFNTOE04QU9jYTRQT0RZVE52V0FOWUQ3RGlha29tTnIyeDhuZGs2UWI5dndfcXZPZmkxVGQyc1NEQWNTQkdJaWJWSDJZVU40N3NvbkR3VU1DRTdRVURlR2V0bWY5Wnlmb2VNbER3dmppWGFzbTZsR25UMWlON1NxMEdQTXZtREE?oc=5",
       "published_at": "2026-12-23T13:13:18Z",
       "source_published_date": "2026-12-23",
@@ -21032,10 +21142,20 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-28T17:17:42Z",
       "last_seen": "2026-12-28T17:17:42Z",
-      "source_excerpt": "Canada launches anti-dumping review of steel pipe imports from three countries, including Türkiye SteelRadar"
+      "source_excerpt": "Canada launches anti-dumping review of steel pipe imports from three countries, including Türkiye SteelRadar",
+      "evidence_url": "https://www.cbsa-asfc.gc.ca/sima-lmsi/ar-ra/cswp2026/cswp202601-ni-eng.html",
+      "coverage": "核对启动公告及日程 https://www.cbsa-asfc.gc.ca/sima-lmsi/ar-ra/cswp2026/cswp202601-se-eng.html，未核全部规格排除项。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-28T20:32:34Z",
+      "source_translation": {
+        "title_zh": "加拿大对土耳其等三国钢管启动反倾销复审",
+        "translated_at": "2026-12-28T20:32:34Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "0fcd4d63774953ec6fb6",
@@ -21366,6 +21486,12 @@
       "evidence_url": "https://www.csc.com.tw/csc_c/ss/fin/fin.html",
       "review_method": "source_checked",
       "reviewed_at": "2026-12-26T15:19:55Z",
+      "related_sources": [
+        {
+          "name": "www.marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcGdCVloydi02QXdJaFdUQnZPcExKZHh2bURtWXJNV29IZDZYcjBPVmpjZzNjaHpXajVpcF9Wc3NyeDN2b3RWbTdwejRkdVRlZ1Rha1N5YjRGTEJKVVRtWTk0YXNDSTBKYWR4cmR4SUZaN0RFamtXaXdMSFRDTmw4eVA0QTV0UVZENElRTWFkZ1FkRXQtOW5QdEszaDh1VFFNWkRwOEQ5OC10bFcyZzNjeTZ3?oc=5"
+        }
+      ],
       "source_translation": {
         "title_zh": "台湾中钢钢品单位毛利回升，11月税前利润达新台币8.81亿元",
         "translated_at": "2026-12-26T15:19:55Z",
@@ -21406,7 +21532,18 @@
       "translation_state": "pending",
       "first_seen": "2026-12-28T17:17:42Z",
       "last_seen": "2026-12-28T17:17:42Z",
-      "source_excerpt": "China Steel's November Pretax Profit Reaches NT$881 Million www.marketscreener.com"
+      "source_excerpt": "China Steel's November Pretax Profit Reaches NT$881 Million www.marketscreener.com",
+      "review_disposition": "duplicate",
+      "review_note_zh": "台湾中钢11月税前利润8.81亿新台币与主条一致。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-28T20:32:34Z",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uQlFTUWh1c0dlNldqN2RVZExQMmdfOVJReG9PZWZ1Q3lxN2VweUMyNWN4TTJxbUlsODhIbWJObUQzQ0h4dHl2YVhmUEJPLU1lYV93ZFhZbl92dmtRSWNnX1NwaHVuNnppdnBua1BXLUI3R3hLNkE?oc=5",
+      "source_translation": {
+        "title_zh": "台湾中钢11月税前利润达新台币8.81亿元",
+        "translated_at": "2026-12-28T20:32:34Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "44876b581060ea0e2096",
@@ -21811,13 +21948,13 @@
     },
     {
       "id": "9d2324be7e8a297aae23",
-      "title_zh": "Trump sets 100% tariff on anthracite coal imports, citing steel security",
+      "title_zh": "美国1月11日起对无烟煤设100%基准附加税，部分来源另有安排",
       "title_en": "Trump sets 100% tariff on anthracite coal imports, citing steel security",
       "title_original": "Trump sets 100% tariff on anthracite coal imports, citing steel security",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "美国东部时间2027年1月11日零时01分起，以进口消费报关或出库消费为准。英国适用10%，欧盟、日本、韩国、中国台湾、瑞士和列支敦士登的232税与第一栏税率合计15%。",
+      "summary_en": "From 11 January 2027 the US sets a default 100% anthracite tariff, 10% for UK goods and a combined 15% for listed partners including the EU and Japan.",
+      "impact_zh": "关注美国钢厂无烟煤采购成本和替代来源，勿将该税率直接加到钢材或焦煤报价上。",
+      "impact_en": "Monitor US mill input costs without applying this rate to steel or coking coal.",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdG9zSzJ6eEdsd2NmWDJVYWxDaWxyeTlna21SS08tb1RFRDBhTzBDbC1oYVFkbWdicVdxb0JYS1FtQVZ1cTNXRG9Ud01ocHA5NmdLbVBXaFVaanN2QzB4WjVRS1plemc5YXFmaFozUm03T1R0OFJnQ1pmQ3dlS0JDR2hXOFQ1WTg4WG9oSndSYWcwMlpHR1hlQjljWU5wWVZnRkI4bXhvWUQ4alAyMGxMdk5nTXRVbTRmYVYtZXViVGIxVWNrVE5sbWZKVTZoekF40gHWAUFVX3lxTE5DRzF2c2trVjhNbi0zdURRM2k4WEF1Sk5UZ3hMNXJ3ZXFtdXBqMDVac3BrOFVfX2txaHhkSmZ0UnpnNjZXcnpDdWo5NXpXMDN6aGROakFDQ2NISFI4VEpQeENMSDQwWUhCTGwzQkVmV3dWTTA3WFlPUHhSMW1hakYySHJPeDJaRGJHY1dpZU1GNGFmNG0xNjhJU20xWE5Oc2l1aWdYQktiUXoxaHpyZnN1LXloY3NnY09CcVhYQW9GXy13SmZKTUhVM2dXX1lVNDZZYWxxTmc?oc=5",
       "published_at": "2026-12-22T07:01:21Z",
       "source_published_date": "2026-12-22",
@@ -21839,10 +21976,20 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-28T17:17:42Z",
       "last_seen": "2026-12-28T17:17:42Z",
-      "source_excerpt": "Trump sets 100% tariff on anthracite coal imports, citing steel security Business Standard"
+      "source_excerpt": "Trump sets 100% tariff on anthracite coal imports, citing steel security Business Standard",
+      "evidence_url": "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/?type=content",
+      "coverage": "核对总统公告第1至3款及附件HTSUS 2701.11.00。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-28T20:32:34Z",
+      "source_translation": {
+        "title_zh": "特朗普以钢铁产业安全为由对进口无烟煤设定100%关税",
+        "translated_at": "2026-12-28T20:32:34Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "b30794b41c59b408a0e1",
