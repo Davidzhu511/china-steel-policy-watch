@@ -1,10 +1,83 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T17:17:42Z",
-  "pending_count": 28,
-  "actionable_count": 0,
+  "generated_at": "2026-12-28T23:02:34Z",
+  "pending_count": 31,
+  "actionable_count": 3,
   "blocked_count": 28,
-  "items": [],
+  "items": [
+    {
+      "id": "f26b4dc5a45da3e631cf",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvME1GODFsbFRzbUdGcjllTUN5NnJ6MEhVMnJlZHRvX29nSEU0dTJid1dPaVZHTFcxT3FKT1VMeTlwNjl6UFMxaVRJTnB5ZUNidDJLU2Z2N1RJRnZoZS1vcWdJMU5DSkk2NmIyOENiT2FhOGRtdGc?oc=5",
+      "published_at": "2026-12-28T18:15:00Z",
+      "title_original": "China's Baowu Group Tightens Grip on Chongqing Iron & Steel as Subsidiary Huabao Investment Launches 1%-2% Share Purchase Plan",
+      "first_seen": "2026-12-28T23:02:34Z",
+      "last_seen": "2026-12-28T23:02:34Z",
+      "source": {
+        "id": "rss",
+        "name": "BigGo Finance",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-28",
+      "source_excerpt": "China's Baowu Group Tightens Grip on Chongqing Iron & Steel as Subsidiary Huabao Investment Launches 1%-2% Share Purchase Plan BigGo Finance",
+      "needs_translation": true,
+      "title_zh": "China's Baowu Group Tightens Grip on Chongqing Iron & Steel as Subsidiary Huabao Investment Launches 1%-2% Share Purchase Plan",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "81c8147124e30866",
+      "related_reviews": []
+    },
+    {
+      "id": "bc2c6e9b0fa14887546f",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN0hVUjZ3bjJhdlpkMkI5WEcyM2J0R1dVMnpKemNOcHpXR2dOZFBpU3VsRXpjX1Njd1J2aWJ2N3FOVUNSQ0h5RktvQTlkNG0tdTZiai0tRkw1V0k5dEtDY1FCUUtQd3FsakZVOWtSNXpScndrSmF1UmQyNXFmeFhLbWZOcW0wVG4xQnViN1htR21iR2NnRDVtQWpHX2diUFJ1STRkRA?oc=5",
+      "published_at": "2026-12-28T18:00:00Z",
+      "title_original": "Australia quietly hits China with 45pc steel tariff",
+      "first_seen": "2026-12-28T23:02:34Z",
+      "last_seen": "2026-12-28T23:02:34Z",
+      "source": {
+        "id": "rss",
+        "name": "AFR",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-28",
+      "source_excerpt": "Australia quietly hits China with 45pc steel tariff AFR",
+      "needs_translation": true,
+      "title_zh": "Australia quietly hits China with 45pc steel tariff",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "6e34280003ab7db7",
+      "related_reviews": []
+    },
+    {
+      "id": "fdc95945e7e4ff667ad0",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeUZZdkpBakdKT0lNSUdXRndoSTdCcmJxTG9TLWRsWDNnUXBHcTNCLU5qMVhKY0NzaWxFa2ZiQ3NBQTF2MThZeEZURGJaX2lWLWdiR05fd2NRLVlJUU9OSWc3VmxvZmtIZFIxZ0pEenBVVkNkVkZFQmhoa3NLMUliTUxtRWJlTVBaX2UtZ3Zrb3FwWG5Ia3lsZ1JpY0FDd1lqLUE?oc=5",
+      "published_at": "2026-12-27T06:27:38Z",
+      "title_original": "Trump faces Jan. 1 deadline to slap 50% tariffs on Canadian autos, parts and steel",
+      "first_seen": "2026-12-28T23:02:34Z",
+      "last_seen": "2026-12-28T23:02:34Z",
+      "source": {
+        "id": "rss",
+        "name": "CEO Economy",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-27",
+      "source_excerpt": "Trump faces Jan. 1 deadline to slap 50% tariffs on Canadian autos, parts and steel CEO Economy",
+      "needs_translation": true,
+      "title_zh": "Trump faces Jan. 1 deadline to slap 50% tariffs on Canadian autos, parts and steel",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "22b0c346ddb9b9d8",
+      "related_reviews": []
+    }
+  ],
   "blocked_items": [
     {
       "id": "152fb07a528635205e42",
@@ -72,7 +145,7 @@
       "published_at": "2026-12-27T06:27:38Z",
       "title_original": "特朗普面临1月1日大限：对加拿大汽车、零部件及钢铁加征50%关税",
       "first_seen": "2026-12-27T18:15:37Z",
-      "last_seen": "2026-12-28T17:17:42Z",
+      "last_seen": "2026-12-28T23:02:34Z",
       "source": {
         "id": "rss",
         "name": "CEO Economy",
@@ -102,7 +175,7 @@
       "published_at": "2026-12-24T09:04:47Z",
       "title_original": "CBAM: From reporting system to financial obligation",
       "first_seen": "2026-12-26T13:46:18Z",
-      "last_seen": "2026-12-28T17:17:42Z",
+      "last_seen": "2026-12-28T23:02:34Z",
       "source": {
         "id": "rss",
         "name": "Fastener + Fixing Magazine",
@@ -866,8 +939,99 @@
       "retry_policy": "manual"
     }
   ],
-  "retry_items": [],
-  "retry_due_count": 0,
-  "next_retry_at": "2026-12-28T20:37:07Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "retry_items": [
+    {
+      "id": "9e935eae2903cf4c1d10",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQcG1Bb1lOaFZhOXdDYUFzMDJZOUhwS2RSaXc3dDBfMk9BVjVqSDBENUhDWmpIclViSXpLaFJTRFVWTnNkc3lsUS16RFkyVnRtOHZtVjU0aERFSkczbDh3TThibWlTaUlGVS02YjRZUjl2eERVQ0NWaTlwY3BqaGM2ZEplMTdRYVBpdHdBM0hyRVhJWGhJbXRNZy0wTWljZHIyaWViVDZBbVhnOGJSVkpvVTlqOFB5djA4Z2ZwSUs3TDdHbDR1NjAtNmFTYWVCUEdjdEZnT2tMaUNmODZhNGtsa2tXNnRYUlFPM1ZDczdId0J5Zw?oc=5",
+      "published_at": "2026-12-21T09:41:58Z",
+      "title_original": "Indonesia: Tsingshan steel secures approvals from five major classification societies to expand shipbuilding supply",
+      "first_seen": "2026-12-21T16:17:52Z",
+      "last_seen": "2026-12-27T22:40:35Z",
+      "source": {
+        "id": "rss",
+        "name": "BigMint",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "review_disposition": "blocked",
+      "review_note_zh": "仅确认BigMint刊载题名，未取得五家船级社证书及适用钢种、工厂和规格。",
+      "review_evidence_url": "https://www.bigmint.co/insights/ferrous/insights",
+      "review_coverage": "检索原题、BigMint目录及中文船级社认证消息。",
+      "published_date": "2026-12-21",
+      "source_excerpt": "Indonesia: Tsingshan steel secures approvals from five major classification societies to expand shipbuilding supply BigMint",
+      "needs_translation": false,
+      "title_zh": "印尼青山钢铁获五大船级社认可，拓展造船用钢供应",
+      "review_attempted_at": "2026-12-21T20:37:07Z",
+      "evidence_fingerprint": "ca6af804fc41e354",
+      "related_reviews": [],
+      "retry_after": "2026-12-28T20:37:07Z",
+      "retry_policy": "scheduled"
+    },
+    {
+      "id": "9f07f932a5e788b8275b",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYZHNqLTMydko3WGFMVlZRUXZ1VWxWejYydVJJaldGVC1aQXdldVRnVnZpanVJT3Q4cTQ1TzhiZTdnOEVlZFZCUko2clFMQ0ctN25jMDBMTzd1Umg4TjJEQkJ4R1JnTldJeEdsRjJRQmd2UQ?oc=5",
+      "published_at": "2026-12-20T06:37:00Z",
+      "title_original": "数智绿色协同发力 中国钢铁产业锚定新质生产力谋变",
+      "first_seen": "2026-12-21T16:17:52Z",
+      "last_seen": "2026-12-22T14:39:33Z",
+      "source": {
+        "id": "rss",
+        "name": "上海新闻",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "review_disposition": "blocked",
+      "review_note_zh": "仅检得会议摘要转载，缺少同版正文和可核实的供货变化。",
+      "review_evidence_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYZHNqLTMydko3WGFMVlZRUXZ1VWxWejYydVJJaldGVC1aQXdldVRnVnZpanVJT3Q4cTQ1TzhiZTdnOEVlZFZCUko2clFMQ0ctN25jMDBMTzd1Umg4TjJEQkJ4R1JnTldJeEdsRjJRQmd2UQ?oc=5",
+      "review_coverage": "查原RSS、上海新闻题名与钢联会议摘要。",
+      "published_date": "2026-12-20",
+      "source_excerpt": "数智绿色协同发力 中国钢铁产业锚定新质生产力谋变 上海新闻",
+      "needs_translation": false,
+      "title_zh": "数智绿色协同发力 中国钢铁产业锚定新质生产力谋变",
+      "review_attempted_at": "2026-12-21T20:37:07Z",
+      "evidence_fingerprint": "6bcb24f9e5d8aaa8",
+      "related_reviews": [],
+      "retry_after": "2026-12-28T20:37:07Z",
+      "retry_policy": "scheduled"
+    },
+    {
+      "id": "7eecb5981a600964a556",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HV2VudWphWUZ0QWpGckF0T2dOUXkwNUpUZEtPQ2t4bEhDM3BIYTNBbjhvYzNLcUExaGZONGI2WVNrOVBvaXJ3SlppcmtvQlZaU0dSa1AwMmtITVFNaEx2WDdkaUp6cHN0MnM2d0VFQQ?oc=5",
+      "published_at": "2026-12-10T07:55:00Z",
+      "title_original": "“钢铁驼队”助长三角织就对外开放新纽带",
+      "first_seen": "2026-12-14T08:19:19Z",
+      "last_seen": "2026-12-16T02:40:21Z",
+      "source": {
+        "id": "rss",
+        "name": "中国网",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "review_disposition": "blocked",
+      "review_note_zh": "此次找到中国网铁路频道12月10日同题评论目录，未取得文章正文，无法判断是否涉及钢材物流。",
+      "review_evidence_url": "https://railway.china.com.cn/node_9008132.shtml",
+      "review_coverage": "12月21日复查RSS及中国网铁路评论索引，仅确认题名和日期。",
+      "published_date": "2026-12-10",
+      "source_excerpt": "“钢铁驼队”助长三角织就对外开放新纽带 中国网",
+      "needs_translation": false,
+      "title_zh": "“钢铁驼队”助长三角织就对外开放新纽带",
+      "review_attempted_at": "2026-12-21T20:37:07Z",
+      "evidence_fingerprint": "e93199910b7cdc06",
+      "related_reviews": [],
+      "retry_after": "2026-12-28T20:37:07Z",
+      "retry_policy": "scheduled"
+    }
+  ],
+  "retry_due_count": 3,
+  "next_retry_at": "2026-12-29T15:17:47Z",
+  "work_fingerprint": "1509b156c67ade01b32e"
 }
