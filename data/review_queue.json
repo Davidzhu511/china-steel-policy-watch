@@ -1,17 +1,120 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T15:28:38Z",
-  "pending_count": 39,
-  "actionable_count": 11,
+  "generated_at": "2026-12-29T20:29:56Z",
+  "pending_count": 43,
+  "actionable_count": 15,
   "blocked_count": 28,
   "items": [
+    {
+      "id": "7e004a0e4e61e50e63f7",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUC0zODA2ZXJMa1BzRTFkOHhjOEFZVUZySXlMc3o2ZjVicDFYMmRYdnhncjltRXgzWlYtOUdEcHUzOHp2ck1ZLVlBSjBkR0xBWHZwWmgtYlVMcHRvRVM0bmtWM0U1dDRsLWpQVHZKWlZCS0ZLZ2RuTjM4LWZOMW05eC1PdXNlOG9wT3A5VUZHMkNHX3doVnpfVldjdmZwVFJ1U1B4Q3lEaXFPaTZDaHptVQ?oc=5",
+      "published_at": "2026-12-29T20:21:39Z",
+      "title_original": "EU sets substantially lower CBAM default values for Egyptian steel from 2027",
+      "first_seen": "2026-12-29T20:29:56Z",
+      "last_seen": "2026-12-29T20:29:56Z",
+      "source": {
+        "id": "rss",
+        "name": "megaproject.com",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-29",
+      "source_excerpt": "EU sets substantially lower CBAM default values for Egyptian steel from 2027 megaproject.com",
+      "needs_translation": true,
+      "title_zh": "EU sets substantially lower CBAM default values for Egyptian steel from 2027",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "331307b4ce7a2c9b",
+      "related_reviews": []
+    },
+    {
+      "id": "bf4acde8891f644e0ca3",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMnFBRWpmMFRLWTE4aHpfT0cxaDNpNGtCaG44RHRVTllsbHFtZlp1ajJVY2g2a2tXS09tX3ZMQkdrS0hVNGRfaDNMcWtGR1ZGM3YtTFJEMFY4WDlKcFVCLU1BXzB6X05YLTV6R2dNTUoxakpGeWEyTlZCekhhX0kzTGRfMC1zcEZfa0tZanJFdFBxb1FRcjlVQjFZNU85dFNDXzYzRVFCakY1NjBpVnhBNg?oc=5",
+      "published_at": "2026-12-29T19:24:02Z",
+      "title_original": "Egypt secures lower carbon benchmarks for steel exports to EU under CBAM",
+      "first_seen": "2026-12-29T20:29:56Z",
+      "last_seen": "2026-12-29T20:29:56Z",
+      "source": {
+        "id": "rss",
+        "name": "Daily News Egypt",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-29",
+      "source_excerpt": "Egypt secures lower carbon benchmarks for steel exports to EU under CBAM Daily News Egypt",
+      "needs_translation": true,
+      "title_zh": "Egypt secures lower carbon benchmarks for steel exports to EU under CBAM",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "33992978f22ea58c",
+      "related_reviews": []
+    },
+    {
+      "id": "974e52f704a3cc1393c3",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRlNfUlkyOFA1VjdxZGVJTnRoZ3VHQnpCLWtGVzc2Mm42ZDVYX2dGS0xqZWN2WUExWmpmNVZtaEU4N2tuYlpGZ0JsV2RScGVDeUI1UzFTN21nbV85dEQ3VjVnWVhIZ1E3NjFrSnVqd1h2VHRSNDNjek5tZGNuZS1DMVpyXzRYRzZBZ0xxMHR5NWJjTlQwc00tajFpQ0FCeXZ0R3JEUlluck1PX1Ytc0tlVG5tZUNUQQ?oc=5",
+      "published_at": "2026-12-29T16:16:02Z",
+      "title_original": "The EU updates CBAM default emission values for Egyptian-origin steel products",
+      "first_seen": "2026-12-29T20:29:56Z",
+      "last_seen": "2026-12-29T20:29:56Z",
+      "source": {
+        "id": "rss",
+        "name": "SteelRadar",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-29",
+      "source_excerpt": "The EU updates CBAM default emission values for Egyptian-origin steel products SteelRadar",
+      "needs_translation": true,
+      "title_zh": "The EU updates CBAM default emission values for Egyptian-origin steel products",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "5ff7af53e88275e2",
+      "related_reviews": []
+    },
+    {
+      "id": "9eaeb8a157a9b3ae9067",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84UmNyeTZJUUVWTE9HcFhLYmVqM1lpcXY2bk1Pc0RpUE15QllNLXNhWnZVOEptalBtR3dfeVZGdmYzNjhyVG5pTV9OTHdnRW5xWlpfa0h5WDlqYUwyVTRJ?oc=5",
+      "published_at": "2026-12-27T18:26:00Z",
+      "title_original": "印尼对中国武汉钢铁征收4.87%反倾销税，期限三年_阿根廷_新闻",
+      "first_seen": "2026-12-29T20:29:56Z",
+      "last_seen": "2026-12-29T20:29:56Z",
+      "source": {
+        "id": "rss",
+        "name": "华人头条",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-27",
+      "source_excerpt": "印尼对中国武汉钢铁征收4.87%反倾销税，期限三年_阿根廷_新闻 华人头条",
+      "needs_translation": false,
+      "title_zh": "印尼对中国武汉钢铁征收4.87%反倾销税，期限三年_阿根廷_新闻",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "d27e449d2178a3b6",
+      "related_reviews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnd0hyR0g2eFpzR0JJbGtETzdZU09uOHotYThzV0hVMWZDRUd2a0pmSnZZa19yc1huUXU3NnlZcUQtLXFfZVB3a3lKQ3hFaW4tRTVHQXgxQk84LWs?oc=5",
+          "published_at": "2026-12-24T06:16:00Z",
+          "title_zh": "印尼对武钢部分热轧卷加征4.87%反倾销税，期限从建议五年改为三年",
+          "evidence_url": "https://jdih.kemenkeu.go.id/dok/pmk-90-tahun-2026"
+        }
+      ]
+    },
     {
       "id": "34fa64d84fd2b60d9750",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQzAzS2dmOE9Ud0pLQkRrQl9ianB1cVpNdTJhazdtdGRoNlNUX280dTZPTjIyUWo2MVh4MHJKWi1majlzd2ItOVVvUWpwQ3dpcUxpSnJiekhLNnZYWXJFcS13c1U2SkpWcmFKa0RVNFRzZEdlN0R6cHlzcElCQUVIcm9ZVExHeVVKRERyNzFUWTczMXBZdThZNzA2a1h1TlRRRkZuYg?oc=5",
       "published_at": "2026-12-29T08:54:55Z",
       "title_original": "UK CBAM 2027: Over £100 M Cost for Steel Imports",
       "first_seen": "2026-12-29T15:28:38Z",
-      "last_seen": "2026-12-29T15:28:38Z",
+      "last_seen": "2026-12-29T20:29:56Z",
       "source": {
         "id": "rss",
         "name": "Commodity Inside",
@@ -35,7 +138,7 @@
       "published_at": "2026-12-29T08:16:49Z",
       "title_original": "Brazil imposes anti-dumping duties on stainless steel imports from three countries",
       "first_seen": "2026-12-29T15:28:38Z",
-      "last_seen": "2026-12-29T15:28:38Z",
+      "last_seen": "2026-12-29T20:29:56Z",
       "source": {
         "id": "rss",
         "name": "SteelRadar",
@@ -72,7 +175,7 @@
       "published_at": "2026-12-29T07:59:00Z",
       "title_original": "SMM Analysis | Brazil Imposes Anti-Dumping Duties on Stainless Steel Imports from Asia",
       "first_seen": "2026-12-29T15:28:38Z",
-      "last_seen": "2026-12-29T15:28:38Z",
+      "last_seen": "2026-12-29T20:29:56Z",
       "source": {
         "id": "rss",
         "name": "Shanghai Metals Market",
@@ -109,7 +212,7 @@
       "published_at": "2026-12-29T06:24:01Z",
       "title_original": "EU extends safeguard investigation on grain-oriented electrical steel by 2 months",
       "first_seen": "2026-12-29T15:28:38Z",
-      "last_seen": "2026-12-29T15:28:38Z",
+      "last_seen": "2026-12-29T20:29:56Z",
       "source": {
         "id": "rss",
         "name": "Yieh Corp.",
@@ -133,7 +236,7 @@
       "published_at": "2026-12-29T02:51:42Z",
       "title_original": "*ST Bayi Steel raises $131M from Baowu affiliate in rescue placement",
       "first_seen": "2026-12-29T15:28:38Z",
-      "last_seen": "2026-12-29T15:28:38Z",
+      "last_seen": "2026-12-29T20:29:56Z",
       "source": {
         "id": "rss",
         "name": "Dealroom",
@@ -157,7 +260,7 @@
       "published_at": "2026-12-29T02:20:53Z",
       "title_original": "11月钢铁原料煤焦品种采购成本环比下降较多",
       "first_seen": "2026-12-29T15:28:38Z",
-      "last_seen": "2026-12-29T15:28:38Z",
+      "last_seen": "2026-12-29T20:29:56Z",
       "source": {
         "id": "rss",
         "name": "中国煤炭资源网",
@@ -181,7 +284,7 @@
       "published_at": "2026-12-29T02:06:00Z",
       "title_original": "Australia sets 28–45% anti-dumping duties on Chinese welded steel mesh",
       "first_seen": "2026-12-29T15:28:38Z",
-      "last_seen": "2026-12-29T15:28:38Z",
+      "last_seen": "2026-12-29T20:29:56Z",
       "source": {
         "id": "rss",
         "name": "Shanghai Metals Market",
@@ -205,7 +308,7 @@
       "published_at": "2026-12-29T01:20:07Z",
       "title_original": "Imported Iron Ore Profit Rises; China Port Stocks Reach 159.03 Million Tons",
       "first_seen": "2026-12-29T15:28:38Z",
-      "last_seen": "2026-12-29T15:28:38Z",
+      "last_seen": "2026-12-29T20:29:56Z",
       "source": {
         "id": "rss",
         "name": "IndexBox",
@@ -229,7 +332,7 @@
       "published_at": "2026-12-28T09:46:00Z",
       "title_original": "2027年关税调整方案：锡产品类",
       "first_seen": "2026-12-29T15:28:38Z",
-      "last_seen": "2026-12-29T15:28:38Z",
+      "last_seen": "2026-12-29T20:29:56Z",
       "source": {
         "id": "rss",
         "name": "钢铁网",
@@ -253,7 +356,7 @@
       "published_at": "2026-12-28T09:03:00Z",
       "title_original": "2027年关税调整方案：钢铁类",
       "first_seen": "2026-12-29T15:28:38Z",
-      "last_seen": "2026-12-29T15:28:38Z",
+      "last_seen": "2026-12-29T20:29:56Z",
       "source": {
         "id": "rss",
         "name": "钢铁网",
@@ -277,7 +380,7 @@
       "published_at": "2026-12-26T10:32:38Z",
       "title_original": "European Commission revises distribution of steel import quotas, increases allocation for Japan, Vietnam",
       "first_seen": "2026-12-29T15:28:38Z",
-      "last_seen": "2026-12-29T15:28:38Z",
+      "last_seen": "2026-12-29T20:29:56Z",
       "source": {
         "id": "rss",
         "name": "EUROMETAL",
@@ -303,7 +406,7 @@
       "published_at": "2026-12-27T06:27:38Z",
       "title_original": "Trump faces Jan. 1 deadline to slap 50% tariffs on Canadian autos, parts and steel",
       "first_seen": "2026-12-28T23:02:34Z",
-      "last_seen": "2026-12-29T02:05:52Z",
+      "last_seen": "2026-12-29T20:29:56Z",
       "source": {
         "id": "rss",
         "name": "CEO Economy",
@@ -393,7 +496,7 @@
       "published_at": "2026-12-27T06:27:38Z",
       "title_original": "特朗普面临1月1日大限：对加拿大汽车、零部件及钢铁加征50%关税",
       "first_seen": "2026-12-27T18:15:37Z",
-      "last_seen": "2026-12-29T15:28:38Z",
+      "last_seen": "2026-12-29T20:29:56Z",
       "source": {
         "id": "rss",
         "name": "CEO Economy",
@@ -1191,5 +1294,5 @@
   ],
   "retry_due_count": 1,
   "next_retry_at": "2026-12-29T20:33:34Z",
-  "work_fingerprint": "567cedacd01f7ce2d7c2"
+  "work_fingerprint": "5775d11927161585c76d"
 }
