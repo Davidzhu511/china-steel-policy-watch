@@ -7875,7 +7875,13 @@
       "evidence_url": "https://jdih.kemenkeu.go.id/dok/pmk-90-tahun-2026",
       "coverage": "财政部登记页核对起止日及公报951号。第2至7条及附件按 https://rrtc.id/peraturan/pmk-90-tahun-2026-pengenaan-bea-masuk-antidumping-atas-impor-produk-canai-lantaian-dari-besi-atau-baja-bukan-paduan-dari-wuhan-iron-and-steel-co-ltd-republik-rakyat-tiongkok?lang=en 转载核读，前阶段对照 https://sw.beijing.gov.cn/zt/mymcyd/ajyd/202610/t20261016_4905389.html 。",
       "review_method": "source_checked",
-      "reviewed_at": "2026-12-24T15:20:03Z"
+      "reviewed_at": "2026-12-24T15:20:03Z",
+      "related_sources": [
+        {
+          "name": "华人头条",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84UmNyeTZJUUVWTE9HcFhLYmVqM1lpcXY2bk1Pc0RpUE15QllNLXNhWnZVOEptalBtR3dfeVZGdmYzNjhyVG5pTV9OTHdnRW5xWlpfa0h5WDlqYUwyVTRJ?oc=5"
+        }
+      ]
     },
     {
       "id": "74369ab0071ae1a36804",
@@ -20275,13 +20281,13 @@
     },
     {
       "id": "7e004a0e4e61e50e63f7",
-      "title_zh": "EU sets substantially lower CBAM default values for Egyptian steel from 2027",
-      "title_en": "EU sets substantially lower CBAM default values for Egyptian steel from 2027",
+      "title_zh": "欧盟为埃及钢材补列CBAM默认值，7208热卷为0.734吨二氧化碳当量/吨",
+      "title_en": "EU adds Egyptian steel defaults for CBAM from January 2027",
       "title_original": "EU sets substantially lower CBAM default values for Egyptian steel from 2027",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "欧盟实施条例2026/2865自2027年1月1日起适用。埃及7207 12 10板坯、7208热轧宽板带、7209冷轧及7210涂镀宽板带基础默认值分别为0.725、0.734、0.780和0.780吨二氧化碳当量/吨。此前缺少国别值的产品改用埃及专属值。",
+      "summary_en": "From 1 January 2027 Egyptian defaults before mark-ups are 0.725 for CN 72071210, 0.734 for 7208 and 0.780 for 7209 and 7210 in tCO2e/t.",
+      "impact_zh": "重算埃及货与中国货的输欧到岸成本差。按进口年度分别计入默认值加成、免费配额调整及证价，另列中方核查实值方案。埃及数值不适用于中国原产板坯。",
+      "impact_en": "Reprice Egyptian competition with applicable mark-ups, free allocation adjustments and certificate prices. Compare against verified Chinese data separately.",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUC0zODA2ZXJMa1BzRTFkOHhjOEFZVUZySXlMc3o2ZjVicDFYMmRYdnhncjltRXgzWlYtOUdEcHUzOHp2ck1ZLVlBSjBkR0xBWHZwWmgtYlVMcHRvRVM0bmtWM0U1dDRsLWpQVHZKWlZCS0ZLZ2RuTjM4LWZOMW05eC1PdXNlOG9wT3A5VUZHMkNHX3doVnpfVldjdmZwVFJ1U1B4Q3lEaXFPaTZDaHptVQ?oc=5",
       "published_at": "2026-12-29T20:21:39Z",
       "source_published_date": "2026-12-29",
@@ -20303,10 +20309,30 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-29T20:29:56Z",
       "last_seen": "2026-12-29T20:29:56Z",
-      "source_excerpt": "EU sets substantially lower CBAM default values for Egyptian steel from 2027 megaproject.com"
+      "source_excerpt": "EU sets substantially lower CBAM default values for Egyptian steel from 2027 megaproject.com",
+      "coverage": "核对第2条及附件一埃及钢铁表。默认值与免费配额基准不同。",
+      "evidence_url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2865/oj/eng",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-29T20:35:14Z",
+      "related_sources": [
+        {
+          "name": "Daily News Egypt",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMnFBRWpmMFRLWTE4aHpfT0cxaDNpNGtCaG44RHRVTllsbHFtZlp1ajJVY2g2a2tXS09tX3ZMQkdrS0hVNGRfaDNMcWtGR1ZGM3YtTFJEMFY4WDlKcFVCLU1BXzB6X05YLTV6R2dNTUoxakpGeWEyTlZCekhhX0kzTGRfMC1zcEZfa0tZanJFdFBxb1FRcjlVQjFZNU85dFNDXzYzRVFCakY1NjBpVnhBNg?oc=5"
+        },
+        {
+          "name": "SteelRadar",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRlNfUlkyOFA1VjdxZGVJTnRoZ3VHQnpCLWtGVzc2Mm42ZDVYX2dGS0xqZWN2WUExWmpmNVZtaEU4N2tuYlpGZ0JsV2RScGVDeUI1UzFTN21nbV85dEQ3VjVnWVhIZ1E3NjFrSnVqd1h2VHRSNDNjek5tZGNuZS1DMVpyXzRYRzZBZ0xxMHR5NWJjTlQwc00tajFpQ0FCeXZ0R3JEUlluck1PX1Ytc0tlVG5tZUNUQQ?oc=5"
+        }
+      ],
+      "source_translation": {
+        "title_zh": "欧盟自2027年起大幅下调埃及钢材CBAM默认值",
+        "translated_at": "2026-12-29T20:35:14Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "bf4acde8891f644e0ca3",
@@ -20341,7 +20367,18 @@
       "translation_state": "pending",
       "first_seen": "2026-12-29T20:29:56Z",
       "last_seen": "2026-12-29T20:29:56Z",
-      "source_excerpt": "Egypt secures lower carbon benchmarks for steel exports to EU under CBAM Daily News Egypt"
+      "source_excerpt": "Egypt secures lower carbon benchmarks for steel exports to EU under CBAM Daily News Egypt",
+      "review_disposition": "duplicate",
+      "review_note_zh": "同一埃及国别默认值调整，按2026/2865主条处理。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-29T20:35:14Z",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUC0zODA2ZXJMa1BzRTFkOHhjOEFZVUZySXlMc3o2ZjVicDFYMmRYdnhncjltRXgzWlYtOUdEcHUzOHp2ck1ZLVlBSjBkR0xBWHZwWmgtYlVMcHRvRVM0bmtWM0U1dDRsLWpQVHZKWlZCS0ZLZ2RuTjM4LWZOMW05eC1PdXNlOG9wT3A5VUZHMkNHX3doVnpfVldjdmZwVFJ1U1B4Q3lEaXFPaTZDaHptVQ?oc=5",
+      "source_translation": {
+        "title_zh": "埃及输欧钢材获得较低的CBAM碳排放基准",
+        "translated_at": "2026-12-29T20:35:14Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "974e52f704a3cc1393c3",
@@ -20376,7 +20413,18 @@
       "translation_state": "pending",
       "first_seen": "2026-12-29T20:29:56Z",
       "last_seen": "2026-12-29T20:29:56Z",
-      "source_excerpt": "The EU updates CBAM default emission values for Egyptian-origin steel products SteelRadar"
+      "source_excerpt": "The EU updates CBAM default emission values for Egyptian-origin steel products SteelRadar",
+      "review_disposition": "duplicate",
+      "review_note_zh": "同一埃及国别默认值调整，按2026/2865主条处理。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-29T20:35:14Z",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUC0zODA2ZXJMa1BzRTFkOHhjOEFZVUZySXlMc3o2ZjVicDFYMmRYdnhncjltRXgzWlYtOUdEcHUzOHp2ck1ZLVlBSjBkR0xBWHZwWmgtYlVMcHRvRVM0bmtWM0U1dDRsLWpQVHZKWlZCS0ZLZ2RuTjM4LWZOMW05eC1PdXNlOG9wT3A5VUZHMkNHX3doVnpfVldjdmZwVFJ1U1B4Q3lEaXFPaTZDaHptVQ?oc=5",
+      "source_translation": {
+        "title_zh": "欧盟更新埃及原产钢材CBAM默认排放值",
+        "translated_at": "2026-12-29T20:35:14Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "34fa64d84fd2b60d9750",
@@ -20411,7 +20459,21 @@
       "translation_state": "pending",
       "first_seen": "2026-12-29T15:28:38Z",
       "last_seen": "2026-12-29T20:29:56Z",
-      "source_excerpt": "UK CBAM 2027: Over £100 M Cost for Steel Imports Commodity Inside"
+      "source_excerpt": "UK CBAM 2027: Over £100 M Cost for Steel Imports Commodity Inside",
+      "review_disposition": "blocked",
+      "review_note_zh": "未取得一亿英镑估算所用进口量、排放和碳价假设，不能换算吨钢附加费。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-29T20:35:14Z",
+      "retry_after": "2027-01-05T20:35:14Z",
+      "retry_policy": "scheduled",
+      "review_evidence_url": "https://www.gov.uk/guidance/rates-for-the-carbon-border-adjustment-mechanism-cbam",
+      "review_coverage": "查阅英国政府季度费率说明及机构原题。",
+      "source_translation": {
+        "title_zh": "机构估算英国2027年CBAM将使钢材进口成本增加逾1亿英镑",
+        "translated_at": "2026-12-29T20:35:14Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "b20929260da9e82dc65a",
@@ -20446,7 +20508,18 @@
       "translation_state": "pending",
       "first_seen": "2026-12-29T15:28:38Z",
       "last_seen": "2026-12-29T20:29:56Z",
-      "source_excerpt": "Brazil imposes anti-dumping duties on stainless steel imports from three countries SteelRadar"
+      "source_excerpt": "Brazil imposes anti-dumping duties on stainless steel imports from three countries SteelRadar",
+      "review_disposition": "duplicate",
+      "review_note_zh": "同一巴西三国热轧不锈钢终税决定。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-29T20:35:14Z",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNElvNFVvYTlOM2phaG9aNjFGUWtxdkxJb1J4WFp4U1ZlNVVRYXlHWkd5MXYyOWwxbEpYS2FvMzczWWtiQVl3cXdQeVhYeUE4Zk9Xckk0VEpsVWtnekp0N2U5Tjltd0ZKWnVwUFlCZUF3S2JnRHk4M3ZGRThBY0xHSG5pTHFVenlsQW9ReUZjM3I0bXVGUVHSAZsBQVVfeXFMTjJqNC01UHJzOEkxbEhIWXhTYUtCaXZQdVB2SUd5NWxBTEtLSUEybV9zS2V0b2czb09IVmxZRVJmVG0wTzkzTjdKejlWek1jTmV5REN3Y3lFVnZicVhEOEw1LUVsdERkeWRxZjhBRThrc0h0MGJHandMNElueVVfZHpPYkhtLXBPRlRWeW1mZ0d6REU4OHd1TERUb0k?oc=5",
+      "source_translation": {
+        "title_zh": "巴西对三国进口不锈钢征收反倾销税",
+        "translated_at": "2026-12-29T20:35:14Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "bef84abc20040f6e9488",
@@ -20481,7 +20554,18 @@
       "translation_state": "pending",
       "first_seen": "2026-12-29T15:28:38Z",
       "last_seen": "2026-12-29T20:29:56Z",
-      "source_excerpt": "SMM Analysis | Brazil Imposes Anti-Dumping Duties on Stainless Steel Imports from Asia Shanghai Metals Market"
+      "source_excerpt": "SMM Analysis | Brazil Imposes Anti-Dumping Duties on Stainless Steel Imports from Asia Shanghai Metals Market",
+      "review_disposition": "duplicate",
+      "review_note_zh": "同一巴西三国热轧不锈钢终税决定。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-29T20:35:14Z",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNElvNFVvYTlOM2phaG9aNjFGUWtxdkxJb1J4WFp4U1ZlNVVRYXlHWkd5MXYyOWwxbEpYS2FvMzczWWtiQVl3cXdQeVhYeUE4Zk9Xckk0VEpsVWtnekp0N2U5Tjltd0ZKWnVwUFlCZUF3S2JnRHk4M3ZGRThBY0xHSG5pTHFVenlsQW9ReUZjM3I0bXVGUVHSAZsBQVVfeXFMTjJqNC01UHJzOEkxbEhIWXhTYUtCaXZQdVB2SUd5NWxBTEtLSUEybV9zS2V0b2czb09IVmxZRVJmVG0wTzkzTjdKejlWek1jTmV5REN3Y3lFVnZicVhEOEw1LUVsdERkeWRxZjhBRThrc0h0MGJHandMNElueVVfZHpPYkhtLXBPRlRWeW1mZ0d6REU4OHd1TERUb0k?oc=5",
+      "source_translation": {
+        "title_zh": "SMM分析｜巴西对亚洲部分来源不锈钢征收反倾销税",
+        "translated_at": "2026-12-29T20:35:14Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "e1766b340d160f80ebbf",
@@ -20516,17 +20600,31 @@
       "translation_state": "pending",
       "first_seen": "2026-12-29T15:28:38Z",
       "last_seen": "2026-12-29T20:29:56Z",
-      "source_excerpt": "EU extends safeguard investigation on grain-oriented electrical steel by 2 months Yieh Corp."
+      "source_excerpt": "EU extends safeguard investigation on grain-oriented electrical steel by 2 months Yieh Corp.",
+      "review_disposition": "blocked",
+      "review_note_zh": "EUROMETAL称取向电工钢调查最迟延至2027年2月26日，尚缺延期决定原文。勿据此推迟临时措施清关。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-29T20:35:14Z",
+      "retry_after": "2026-12-30T20:35:14Z",
+      "retry_policy": "scheduled",
+      "review_evidence_url": "https://eurometal.net/eu-postpones-final-goes-safeguard-decision-until-february/",
+      "review_coverage": "已核立案公告C/2026/1848允许最多延长两个月，另查欧委会及WTO，未确认最终期限。",
+      "source_translation": {
+        "title_zh": "欧盟取向电工钢保障措施调查延期两个月",
+        "translated_at": "2026-12-29T20:35:14Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "a7f035038b299b2180cc",
-      "title_zh": "*ST Bayi Steel raises $131M from Baowu affiliate in rescue placement",
-      "title_en": "*ST Bayi Steel raises $131M from Baowu affiliate in rescue placement",
+      "title_zh": "八钢定增完成，实际募集净额约8.63亿元",
+      "title_en": "Bayi Steel nets CNY 863 million in private placement",
       "title_original": "*ST Bayi Steel raises $131M from Baowu affiliate in rescue placement",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "公司公告显示，八钢以每股1.90元发行459869361股，募集总额约8.74亿元，12月25日完成登记。",
+      "summary_en": "Bayi registered 459,869,361 shares on 25 December at CNY 1.90 each, raising CNY 874 million gross.",
+      "impact_zh": "跟踪新疆钢材供应时应核实排产和订单，融资完成本身不足以判断新增产量。",
+      "impact_en": "Verify mill schedules before assuming incremental Xinjiang supply.",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdUt3bDctSmtSWmRQZXpsbTAtMDI1LVBCaHJTSEc0MTdTVER2NWdqYjZiNTkzcGtWa2syZklSeVRGYTdsMnBmNTZROV9aZ0lJd0pDZTFMSnlaOVYxdlNBYURBRHpTWjl2Vk1TempyUnBjcTlIa3BaVWU2OU5UZXUxMG92QXhtbzFGamRubld0b3JRU1FoaDNvYWxoU1VRVUlpNlE?oc=5",
       "published_at": "2026-12-29T02:51:42Z",
       "source_published_date": "2026-12-29",
@@ -20548,20 +20646,30 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-29T15:28:38Z",
       "last_seen": "2026-12-29T20:29:56Z",
-      "source_excerpt": "*ST Bayi Steel raises $131M from Baowu affiliate in rescue placement Dealroom"
+      "source_excerpt": "*ST Bayi Steel raises $131M from Baowu affiliate in rescue placement Dealroom",
+      "coverage": "核对临2026-097公告转载的发行结果与登记日期。",
+      "evidence_url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12787944&stockid=600581",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-29T20:35:14Z",
+      "source_translation": {
+        "title_zh": "*ST八钢向宝武关联方定增融资约1.31亿美元纾困",
+        "translated_at": "2026-12-29T20:35:14Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "a6e135a66a57aeab016b",
-      "title_zh": "11月钢铁原料煤焦品种采购成本环比下降较多",
-      "title_en": "11月钢铁原料煤焦品种采购成本环比下降较多",
+      "title_zh": "中钢协统计显示11月煤焦采购成本环比下降",
+      "title_en": "Chinese mills report lower November coal and coke costs",
       "title_original": "11月钢铁原料煤焦品种采购成本环比下降较多",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "中钢协对标企业11月除动力煤、铁精矿外的原料采购成本均环比下降，前11个月煤焦成本同比仍上升。",
+      "summary_en": "November coal and coke costs fell month on month but rose year on year over January–November.",
+      "impact_zh": "钢材长协议价应区分月度回落和累计成本，先核本厂库存周期。",
+      "impact_en": "Check mill inventory lags before revising contract prices.",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VdS1lWXByZGNDUzdrQ014U2t5bFRoeWhsYXlGczVYYkxDMmM3N09IdkhZak9BcmxSTVFSaUpVUURmTGhucXJ1OFVYSzBKX1Rza05nVldhamVsekxtZnVJdF9TeTI?oc=5",
       "published_at": "2026-12-29T02:20:53Z",
       "source_published_date": "2026-12-29",
@@ -20583,20 +20691,24 @@
       "language": "zh",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-29T15:28:38Z",
       "last_seen": "2026-12-29T20:29:56Z",
-      "source_excerpt": "11月钢铁原料煤焦品种采购成本环比下降较多 中国煤炭资源网"
+      "source_excerpt": "11月钢铁原料煤焦品种采购成本环比下降较多 中国煤炭资源网",
+      "coverage": "核对中钢协署名转载的统计口径。",
+      "evidence_url": "https://news.mysteel.com/a/26122814/01BB899149AF1E7F.html",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-29T20:35:14Z"
     },
     {
       "id": "a21ee770b297fc1f91c8",
-      "title_zh": "Australia sets 28–45% anti-dumping duties on Chinese welded steel mesh",
-      "title_en": "Australia sets 28–45% anti-dumping duties on Chinese welded steel mesh",
+      "title_zh": "澳大利亚对中国焊接钢网片作出肯定终裁，马来西亚调查终止",
+      "title_en": "Australia concludes Chinese welded mesh case and terminates Malaysian investigation",
       "title_original": "Australia sets 28–45% anti-dumping duties on Chinese welded steel mesh",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "12月21日公布的TRN 2026/173列明安徽BRC倾销幅度28.5%，未合作及其他出口商45.4%。涉及纵横丝直径3至14毫米、至少一个网孔面积达80平方厘米、标称长度不超过15米的网片，含折弯件，排除不锈钢。马来西亚部分已于12月3日终止。",
+      "summary_en": "China margins are 28.5% for Anhui BRC and 45.4% for others. Covered sheets have 3–14 mm wire, at least one opening of 80 cm² or more and nominal length up to 15 m. Stainless mesh is excluded.",
+      "impact_zh": "对7314.20.00、7314.31.00及7314.39.00按实物筛查。初裁后至公告前出口及公告后出口均须核查。让进口商按组合计税方式复算，勿直接按倾销幅度加价。复审申请须在公告发布后30天内提出。",
+      "impact_en": "Check post-preliminary and future exports with the importer under the combination method. Review requests must be lodged within 30 days of publication.",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOU1BzZ3p1TUlub19WTWlCOC14aHpPWTNMa3N0SE1fdjNjQ1RXM1Z6S1prT3hoeEg2dW4tWFdYQkc2TWttMjdNZ2pjSnIyTXpKSmlZZTNoWGxVTndQanl2cThpejA3QlUwam03Y3l3aWJaV3d0Z25pM2M2SnY0UjNhc2V2LUVkUTktaXdoV3JtRjVTQmhZd0NqZURoTGxtMEVPLXdTMDNKRThMZy1Ja3diTF9DUVBvV3BxN2RrNE5iNzc5c1ZZZGlvcUxCUVFUTUF4Z1JJVVVMVXdkMTdMLTFSanBEVE9CSGs?oc=5",
       "published_at": "2026-12-29T02:06:00Z",
       "source_published_date": "2026-12-29",
@@ -20618,20 +20730,30 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-29T15:28:38Z",
       "last_seen": "2026-12-29T20:29:56Z",
-      "source_excerpt": "Australia sets 28–45% anti-dumping duties on Chinese welded steel mesh Shanghai Metals Market"
+      "source_excerpt": "Australia sets 28–45% anti-dumping duties on Chinese welded steel mesh Shanghai Metals Market",
+      "coverage": "核对第692案公告、案件目录发布日期及终裁报告组合计税表。",
+      "evidence_url": "https://www.industry.gov.au/sites/default/files/atrc/public-record/2026-12/692-85-notice-trn-2026-173-findings-of-an-investigation-692.pdf",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-29T20:35:14Z",
+      "source_translation": {
+        "title_zh": "澳大利亚对中国焊接钢网采取反倾销措施，报道幅度约28%至45%",
+        "translated_at": "2026-12-29T20:35:14Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "28fa2801f5da14b2678d",
-      "title_zh": "Imported Iron Ore Profit Rises; China Port Stocks Reach 159.03 Million Tons",
-      "title_en": "Imported Iron Ore Profit Rises; China Port Stocks Reach 159.03 Million Tons",
+      "title_zh": "SMM统计35港铁矿石库存周增232万吨",
+      "title_en": "SMM reports a 2.32 Mt weekly rise in iron ore stocks at 35 ports",
       "title_original": "Imported Iron Ore Profit Rises; China Port Stocks Reach 159.03 Million Tons",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "截至12月25日库存1.5903亿吨，日均疏港量降至290.5万吨。SMM测算进口利润由0.18升至1.29元/吨。",
+      "summary_en": "Stocks reached 159.03 Mt on 25 December. SMM estimates import profit at CNY 1.29/t.",
+      "impact_zh": "结合疏港和钢厂补库判断矿价压力，进口矿利润不能替代热卷利润。",
+      "impact_en": "Monitor port withdrawals and mill restocking separately from HRC margins.",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMDlZWEtLY2xCQkE5dlVCQ2ljTFphbHBqRkZ4bjA1SWhQQUhJcThpcVYtUHhMLUlON19LX3RfakcxSVloY2RMSDhaV2s3a0c2VUQ1NlpnNTktZVN0VnFJSG1KNXhjR2FKVkZadDQxa0xhN3hfT1pKdmU4c2htM3JodTl3Q3p0X0NkcFNCUm1ROA?oc=5",
       "published_at": "2026-12-29T01:20:07Z",
       "source_published_date": "2026-12-29",
@@ -20653,10 +20775,20 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-29T15:28:38Z",
       "last_seen": "2026-12-29T20:29:56Z",
-      "source_excerpt": "Imported Iron Ore Profit Rises; China Port Stocks Reach 159.03 Million Tons - News and Statistics IndexBox"
+      "source_excerpt": "Imported Iron Ore Profit Rises; China Port Stocks Reach 159.03 Million Tons - News and Statistics IndexBox",
+      "coverage": "核对SMM原始统计摘要，非全部港口。",
+      "evidence_url": "https://news.metal.com/newscontent/XKQHKAOHMOYJN6IPCO5HC4BB52LSXJM45F2IY6A-smm-iron-ore-the-average-profit-of-imported-iron-ore-expanded-from-018-yuanmt-to-129-yuanmt",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-29T20:35:14Z",
+      "source_translation": {
+        "title_zh": "进口铁矿石利润回升，中国港口库存达1.5903亿吨",
+        "translated_at": "2026-12-29T20:35:14Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "4a10620d52ef59f0fe45",
@@ -20825,6 +20957,16 @@
       "coverage": "核对决议转载第1至4条和LegisWeb税表。7219.24末位转载异常，应查原刊。未核调查理由附件。公报入口 https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23%2F12%2F2026&jornal=515&pagina=40",
       "review_method": "source_checked",
       "reviewed_at": "2026-12-28T20:31:47Z",
+      "related_sources": [
+        {
+          "name": "SteelRadar",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb2ZaZXhkR1BHeVZBMi1NaVlHYjBDZkFzMUtpbnRzOXkyMG1nWDZpbXVoMUt1bXJpWEVaUVlEQ0wtQ21NTlB0WlhrYXlCbzF3U1hUVXFhRTNmX0xfNHZqYndWN0N5aHVyVkZDb0lOVVRYYW5KTG1yelBSWUQxZ0cwODNySC0tbmlQZUtIdkJTLXc5TW1NNHdPaXRDZXJZaVdLY2x5V1FOMkZyd0EtT01zNmwwT0FrWkQtSE5r?oc=5"
+        },
+        {
+          "name": "Shanghai Metals Market",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOalRUcWt5YU1NYlBWVlo0X1IyYno4V1d1NzF2bmFLTTlqdFNvMHlQekl2cmhBdVJOcjVMZ1VZZUR1a21YRFFrZDg5akRTeGRzNkFKaVVETUNxa2JMRU5NXzZYU3NzUEZtUU1kdS1Eemt5NElLZkdlODl4SGNrd2pZNmN1WG9wZWs1bnQxTm1HNzJRTTJOM2Z2Q29FQkRWNGFicWRid0xqYVRKRnhJUXVOOGpfXzRtbnRvMFcwNFRVTXd5U1J6TVBkQkptY0IxVXA5VElvYllFWFhxOTJwUFE1WEllTWFIOFlENWJkVm1XTkw?oc=5"
+        }
+      ],
       "source_translation": {
         "title_zh": "巴西对亚洲部分来源不锈钢征收反倾销税",
         "translated_at": "2026-12-28T20:32:34Z",
@@ -20879,13 +21021,13 @@
     },
     {
       "id": "117b111c6c2873265afc",
-      "title_zh": "2027年关税调整方案：锡产品类",
-      "title_en": "2027年关税调整方案：锡产品类",
+      "title_zh": "2027年锡矿砂及精矿出口暂定税率20%",
+      "title_en": "China lists 20% provisional export duty for tin ores and concentrates",
       "title_original": "2027年关税调整方案：锡产品类",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "附3列示26090000出口税率50%，暂定税率20%。",
+      "summary_en": "Code 26090000 has a 50% statutory and 20% provisional export rate.",
+      "impact_zh": "该项限矿砂及精矿，不直接调整镀锡板报价。",
+      "impact_en": "Do not apply the ore duty to finished tinplate.",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxcTY4a2tNa2FRaGhfUU1URFNSN2ZmLUlJQWZxNmZGY1ZieFVfZGkxMEctcVhTZkdYdHBncS1yYWZtQUFuTHBvbkt4TkdWbnpZVGdjOFlLQlZLbXo0UzBoTVA2YTV3ZlB6?oc=5",
       "published_at": "2026-12-28T09:46:00Z",
       "source_published_date": "2026-12-28",
@@ -20907,10 +21049,14 @@
       "language": "zh",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-29T15:28:38Z",
       "last_seen": "2026-12-29T20:29:56Z",
-      "source_excerpt": "2027年关税调整方案：锡产品类 钢铁网"
+      "source_excerpt": "2027年关税调整方案：锡产品类 钢铁网",
+      "coverage": "核对附3第10项。",
+      "evidence_url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/P020261228401057660903.pdf",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-29T20:35:14Z"
     },
     {
       "id": "999f997947920a08dbbd",
@@ -20953,13 +21099,13 @@
     },
     {
       "id": "d5cbce10dec42a47427b",
-      "title_zh": "2027年关税调整方案：钢铁类",
-      "title_en": "2027年关税调整方案：钢铁类",
+      "title_zh": "中国2027年税表列明生铁进口暂定零税率，废钢出口税率40%",
+      "title_en": "China lists zero provisional import duty on pig iron and 40% export duty on steel scrap",
       "title_original": "2027年关税调整方案：钢铁类",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "2027年1月1日起，72011000、72012000、72015000进口暂定税率为零。72042100、72042900、72043000、72044900出口税率为40%。",
+      "summary_en": "From January 2027 specified pig iron imports carry a provisional zero rate and listed steel scrap exports carry 40%.",
+      "impact_zh": "生铁采购与废钢出口分别核价。72043000为镀锡钢铁废碎料，不能据此调整成品马口铁出口报价。",
+      "impact_en": "Separate scrap from finished tinplate when costing exports.",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91cFBjLUJuNUJjTUtOWU9CV0ZYWVhXc1BJV1NOVVlaYkNGRjBodU90LVFBQzI0WFJKM1F1ckpLWXIxb3NhOHRBcWFkSURCZjBYY2hwLVM0NkdoZ2tlZGRDOGx3c2hCamRZ?oc=5",
       "published_at": "2026-12-28T09:03:00Z",
       "source_published_date": "2026-12-28",
@@ -20981,10 +21127,14 @@
       "language": "zh",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-29T15:28:38Z",
       "last_seen": "2026-12-29T20:29:56Z",
-      "source_excerpt": "2027年关税调整方案：钢铁类 钢铁网"
+      "source_excerpt": "2027年关税调整方案：钢铁类 钢铁网",
+      "coverage": "核对税委会公告2026年第7号附3及附1 https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/P020261228401057290284.pdf，未作同比税率变动判断。",
+      "evidence_url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/P020261228401057660903.pdf",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-29T20:35:14Z"
     },
     {
       "id": "152fb07a528635205e42",
@@ -21214,7 +21364,12 @@
       "translation_state": "pending",
       "first_seen": "2026-12-29T20:29:56Z",
       "last_seen": "2026-12-29T20:29:56Z",
-      "source_excerpt": "印尼对中国武汉钢铁征收4.87%反倾销税，期限三年_阿根廷_新闻 华人头条"
+      "source_excerpt": "印尼对中国武汉钢铁征收4.87%反倾销税，期限三年_阿根廷_新闻 华人头条",
+      "review_disposition": "duplicate",
+      "review_note_zh": "同一武钢热卷4.87%三年期措施。",
+      "review_note_en": "",
+      "review_attempted_at": "2026-12-29T20:35:14Z",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnd0hyR0g2eFpzR0JJbGtETzdZU09uOHotYThzV0hVMWZDRUd2a0pmSnZZa19yc1huUXU3NnlZcUQtLXFfZVB3a3lKQ3hFaW4tRTVHQXgxQk84LWs?oc=5"
     },
     {
       "id": "dcac4d895a67d8a62738",
@@ -21251,13 +21406,13 @@
       "last_seen": "2026-12-29T20:29:56Z",
       "source_excerpt": "特朗普面临1月1日大限：对加拿大汽车、零部件及钢铁加征50%关税 CEO Economy",
       "review_disposition": "blocked",
-      "review_note_zh": "仍缺1月1日对加拿大钢材新增50%税率的正式公告，暂勿据标题叠加税负。",
+      "review_note_zh": "仍未找到元旦对加拿大钢材另加50%的正式文件。",
       "review_note_en": "",
-      "review_attempted_at": "2026-12-28T20:33:34Z",
-      "retry_after": "2026-12-29T20:33:34Z",
+      "review_attempted_at": "2026-12-29T20:35:14Z",
+      "retry_after": "2026-12-30T20:35:14Z",
       "retry_policy": "scheduled",
       "review_evidence_url": "https://www.help.cbp.gov/s/article/Article-1134?language=en_US",
-      "review_coverage": "复查原链接、白宫及CBP，检索到的既有钢材税务说明未能证实新增措施。"
+      "review_coverage": "复查聚合链接、白宫及CBP，既有税率说明不支持额外加税。"
     },
     {
       "id": "fdc95945e7e4ff667ad0",
@@ -21356,13 +21511,13 @@
     },
     {
       "id": "4d629eed55c6334ffdbc",
-      "title_zh": "European Commission revises distribution of steel import quotas, increases allocation for Japan, Vietnam",
-      "title_en": "European Commission revises distribution of steel import quotas, increases allocation for Japan, Vietnam",
+      "title_zh": "欧盟1A热卷配额调整，越南季度额度增加11503.01吨",
+      "title_en": "EU raises Vietnamese quarterly 1A quota by 11,503.01 tonnes",
       "title_original": "European Commission revises distribution of steel import quotas, increases allocation for Japan, Vietnam",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "自2027年1月1日起，越南09.9807季度量从103743.08吨升至115246.09吨，日本09.9802由137884.78吨升至153173.42吨。",
+      "summary_en": "From January 2027 quarterly 1A quotas rise to 115,246.09 t for Vietnam and 153,173.42 t for Japan.",
+      "impact_zh": "对比亚洲热卷报价时分开核算国别额度，不把新增量计入中国可用余量。",
+      "impact_en": "Keep country allocations separate from residual access for Chinese HRC.",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWHNuNzB0TV9NTEVfbkRtajhKYjBqcU05Vk5zQ0NUSEdYZm5PWXNDYkgtdmIwUERGd0xSVFpLZm9RWWVFT01WajYwV0lfWkNjQ2txSlVaQzVHc3ZnckxfUk1FcDNiNldGdkZYaHhmQ3ZtSlJKM3YtNk5hRTZCM3poSUszMTRvdXI4LU56Rm5pY1F2SElPUGhpU2tiUUp3ODl2dUdfNXFrdmRiU2lwNWY0YU1zOFRvRDYwMGRzM1RhMXRHZUE?oc=5",
       "published_at": "2026-12-26T10:32:38Z",
       "source_published_date": "2026-12-26",
@@ -21384,10 +21539,20 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-29T15:28:38Z",
       "last_seen": "2026-12-29T20:29:56Z",
-      "source_excerpt": "European Commission revises distribution of steel import quotas, increases allocation for Japan, Vietnam EUROMETAL"
+      "source_excerpt": "European Commission revises distribution of steel import quotas, increases allocation for Japan, Vietnam EUROMETAL",
+      "coverage": "比对2026/1457与2026/2819附件一，未核实时余额。",
+      "evidence_url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2819/oj/eng",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-29T20:35:14Z",
+      "source_translation": {
+        "title_zh": "欧委会调整钢材进口配额分配，提高日本和越南额度",
+        "translated_at": "2026-12-29T20:35:14Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "26072e38d6c4e37720d9",
@@ -29685,13 +29850,13 @@
         "translated_at": "2026-12-15T02:51:32Z"
       },
       "review_disposition": "blocked",
-      "review_note_zh": "未取得原稿，无法确认近90美元所指合约、品位及报价日期。",
+      "review_note_zh": "仍无法确定90美元所指品位和合约日。",
       "review_note_en": "",
-      "review_attempted_at": "2026-12-22T15:17:47Z",
-      "retry_after": "2026-12-29T15:17:47Z",
+      "review_attempted_at": "2026-12-29T20:35:14Z",
+      "retry_after": "2027-01-05T20:35:14Z",
       "retry_policy": "scheduled",
       "review_evidence_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9OZnJCcGduczlIbzA5Sy16UFY4UWdlUWdKU0FiNXlaaGJaemctSWljQXpKb0dTYl84bW93OGFwSW9FcGFwRVJlT1htOFo2Yk5WU1VISDVaQmRpVlAzS1BVV293?oc=5",
-      "review_coverage": "复查原始聚合链接、原题和来源域名，未定位同一篇正文。",
+      "review_coverage": "复查RSS及发布方域名原题，未取得正文。",
       "source_translation": {
         "title_zh": "中国钢材需求走弱，铁矿石价格跌近90美元",
         "translated_at": "2026-12-15T08:09:48Z",
