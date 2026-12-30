@@ -1,10 +1,282 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T23:57:06Z",
-  "pending_count": 30,
-  "actionable_count": 0,
+  "generated_at": "2026-12-30T14:44:16Z",
+  "pending_count": 40,
+  "actionable_count": 10,
   "blocked_count": 30,
-  "items": [],
+  "items": [
+    {
+      "id": "5b6232925656d4441147",
+      "url": "https://federalregister.gov/documents/2026/12/29/2026-26372/steel-concrete-reinforcing-bar-from-mexico-amended-final-results-of-antidumping-duty-administrative",
+      "published_at": "2026-12-29T00:00:00Z",
+      "title_original": "Steel Concrete Reinforcing Bar From Mexico: Amended Final Results of Antidumping Duty Administrative Review; 2023-2024",
+      "first_seen": "2026-12-30T14:44:16Z",
+      "last_seen": "2026-12-30T14:44:16Z",
+      "source": {
+        "id": "federal_register",
+        "name": "U.S. Federal Register / 美国联邦公报",
+        "kind": "official-notice",
+        "official": true
+      },
+      "category": "贸易救济",
+      "importance": "中",
+      "priority_signal": {
+        "zh": "贸易救济程序 · 待核对",
+        "en": "Trade-remedy procedure · review needed"
+      },
+      "translation_state": "pending",
+      "published_date": "2026-12-29",
+      "source_excerpt": "The U.S. Department of Commerce (Commerce) is amending the final results of the administrative review of the antidumping duty (AD) order on steel concrete reinforcing bar (rebar) from Mexico to correct certain ministerial errors. The period of review (POR) is November 1, 2023, through October 31, 2024.",
+      "needs_translation": true,
+      "title_zh": "Steel Concrete Reinforcing Bar From Mexico: Amended Final Results of Antidumping Duty Administrative Review; 2023-2024",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "29fef3f7dd7ad25b",
+      "related_reviews": [
+        {
+          "url": "https://federalregister.gov/documents/2026/11/16/2026-23277/steel-concrete-reinforcing-bar-from-mexico-final-results-of-antidumping-duty-administrative-review",
+          "published_at": "2026-11-16T00:00:00Z",
+          "title_zh": "美国对墨西哥混凝土钢筋反倾销行政复审终裁（2023—2024年度）",
+          "evidence_url": "https://federalregister.gov/documents/2026/11/16/2026-23277/steel-concrete-reinforcing-bar-from-mexico-final-results-of-antidumping-duty-administrative-review"
+        },
+        {
+          "url": "https://federalregister.gov/documents/2026/11/13/2026-23083/stainless-steel-bar-from-india-final-results-of-antidumping-duty-administrative-review-2024-2025",
+          "published_at": "2026-11-13T00:00:00Z",
+          "title_zh": "美国对印度不锈钢棒材反倾销行政复审终裁（2024—2025年度）",
+          "evidence_url": "https://federalregister.gov/documents/2026/11/13/2026-23083/stainless-steel-bar-from-india-final-results-of-antidumping-duty-administrative-review-2024-2025"
+        }
+      ]
+    },
+    {
+      "id": "8511f69ce89440952ec2",
+      "url": "https://federalregister.gov/documents/2026/12/29/2026-26489/cut-to-length-carbon-steel-plate-from-china-russia-and-ukraine-determinations",
+      "published_at": "2026-12-29T00:00:00Z",
+      "title_original": "Cut-to-Length Carbon Steel Plate From China, Russia, and Ukraine; Determinations",
+      "first_seen": "2026-12-30T14:44:16Z",
+      "last_seen": "2026-12-30T14:44:16Z",
+      "source": {
+        "id": "federal_register",
+        "name": "U.S. Federal Register / 美国联邦公报",
+        "kind": "official-notice",
+        "official": true
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-29",
+      "source_excerpt": "",
+      "needs_translation": true,
+      "title_zh": "Cut-to-Length Carbon Steel Plate From China, Russia, and Ukraine; Determinations",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "bc0c683a109da89e",
+      "related_reviews": [
+        {
+          "url": "https://federalregister.gov/documents/2026/10/29/2026-22077/cut-to-length-carbon-steel-plate-from-china-russia-and-ukraine-scheduling-of-expedited-five-year",
+          "published_at": "2026-10-29T00:00:00Z",
+          "title_zh": "美国加速审查中俄乌定尺碳钢板措施：书面意见11月30日截止",
+          "evidence_url": "https://public-inspection.federalregister.gov/2026-22077.pdf"
+        }
+      ]
+    },
+    {
+      "id": "8e7a8245c2512fcc2f53",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRk0tMXlYR25UOFg4eHZPZnJ3Nmpyc281LXdxMnQ5QWVTdkFGYVBMNW9iQ2hadk51aVlDWHh1SFhZbHlxMnJnN2Z0azY2djhXWktMUzVVQkpWdmFmUUR0WDJzd01uRmVQeE5OdU44UU5JclV5MTlDUlkxR3FXV1diQ1BvZEVSVzlOcVQtaW9RS3F0WjVFb3RNbnBDOUJvYTY3QWtQZGttdVh0Z3M?oc=5",
+      "published_at": "2026-12-30T12:19:51Z",
+      "title_original": "EU cuts CBAM Egyptian steel values, updates power factors for aluminium",
+      "first_seen": "2026-12-30T14:44:16Z",
+      "last_seen": "2026-12-30T14:44:16Z",
+      "source": {
+        "id": "rss",
+        "name": "AL Circle",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-30",
+      "source_excerpt": "EU cuts CBAM Egyptian steel values, updates power factors for aluminium AL Circle",
+      "needs_translation": true,
+      "title_zh": "EU cuts CBAM Egyptian steel values, updates power factors for aluminium",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "04ce5a2fb9186d8b",
+      "related_reviews": []
+    },
+    {
+      "id": "334250c3335462f1ffb6",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUVVBMnZwQ0Z2akZlSHp6R0cxT29tZkEwWUE4R2JjVVVuaUxxMl9WbFprWnJiTjdBNXM3NWdNVmZqM3VGVnJnZW83T0lBVGVwUWF2UzNfeWtXVlhTdWNJSDFLdkFyZ3R6RW9RenpIbzAzaXBudWVaS3pYZ21ib2dqQXpmbmxFYXZaYXNlVk9MN0haSkZuZ1g2RVNqS3RJaHZIdGswU2ZPTWFWMG0tUzdpSmwtVU14Zw?oc=5",
+      "published_at": "2026-12-30T10:52:30Z",
+      "title_original": "EU Revises CBAM Emission Values for Egyptian Steel, India Faces Cost Pressure",
+      "first_seen": "2026-12-30T14:44:16Z",
+      "last_seen": "2026-12-30T14:44:16Z",
+      "source": {
+        "id": "rss",
+        "name": "ChemAnalyst",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-30",
+      "source_excerpt": "EU Revises CBAM Emission Values for Egyptian Steel, India Faces Cost Pressure ChemAnalyst",
+      "needs_translation": true,
+      "title_zh": "EU Revises CBAM Emission Values for Egyptian Steel, India Faces Cost Pressure",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "18513c79af8f8aa6",
+      "related_reviews": []
+    },
+    {
+      "id": "53e90dd99cfd7c6e1e6a",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPM0ZEMmxnU3FBTjM1d0x6d2ZTRzNUdEhEMmhzLTYzbXhwbmZoU1BnODlpOWhxNDlWRVZhcmVZZjRWRTNtUzdKR0xGOFlKcUpCSUxFRGh6TTZpTHZzRWNpSl9WV0d5NDk2NVlWcnZ2N3lwcWZNSF8xZWdnWTV1LVE4aGRmLXh3RkVtMTY3aktRaGVmdk42dlhLb2RkVDNNMFVfUTdCckh3Sk5yMmgwSDcwZkdfdVlRbWlqUWZxZkx2cUJ0bHlkMWx4Ulc2Nmo4S2hUYnlHT2FocEczWUpQd2NxWU5JUmdDcmdOTzlMSUZLUV80emc0LU0tUGp30gH_AUFVX3lxTE10TlAyeTJYQXlueWp2THNIOUlUb3lXT1YzbF9fTXBldHY3TkNEUkZiSXdrTWtZb0dHcGtWYjJjZDkyNjN1X201NGhMYzhsRlBOX3pXWjJsalZMaXVfc2ZaUnN2NkcxVmxXNlRMa2lYUW1UMU8tQ21hVC12eFpILXpNOW8xTlVHTzNacmMtZFh1SGZ0TGZYOFlQU29IUUJyYmFVcGRRQ1Y3MjJDRTNORHQ0bU10MW1LeG0zVFJlV05NeXgtel9Cb1RheF9RVEM5MEtLSDVxeVFFcVFYQWRWSzc3UFNRZVJzQjN1TUxZUkoyMWlLLWtvX2RLVlBtMS1lNA?oc=5",
+      "published_at": "2026-12-30T10:45:56Z",
+      "title_original": "Chinese Share In India's 4.9-MT Finished Steel Imports Rises 10 Pc In April-October",
+      "first_seen": "2026-12-30T14:44:16Z",
+      "last_seen": "2026-12-30T14:44:16Z",
+      "source": {
+        "id": "rss",
+        "name": "ETV Bharat",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-30",
+      "source_excerpt": "Chinese Share In India's 4.9-MT Finished Steel Imports Rises 10 Pc In April-October ETV Bharat",
+      "needs_translation": true,
+      "title_zh": "Chinese Share In India's 4.9-MT Finished Steel Imports Rises 10 Pc In April-October",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "892edb81ed4095bd",
+      "related_reviews": []
+    },
+    {
+      "id": "45b7d18d69384ab819a7",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZzlXbDF0ZHlEUE9adGZVSG11U1dIdUZ2Smx2N04tQ3V2TXMzS3FxMzdhNUdNMUVPVy13d0g1ckNnMkc3QlFrS0RxdU1mbDJHRVdYMUFXY2VDdUdoMUVLQWk3N1FzQmF5Sm5xNy1WbTRxR0sxZUtrLUowSF91Wmw3bzkzQUREcGtjTnA3RlJrblZHdHBhYW1HQkVhV1ItUllQdTI0bnFrbkRTZw?oc=5",
+      "published_at": "2026-12-30T08:21:53Z",
+      "title_original": "Ansteel successfully develops CP780 hot-dip galvanized high-strength steel",
+      "first_seen": "2026-12-30T14:44:16Z",
+      "last_seen": "2026-12-30T14:44:16Z",
+      "source": {
+        "id": "rss",
+        "name": "Yieh Corp.",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-30",
+      "source_excerpt": "Ansteel successfully develops CP780 hot-dip galvanized high-strength steel Yieh Corp.",
+      "needs_translation": true,
+      "title_zh": "Ansteel successfully develops CP780 hot-dip galvanized high-strength steel",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "fadc2639c80824bc",
+      "related_reviews": []
+    },
+    {
+      "id": "a8b30f4a263eda1ee2d2",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQWdhNk94Yk9hMy1GNDhQamdoVWlhWmE5aHFOdWthb3FoM3Nhc3N0eVBVd2hsSS1YWDlxZjdjVzJadUExTk1DLUNkY29WbGR0ZXYyb1pzVEdXZE9ZUTNqT19SNll4bVA2aXkwcy14dkN1bC1FZGJWNXZxbkNZaE85NHBTVHdTNVN2TVZiYmlTQXVjbU44VmpsUHFRaVEybTVtUjFfdE9GVmZZalVPLTZsUmE5Zmk1ME0?oc=5",
+      "published_at": "2026-12-30T06:36:52Z",
+      "title_original": "Egypt exempts steel billet imports from 120 developing nations under safeguard rules",
+      "first_seen": "2026-12-30T14:44:16Z",
+      "last_seen": "2026-12-30T14:44:16Z",
+      "source": {
+        "id": "rss",
+        "name": "Yieh Corp.",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-30",
+      "source_excerpt": "Egypt exempts steel billet imports from 120 developing nations under safeguard rules Yieh Corp.",
+      "needs_translation": true,
+      "title_zh": "Egypt exempts steel billet imports from 120 developing nations under safeguard rules",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "c19ca94f4fbfa298",
+      "related_reviews": []
+    },
+    {
+      "id": "0f5152ce191cc5f49598",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYXlFcU83TF90SVFaYmNYS0VVNWFnQlhlbFhTQVkwZlBCdWtYdklISFV4ZVFISklnN1V0OThjTFpwTDdLWVpZak9XT1NzSG05MmN1S3ZBM1ljZDhMSHJ0VUp0N3c4bUxSNkhURnB4bjhuc083MzRCeEVlVjltUnhGdnNYb3lrVy0yUkdBY0FYUW9sUG9tNDJjX2J0dnV3c3NZN3c?oc=5",
+      "published_at": "2026-12-28T19:23:52Z",
+      "title_original": "China’s January coking coal output recovery seen capped by capacity limits",
+      "first_seen": "2026-12-30T14:44:16Z",
+      "last_seen": "2026-12-30T14:44:16Z",
+      "source": {
+        "id": "rss",
+        "name": "The Coal Trader",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-28",
+      "source_excerpt": "China’s January coking coal output recovery seen capped by capacity limits The Coal Trader",
+      "needs_translation": true,
+      "title_zh": "China’s January coking coal output recovery seen capped by capacity limits",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "ba7d1f0076f36259",
+      "related_reviews": []
+    },
+    {
+      "id": "829e464fd5a1dc70ede5",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQV2JmdW03WUYwbzRraHZPVUVTdTNKVUducnVoczZMQlp4N25KM2tRWUVwelRBd0U0cm9sZXR0UnhhRmRaZXRHRFFPRWJmSXlFMGNHX1pFNnNSMXQwenpPOWlmS1VrWmwwcnlvbThuZks5b3hNQWhsdlNBaFBUYlVlNHNzeDM4NFJLU3QwQWpxc1hMLVp2UUZPaFdYVHdIWXVBVGdnNFhUWWM0amJHRC1DY0RQemtpX2wxSzlHWFRiX01MS0xCSE90LWNWeTdyWUIxVDJxNmNqZlVSSFE?oc=5",
+      "published_at": "2026-12-25T06:58:00Z",
+      "title_original": "China Top Steel-Belt Traction Home Elevator Manufacturer vs Europeans: Better Value for Compact Spaces",
+      "first_seen": "2026-12-30T14:44:16Z",
+      "last_seen": "2026-12-30T14:44:16Z",
+      "source": {
+        "id": "rss",
+        "name": "EIN News",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-25",
+      "source_excerpt": "China Top Steel-Belt Traction Home Elevator Manufacturer vs Europeans: Better Value for Compact Spaces EIN News",
+      "needs_translation": true,
+      "title_zh": "China Top Steel-Belt Traction Home Elevator Manufacturer vs Europeans: Better Value for Compact Spaces",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "ec52e6127fb618ac",
+      "related_reviews": []
+    },
+    {
+      "id": "78283eeb6f95ca6b7727",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb2dKc25zeWVJYWd4ekp5MDlSS0REVHJwZUFOSWpoZWhJUHNJT2dUb0tSSEw0LVBZcDViSTlDVVBlZ1oxNV8xanRPamdndFJuT2lfaENoaVdtOU5FMi1sWkVYelhNZlh5SDcyXzRhUU9JaHhUZmI0SFJ5NkZyZnF4Wk9uTTU4QmdRaGh6VVBqLVhpSzdUZUVPbEhnLUtzaWRpQTJBeTFCSQ?oc=5",
+      "published_at": "2026-12-29T22:03:52Z",
+      "title_original": "Fears for Welsh steel plant after India handed expanded import quota",
+      "first_seen": "2026-11-27T16:59:48Z",
+      "last_seen": "2026-12-30T14:44:16Z",
+      "source": {
+        "id": "rss",
+        "name": "Herald.Wales",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-29",
+      "source_excerpt": "Fears for Welsh steel plant after India handed expanded import quota Herald.Wales",
+      "needs_translation": true,
+      "title_zh": "Fears for Welsh steel plant after India handed expanded import quota",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "3d46e8d4603cd5a8",
+      "related_reviews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb2dKc25zeWVJYWd4ekp5MDlSS0REVHJwZUFOSWpoZWhJUHNJT2dUb0tSSEw0LVBZcDViSTlDVVBlZ1oxNV8xanRPamdndFJuT2lfaENoaVdtOU5FMi1sWkVYelhNZlh5SDcyXzRhUU9JaHhUZmI0SFJ5NkZyZnF4Wk9uTTU4QmdRaGh6VVBqLVhpSzdUZUVPbEhnLUtzaWRpQTJBeTFCSQ?oc=5",
+          "published_at": "2026-07-19T00:00:00Z",
+          "title_zh": "英国第4类金属涂镀钢配额旧文日期更正：印度年配额125,796吨",
+          "evidence_url": "https://www.gov.uk/government/publications/uks-steel-trade-measure-from-1-july-2026/uks-steel-trade-measure-from-1-july-2026"
+        }
+      ]
+    }
+  ],
   "blocked_items": [
     {
       "id": "34fa64d84fd2b60d9750",
@@ -12,7 +284,7 @@
       "published_at": "2026-12-29T08:54:55Z",
       "title_original": "UK CBAM 2027: Over £100 M Cost for Steel Imports",
       "first_seen": "2026-12-29T15:28:38Z",
-      "last_seen": "2026-12-29T23:57:06Z",
+      "last_seen": "2026-12-30T14:44:16Z",
       "source": {
         "id": "rss",
         "name": "Commodity Inside",
@@ -42,7 +314,7 @@
       "published_at": "2026-12-29T06:24:01Z",
       "title_original": "EU extends safeguard investigation on grain-oriented electrical steel by 2 months",
       "first_seen": "2026-12-29T15:28:38Z",
-      "last_seen": "2026-12-29T23:57:06Z",
+      "last_seen": "2026-12-30T14:44:16Z",
       "source": {
         "id": "rss",
         "name": "Yieh Corp.",
@@ -72,7 +344,7 @@
       "published_at": "2026-12-27T06:27:38Z",
       "title_original": "Trump faces Jan. 1 deadline to slap 50% tariffs on Canadian autos, parts and steel",
       "first_seen": "2026-12-28T23:02:34Z",
-      "last_seen": "2026-12-29T23:57:06Z",
+      "last_seen": "2026-12-30T14:44:16Z",
       "source": {
         "id": "rss",
         "name": "CEO Economy",
@@ -222,7 +494,7 @@
       "published_at": "2026-12-23T15:00:00Z",
       "title_original": "China's Steel Export Competition Reshapes Regional Flat and Long Product Markets",
       "first_seen": "2026-12-26T13:46:18Z",
-      "last_seen": "2026-12-29T23:57:06Z",
+      "last_seen": "2026-12-30T14:44:16Z",
       "source": {
         "id": "rss",
         "name": "kalkine.ca",
@@ -926,8 +1198,39 @@
       "retry_policy": "manual"
     }
   ],
-  "retry_items": [],
-  "retry_due_count": 0,
-  "next_retry_at": "2026-12-30T08:05:00Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "retry_items": [
+    {
+      "id": "fdc95945e7e4ff667ad0",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeUZZdkpBakdKT0lNSUdXRndoSTdCcmJxTG9TLWRsWDNnUXBHcTNCLU5qMVhKY0NzaWxFa2ZiQ3NBQTF2MThZeEZURGJaX2lWLWdiR05fd2NRLVlJUU9OSWc3VmxvZmtIZFIxZ0pEenBVVkNkVkZFQmhoa3NLMUliTUxtRWJlTVBaX2UtZ3Zrb3FwWG5Ia3lsZ1JpY0FDd1lqLUE?oc=5",
+      "published_at": "2026-12-27T06:27:38Z",
+      "title_original": "Trump faces Jan. 1 deadline to slap 50% tariffs on Canadian autos, parts and steel",
+      "first_seen": "2026-12-28T23:02:34Z",
+      "last_seen": "2026-12-30T14:44:16Z",
+      "source": {
+        "id": "rss",
+        "name": "CEO Economy",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "review_disposition": "blocked",
+      "review_note_zh": "未找到确认1月1日对加拿大钢材执行新50%税率的正式命令，勿据此调整报价。",
+      "review_evidence_url": "https://www.whitehouse.gov/fact-sheets/2026/10/fact-sheet-president-donald-j-trump-further-modifies-canadian-products-subject-to-tariffs-under-section-338/",
+      "review_coverage": "复查白宫第338条公告资料及Quartz报道，既有措施不能证明新期限。",
+      "published_date": "2026-12-27",
+      "source_excerpt": "Trump faces Jan. 1 deadline to slap 50% tariffs on Canadian autos, parts and steel CEO Economy",
+      "needs_translation": false,
+      "title_zh": "特朗普面临1月1日期限，拟对加拿大汽车、零部件和钢材征收50%关税",
+      "review_attempted_at": "2026-12-29T08:05:00.000Z",
+      "evidence_fingerprint": "22b0c346ddb9b9d8",
+      "related_reviews": [],
+      "retry_after": "2026-12-30T08:05:00.000Z",
+      "retry_policy": "scheduled"
+    }
+  ],
+  "retry_due_count": 1,
+  "next_retry_at": "2026-12-30T20:30:18Z",
+  "work_fingerprint": "48fa0ffc050771751107"
 }

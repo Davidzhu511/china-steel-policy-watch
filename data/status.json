@@ -1,37 +1,33 @@
 {
-  "generated_at": "2026-12-29T23:57:06Z",
+  "generated_at": "2026-12-30T14:44:16Z",
   "run_ok": true,
   "model": "gpt-4.1-mini",
   "translation_available": false,
   "analysis_status": "unconfigured",
-  "active_items": 683,
+  "active_items": 693,
   "archived_items": 371,
   "verified_items": 653,
-  "pending_analysis": 30,
-  "pending_translation": 0,
+  "pending_analysis": 40,
+  "pending_translation": 10,
   "blocked_items": 30,
-  "actionable_count": 0,
+  "actionable_count": 10,
   "blocked_count": 30,
-  "retry_due_count": 0,
-  "next_retry_at": "2026-12-30T08:05:00Z",
-  "pending_machine_translation": 0,
-  "chinese_title_coverage": 100.0,
-  "oldest_actionable_hours": 0,
+  "retry_due_count": 1,
+  "next_retry_at": "2026-12-30T20:30:18Z",
+  "pending_machine_translation": 10,
+  "chinese_title_coverage": 98.6,
+  "oldest_actionable_hours": 789.7,
   "offline_translation": {
-    "status": "unavailable",
+    "status": "queued",
     "translated": 0,
-    "warnings": [
-      "离线翻译加载失败：OSError"
-    ],
-    "attempted_at": "2026-12-29T23:58:40Z",
-    "retry_after": "2026-12-30T05:58:40.963644+00:00"
+    "warnings": []
   },
   "machine_translated_items": 6,
-  "collected_items": 118,
-  "processed_items": 2,
+  "collected_items": 112,
+  "processed_items": 11,
   "deferred_items": 0,
-  "new_items": 2,
-  "total_items": 1054,
+  "new_items": 9,
+  "total_items": 1064,
   "source_success": 6,
   "source_total": 6,
   "sources": [
@@ -41,10 +37,10 @@
       "ok": true,
       "count": 17,
       "error": "",
-      "duration_ms": 9341,
+      "duration_ms": 8756,
       "warnings": [],
-      "last_success_at": "2026-12-29T23:57:06Z",
-      "last_observed_at": "2026-12-29T23:57:06Z",
+      "last_success_at": "2026-12-30T14:44:16Z",
+      "last_observed_at": "2026-12-30T14:44:16Z",
       "consecutive_failures": 0
     },
     {
@@ -53,10 +49,10 @@
       "ok": true,
       "count": 16,
       "error": "",
-      "duration_ms": 15033,
+      "duration_ms": 16734,
       "warnings": [],
-      "last_success_at": "2026-12-29T23:57:06Z",
-      "last_observed_at": "2026-12-29T23:57:06Z",
+      "last_success_at": "2026-12-30T14:44:16Z",
+      "last_observed_at": "2026-12-30T14:44:16Z",
       "consecutive_failures": 0
     },
     {
@@ -65,22 +61,22 @@
       "ok": true,
       "count": 1,
       "error": "",
-      "duration_ms": 1171,
+      "duration_ms": 625,
       "warnings": [],
-      "last_success_at": "2026-12-29T23:57:06Z",
-      "last_observed_at": "2026-12-29T23:57:06Z",
+      "last_success_at": "2026-12-30T14:44:16Z",
+      "last_observed_at": "2026-12-30T14:44:16Z",
       "consecutive_failures": 0
     },
     {
       "id": "federal_register",
       "name": "U.S. Federal Register / 美国联邦公报",
       "ok": true,
-      "count": 25,
+      "count": 26,
       "error": "",
-      "duration_ms": 704,
+      "duration_ms": 961,
       "warnings": [],
-      "last_success_at": "2026-12-29T23:57:06Z",
-      "last_observed_at": "2026-12-29T23:57:06Z",
+      "last_success_at": "2026-12-30T14:44:16Z",
+      "last_observed_at": "2026-12-30T14:44:16Z",
       "consecutive_failures": 0
     },
     {
@@ -89,28 +85,29 @@
       "ok": true,
       "count": 22,
       "error": "",
-      "duration_ms": 5598,
+      "duration_ms": 4938,
       "warnings": [],
-      "last_success_at": "2026-12-29T23:57:06Z",
-      "last_observed_at": "2026-12-29T23:57:06Z",
+      "last_success_at": "2026-12-30T14:44:16Z",
+      "last_observed_at": "2026-12-30T14:44:16Z",
       "consecutive_failures": 0
     },
     {
       "id": "rss",
       "name": "RSS / Google News 新闻发现",
       "ok": true,
-      "count": 38,
+      "count": 31,
       "error": "",
-      "duration_ms": 2274,
-      "warnings": [],
-      "last_success_at": "2026-12-29T23:57:06Z",
-      "last_observed_at": "2026-12-29T23:57:06Z",
+      "duration_ms": 2262,
+      "warnings": [
+        "https://news.google.com/rss/search?q=%28钢铁%20OR%20首钢%20OR%20宝武%29%20%28出口%20OR%20关税%20OR%20反倾销%20OR%20CBAM%29%20when%3A7d&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%E9%92%A2%E9%93%81%20OR%20%E9%A6%96"
+      ],
+      "last_success_at": "2026-12-30T14:44:16Z",
+      "last_observed_at": "2026-12-30T14:44:16Z",
       "consecutive_failures": 0
     }
   ],
   "warnings": [
-    "官方版本检查 哥伦比亚官方法规汇总 · L/U型钢铁型材反倾销: ValueError: Refusing a non-public URL"
-  ],
-  "translation_updated_at": "2026-12-29T23:58:41Z",
-  "editorial_updated_at": "2026-12-30T08:01:57Z"
+    "https://news.google.com/rss/search?q=%28钢铁%20OR%20首钢%20OR%20宝武%29%20%28出口%20OR%20关税%20OR%20反倾销%20OR%20CBAM%29%20when%3A7d&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%E9%92%A2%E9%93%81%20OR%20%E9%A6%96",
+    "官方版本检查 DG TAXUD · CBAM News: HTTPError: 429 Client Error: Too Many Requests for url: https://taxation-customs.ec.europa.eu/document/download"
+  ]
 }
