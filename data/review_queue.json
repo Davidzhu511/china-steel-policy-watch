@@ -1,66 +1,10 @@
 {
   "schema_version": 2,
   "generated_at": "2026-12-29T23:57:06Z",
-  "pending_count": 32,
-  "actionable_count": 2,
+  "pending_count": 30,
+  "actionable_count": 0,
   "blocked_count": 30,
-  "items": [
-    {
-      "id": "c6144fd6b913ee965099",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYm10R2RidnpDNWsxTU8xcThudzdYT2tiREg0NFJIdnpJRktfNWNybEVjTWRFLVFvU3RjN1NnNXdjMElIdXBsQUdWSEVzSkFHakgxZ1JMZm1IMUtfTUJiSHhiS1N4bE9qMTVXWHZnVHVSemdPZnkzdEx1cFhwZ3Jwem1BVnNYQ1NmVGRodzVTOV9PS29MUUtqMkpjV2tPZ9IBowFBVV95cUxQSk1lNDhFMzlkcHNVWjhFM1RKRVBYR1p4RDJVMm9iOGRMYVFfNkJ3UWpfUllkVUxOellSN015NnRIV0lqNVVnSEdXdGc2Sk1zRlJCN2tHaDlzeDVobm5zWDh4T19wYThSSTdZMnQxN3FqQWtjUm0tVkxpWXR4RnBxWDBSYU1vVkxEN3E5VENrMXZ3em9CME10VmJ1WVk0aTBjaHgw?oc=5",
-      "published_at": "2026-12-29T20:01:03Z",
-      "title_original": "European Commission sets lower default CBAM values for Egyptian steel",
-      "first_seen": "2026-12-29T23:57:06Z",
-      "last_seen": "2026-12-29T23:57:06Z",
-      "source": {
-        "id": "rss",
-        "name": "GMK Center",
-        "kind": "news",
-        "official": false
-      },
-      "category": "碳与环保",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-29",
-      "source_excerpt": "European Commission sets lower default CBAM values for Egyptian steel GMK Center",
-      "needs_translation": true,
-      "title_zh": "European Commission sets lower default CBAM values for Egyptian steel",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "033750a6f0f3e160",
-      "related_reviews": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUC0zODA2ZXJMa1BzRTFkOHhjOEFZVUZySXlMc3o2ZjVicDFYMmRYdnhncjltRXgzWlYtOUdEcHUzOHp2ck1ZLVlBSjBkR0xBWHZwWmgtYlVMcHRvRVM0bmtWM0U1dDRsLWpQVHZKWlZCS0ZLZ2RuTjM4LWZOMW05eC1PdXNlOG9wT3A5VUZHMkNHX3doVnpfVldjdmZwVFJ1U1B4Q3lEaXFPaTZDaHptVQ?oc=5",
-          "published_at": "2026-12-29T20:21:39Z",
-          "title_zh": "欧盟为埃及钢材补列CBAM默认值，7208热卷为0.734吨二氧化碳当量/吨",
-          "evidence_url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2865/oj/eng"
-        }
-      ]
-    },
-    {
-      "id": "c9a70cb07ecb7c1045db",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV3BXek1tQWlvbkFvS3NXbkRZeGlsWTY4TWktZDBZMlRUdzMtdjFvbHlaVl83d0FwVm02dm16SV9IQWxLc1owUEhRUWtWZFBvc0NpRmN3dk55bGlqT0dFVlViSFd4SEpyWHEwLTMwSDJoR3ZUVTVuVG1JVmpWQzhTMVMtX2dsS0xD0gGOAUFVX3lxTFBNZnV4Z1Z6U3VTd0IxYTRVUW9SMzBiVXRYRG5MYWQzSm5iNGdSSTRVaGY4Ml9Zd3BTS2FDMFpaZU1rRDBTQTF1M2RBMXFHSzdHNU82cWNHVXNBUmNVYVJ0cGRwS2QzUWVXY1dBLTZGWmZYMk9oVlN3dGllZWZ0NE9KaWRWQUtJcTJNc1lsZ1E?oc=5",
-      "published_at": "2026-12-29T19:24:06Z",
-      "title_original": "China to keep 40% export duty on ferrous scrap in 2027",
-      "first_seen": "2026-12-29T23:57:06Z",
-      "last_seen": "2026-12-29T23:57:06Z",
-      "source": {
-        "id": "rss",
-        "name": "GMK Center",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-29",
-      "source_excerpt": "China to keep 40% export duty on ferrous scrap in 2027 GMK Center",
-      "needs_translation": true,
-      "title_zh": "China to keep 40% export duty on ferrous scrap in 2027",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "1dabe03f53a7556d",
-      "related_reviews": []
-    }
-  ],
+  "items": [],
   "blocked_items": [
     {
       "id": "34fa64d84fd2b60d9750",
@@ -985,5 +929,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-12-30T08:05:00Z",
-  "work_fingerprint": "6a1555d506c3bd63735d"
+  "work_fingerprint": "4f53cda18c2baa0c0354"
 }

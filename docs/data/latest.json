@@ -47,6 +47,10 @@
         {
           "name": "SteelRadar",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRlNfUlkyOFA1VjdxZGVJTnRoZ3VHQnpCLWtGVzc2Mm42ZDVYX2dGS0xqZWN2WUExWmpmNVZtaEU4N2tuYlpGZ0JsV2RScGVDeUI1UzFTN21nbV85dEQ3VjVnWVhIZ1E3NjFrSnVqd1h2VHRSNDNjek5tZGNuZS1DMVpyXzRYRzZBZ0xxMHR5NWJjTlQwc00tajFpQ0FCeXZ0R3JEUlluck1PX1Ytc0tlVG5tZUNUQQ?oc=5"
+        },
+        {
+          "name": "GMK Center",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYm10R2RidnpDNWsxTU8xcThudzdYT2tiREg0NFJIdnpJRktfNWNybEVjTWRFLVFvU3RjN1NnNXdjMElIdXBsQUdWSEVzSkFHakgxZ1JMZm1IMUtfTUJiSHhiS1N4bE9qMTVXWHZnVHVSemdPZnkzdEx1cFhwZ3Jwem1BVnNYQ1NmVGRodzVTOV9PS29MUUtqMkpjV2tPZ9IBowFBVV95cUxQSk1lNDhFMzlkcHNVWjhFM1RKRVBYR1p4RDJVMm9iOGRMYVFfNkJ3UWpfUllkVUxOellSN015NnRIV0lqNVVnSEdXdGc2Sk1zRlJCN2tHaDlzeDVobm5zWDh4T19wYThSSTdZMnQxN3FqQWtjUm0tVkxpWXR4RnBxWDBSYU1vVkxEN3E5VENrMXZ3em9CME10VmJ1WVk0aTBjaHgw?oc=5"
         }
       ],
       "source_translation": {
@@ -55,76 +59,6 @@
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
       }
-    },
-    {
-      "id": "c6144fd6b913ee965099",
-      "title_zh": "European Commission sets lower default CBAM values for Egyptian steel",
-      "title_en": "European Commission sets lower default CBAM values for Egyptian steel",
-      "title_original": "European Commission sets lower default CBAM values for Egyptian steel",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYm10R2RidnpDNWsxTU8xcThudzdYT2tiREg0NFJIdnpJRktfNWNybEVjTWRFLVFvU3RjN1NnNXdjMElIdXBsQUdWSEVzSkFHakgxZ1JMZm1IMUtfTUJiSHhiS1N4bE9qMTVXWHZnVHVSemdPZnkzdEx1cFhwZ3Jwem1BVnNYQ1NmVGRodzVTOV9PS29MUUtqMkpjV2tPZ9IBowFBVV95cUxQSk1lNDhFMzlkcHNVWjhFM1RKRVBYR1p4RDJVMm9iOGRMYVFfNkJ3UWpfUllkVUxOellSN015NnRIV0lqNVVnSEdXdGc2Sk1zRlJCN2tHaDlzeDVobm5zWDh4T19wYThSSTdZMnQxN3FqQWtjUm0tVkxpWXR4RnBxWDBSYU1vVkxEN3E5VENrMXZ3em9CME10VmJ1WVk0aTBjaHgw?oc=5",
-      "published_at": "2026-12-29T20:01:03Z",
-      "source_published_date": "2026-12-29",
-      "source": {
-        "id": "rss",
-        "name": "GMK Center",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "碳与环保",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-29T23:57:06Z",
-      "last_seen": "2026-12-29T23:57:06Z",
-      "source_excerpt": "European Commission sets lower default CBAM values for Egyptian steel GMK Center"
-    },
-    {
-      "id": "c9a70cb07ecb7c1045db",
-      "title_zh": "China to keep 40% export duty on ferrous scrap in 2027",
-      "title_en": "China to keep 40% export duty on ferrous scrap in 2027",
-      "title_original": "China to keep 40% export duty on ferrous scrap in 2027",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV3BXek1tQWlvbkFvS3NXbkRZeGlsWTY4TWktZDBZMlRUdzMtdjFvbHlaVl83d0FwVm02dm16SV9IQWxLc1owUEhRUWtWZFBvc0NpRmN3dk55bGlqT0dFVlViSFd4SEpyWHEwLTMwSDJoR3ZUVTVuVG1JVmpWQzhTMVMtX2dsS0xD0gGOAUFVX3lxTFBNZnV4Z1Z6U3VTd0IxYTRVUW9SMzBiVXRYRG5MYWQzSm5iNGdSSTRVaGY4Ml9Zd3BTS2FDMFpaZU1rRDBTQTF1M2RBMXFHSzdHNU82cWNHVXNBUmNVYVJ0cGRwS2QzUWVXY1dBLTZGWmZYMk9oVlN3dGllZWZ0NE9KaWRWQUtJcTJNc1lsZ1E?oc=5",
-      "published_at": "2026-12-29T19:24:06Z",
-      "source_published_date": "2026-12-29",
-      "source": {
-        "id": "rss",
-        "name": "GMK Center",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "市场与产能",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-29T23:57:06Z",
-      "last_seen": "2026-12-29T23:57:06Z",
-      "source_excerpt": "China to keep 40% export duty on ferrous scrap in 2027 GMK Center"
     },
     {
       "id": "34fa64d84fd2b60d9750",
@@ -435,7 +369,13 @@
       "coverage": "核对财政部公告 https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261228_4007457.htm 及附3序号24至37，仅研判关税，未核实煤矿停产数据。",
       "evidence_url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/P020261228401057660903.pdf",
       "review_method": "source_checked",
-      "reviewed_at": "2026-12-29T08:05:00.000Z"
+      "reviewed_at": "2026-12-29T08:05:00.000Z",
+      "related_sources": [
+        {
+          "name": "GMK Center",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV3BXek1tQWlvbkFvS3NXbkRZeGlsWTY4TWktZDBZMlRUdzMtdjFvbHlaVl83d0FwVm02dm16SV9IQWxLc1owUEhRUWtWZFBvc0NpRmN3dk55bGlqT0dFVlViSFd4SEpyWHEwLTMwSDJoR3ZUVTVuVG1JVmpWQzhTMVMtX2dsS0xD0gGOAUFVX3lxTFBNZnV4Z1Z6U3VTd0IxYTRVUW9SMzBiVXRYRG5MYWQzSm5iNGdSSTRVaGY4Ml9Zd3BTS2FDMFpaZU1rRDBTQTF1M2RBMXFHSzdHNU82cWNHVXNBUmNVYVJ0cGRwS2QzUWVXY1dBLTZGWmZYMk9oVlN3dGllZWZ0NE9KaWRWQUtJcTJNc1lsZ1E?oc=5"
+        }
+      ]
     },
     {
       "id": "bc2c6e9b0fa14887546f",
@@ -2292,6 +2232,90 @@
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
       }
+    },
+    {
+      "id": "b30794b41c59b408a0e1",
+      "title_zh": "英国CBAM减免清单列入台湾碳费和中国全国碳市场，抵扣额取决于实际负担",
+      "title_en": "UK CBAM lists Taiwan’s carbon fee and China’s national ETS for potential relief",
+      "title_original": "UK to launch CBAM in January 2027, Taiwan’s carbon fee eligible for deduction",
+      "summary_zh": "英国政府12月15日更新的清单列有台湾碳费及中国全国碳排放权交易体系。清单依据11月27日可得信息编制。免费配额覆盖的排放不享受减免，退款和返还也会降低可抵金额。进口纳税人负责判断资格、申领和留档。",
+      "summary_en": "The UK list updated on 15 December includes both schemes. Free allowances do not generate relief and rebates reduce it. The liable person must assess eligibility, claim and keep records.",
+      "impact_zh": "输英钢材比价时按生产设施分别核算实际碳价。申请生产环节减免前，请钢厂向进口商提供合资格核查方填妥的碳定价核查表。资料不齐时，报价先按未抵扣情景测算。",
+      "impact_en": "Compare effective carbon costs by installation. Obtain the completed carbon pricing verification form before claiming production-based relief. Model the gross cost until documentation is available.",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZnBScmFVVnBnYUpIWGk0WG1Cb3llSkZJT09aNjE2SHdCeVR2cmtTb21uLWFEYWt4eXpmTndyTWx2MjJnc1RxdmpJRldXQ0FGQlVQWFdKXzlEMGdXVkNsTkJyT0xnTlUwYlBka2k1TGozTXpNRXlGSkZEeUYyTFk4dEZnbTVIekpydU1ldjJOQVhHeVdOYlB6TDU0RUIweUdDX3I5NXRNRG54aUU?oc=5",
+      "published_at": "2026-12-22T02:01:39Z",
+      "source_published_date": "2026-12-22",
+      "source": {
+        "id": "rss",
+        "name": "Yieh Corp.",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "碳与环保",
+      "status": "英国官方清单及申领指引核验",
+      "importance": "中",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-12-25T14:19:40Z",
+      "last_seen": "2026-12-26T22:28:16Z",
+      "source_excerpt": "UK to launch CBAM in January 2027, Taiwan’s carbon fee eligible for deduction Yieh Corp.",
+      "coverage": "核对英国政府清单第90、110行及 https://www.gov.uk/guidance/get-a-carbon-pricing-verification-form 。保留Yieh报道日期，未认定任何单一钢厂的减免金额。",
+      "evidence_url": "https://www.gov.uk/government/publications/uk-cbam-current-qualifying-carbon-pricing-schemes/carbon-border-adjustment-mechanism-list-of-current-qualifying-carbon-pricing-schemes",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-25T15:12:24Z",
+      "source_translation": {
+        "title_zh": "英国将于2027年1月实施CBAM，台湾碳费符合申请抵扣的条件",
+        "translated_at": "2026-12-25T15:12:24Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
+      "id": "0c282a5a9366bc103e8e",
+      "title_zh": "欧盟上调摩尔多瓦螺纹钢和盘条配额，两类每季度合计增加约3982吨",
+      "title_en": "EU raises Moldovan rebar and wire rod quotas by about 3,982 tonnes per quarter",
+      "title_original": "欧盟委员会更新钢铁关税配额分配 日本越南摩尔多瓦获增额",
+      "summary_zh": "2027年1月1日起，摩尔多瓦13类螺纹钢（09.9887）每季度从9,929.78吨增至11,139.80吨，16类盘条（09.9906）从23,959.81吨增至26,732.01吨。按两版附件相减，合计增3,982.22吨，增量来自自贸部分。超配税率仍为50%。",
+      "summary_en": "From January 2027 Moldova’s quarterly rebar allocation rises to 11,139.80 t and wire rod to 26,732.01 t. The combined increase is 3,982.22 t. The out-of-quota duty remains 50%.",
+      "impact_zh": "对欧长材报价时核对摩尔多瓦同规格到岸价和实时余额。其国别增量不能用于中国原产货物，板卷订单无需因此改港。",
+      "impact_en": "Benchmark competing long products against live balances. Chinese origin cannot draw on Moldova’s allocation.",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tbVBmTFpvQ0U3UWZPWWRtQ3NxM2JZWExCelRzU0p2TFZNQkVHMk5jQkhQeXYzM1otM0FfQ0VVZDBLdnAwZmh3YTRtcW1nWXJjOVhEakh3X2JqdlBWWWg0dmdCWkg?oc=5",
+      "published_at": "2026-12-22T01:25:07Z",
+      "source_published_date": "2026-12-22",
+      "source": {
+        "id": "rss",
+        "name": "中国煤炭资源网",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "配额与关税",
+      "status": "附件转载对照测算",
+      "importance": "中",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "zh",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-12-22T14:39:33Z",
+      "last_seen": "2026-12-24T14:25:49Z",
+      "source_excerpt": "欧盟委员会更新钢铁关税配额分配 日本越南摩尔多瓦获增额 中国煤炭资源网",
+      "coverage": "欧委会 https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852 确认日期。公报直链出现验证页，按 https://regelex.com/legislation/32026R2819 与 https://regelex.com/legislation/32026R1457 附件一转载计算。日本和越南另有主条。",
+      "evidence_url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2819/oj/eng",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-22T15:17:47Z"
     }
   ]
 }
