@@ -1695,18 +1695,18 @@
       "evidence_url": "https://eurometal.net/steel-trading-eu-has-double-standards-in-correcting-cbam/",
       "review_method": "source_checked",
       "reviewed_at": "2026-12-24T20:37:56Z",
-      "source_translation": {
-        "title_zh": "钢材贸易商质疑欧盟在CBAM纠错上采用双重标准",
-        "translated_at": "2026-12-24T20:37:56Z",
-        "method": "editor_translation",
-        "coverage": "标题翻译，不代表全文核验"
-      },
       "related_sources": [
         {
           "name": "EUROMETAL",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZTk3MHZzTHc3blp2XzNjWXNqRmJpWi1TVE4wb0gzSnB1bGdqcGd3S2IzRHB2WXFwVEJjTUhtMUg5RnNFNWV2RHJZcjRKWXF6WGJwSElLYWFWUUtkeFgxQTlLazhMdWNkdkp5UUJwSUZlMHdvaEpOYlc2SmV2amZnRGV1aF9OZw?oc=5"
         }
-      ]
+      ],
+      "source_translation": {
+        "title_zh": "钢材贸易商质疑欧盟在CBAM纠错上采用双重标准",
+        "translated_at": "2026-12-24T20:37:56Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "0c987a7be269bbb8fa2a",
