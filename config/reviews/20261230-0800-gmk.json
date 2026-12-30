@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-30T08:00:38.000Z",
+  "translations": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYm10R2RidnpDNWsxTU8xcThudzdYT2tiREg0NFJIdnpJRktfNWNybEVjTWRFLVFvU3RjN1NnNXdjMElIdXBsQUdWSEVzSkFHakgxZ1JMZm1IMUtfTUJiSHhiS1N4bE9qMTVXWHZnVHVSemdPZnkzdEx1cFhwZ3Jwem1BVnNYQ1NmVGRodzVTOV9PS29MUUtqMkpjV2tPZ9IBowFBVV95cUxQSk1lNDhFMzlkcHNVWjhFM1RKRVBYR1p4RDJVMm9iOGRMYVFfNkJ3UWpfUllkVUxOellSN015NnRIV0lqNVVnSEdXdGc2Sk1zRlJCN2tHaDlzeDVobm5zWDh4T19wYThSSTdZMnQxN3FqQWtjUm0tVkxpWXR4RnBxWDBSYU1vVkxEN3E5VENrMXZ3em9CME10VmJ1WVk0aTBjaHgw?oc=5",
+      "published_date": "2026-12-29",
+      "title_original": "European Commission sets lower default CBAM values for Egyptian steel",
+      "title_zh": "欧盟委员会为埃及钢材设定较低的CBAM默认值",
+      "translated_at": "2026-12-30T08:00:38.000Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV3BXek1tQWlvbkFvS3NXbkRZeGlsWTY4TWktZDBZMlRUdzMtdjFvbHlaVl83d0FwVm02dm16SV9IQWxLc1owUEhRUWtWZFBvc0NpRmN3dk55bGlqT0dFVlViSFd4SEpyWHEwLTMwSDJoR3ZUVTVuVG1JVmpWQzhTMVMtX2dsS0xD0gGOAUFVX3lxTFBNZnV4Z1Z6U3VTd0IxYTRVUW9SMzBiVXRYRG5MYWQzSm5iNGdSSTRVaGY4Ml9Zd3BTS2FDMFpaZU1rRDBTQTF1M2RBMXFHSzdHNU82cWNHVXNBUmNVYVJ0cGRwS2QzUWVXY1dBLTZGWmZYMk9oVlN3dGllZWZ0NE9KaWRWQUtJcTJNc1lsZ1E?oc=5",
+      "published_date": "2026-12-29",
+      "title_original": "China to keep 40% export duty on ferrous scrap in 2027",
+      "title_zh": "中国2027年维持钢铁废碎料40%的出口关税",
+      "translated_at": "2026-12-30T08:00:38.000Z"
+    }
+  ],
+  "editorial": [],
+  "triage": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYm10R2RidnpDNWsxTU8xcThudzdYT2tiREg0NFJIdnpJRktfNWNybEVjTWRFLVFvU3RjN1NnNXdjMElIdXBsQUdWSEVzSkFHakgxZ1JMZm1IMUtfTUJiSHhiS1N4bE9qMTVXWHZnVHVSemdPZnkzdEx1cFhwZ3Jwem1BVnNYQ1NmVGRodzVTOV9PS29MUUtqMkpjV2tPZ9IBowFBVV95cUxQSk1lNDhFMzlkcHNVWjhFM1RKRVBYR1p4RDJVMm9iOGRMYVFfNkJ3UWpfUllkVUxOellSN015NnRIV0lqNVVnSEdXdGc2Sk1zRlJCN2tHaDlzeDVobm5zWDh4T19wYThSSTdZMnQxN3FqQWtjUm0tVkxpWXR4RnBxWDBSYU1vVkxEN3E5VENrMXZ3em9CME10VmJ1WVk0aTBjaHgw?oc=5",
+      "published_date": "2026-12-29",
+      "attempted_at": "2026-12-30T08:00:38.000Z",
+      "decision": "duplicate",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUC0zODA2ZXJMa1BzRTFkOHhjOEFZVUZySXlMc3o2ZjVicDFYMmRYdnhncjltRXgzWlYtOUdEcHUzOHp2ck1ZLVlBSjBkR0xBWHZwWmgtYlVMcHRvRVM0bmtWM0U1dDRsLWpQVHZKWlZCS0ZLZ2RuTjM4LWZOMW05eC1PdXNlOG9wT3A5VUZHMkNHX3doVnpfVldjdmZwVFJ1U1B4Q3lEaXFPaTZDaHptVQ?oc=5",
+      "evidence_url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2865/oj/eng",
+      "reason_zh": "同为欧盟实施条例2026/2865补列埃及钢材默认值，未见新修订。",
+      "coverage": "对照GMK俄文报道与队列已核法规主条，未新增计费结论。"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV3BXek1tQWlvbkFvS3NXbkRZeGlsWTY4TWktZDBZMlRUdzMtdjFvbHlaVl83d0FwVm02dm16SV9IQWxLc1owUEhRUWtWZFBvc0NpRmN3dk55bGlqT0dFVlViSFd4SEpyWHEwLTMwSDJoR3ZUVTVuVG1JVmpWQzhTMVMtX2dsS0xD0gGOAUFVX3lxTFBNZnV4Z1Z6U3VTd0IxYTRVUW9SMzBiVXRYRG5MYWQzSm5iNGdSSTRVaGY4Ml9Zd3BTS2FDMFpaZU1rRDBTQTF1M2RBMXFHSzdHNU82cWNHVXNBUmNVYVJ0cGRwS2QzUWVXY1dBLTZGWmZYMk9oVlN3dGllZWZ0NE9KaWRWQUtJcTJNc1lsZ1E?oc=5",
+      "published_date": "2026-12-29",
+      "attempted_at": "2026-12-30T08:00:38.000Z",
+      "decision": "duplicate",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wb2Juc016TlZ6eTVIM0FJLTNyV3U2TEtoZUxzak5XRXMyb1lRWHRwaUVUU0gxUTVsNHlsWWl4LUVYbU1oa01IYXd3SnRfZW54dm92X2l1SDZuaU5JQWdxUmNSeXp5OXRh?oc=5",
+      "evidence_url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/P020261228401057660903.pdf",
+      "reason_zh": "2027年出口税表主条已覆盖7204项下钢铁废碎料40%税率，无新增调整。",
+      "coverage": "对照GMK报道与财政部附3第2页及已核主条，仅确认2027年税率。"
+    }
+  ]
+}
