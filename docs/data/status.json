@@ -1,37 +1,33 @@
 {
-  "generated_at": "2026-12-30T14:44:16Z",
+  "generated_at": "2026-12-30T19:56:21Z",
   "run_ok": true,
   "model": "gpt-4.1-mini",
   "translation_available": false,
   "analysis_status": "unconfigured",
-  "active_items": 689,
+  "active_items": 696,
   "archived_items": 375,
   "verified_items": 658,
-  "pending_analysis": 31,
-  "pending_translation": 0,
+  "pending_analysis": 38,
+  "pending_translation": 2,
   "blocked_items": 31,
-  "actionable_count": 0,
+  "actionable_count": 7,
   "blocked_count": 31,
   "retry_due_count": 0,
   "next_retry_at": "2026-12-30T20:30:18Z",
-  "pending_machine_translation": 0,
-  "chinese_title_coverage": 100.0,
-  "oldest_actionable_hours": 0,
+  "pending_machine_translation": 2,
+  "chinese_title_coverage": 99.7,
+  "oldest_actionable_hours": 0.0,
   "offline_translation": {
-    "status": "unavailable",
+    "status": "queued",
     "translated": 0,
-    "warnings": [
-      "离线翻译加载失败：OSError"
-    ],
-    "attempted_at": "2026-12-30T14:45:52Z",
-    "retry_after": "2026-12-30T20:45:52.174059+00:00"
+    "warnings": []
   },
   "machine_translated_items": 6,
-  "collected_items": 112,
-  "processed_items": 11,
+  "collected_items": 121,
+  "processed_items": 7,
   "deferred_items": 0,
-  "new_items": 9,
-  "total_items": 1064,
+  "new_items": 7,
+  "total_items": 1071,
   "source_success": 6,
   "source_total": 6,
   "sources": [
@@ -41,10 +37,10 @@
       "ok": true,
       "count": 17,
       "error": "",
-      "duration_ms": 8756,
+      "duration_ms": 9528,
       "warnings": [],
-      "last_success_at": "2026-12-30T14:44:16Z",
-      "last_observed_at": "2026-12-30T14:44:16Z",
+      "last_success_at": "2026-12-30T19:56:21Z",
+      "last_observed_at": "2026-12-30T19:56:21Z",
       "consecutive_failures": 0
     },
     {
@@ -53,10 +49,10 @@
       "ok": true,
       "count": 16,
       "error": "",
-      "duration_ms": 16734,
+      "duration_ms": 10864,
       "warnings": [],
-      "last_success_at": "2026-12-30T14:44:16Z",
-      "last_observed_at": "2026-12-30T14:44:16Z",
+      "last_success_at": "2026-12-30T19:56:21Z",
+      "last_observed_at": "2026-12-30T19:56:21Z",
       "consecutive_failures": 0
     },
     {
@@ -65,10 +61,10 @@
       "ok": true,
       "count": 1,
       "error": "",
-      "duration_ms": 625,
+      "duration_ms": 464,
       "warnings": [],
-      "last_success_at": "2026-12-30T14:44:16Z",
-      "last_observed_at": "2026-12-30T14:44:16Z",
+      "last_success_at": "2026-12-30T19:56:21Z",
+      "last_observed_at": "2026-12-30T19:56:21Z",
       "consecutive_failures": 0
     },
     {
@@ -77,43 +73,36 @@
       "ok": true,
       "count": 26,
       "error": "",
-      "duration_ms": 961,
+      "duration_ms": 889,
       "warnings": [],
-      "last_success_at": "2026-12-30T14:44:16Z",
-      "last_observed_at": "2026-12-30T14:44:16Z",
+      "last_success_at": "2026-12-30T19:56:21Z",
+      "last_observed_at": "2026-12-30T19:56:21Z",
       "consecutive_failures": 0
     },
     {
       "id": "govuk",
       "name": "GOV.UK / 英国政府",
       "ok": true,
-      "count": 22,
+      "count": 20,
       "error": "",
-      "duration_ms": 4938,
+      "duration_ms": 5408,
       "warnings": [],
-      "last_success_at": "2026-12-30T14:44:16Z",
-      "last_observed_at": "2026-12-30T14:44:16Z",
+      "last_success_at": "2026-12-30T19:56:21Z",
+      "last_observed_at": "2026-12-30T19:56:21Z",
       "consecutive_failures": 0
     },
     {
       "id": "rss",
       "name": "RSS / Google News 新闻发现",
       "ok": true,
-      "count": 31,
+      "count": 42,
       "error": "",
-      "duration_ms": 2262,
-      "warnings": [
-        "https://news.google.com/rss/search?q=%28钢铁%20OR%20首钢%20OR%20宝武%29%20%28出口%20OR%20关税%20OR%20反倾销%20OR%20CBAM%29%20when%3A7d&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%E9%92%A2%E9%93%81%20OR%20%E9%A6%96"
-      ],
-      "last_success_at": "2026-12-30T14:44:16Z",
-      "last_observed_at": "2026-12-30T14:44:16Z",
+      "duration_ms": 2282,
+      "warnings": [],
+      "last_success_at": "2026-12-30T19:56:21Z",
+      "last_observed_at": "2026-12-30T19:56:21Z",
       "consecutive_failures": 0
     }
   ],
-  "warnings": [
-    "https://news.google.com/rss/search?q=%28钢铁%20OR%20首钢%20OR%20宝武%29%20%28出口%20OR%20关税%20OR%20反倾销%20OR%20CBAM%29%20when%3A7d&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%E9%92%A2%E9%93%81%20OR%20%E9%A6%96",
-    "官方版本检查 DG TAXUD · CBAM News: HTTPError: 429 Client Error: Too Many Requests for url: https://taxation-customs.ec.europa.eu/document/download"
-  ],
-  "translation_updated_at": "2026-12-30T14:45:52Z",
-  "editorial_updated_at": "2026-12-30T15:19:14Z"
+  "warnings": []
 }
