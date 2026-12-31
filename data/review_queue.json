@@ -1,10 +1,35 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T19:56:21Z",
-  "pending_count": 31,
-  "actionable_count": 0,
+  "generated_at": "2026-12-31T00:08:16Z",
+  "pending_count": 32,
+  "actionable_count": 1,
   "blocked_count": 31,
-  "items": [],
+  "items": [
+    {
+      "id": "4898df67adaaf1a897d4",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNnU3ZC1WdXV2RnVuUVNLZmxBSnY1TV81bFpGakxJcGhHeTlxZWRjT2F5N19KUElHellfVVF2dVFwMFNmRnVvd3FyLVUtWmE3N1l0dHF0dVduZTVHNWZQSzRjVFBGdGdjX0ZBWGpfUmVHS3p0dXBjMlYtdkU1NXgzXw?oc=5",
+      "published_at": "2026-12-30T16:26:42Z",
+      "title_original": "UK CBAM from 1 January 2027: HMRC guidance explained",
+      "first_seen": "2026-10-22T10:40:55Z",
+      "last_seen": "2026-12-31T00:08:16Z",
+      "source": {
+        "id": "rss",
+        "name": "Trans.INFO",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-30",
+      "source_excerpt": "UK CBAM from 1 January 2027: HMRC guidance explained Trans.INFO",
+      "needs_translation": true,
+      "title_zh": "UK CBAM from 1 January 2027: HMRC guidance explained",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "88517ac9d87142a6",
+      "related_reviews": []
+    }
+  ],
   "blocked_items": [
     {
       "id": "17974f75c47e363a18d3",
@@ -12,7 +37,7 @@
       "published_at": "2026-12-30T07:50:00Z",
       "title_original": "商务部：2027年下半年部分反倾销和反补贴措施即将到期",
       "first_seen": "2026-12-30T19:56:21Z",
-      "last_seen": "2026-12-30T19:56:21Z",
+      "last_seen": "2026-12-31T00:08:16Z",
       "source": {
         "id": "rss",
         "name": "钢铁网",
@@ -42,7 +67,7 @@
       "published_at": "2026-12-30T06:36:52Z",
       "title_original": "Egypt exempts steel billet imports from 120 developing nations under safeguard rules",
       "first_seen": "2026-12-30T14:44:16Z",
-      "last_seen": "2026-12-30T19:56:21Z",
+      "last_seen": "2026-12-31T00:08:16Z",
       "source": {
         "id": "rss",
         "name": "Yieh Corp.",
@@ -72,7 +97,7 @@
       "published_at": "2026-12-29T08:54:55Z",
       "title_original": "UK CBAM 2027: Over £100 M Cost for Steel Imports",
       "first_seen": "2026-12-29T15:28:38Z",
-      "last_seen": "2026-12-30T19:56:21Z",
+      "last_seen": "2026-12-31T00:08:16Z",
       "source": {
         "id": "rss",
         "name": "Commodity Inside",
@@ -132,7 +157,7 @@
       "published_at": "2026-12-27T06:27:38Z",
       "title_original": "Trump faces Jan. 1 deadline to slap 50% tariffs on Canadian autos, parts and steel",
       "first_seen": "2026-12-28T23:02:34Z",
-      "last_seen": "2026-12-30T19:56:21Z",
+      "last_seen": "2026-12-31T00:08:16Z",
       "source": {
         "id": "rss",
         "name": "CEO Economy",
@@ -222,7 +247,7 @@
       "published_at": "2026-12-27T06:27:38Z",
       "title_original": "特朗普面临1月1日大限：对加拿大汽车、零部件及钢铁加征50%关税",
       "first_seen": "2026-12-27T18:15:37Z",
-      "last_seen": "2026-12-30T19:56:21Z",
+      "last_seen": "2026-12-31T00:08:16Z",
       "source": {
         "id": "rss",
         "name": "CEO Economy",
@@ -956,8 +981,69 @@
       "retry_policy": "manual"
     }
   ],
-  "retry_items": [],
-  "retry_due_count": 0,
-  "next_retry_at": "2026-12-30T20:35:14Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "retry_items": [
+    {
+      "id": "e1766b340d160f80ebbf",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTG1HSlE5SURhTXI1MnNNaXRZb3NWaDNqQkZUZDlqemE3cVA1dFpaU3BfUkk3ZkRiRzdqQk5FVl9vaEZXSi1BSVVEMFY3cXpaa0hKSm5MVUk3eDNsZkNXLW5OZGhuZWI0Tm5nbC1yRFdxTjBhaVFTVmxPV0UyTUlHSncyVGFqQzg2Y2Zrc0d6SnNFMXoyNi1Vb1ZjamswNmxkdERZamRHZzc4Ym1rVXZmNEVfU3RCVU42?oc=5",
+      "published_at": "2026-12-29T06:24:01Z",
+      "title_original": "EU extends safeguard investigation on grain-oriented electrical steel by 2 months",
+      "first_seen": "2026-12-29T15:28:38Z",
+      "last_seen": "2026-12-30T14:44:16Z",
+      "source": {
+        "id": "rss",
+        "name": "Yieh Corp.",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "review_disposition": "blocked",
+      "review_note_zh": "EUROMETAL称取向电工钢调查最迟延至2027年2月26日，尚缺延期决定原文。勿据此推迟临时措施清关。",
+      "review_evidence_url": "https://eurometal.net/eu-postpones-final-goes-safeguard-decision-until-february/",
+      "review_coverage": "已核立案公告C/2026/1848允许最多延长两个月，另查欧委会及WTO，未确认最终期限。",
+      "published_date": "2026-12-29",
+      "source_excerpt": "EU extends safeguard investigation on grain-oriented electrical steel by 2 months Yieh Corp.",
+      "needs_translation": false,
+      "title_zh": "欧盟取向电工钢保障措施调查延期两个月",
+      "review_attempted_at": "2026-12-29T20:35:14Z",
+      "evidence_fingerprint": "901dc845013e2bcd",
+      "related_reviews": [],
+      "retry_after": "2026-12-30T20:35:14Z",
+      "retry_policy": "scheduled"
+    },
+    {
+      "id": "dcac4d895a67d8a62738",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTFVYakJheW1ySEdnOFVJRW9WSFRfT2JhSEkxLVoxYnI3b19sNGoyVlJEbmN0Mm1CYUtodjVDRnVmajlTVEgxZTVyT0JRVGJfbjNkZHlxMDRZcF9CQXczWGVnY2FPQVBJa2lfMXhtd1BLQjVqYi0zZGNiNUt4YnZpQ0ZFWU9HN3dfcmw3ZGxaSmZTNVQ5WnNXdVQ2U2hJUkRlSmhhVDFn?oc=5",
+      "published_at": "2026-12-27T06:27:38Z",
+      "title_original": "特朗普面临1月1日大限：对加拿大汽车、零部件及钢铁加征50%关税",
+      "first_seen": "2026-12-27T18:15:37Z",
+      "last_seen": "2026-12-31T00:08:16Z",
+      "source": {
+        "id": "rss",
+        "name": "CEO Economy",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "review_disposition": "blocked",
+      "review_note_zh": "仍未找到元旦对加拿大钢材另加50%的正式文件。",
+      "review_evidence_url": "https://www.help.cbp.gov/s/article/Article-1134?language=en_US",
+      "review_coverage": "复查聚合链接、白宫及CBP，既有税率说明不支持额外加税。",
+      "published_date": "2026-12-27",
+      "source_excerpt": "特朗普面临1月1日大限：对加拿大汽车、零部件及钢铁加征50%关税 CEO Economy",
+      "needs_translation": false,
+      "title_zh": "特朗普面临1月1日大限：对加拿大汽车、零部件及钢铁加征50%关税",
+      "review_attempted_at": "2026-12-29T20:35:14Z",
+      "evidence_fingerprint": "5290ff07e8bd70bb",
+      "related_reviews": [],
+      "retry_after": "2026-12-30T20:35:14Z",
+      "retry_policy": "scheduled"
+    }
+  ],
+  "retry_due_count": 2,
+  "next_retry_at": "2026-12-31T15:18:07Z",
+  "work_fingerprint": "08e901f0ac37618bd95c"
 }
