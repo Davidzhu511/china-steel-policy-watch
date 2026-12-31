@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-31T08:04:37.000Z",
+  "translations": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNnU3ZC1WdXV2RnVuUVNLZmxBSnY1TV81bFpGakxJcGhHeTlxZWRjT2F5N19KUElHellfVVF2dVFwMFNmRnVvd3FyLVUtWmE3N1l0dHF0dVduZTVHNWZQSzRjVFBGdGdjX0ZBWGpfUmVHS3p0dXBjMlYtdkU1NXgzXw?oc=5",
+      "published_date": "2026-12-30",
+      "title_original": "UK CBAM from 1 January 2027: HMRC guidance explained",
+      "title_zh": "英国碳边境调节机制将于2027年1月1日实施，解读英国税务海关总署指南",
+      "translated_at": "2026-12-31T08:04:37.000Z"
+    }
+  ],
+  "editorial": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNnU3ZC1WdXV2RnVuUVNLZmxBSnY1TV81bFpGakxJcGhHeTlxZWRjT2F5N19KUElHellfVVF2dVFwMFNmRnVvd3FyLVUtWmE3N1l0dHF0dVduZTVHNWZQSzRjVFBGdGdjX0ZBWGpfUmVHS3p0dXBjMlYtdkU1NXgzXw?oc=5",
+      "published_date": "2026-12-30",
+      "reviewed_at": "2026-12-31T08:04:37.000Z",
+      "status": "source_checked",
+      "importance": "高",
+      "category": "CBAM/ETS",
+      "title_zh": "英国CBAM元旦起计入进口额，首年登记截至2028年1月31日",
+      "title_en": "UK CBAM starts on 1 January 2027 with first-year registration due by 31 January 2028",
+      "summary_zh": "英国进口责任人每日预计未来30天内达到计税时点的适用货物总值，每月首日回看过去12个月，首年仅追溯至2027年1月1日。任一测试达到5万英镑即触发登记义务。登记系统2028年1月1日开放，首年须在当月底前登记。",
+      "summary_en": "The £50,000 threshold applies across covered goods. Test the next 30 days daily and the preceding 12 months monthly, counting only from January 2027. Registration opens in January 2028.",
+      "impact_zh": "英国板坯和热卷订单先与进口商核对7207、7208等税号及豁免，逐票保存净重、货值和生产厂信息，含税报价明确碳成本承担。按进口年匹配实测值时，2027年经核查数据尚不可用才可采用2026年经核查数据。",
+      "impact_en": "Check UK slab and coil classifications and reliefs, retain shipment records and allocate carbon costs. Under the import-year option use verified 2026 intensity only if verified 2027 data are unavailable.",
+      "evidence_url": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary",
+      "coverage": "核对英国政府政策摘要登记测试及排放数据选项一、HMRC登记指南与技术指南产品表。未估算单吨税额。"
+    }
+  ],
+  "triage": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTG1HSlE5SURhTXI1MnNNaXRZb3NWaDNqQkZUZDlqemE3cVA1dFpaU3BfUkk3ZkRiRzdqQk5FVl9vaEZXSi1BSVVEMFY3cXpaa0hKSm5MVUk3eDNsZkNXLW5OZGhuZWI0Tm5nbC1yRFdxTjBhaVFTVmxPV0UyTUlHSncyVGFqQzg2Y2Zrc0d6SnNFMXoyNi1Vb1ZjamswNmxkdERZamRHZzc4Ym1rVXZmNEVfU3RCVU42?oc=5",
+      "published_date": "2026-12-29",
+      "attempted_at": "2026-12-31T08:04:37.000Z",
+      "decision": "blocked",
+      "retry_policy": "scheduled",
+      "retry_after": "2027-01-07T08:04:37.000Z",
+      "coverage": "检索EUR-Lex及欧委会贸易网站，仅定位立案公告。",
+      "reason_zh": "未找到延长两个月的正式决定，不能据此推迟清关。",
+      "evidence_url": "https://eur-lex.europa.eu/eli/C/2026/1848/oj/eng"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTFVYakJheW1ySEdnOFVJRW9WSFRfT2JhSEkxLVoxYnI3b19sNGoyVlJEbmN0Mm1CYUtodjVDRnVmajlTVEgxZTVyT0JRVGJfbjNkZHlxMDRZcF9CQXczWGVnY2FPQVBJa2lfMXhtd1BLQjVqYi0zZGNiNUt4YnZpQ0ZFWU9HN3dfcmw3ZGxaSmZTNVQ5WnNXdVQ2U2hJUkRlSmhhVDFn?oc=5",
+      "published_date": "2026-12-27",
+      "attempted_at": "2026-12-31T08:04:37.000Z",
+      "decision": "blocked",
+      "retry_policy": "scheduled",
+      "retry_after": "2027-01-01T08:04:37.000Z",
+      "coverage": "检索白宫公告及CBP通告，区分既有232措施。",
+      "reason_zh": "未查到元旦另加50%的执行文件，暂不调整加拿大钢材报价。",
+      "evidence_url": "https://www.help.cbp.gov/s/article/Article-1134?language=en_US"
+    }
+  ]
+}
