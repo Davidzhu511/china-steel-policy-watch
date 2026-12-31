@@ -1,37 +1,33 @@
 {
-  "generated_at": "2026-12-31T00:08:16Z",
+  "generated_at": "2026-12-31T14:56:12Z",
   "run_ok": true,
   "model": "gpt-4.1-mini",
   "translation_available": false,
   "analysis_status": "unconfigured",
-  "active_items": 697,
+  "active_items": 706,
   "archived_items": 375,
   "verified_items": 666,
-  "pending_analysis": 31,
-  "pending_translation": 0,
+  "pending_analysis": 40,
+  "pending_translation": 5,
   "blocked_items": 31,
-  "actionable_count": 0,
+  "actionable_count": 9,
   "blocked_count": 31,
   "retry_due_count": 0,
   "next_retry_at": "2026-12-31T15:18:07Z",
-  "pending_machine_translation": 0,
-  "chinese_title_coverage": 100.0,
-  "oldest_actionable_hours": 0,
+  "pending_machine_translation": 5,
+  "chinese_title_coverage": 99.3,
+  "oldest_actionable_hours": 0.0,
   "offline_translation": {
-    "status": "unavailable",
+    "status": "queued",
     "translated": 0,
-    "warnings": [
-      "离线翻译加载失败：OSError"
-    ],
-    "attempted_at": "2026-12-31T00:09:48Z",
-    "retry_after": "2026-12-31T06:09:48.060796+00:00"
+    "warnings": []
   },
   "machine_translated_items": 6,
   "collected_items": 121,
-  "processed_items": 1,
+  "processed_items": 9,
   "deferred_items": 0,
-  "new_items": 0,
-  "total_items": 1072,
+  "new_items": 9,
+  "total_items": 1081,
   "source_success": 6,
   "source_total": 6,
   "sources": [
@@ -41,10 +37,10 @@
       "ok": true,
       "count": 17,
       "error": "",
-      "duration_ms": 8927,
+      "duration_ms": 11649,
       "warnings": [],
-      "last_success_at": "2026-12-31T00:08:16Z",
-      "last_observed_at": "2026-12-31T00:08:16Z",
+      "last_success_at": "2026-12-31T14:56:12Z",
+      "last_observed_at": "2026-12-31T14:56:12Z",
       "consecutive_failures": 0
     },
     {
@@ -53,10 +49,10 @@
       "ok": true,
       "count": 16,
       "error": "",
-      "duration_ms": 14311,
+      "duration_ms": 13224,
       "warnings": [],
-      "last_success_at": "2026-12-31T00:08:16Z",
-      "last_observed_at": "2026-12-31T00:08:16Z",
+      "last_success_at": "2026-12-31T14:56:12Z",
+      "last_observed_at": "2026-12-31T14:56:12Z",
       "consecutive_failures": 0
     },
     {
@@ -65,10 +61,10 @@
       "ok": true,
       "count": 1,
       "error": "",
-      "duration_ms": 1023,
+      "duration_ms": 932,
       "warnings": [],
-      "last_success_at": "2026-12-31T00:08:16Z",
-      "last_observed_at": "2026-12-31T00:08:16Z",
+      "last_success_at": "2026-12-31T14:56:12Z",
+      "last_observed_at": "2026-12-31T14:56:12Z",
       "consecutive_failures": 0
     },
     {
@@ -77,10 +73,10 @@
       "ok": true,
       "count": 26,
       "error": "",
-      "duration_ms": 654,
+      "duration_ms": 790,
       "warnings": [],
-      "last_success_at": "2026-12-31T00:08:16Z",
-      "last_observed_at": "2026-12-31T00:08:16Z",
+      "last_success_at": "2026-12-31T14:56:12Z",
+      "last_observed_at": "2026-12-31T14:56:12Z",
       "consecutive_failures": 0
     },
     {
@@ -89,10 +85,10 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "duration_ms": 5943,
+      "duration_ms": 3987,
       "warnings": [],
-      "last_success_at": "2026-12-31T00:08:16Z",
-      "last_observed_at": "2026-12-31T00:08:16Z",
+      "last_success_at": "2026-12-31T14:56:12Z",
+      "last_observed_at": "2026-12-31T14:56:12Z",
       "consecutive_failures": 0
     },
     {
@@ -101,14 +97,14 @@
       "ok": true,
       "count": 42,
       "error": "",
-      "duration_ms": 1887,
+      "duration_ms": 2787,
       "warnings": [],
-      "last_success_at": "2026-12-31T00:08:16Z",
-      "last_observed_at": "2026-12-31T00:08:16Z",
+      "last_success_at": "2026-12-31T14:56:12Z",
+      "last_observed_at": "2026-12-31T14:56:12Z",
       "consecutive_failures": 0
     }
   ],
-  "warnings": [],
-  "translation_updated_at": "2026-12-31T00:09:48Z",
-  "editorial_updated_at": "2026-12-31T08:05:38Z"
+  "warnings": [
+    "官方版本检查 EUR-Lex / 欧盟官方公报: HTTPError: 404 Client Error: Not Found for url: https://eur-lex.europa.eu/legal-content/AUTO?uri=CELEX%3A32026R"
+  ]
 }
