@@ -3,13 +3,13 @@
   "items": [
     {
       "id": "b5428dcf79714a45e10a",
-      "title_zh": "关键矿产日报：电解铝短期减产风险有限，美国对精炼铜加征关税",
-      "title_en": "关键矿产日报：电解铝短期减产风险有限，美国对精炼铜加征关税",
+      "title_zh": "山东港口进口铁矿石价格持稳，PB粉报616至620元/湿吨",
+      "title_en": "Shandong port iron ore prices steady with PB fines at CNY 616–620/wmt",
       "title_original": "关键矿产日报：电解铝短期减产风险有限，美国对精炼铜加征关税",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "Mysteel记录，12月31日16时25分山东港口进口矿价格较上一工作日持平。60.8%品位PB粉主流报价616至620元/湿吨，61.6%品位PB块为753至757元/湿吨。",
+      "summary_en": "Mysteel reported flat prices on 31 December. At 16:25, 60.8% PB fines were quoted at CNY 616–620/wmt and 61.6% PB lump at CNY 753–757/wmt.",
+      "impact_zh": "山东钢厂热卷出口核价可用该报价复核原料预算。先按实际配矿、水分和到厂运费折算，单日港口价格持稳不足以支持调整出口报价。",
+      "impact_en": "Check Shandong HRC cost assumptions against the actual ore blend, moisture and inland freight. Flat port prices alone do not warrant repricing exports.",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpaXRBTHR2TlpRTUEtUXpETXBrUzl5SlZHam9GOFlXWjlRM0RPYnVHWVg3emhfYmkzLXBPeG9rMERvWUcxU0Y1S19Dbnd2MHZ4Y1NjTEJ3TU9RQWNYWDk0SmJIbEFkSjZN?oc=5",
       "published_at": "2026-12-31T09:12:00Z",
       "source_published_date": "2026-12-31",
@@ -31,10 +31,14 @@
       "language": "zh",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2026-12-31T20:15:50Z",
       "last_seen": "2026-12-31T20:15:50Z",
-      "source_excerpt": "关键矿产日报：电解铝短期减产风险有限，美国对精炼铜加征关税 钢铁网"
+      "source_excerpt": "关键矿产日报：电解铝短期减产风险有限，美国对精炼铜加征关税 钢铁网",
+      "coverage": "核对Mysteel同题日报山东港口进口矿行情段，仅采编钢铁原料信息。",
+      "evidence_url": "https://xny.mysteel.com/a/26123117/E622BF1A410E5061.html",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-31T20:29:48Z"
     },
     {
       "id": "580b9891ce5d165de6aa",

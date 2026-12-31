@@ -1,35 +1,10 @@
 {
   "schema_version": 2,
   "generated_at": "2026-12-31T20:15:50Z",
-  "pending_count": 34,
-  "actionable_count": 1,
+  "pending_count": 33,
+  "actionable_count": 0,
   "blocked_count": 33,
-  "items": [
-    {
-      "id": "b5428dcf79714a45e10a",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpaXRBTHR2TlpRTUEtUXpETXBrUzl5SlZHam9GOFlXWjlRM0RPYnVHWVg3emhfYmkzLXBPeG9rMERvWUcxU0Y1S19Dbnd2MHZ4Y1NjTEJ3TU9RQWNYWDk0SmJIbEFkSjZN?oc=5",
-      "published_at": "2026-12-31T09:12:00Z",
-      "title_original": "关键矿产日报：电解铝短期减产风险有限，美国对精炼铜加征关税",
-      "first_seen": "2026-12-31T20:15:50Z",
-      "last_seen": "2026-12-31T20:15:50Z",
-      "source": {
-        "id": "rss",
-        "name": "钢铁网",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-31",
-      "source_excerpt": "关键矿产日报：电解铝短期减产风险有限，美国对精炼铜加征关税 钢铁网",
-      "needs_translation": false,
-      "title_zh": "关键矿产日报：电解铝短期减产风险有限，美国对精炼铜加征关税",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "07f876b41f1c1d04",
-      "related_reviews": []
-    }
-  ],
+  "items": [],
   "blocked_items": [
     {
       "id": "1fa6abde1afe4fd40625",
@@ -1057,5 +1032,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2026-12-31T20:37:56Z",
-  "work_fingerprint": "8df83985382d9fb4eee9"
+  "work_fingerprint": "4f53cda18c2baa0c0354"
 }

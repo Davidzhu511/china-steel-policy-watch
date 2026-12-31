@@ -6,17 +6,17 @@
   "analysis_status": "unconfigured",
   "active_items": 705,
   "archived_items": 377,
-  "verified_items": 671,
-  "pending_analysis": 34,
+  "verified_items": 672,
+  "pending_analysis": 33,
   "pending_translation": 0,
   "blocked_items": 33,
-  "actionable_count": 1,
+  "actionable_count": 0,
   "blocked_count": 33,
   "retry_due_count": 0,
   "next_retry_at": "2026-12-31T20:37:56Z",
   "pending_machine_translation": 0,
   "chinese_title_coverage": 100.0,
-  "oldest_actionable_hours": 0.0,
+  "oldest_actionable_hours": 0,
   "offline_translation": {
     "status": "queued",
     "translated": 0,
@@ -110,5 +110,6 @@
   "warnings": [
     "https://news.google.com/rss/search?q=%28CBAM%20OR%20%22EU%20ETS%22%29%20steel%20when%3A7d&hl=en-GB&gl=GB&ceid=GB%3Aen: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28CBAM%20OR%20%22EU%20ETS%22%29%20ste",
     "https://news.google.com/rss/search?q=steel%20%28antidumping%20OR%20%22anti-dumping%22%20OR%20countervailing%20OR%20safeguard%20OR%20tariff%20OR%20quota%20OR%20circumvention%29%20when%3A7d&hl=en-GB&gl=GB&ceid=GB%3Aen: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=steel%20%28antidumping%20OR%20%22anti-"
-  ]
+  ],
+  "editorial_updated_at": "2026-12-31T20:31:08Z"
 }
