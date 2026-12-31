@@ -1,119 +1,11 @@
 {
   "schema_version": 2,
   "generated_at": "2026-12-31T14:56:12Z",
-  "pending_count": 40,
-  "actionable_count": 9,
-  "blocked_count": 31,
-  "items": [
-    {
-      "id": "580b9891ce5d165de6aa",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOG9peWU5NmNtQUhRS1YtVGlBeTFyX251SVYzRmRtQXM3N1ktQ2R4NjcwLUdkZEhuczBUdm9nZUxXRHpqMXRFYkN2ank2ajJqNEJfSnphTE9kVXlnYVRwdFY5emRYaXVaeGt0czVpd0lXYXNrUmxHbVJYWXZKTXlHb0l1WU5uWm9UeWU3ZFJoREpOT1VTRVFnZ1FiRmhuZUU?oc=5",
-      "published_at": "2026-12-31T08:23:44Z",
-      "title_original": "Türkiye revises anti-dumping exemptions on flat steel imports",
-      "first_seen": "2026-12-31T14:56:12Z",
-      "last_seen": "2026-12-31T14:56:12Z",
-      "source": {
-        "id": "rss",
-        "name": "SteelRadar",
-        "kind": "news",
-        "official": false
-      },
-      "category": "贸易救济",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-31",
-      "source_excerpt": "Türkiye revises anti-dumping exemptions on flat steel imports SteelRadar",
-      "needs_translation": true,
-      "title_zh": "Türkiye revises anti-dumping exemptions on flat steel imports",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "ce52fad113ac22c3",
-      "related_reviews": []
-    },
-    {
-      "id": "3bfafb36e47fbcd436fc",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOanJUUFFBeG5LVk84Ynk1bm9lek5QN2hQWDRXN2xBNjRvMEZPbFNNWmFzQ2w3c21sNHM2bjFUQkVmYnFvQnhVWkZSNmNnNjJjVlpERnJXaGJldHp6Z0c2el80X0FkT21tYXdUSHd5M3RXcEpTbjZBUi13WXpxTFNoaWU1SEozTWx0cTYwZjBqX2pOdXkzNC1XXzhRLVJ4Q3ZJTk9FT3VOaFNkSVN2TTZpVnhEaE55bkZpa0VGaTd3LVlXcjN3N3c?oc=5",
-      "published_at": "2026-12-31T08:23:00Z",
-      "title_original": "[SMM Steel] China Rebar Export Daily Review - 20261231",
-      "first_seen": "2026-12-31T14:56:12Z",
-      "last_seen": "2026-12-31T14:56:12Z",
-      "source": {
-        "id": "rss",
-        "name": "Shanghai Metals Market",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-31",
-      "source_excerpt": "[SMM Steel] China Rebar Export Daily Review - 20261231 Shanghai Metals Market",
-      "needs_translation": true,
-      "title_zh": "[SMM Steel] China Rebar Export Daily Review - 20261231",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "8c73d7e46dbc8d42",
-      "related_reviews": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWTdKSUhpVjg3MGJDeGQwMFpQZnBSNkU2d1hrbnZqV05fWjBSbkhoa2tXcjFIQU93QUJRTzJDeUZtOFo4N18zSXJDR3NOSWdqSS1Fb3BydmQxM0U1cThiWEhsMmcxVmZZUFRCaF9VWDI2Qjd1TDFveXQtdjBJeU1scEJzdEJFamIwX1U2UVpqMWJMSFZidjUwUE90b09LSWZaYzB2bVNhS21HWW5GY21BeTNfTzZ1ako5cGJ3Y1VMOENmXzNHbEE?oc=5",
-          "published_at": "2026-12-24T08:15:00Z",
-          "title_zh": "SMM称天津港螺纹钢出口成交价为每吨464至470美元",
-          "evidence_url": "https://news.metal.com/newscontent/CC4HHGHXQR4HCASKPZZDYCVSJ3L6QOMEKRUGAAA-smm-steel-china-rebar-export-daily-review---20261224"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQU2xPWGNPNWVTbURIUFQ4QWVYaVo3Q0lnMzlHdHNLWnJlQzdyNUN4Y2NnTllWRlhVc1JGSFBkby13VE1RLTN0SXBFZkdyaDVkZGVMOVJuclFPVU5IS3BhZmQyQWlvTGdSdmhUWkp3WmNHMVIzSmYtbVVKXzJzN21xa0hRY3lwVGp5cDIyaHYxallBTERyUFB5VGpSb21LQmFBbVhjR3pvWjJGSmI1RXBUSWdsYnczU1oyTG93ZFNvSHF0ejRjc0Mxekw2OXRYZWt5Q3NBcmxmSFJBUQ?oc=5",
-          "published_at": "2026-12-21T08:13:00Z",
-          "title_zh": "SMM：鲅鱼圈港150毫米方坯出口报价442美元/吨FOB",
-          "evidence_url": "https://news.metal.com/newscontent/C7RKAEJ3T6W5H2STNR2Y7TBOIKQBG6JBUDSBNLI-smm-steel-china-steel-billet-export-daily-review-%E2%80%93-20261221"
-        }
-      ]
-    },
-    {
-      "id": "58868d2df54396818fc5",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONk1rbUtVcWkzOWIxcnBKSmtrRmg2UUU5a2RYTzhuYl9JZkFLTkRuakFXLVBMMGRlYnRlNGNhbWxLNVpkZU9JV2NfZGk2bkJ1aFBucWh2MW1PVk5mbTRubkNvYjZrQTl1MVRkUkpOeDNzTTFwNW5LUXlqUWo3MldNNtIBhgFBVV95cUxQbTlOODhsWm4xam55YXdqb2pBSF9HSFVCaXhLaHJPWVpKbC0zcXBHeldDYXdid2RCYTJnNktfNHZEOEY3QWNxMHN0a3pKZ2FfUDI0ek5kSnNhVHVWMnhZaEd1cmh4a1hDb2w1R2F3YlZ5OGJwRGxoN0tKTE13c21keUhlOEstdw?oc=5",
-      "published_at": "2026-12-31T08:20:13Z",
-      "title_original": "China and Turkiye exceed EU steel import quotas",
-      "first_seen": "2026-12-31T14:56:12Z",
-      "last_seen": "2026-12-31T14:56:12Z",
-      "source": {
-        "id": "rss",
-        "name": "GMK Center",
-        "kind": "news",
-        "official": false
-      },
-      "category": "配额与关税",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-31",
-      "source_excerpt": "China and Turkiye exceed EU steel import quotas GMK Center",
-      "needs_translation": true,
-      "title_zh": "China and Turkiye exceed EU steel import quotas",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "5d64093e5faac8c6",
-      "related_reviews": []
-    },
-    {
-      "id": "49e0e808e4a59259983f",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd3A4SGE0LTg4Rzl6V0dOcTVSencxdVc4VHRuZkk3WWtQNkRIcVhwNzBJVzdQY054MEVRNEExUlZEX0d0SThicEFZQktJT0psZUUta2RpX1A4YVJBTnphdjBJWUItbDFQSU9jN3hRQkUzUGY5Skxhb1NRZUJuWjdjRURHRzB4TjRmRWM2Qnlra2g5d3V1NWVHamRTMGRmc1VYdUdGd1NuT1gwRHlxd3Q0NDBOVXNjQ2s5dVNGVFRXV3ZoVzA?oc=5",
-      "published_at": "2026-12-31T07:28:20Z",
-      "title_original": "BBVA provides transition loan for HBIS's scrap-based steelmaking",
-      "first_seen": "2026-12-31T14:56:12Z",
-      "last_seen": "2026-12-31T14:56:12Z",
-      "source": {
-        "id": "rss",
-        "name": "SteelOrbis",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-31",
-      "source_excerpt": "BBVA provides transition loan for HBIS's scrap-based steelmaking SteelOrbis",
-      "needs_translation": true,
-      "title_zh": "BBVA provides transition loan for HBIS's scrap-based steelmaking",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "e30a9059273779ac",
-      "related_reviews": []
-    },
+  "pending_count": 33,
+  "actionable_count": 0,
+  "blocked_count": 33,
+  "items": [],
+  "blocked_items": [
     {
       "id": "1fa6abde1afe4fd40625",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xTWZTdy1zZ2FkaENxZTA0RzZpX2ZmRnp4cnlSbTZ4Mi1QVXZkTFEzNFR0dk1hbGEyR0I2TXlxMzVEVzgtT2RwNkUzWU9sTWJyQmJqel9zVEw2aExrT2x0bHhPWVo?oc=5",
@@ -130,11 +22,15 @@
       "category": "市场与产能",
       "importance": "中",
       "translation_state": "pending",
+      "review_disposition": "blocked",
+      "review_note_zh": "未找到对应日期周报正文。",
+      "review_evidence_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xTWZTdy1zZ2FkaENxZTA0RzZpX2ZmRnp4cnlSbTZ4Mi1QVXZkTFEzNFR0dk1hbGEyR0I2TXlxMzVEVzgtT2RwNkUzWU9sTWJyQmJqel9zVEw2aExrT2x0bHhPWVo?oc=5",
+      "review_coverage": "检索煤炭资源网原题及日期。",
       "published_date": "2026-12-31",
       "source_excerpt": "一周钢铁业要闻回顾（2026.12.31） 中国煤炭资源网",
       "needs_translation": false,
       "title_zh": "一周钢铁业要闻回顾（2026.12.31）",
-      "review_attempted_at": "",
+      "review_attempted_at": "2026-12-31T15:20:27Z",
       "evidence_fingerprint": "5054800292eeb79c",
       "related_reviews": [
         {
@@ -149,31 +45,9 @@
           "title_zh": "印度塔塔钢铁取消向APL Apollo转让管材和彩涂业务，维持1550万吨合计产能目标",
           "evidence_url": "https://www.tatasteel.com/newsroom/press-releases/india/2026/tata-steel-revises-transaction-terms-for-apl-apollo-tubes-while-remaining-committed-to-building-an-indian-downstream-powerhouse/"
         }
-      ]
-    },
-    {
-      "id": "fb356a5cffdbee725579",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKVUcxTEdQSDF3cXFXQm9vQVZieU1seFBlcWJCNDlyTlM1Z1ZKUTJMSkd2T3plNkFSUGE4VkhkWUxYYXp2V3BFWGJXT284T0c5NXlILW1nWWVyZmF2ckJVMXZDM2pHemhL?oc=5",
-      "published_at": "2026-12-31T05:55:00Z",
-      "title_original": "Mysteel：年末收官美国精炼铜关税落地对铜市影响几何",
-      "first_seen": "2026-12-31T14:56:12Z",
-      "last_seen": "2026-12-31T14:56:12Z",
-      "source": {
-        "id": "rss",
-        "name": "钢铁网",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-31",
-      "source_excerpt": "Mysteel：年末收官美国精炼铜关税落地对铜市影响几何 钢铁网",
-      "needs_translation": false,
-      "title_zh": "Mysteel：年末收官美国精炼铜关税落地对铜市影响几何",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "ac17059b03c1eca4",
-      "related_reviews": []
+      ],
+      "retry_after": "2027-01-07T15:20:27Z",
+      "retry_policy": "scheduled"
     },
     {
       "id": "e9672f60e102575993d8",
@@ -191,71 +65,20 @@
       "category": "市场与产能",
       "importance": "中",
       "translation_state": "pending",
+      "review_disposition": "blocked",
+      "review_note_zh": "未查到1月1日起对加拿大钢铁和汽车统一加征50%关税的美国执行公告，不能据此调整税费。",
+      "review_evidence_url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxQbi04UTlsZFhnV3ZXZHF1NE1NN2NJS09iQXpkWWdvOG9RNG5hN3JNZFgycnVvbnl3Q1Q5a0Y5cF9YbDlFLWs2Z1hBOE1Jc3NhejNNVjFKcU9OMkZUcXcyMXhXeDRDUGpsZDRTYjRYYXIyVl9TU0NPNFdybExuMWt5bnpkU2cyUU4tNl9NSS0yS3ZzNm1lOXgzLWU2Z1lwY1JXZDJlUU1vT1VIMWI3aVp2bkt2Wmx2S05KVlJTR3dfQ0gwSVZGek5wa29vQVJCYWZORFY5QzUwSG9XT19yUWdGUUFVU0N0MlpzN1dzSmhhT1F1UkE0Rm9MVFJYZ3ZTejh2SjlpdXFqelM3NWVJa3BXRXNRV0cteVFjN2pRQ0pwa0dUR3pWTDNhRVhla0pTaUdlaWI4N2RXb3JlZlZaTERlcWpDS0FmWVRyRWIzLWg2Z3dfNXlKSi15OWxoaGdKN00zX1ZMcGdhb3c4bEtTUlZScGJEZW1ZWFBNMmJ1SGhhMERKVER5d0tEamVjMjBZOTM4X0twYWdxSmM4MDlFUWVn?oc=5",
+      "review_coverage": "比对白宫、美国海关及谈判报道，保留临期复查。",
       "published_date": "2026-12-31",
       "source_excerpt": "特朗普新年起将对加拿大钢铁及汽车加征50%关税倒数计时 加拿大都市网",
       "needs_translation": false,
       "title_zh": "特朗普新年起将对加拿大钢铁及汽车加征50%关税倒数计时",
-      "review_attempted_at": "",
+      "review_attempted_at": "2026-12-31T15:20:27Z",
       "evidence_fingerprint": "97d9b286ff3142a0",
-      "related_reviews": []
+      "related_reviews": [],
+      "retry_after": "2027-01-01T06:00:00Z",
+      "retry_policy": "scheduled"
     },
-    {
-      "id": "0d5f9d372daba9e27ee0",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MTWhKaGs0dHlqeW5wU1N5Y1I2bjdxZHdkN1Y5S3dhY0sxNkVMNW9rZktfa1dhNU9xLVpEX1Bnc3lTbW4ybW5peEsxcGp6WmNBRkFUTzNnZGxxNWxxbEJMa0xONkxtTkFoOEpGWVA0bkRHRFBGMDlIejNiTjRQdlk?oc=5",
-      "published_at": "2026-12-29T21:27:59Z",
-      "title_original": "中国廉价纸品涌入日本！ 业者忧重演钢铁寒冬",
-      "first_seen": "2026-12-31T14:56:12Z",
-      "last_seen": "2026-12-31T14:56:12Z",
-      "source": {
-        "id": "rss",
-        "name": "VOCO News",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-29",
-      "source_excerpt": "中国廉价纸品涌入日本！ 业者忧重演钢铁寒冬 VOCO News",
-      "needs_translation": false,
-      "title_zh": "中国廉价纸品涌入日本！ 业者忧重演钢铁寒冬",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "4774114cd5f85168",
-      "related_reviews": []
-    },
-    {
-      "id": "9320567f3c6af3408a13",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM1c2OXZlRXpJdTFLd1FmSHlzWkJ4QTNTZGpNXzhzdmx6ZjM1aFRaSExUN2k3QV9CelZyVFhsbzVNbVVnMkdhS2lHQVBRX2NJNkNIeWRSRjBJc0psX21fcUxyWU1fdkdmRjdYMXFXZTlGUE41VFZYcllBVUJRVnR5a2RTWEVaUTdPaGlvOXdFcEJWZWYxLVliTFRkXzZ0YUl6OHFKZzFnZm9LMF83NVE?oc=5",
-      "published_at": "2026-12-27T09:04:00Z",
-      "title_original": "China's steel industry advances high-end, smart, green shift",
-      "first_seen": "2026-12-31T14:56:12Z",
-      "last_seen": "2026-12-31T14:56:12Z",
-      "source": {
-        "id": "rss",
-        "name": "巴士的報",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-27",
-      "source_excerpt": "China's steel industry advances high-end, smart, green shift 巴士的報",
-      "needs_translation": true,
-      "title_zh": "China's steel industry advances high-end, smart, green shift",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "1739ee8b4449a505",
-      "related_reviews": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU3NQT0xLeG9XWm1NVlBMbXA4YnJJU1dZWXNHelRhaWtvSHM2OHQxWXhGenVZSE5Rb0d1aExHdHRzV0ZOX2RLaXgwMDZERGx6b3liWGJURUJaLUtRLWhOal9uamxvQ2xuTmFnTGN4SV9vSjZRNGdyZ0NVZzJndHRoSkpiN1dHQU11cUFuVWJlVnVOTFFBa1paYlFSZ1JDOTA?oc=5",
-          "published_at": "2026-12-22T14:17:00Z",
-          "title_zh": "鞍钢鲅鱼圈氢冶金万吨级中试线采用风电制氢",
-          "evidence_url": "https://dicp.cas.cn/xwdt/kyjz/202509/t20250901_7950656.html"
-        }
-      ]
-    }
-  ],
-  "blocked_items": [
     {
       "id": "17974f75c47e363a18d3",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yNks4OWtGUEtwVTVicVV5azlYbWFFUDVSYzVJbVdkcXpsYURianBzUGNkSW1NVTVhQWVNekllS3JnQkZYZDZ4OEFhR1duY3ZUQ0pYdm9EWkR1WkhBeUh4ZkNtd0RUVW9p?oc=5",
@@ -393,17 +216,17 @@
       "importance": "中",
       "translation_state": "pending",
       "review_disposition": "blocked",
-      "review_note_zh": "未查到美国针对加拿大汽车、零件和钢材自1月1日统一加税的执行文件，提前复查。",
+      "review_note_zh": "未查到1月1日起对加拿大钢铁和汽车统一加征50%关税的美国执行公告，不能据此调整税费。",
       "review_evidence_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeUZZdkpBakdKT0lNSUdXRndoSTdCcmJxTG9TLWRsWDNnUXBHcTNCLU5qMVhKY0NzaWxFa2ZiQ3NBQTF2MThZeEZURGJaX2lWLWdiR05fd2NRLVlJUU9OSWc3VmxvZmtIZFIxZ0pEenBVVkNkVkZFQmhoa3NLMUliTUxtRWJlTVBaX2UtZ3Zrb3FwWG5Ia3lsZ1JpY0FDd1lqLUE?oc=5",
-      "review_coverage": "检索白宫和美国海关及同期报道，仅见谈判期限说法，不确认新增税率。",
+      "review_coverage": "比对白宫、美国海关及谈判报道，保留临期复查。",
       "published_date": "2026-12-27",
       "source_excerpt": "Trump faces Jan. 1 deadline to slap 50% tariffs on Canadian autos, parts and steel CEO Economy",
       "needs_translation": false,
       "title_zh": "特朗普面临1月1日期限，拟对加拿大汽车、零部件和钢材征收50%关税",
-      "review_attempted_at": "2026-12-30T15:18:07Z",
+      "review_attempted_at": "2026-12-31T15:20:27Z",
       "evidence_fingerprint": "22b0c346ddb9b9d8",
       "related_reviews": [],
-      "retry_after": "2026-12-31T15:18:07Z",
+      "retry_after": "2027-01-01T06:00:00Z",
       "retry_policy": "scheduled"
     },
     {
@@ -1208,6 +1031,6 @@
   ],
   "retry_items": [],
   "retry_due_count": 0,
-  "next_retry_at": "2026-12-31T15:18:07Z",
-  "work_fingerprint": "e07e2e21fab39571d6cc"
+  "next_retry_at": "2026-12-31T20:37:56Z",
+  "work_fingerprint": "4f53cda18c2baa0c0354"
 }

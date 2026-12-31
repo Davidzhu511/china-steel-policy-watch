@@ -4,19 +4,19 @@
   "model": "gpt-4.1-mini",
   "translation_available": false,
   "analysis_status": "unconfigured",
-  "active_items": 706,
-  "archived_items": 375,
-  "verified_items": 666,
-  "pending_analysis": 40,
-  "pending_translation": 5,
-  "blocked_items": 31,
-  "actionable_count": 9,
-  "blocked_count": 31,
+  "active_items": 704,
+  "archived_items": 377,
+  "verified_items": 671,
+  "pending_analysis": 33,
+  "pending_translation": 0,
+  "blocked_items": 33,
+  "actionable_count": 0,
+  "blocked_count": 33,
   "retry_due_count": 0,
-  "next_retry_at": "2026-12-31T15:18:07Z",
-  "pending_machine_translation": 5,
-  "chinese_title_coverage": 99.3,
-  "oldest_actionable_hours": 0.0,
+  "next_retry_at": "2026-12-31T20:37:56Z",
+  "pending_machine_translation": 0,
+  "chinese_title_coverage": 100.0,
+  "oldest_actionable_hours": 0,
   "offline_translation": {
     "status": "unavailable",
     "translated": 0,
@@ -111,5 +111,6 @@
   "warnings": [
     "官方版本检查 EUR-Lex / 欧盟官方公报: HTTPError: 404 Client Error: Not Found for url: https://eur-lex.europa.eu/legal-content/AUTO?uri=CELEX%3A32026R"
   ],
-  "translation_updated_at": "2026-12-31T14:57:44Z"
+  "translation_updated_at": "2026-12-31T14:57:44Z",
+  "editorial_updated_at": "2026-12-31T15:21:56Z"
 }
