@@ -1,282 +1,10 @@
 {
   "schema_version": 2,
   "generated_at": "2027-01-01T20:33:25Z",
-  "pending_count": 42,
-  "actionable_count": 11,
+  "pending_count": 31,
+  "actionable_count": 0,
   "blocked_count": 31,
-  "items": [
-    {
-      "id": "86e51863e16c50ee13aa",
-      "url": "https://gov.uk/guidance/uk-emissions-trading-scheme-for-maritime-how-to-comply",
-      "published_at": "2027-01-01T00:00:00Z",
-      "title_original": "UK Emissions Trading Scheme for maritime: how to comply",
-      "first_seen": "2027-01-01T15:25:22Z",
-      "last_seen": "2027-01-01T20:33:25Z",
-      "source": {
-        "id": "govuk",
-        "name": "GOV.UK / 英国政府",
-        "kind": "official-notice",
-        "official": true
-      },
-      "category": "碳与环保",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2027-01-01",
-      "source_excerpt": "Guidance to help maritime operators understand and meet their compliance obligations under the UK Emissions Trading Scheme (UK ETS). We use some essential cookies to make this website work. We’d like to set additional cookies to understand how you use GOV.UK, remember your settings and improve government services. We also use cookies set by other sites to help us deliver content from their services. You have accepted additional cookies. You can change your cookie settings at any time. You have rejected additional cookies. You can change your cookie settings at any time. Data, Freedom of Infor…",
-      "needs_translation": true,
-      "title_zh": "UK Emissions Trading Scheme for maritime: how to comply",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "a7656d43984e52db",
-      "related_reviews": []
-    },
-    {
-      "id": "c7c297227f0fd36cabee",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNC1YcWpzeVBIcWlMTDhZalVLY1ZVRWNJd2VzUzlNOE1fQnM1OGpFTUpOWEE3TkdZVV85bUJXRm1jVUtRQnVPSlhDWHNzRXJGZ3JZQ09qVXdPTkdsVVh1Q3pUNXZfSU1FbUEzUFl0dWhqOVBKZUI0bUhsNjV3eGhVTmNkSDBUbzFhR1EtNXJtZDhqWk51eFl6MEhnRFN4b0YyQkRRbUE4MGJpaUVKM09UbE1VV0tfMFA0dzM2Y1RhenI?oc=5",
-      "published_at": "2027-01-01T16:38:15Z",
-      "title_original": "欧盟调整土耳其水泥和埃及钢铁产品的CBAM默认值",
-      "first_seen": "2027-01-01T20:33:25Z",
-      "last_seen": "2027-01-01T20:33:25Z",
-      "source": {
-        "id": "rss",
-        "name": "Informat.ro",
-        "kind": "news",
-        "official": false
-      },
-      "category": "碳与环保",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2027-01-01",
-      "source_excerpt": "欧盟调整土耳其水泥和埃及钢铁产品的CBAM默认值 Informat.ro",
-      "needs_translation": false,
-      "title_zh": "欧盟调整土耳其水泥和埃及钢铁产品的CBAM默认值",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "228919087f975730",
-      "related_reviews": []
-    },
-    {
-      "id": "367d2b3ff503b7d71b63",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYndia012dEd2MFRrX3BQVFg2OXVVelJ5eGpfcEU0cXFwdE1HWFhjbmlaX0FBUkVJSDVtQzRTVUUzUXJ6YlQ2T3puYUR3Q09TYkRNbTkzN3BmZVZPVU9qR0EybkNlNGxtc0dOTFRZbVN5LWpfOW5BdGJ5a0gySFJlLVFYSTBYbEluRWhGSXd3?oc=5",
-      "published_at": "2026-12-31T20:24:27Z",
-      "title_original": "Trump’s 50% tariffs on Canadian auto and steel goods set to take effect Jan. 1",
-      "first_seen": "2027-01-01T20:33:25Z",
-      "last_seen": "2027-01-01T20:33:25Z",
-      "source": {
-        "id": "rss",
-        "name": "dukagjini.com",
-        "kind": "news",
-        "official": false
-      },
-      "category": "配额与关税",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-31",
-      "source_excerpt": "Trump’s 50% tariffs on Canadian auto and steel goods set to take effect Jan. 1 dukagjini.com",
-      "needs_translation": true,
-      "title_zh": "Trump’s 50% tariffs on Canadian auto and steel goods set to take effect Jan. 1",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "1d2a0cc0c98b7b20",
-      "related_reviews": []
-    },
-    {
-      "id": "3a9b7451c9314920458c",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSk91WTVxSjUyN3lKeEY3WGJ2ejBtSGVlUWdHbmlXUHgtR21aUDY5dFc1aDltQTNUZEE2SVZMTkQ2MTJYdDNwSTdFWkx5MnpoeG9FQ21ObVZfSldZTDUzOHFac3VTWklJaXRvLW0zM2pGMjlDQzZzbjhMME14UTBqN19OQ2ZCSXhMTFFsdFVHb3JYVEFhVGlR0gGcAUFVX3lxTE5yZDhfMjF3cXdPU19Zazk3OFdaVHBESjZ4SGxXSGRHMkRmWkdBT2VfOUlUSnN0a0plX1VuYVFfaTEtOVlIWERJYkhOcEl4UUxhMUxGRGx4ODlxbEZYN1NpWV9sekppV2d2RzVaTThCdzczaEtucmQ2SF9rOWhObEFqTlRIZmVYanhCckVSclB0R195c1A4bmUzc2M1NA?oc=5",
-      "published_at": "2026-12-31T09:14:06Z",
-      "title_original": "Importers face major changes to CBAM certificate pricing in 2027",
-      "first_seen": "2027-01-01T20:33:25Z",
-      "last_seen": "2027-01-01T20:33:25Z",
-      "source": {
-        "id": "rss",
-        "name": "GMK Center",
-        "kind": "news",
-        "official": false
-      },
-      "category": "碳与环保",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-31",
-      "source_excerpt": "Importers face major changes to CBAM certificate pricing in 2027 GMK Center",
-      "needs_translation": true,
-      "title_zh": "Importers face major changes to CBAM certificate pricing in 2027",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "3a8c01aef735ae87",
-      "related_reviews": []
-    },
-    {
-      "id": "9914cee01930c6233463",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa0tZeWZ6UlB5REVKUGZCcXJuQTlOZDhYMUxZYTNKbEtBYU5HZVczOWlEWjIxZ0xFN1FfOXZlbmNyU2FRd1lwTXdkc2k4cTI1TEtmYzlPM190UXF3S2V2SFRnX0M4blBhNU9VTmpqTm5pTUJnbjYxcXJkYzdlbWplT0tUaXFnZVNiV3Nn?oc=5",
-      "published_at": "2027-01-01T09:21:51Z",
-      "title_original": "BBVA lends HBIS $298 million for green steel shift",
-      "first_seen": "2027-01-01T15:25:22Z",
-      "last_seen": "2027-01-01T20:33:25Z",
-      "source": {
-        "id": "rss",
-        "name": "Dealroom",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2027-01-01",
-      "source_excerpt": "BBVA lends HBIS $298 million for green steel shift Dealroom",
-      "needs_translation": true,
-      "title_zh": "BBVA lends HBIS $298 million for green steel shift",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "ebc3b6ba0c13a98d",
-      "related_reviews": []
-    },
-    {
-      "id": "c2a54bd18a7c4c2f1a71",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZm9MSk1qTERWdXFJUFZNUVRfb3VMUGNFZl84YkxkblJTTklEZ0E4RUVIZWpRV29RdVRlc2NrNHdQY08zNTFLTTlHc2dWUmkwUmhoSXM1bmtGVHVZM1JYZVVUdXVRU0x3Sm1jMU5rNVJadFh3M0tPdlZvLTBtWFF0eHFrNFY1cU15RElMVUloT2RjdTRkR0JLU0dQNTZnZzNxckkwSmpISWNjUEI0SV9XYUREU1Y0UDV1ZGlGMFlka2RVNVFueF9QQnZpWkp4bkk?oc=5",
-      "published_at": "2026-12-31T22:20:00Z",
-      "title_original": "China revises trade measures against Canada following exemptions for aluminium and steel products",
-      "first_seen": "2027-01-01T15:25:22Z",
-      "last_seen": "2027-01-01T20:33:25Z",
-      "source": {
-        "id": "rss",
-        "name": "AL Circle",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-31",
-      "source_excerpt": "China revises trade measures against Canada following exemptions for aluminium and steel products AL Circle",
-      "needs_translation": true,
-      "title_zh": "China revises trade measures against Canada following exemptions for aluminium and steel products",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "e6088d25967e2e55",
-      "related_reviews": []
-    },
-    {
-      "id": "9ff24cda1de7801a876a",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOblp1NjZxMWtEMGRNSGdIRHp0b2Q0aUk3SHdHWGdOYnllcjk0S3ZpYnJZR19IWXhndUlHSExsMHp4UzdUOTBjcE1YMzFEMkZhWGNTU0hSaFBkWXU4Z0szZHVwUjltcUJnZ1kxT2NvU3RMOEs4NURLSDRRTEtmcGRRMktFclVSQ3RSWDdncUxRYmJlRmhkOXBPY0RFbWx2a1lMZ0NuRW9zczZOSFdESXltQU95SlZDZGk0V3ctM1RJek5hRUpFaDZCem5ITmkySWswODZYdFpBNms1U1U?oc=5",
-      "published_at": "2026-12-31T20:37:09Z",
-      "title_original": "Maanshan Iron & Steel Co. plans to invest RMB 61.6 million in purchasing 100,000 mt of steelmaking capacity from ...",
-      "first_seen": "2027-01-01T15:25:22Z",
-      "last_seen": "2027-01-01T20:33:25Z",
-      "source": {
-        "id": "rss",
-        "name": "https://megaproject.com/",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-31",
-      "source_excerpt": "Maanshan Iron & Steel Co. plans to invest RMB 61.6 million in purchasing 100,000 mt of steelmaking capacity from ... https://megaproject.com/",
-      "needs_translation": true,
-      "title_zh": "Maanshan Iron & Steel Co. plans to invest RMB 61.6 million in purchasing 100,000 mt of steelmaking capacity from ...",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "87d4bcd4f6f7c6ee",
-      "related_reviews": []
-    },
-    {
-      "id": "6145e24f546f7bc68c84",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5CdEplRVNZWjJLZk5GZkZ5VThhSjc1SEYxN3FqZU1MUkxhaVNrdGJzcTMzNC1ELU00S1hQQkhIVGVVamdWZDB1aktaSDV4elBmRWVISUVvSkFzdElJa0tEcS1Zbw?oc=5",
-      "published_at": "2026-12-31T06:55:23Z",
-      "title_original": "Ukraine to allocate 2027 scrap export quota through electronic auctions",
-      "first_seen": "2027-01-01T15:25:22Z",
-      "last_seen": "2027-01-01T20:33:25Z",
-      "source": {
-        "id": "rss",
-        "name": "Азовпромсталь",
-        "kind": "news",
-        "official": false
-      },
-      "category": "配额与关税",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-31",
-      "source_excerpt": "Ukraine to allocate 2027 scrap export quota through electronic auctions Азовпромсталь",
-      "needs_translation": true,
-      "title_zh": "Ukraine to allocate 2027 scrap export quota through electronic auctions",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "0d6a4766f2a91725",
-      "related_reviews": []
-    },
-    {
-      "id": "93a5a6238e9d18d53790",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSTNjNHZEVzJNcHhfZkdmbFFwMlNJRkg2R01GbFVjOTA5bVJ2ajBRdTBLSUl1SlF2bE1YeHNIN0JhRjhnUnZURGY4SGJwdlplLTg4VUFzTWkwVWtQTnlfZWh2SlVCV01FZl8yT3VhdTdqc0NIR3MxbENfS1V2RVVKbFBvRklOekV3UVBZcDdaTW9sTl9fTlRSb3hfZHBhM3dWTWdCT0liNzM0WjQzaHNibmdoWUhzVEhnY2x0TA?oc=5",
-      "published_at": "2026-12-29T12:18:39Z",
-      "title_original": "China leaves steel scrap export tariffs unchanged for 2027",
-      "first_seen": "2027-01-01T15:25:22Z",
-      "last_seen": "2027-01-01T20:33:25Z",
-      "source": {
-        "id": "rss",
-        "name": "SteelOrbis",
-        "kind": "news",
-        "official": false
-      },
-      "category": "配额与关税",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-29",
-      "source_excerpt": "China leaves steel scrap export tariffs unchanged for 2027 SteelOrbis",
-      "needs_translation": true,
-      "title_zh": "China leaves steel scrap export tariffs unchanged for 2027",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "9edececbab023860",
-      "related_reviews": []
-    },
-    {
-      "id": "0b74005fb9c8ff9fef20",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVSWswa0Z5czBlUlNJOTMxTjdMSFZDaEczdlprNUhSOE15QWYtcEUxRk9LQ3EwOTdwY0xNWkZLQ2JQcW9icmx1ZXFCMHJVV2l2M1VGcGsyZGctXzFKMGFBN2c1eC1EZHpl?oc=5",
-      "published_at": "2026-12-28T09:41:00Z",
-      "title_original": "2027年关税调整方案：锂电产品类",
-      "first_seen": "2027-01-01T15:25:22Z",
-      "last_seen": "2027-01-01T15:25:22Z",
-      "source": {
-        "id": "rss",
-        "name": "钢铁网",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-28",
-      "source_excerpt": "2027年关税调整方案：锂电产品类 钢铁网",
-      "needs_translation": false,
-      "title_zh": "2027年关税调整方案：锂电产品类",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "d681c918053230b2",
-      "related_reviews": []
-    },
-    {
-      "id": "78283eeb6f95ca6b7727",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb2dKc25zeWVJYWd4ekp5MDlSS0REVHJwZUFOSWpoZWhJUHNJT2dUb0tSSEw0LVBZcDViSTlDVVBlZ1oxNV8xanRPamdndFJuT2lfaENoaVdtOU5FMi1sWkVYelhNZlh5SDcyXzRhUU9JaHhUZmI0SFJ5NkZyZnF4Wk9uTTU4QmdRaGh6VVBqLVhpSzdUZUVPbEhnLUtzaWRpQTJBeTFCSQ?oc=5",
-      "published_at": "2026-12-30T16:58:00Z",
-      "title_original": "Fears for Welsh steel plant after India handed expanded import quota",
-      "first_seen": "2026-11-27T16:59:48Z",
-      "last_seen": "2027-01-01T20:33:25Z",
-      "source": {
-        "id": "rss",
-        "name": "Herald.Wales",
-        "kind": "news",
-        "official": false
-      },
-      "category": "配额与关税",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-30",
-      "source_excerpt": "Fears for Welsh steel plant after India handed expanded import quota Herald.Wales",
-      "needs_translation": true,
-      "title_zh": "Fears for Welsh steel plant after India handed expanded import quota",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "3d46e8d4603cd5a8",
-      "related_reviews": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb2dKc25zeWVJYWd4ekp5MDlSS0REVHJwZUFOSWpoZWhJUHNJT2dUb0tSSEw0LVBZcDViSTlDVVBlZ1oxNV8xanRPamdndFJuT2lfaENoaVdtOU5FMi1sWkVYelhNZlh5SDcyXzRhUU9JaHhUZmI0SFJ5NkZyZnF4Wk9uTTU4QmdRaGh6VVBqLVhpSzdUZUVPbEhnLUtzaWRpQTJBeTFCSQ?oc=5",
-          "published_at": "2026-07-19T00:00:00Z",
-          "title_zh": "英国第4类金属涂镀钢配额旧文日期更正：印度年配额125,796吨",
-          "evidence_url": "https://www.gov.uk/government/publications/uks-steel-trade-measure-from-1-july-2026/uks-steel-trade-measure-from-1-july-2026"
-        }
-      ]
-    }
-  ],
+  "items": [],
   "blocked_items": [
     {
       "id": "1fa6abde1afe4fd40625",
@@ -638,14 +366,14 @@
       "importance": "中",
       "translation_state": "pending",
       "review_disposition": "blocked",
-      "review_note_zh": "仍缺12月18日周报正文，无法核对库存口径和宝钢分品种价格。",
+      "review_note_zh": "仍缺12月18日煤炭资源网周报全文，未核分品种价格。",
       "review_evidence_url": "https://www.sxcoal.com/",
-      "review_coverage": "复查RSS及煤炭资源网原题，检索命中其他期次，保留前次摘要。",
+      "review_coverage": "复查RSS及标题，仅检出其他期次。",
       "published_date": "2026-12-18",
       "source_excerpt": "一周钢铁业要闻回顾（2026.12.18） 中国煤炭资源网",
       "needs_translation": false,
       "title_zh": "一周钢铁业要闻回顾（2026.12.18）",
-      "review_attempted_at": "2026-12-25T20:35:32Z",
+      "review_attempted_at": "2027-01-01T20:37:16Z",
       "evidence_fingerprint": "f3e700356c1f8f80",
       "related_reviews": [
         {
@@ -661,7 +389,7 @@
           "evidence_url": "https://www.tatasteel.com/newsroom/press-releases/india/2026/tata-steel-revises-transaction-terms-for-apl-apollo-tubes-while-remaining-committed-to-building-an-indian-downstream-powerhouse/"
         }
       ],
-      "retry_after": "2027-01-01T20:35:32Z",
+      "retry_after": "2027-01-08T20:37:16Z",
       "retry_policy": "scheduled"
     },
     {
@@ -861,17 +589,17 @@
       "importance": "中",
       "translation_state": "pending",
       "review_disposition": "blocked",
-      "review_note_zh": "未能确定报道所指的美国关税方案及风电钢材范围，不能据此调整报价。",
+      "review_note_zh": "无法确定该钢铁及风电报道对应的具体关税公告和税号。",
       "review_evidence_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc3dKTU5vLTdMc3lNNG5EN29NT1U1bDNjbzFudlZfa0Ywb2xRLTcxcl9ZeGItQUZKUTFHMmxyN2ZoRFRKYUI5bjZpeTNnV3JSYnJNUVhDdFZfakltRHdVYkRFbVdRQnc1el8zQzBuMHRER1VESEFsVV9QVTFfWnladDNta3J1c01nQmJqcG5wOGh5Y0haY2JtZzJLc1J0dWt0MmxXUGFva24?oc=5",
-      "review_coverage": "复查RSS和出版方英文原题，仅有标题。",
+      "review_coverage": "复查RSS及出版方英文原题，未取得正文。",
       "published_date": "2026-11-26",
       "source_excerpt": "Trump tariff plan hits steel and wind Heavy Lift & Project Forwarding International",
       "needs_translation": false,
       "title_zh": "特朗普关税计划波及钢铁和风电",
-      "review_attempted_at": "2026-12-25T20:35:32Z",
+      "review_attempted_at": "2027-01-01T20:37:16Z",
       "evidence_fingerprint": "d0566dda82d90d23",
       "related_reviews": [],
-      "retry_after": "2027-01-01T20:35:32Z",
+      "retry_after": "2027-01-08T20:37:16Z",
       "retry_policy": "scheduled"
     },
     {
@@ -1243,6 +971,6 @@
   ],
   "retry_items": [],
   "retry_due_count": 0,
-  "next_retry_at": "2027-01-01T20:35:32Z",
-  "work_fingerprint": "68f45f4ffbcae02ce031"
+  "next_retry_at": "2027-01-02T08:01:24Z",
+  "work_fingerprint": "4f53cda18c2baa0c0354"
 }
