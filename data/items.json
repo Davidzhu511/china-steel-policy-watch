@@ -7800,6 +7800,10 @@
         {
           "name": "CEO Economy",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeUZZdkpBakdKT0lNSUdXRndoSTdCcmJxTG9TLWRsWDNnUXBHcTNCLU5qMVhKY0NzaWxFa2ZiQ3NBQTF2MThZeEZURGJaX2lWLWdiR05fd2NRLVlJUU9OSWc3VmxvZmtIZFIxZ0pEenBVVkNkVkZFQmhoa3NLMUliTUxtRWJlTVBaX2UtZ3Zrb3FwWG5Ia3lsZ1JpY0FDd1lqLUE?oc=5"
+        },
+        {
+          "name": "CEO Economy",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTFVYakJheW1ySEdnOFVJRW9WSFRfT2JhSEkxLVoxYnI3b19sNGoyVlJEbmN0Mm1CYUtodjVDRnVmajlTVEgxZTVyT0JRVGJfbjNkZHlxMDRZcF9CQXczWGVnY2FPQVBJa2lfMXhtd1BLQjVqYi0zZGNiNUt4YnZpQ0ZFWU9HN3dfcmw3ZGxaSmZTNVQ5WnNXdVQ2U2hJUkRlSmhhVDFn?oc=5"
         }
       ]
     },
@@ -22793,14 +22797,11 @@
       "first_seen": "2026-12-27T18:15:37Z",
       "last_seen": "2026-12-31T23:55:00Z",
       "source_excerpt": "特朗普面临1月1日大限：对加拿大汽车、零部件及钢铁加征50%关税 CEO Economy",
-      "review_disposition": "blocked",
-      "review_note_zh": "未查到元旦另加50%的执行文件，暂不调整加拿大钢材报价。",
+      "review_disposition": "duplicate",
+      "review_note_zh": "与已核主条涉及同一美加关税谈判。12月31日白宫说明涉及乘用车和核心零部件，未支持元旦对钢材统一加征50%的说法。",
       "review_note_en": "",
-      "review_attempted_at": "2026-12-31T08:04:37.000Z",
-      "retry_after": "2027-01-01T08:04:37.000Z",
-      "retry_policy": "scheduled",
-      "review_evidence_url": "https://www.help.cbp.gov/s/article/Article-1134?language=en_US",
-      "review_coverage": "检索白宫公告及CBP通告，区分既有232措施。"
+      "review_attempted_at": "2027-01-01T15:15:04Z",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMinwNBVV95cUxOZmRzS0hBQ1RydGJmSFJnckZCQTNodVNXNWlMR2FyMDVUVHpDTWZiSmtZN2FtVjFhTXFoR3psR2sxTFljWnV4Slh1NGd3Q0VIVVB5OEZyYjRyQTRIYWVSQzZVRVRtb2pTSHZEM2tqTThaUXFobXlKVmpWX1pzcXlKcTF2THRnbnBlbnhWNm1OcFpiZGFFU0dEcGg4T1MtN091OUFKbmJoRi1JQ0U1ajVyZmhZNmVaMmdRY1pydWJHUG1lU081RVJwc2tzTlFZN1M1amVGTm5IZGRseGtISFBkMlROVEhCTm12cF9NMnRmeG1TQVJBTV81el9nZXhfUThzaU9NVElRRlhrWDdPZkxBcm5jcVlPVHJNSUNpeHlZNzNYSThhVkdtNDBJaEVSNnBzQ1VzWkRQLTFCcXlfNGlOREdFZVRoYzVDYjQ1bnphZ1VsUDVfdG9MNE1fV0ZjX1BiOHpzTTZDZ1JUb2d6a3A4WmZJZ196aFNKX3dkUng3azZxT1FmdmpsdGduYThrUHZFQmhvZXlwV1k3cTdYWHQw?oc=5"
     },
     {
       "id": "fdc95945e7e4ff667ad0",

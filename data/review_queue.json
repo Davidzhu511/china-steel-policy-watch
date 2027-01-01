@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "generated_at": "2026-12-31T23:55:00Z",
-  "pending_count": 32,
+  "pending_count": 31,
   "actionable_count": 0,
-  "blocked_count": 32,
+  "blocked_count": 31,
   "items": [],
   "blocked_items": [
     {
@@ -257,36 +257,6 @@
       "evidence_fingerprint": "781c07110fca7803",
       "related_reviews": [],
       "retry_after": "2027-01-04T20:32:34Z",
-      "retry_policy": "scheduled"
-    },
-    {
-      "id": "dcac4d895a67d8a62738",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTFVYakJheW1ySEdnOFVJRW9WSFRfT2JhSEkxLVoxYnI3b19sNGoyVlJEbmN0Mm1CYUtodjVDRnVmajlTVEgxZTVyT0JRVGJfbjNkZHlxMDRZcF9CQXczWGVnY2FPQVBJa2lfMXhtd1BLQjVqYi0zZGNiNUt4YnZpQ0ZFWU9HN3dfcmw3ZGxaSmZTNVQ5WnNXdVQ2U2hJUkRlSmhhVDFn?oc=5",
-      "published_at": "2026-12-27T06:27:38Z",
-      "title_original": "特朗普面临1月1日大限：对加拿大汽车、零部件及钢铁加征50%关税",
-      "first_seen": "2026-12-27T18:15:37Z",
-      "last_seen": "2026-12-31T23:55:00Z",
-      "source": {
-        "id": "rss",
-        "name": "CEO Economy",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "review_disposition": "blocked",
-      "review_note_zh": "未查到元旦另加50%的执行文件，暂不调整加拿大钢材报价。",
-      "review_evidence_url": "https://www.help.cbp.gov/s/article/Article-1134?language=en_US",
-      "review_coverage": "检索白宫公告及CBP通告，区分既有232措施。",
-      "published_date": "2026-12-27",
-      "source_excerpt": "特朗普面临1月1日大限：对加拿大汽车、零部件及钢铁加征50%关税 CEO Economy",
-      "needs_translation": false,
-      "title_zh": "特朗普面临1月1日大限：对加拿大汽车、零部件及钢铁加征50%关税",
-      "review_attempted_at": "2026-12-31T08:04:37.000Z",
-      "evidence_fingerprint": "5290ff07e8bd70bb",
-      "related_reviews": [],
-      "retry_after": "2027-01-01T08:04:37.000Z",
       "retry_policy": "scheduled"
     },
     {
@@ -1001,6 +971,6 @@
   ],
   "retry_items": [],
   "retry_due_count": 0,
-  "next_retry_at": "2027-01-01T08:04:37Z",
+  "next_retry_at": "2027-01-01T20:35:32Z",
   "work_fingerprint": "4f53cda18c2baa0c0354"
 }

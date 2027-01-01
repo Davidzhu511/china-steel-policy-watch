@@ -47,6 +47,10 @@
         {
           "name": "CEO Economy",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeUZZdkpBakdKT0lNSUdXRndoSTdCcmJxTG9TLWRsWDNnUXBHcTNCLU5qMVhKY0NzaWxFa2ZiQ3NBQTF2MThZeEZURGJaX2lWLWdiR05fd2NRLVlJUU9OSWc3VmxvZmtIZFIxZ0pEenBVVkNkVkZFQmhoa3NLMUliTUxtRWJlTVBaX2UtZ3Zrb3FwWG5Ia3lsZ1JpY0FDd1lqLUE?oc=5"
+        },
+        {
+          "name": "CEO Economy",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTFVYakJheW1ySEdnOFVJRW9WSFRfT2JhSEkxLVoxYnI3b19sNGoyVlJEbmN0Mm1CYUtodjVDRnVmajlTVEgxZTVyT0JRVGJfbjNkZHlxMDRZcF9CQXczWGVnY2FPQVBJa2lfMXhtd1BLQjVqYi0zZGNiNUt4YnZpQ0ZFWU9HN3dfcmw3ZGxaSmZTNVQ5WnNXdVQ2U2hJUkRlSmhhVDFn?oc=5"
         }
       ]
     },
@@ -1830,49 +1834,6 @@
       }
     },
     {
-      "id": "dcac4d895a67d8a62738",
-      "title_zh": "特朗普面临1月1日大限：对加拿大汽车、零部件及钢铁加征50%关税",
-      "title_en": "特朗普面临1月1日大限：对加拿大汽车、零部件及钢铁加征50%关税",
-      "title_original": "特朗普面临1月1日大限：对加拿大汽车、零部件及钢铁加征50%关税",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTFVYakJheW1ySEdnOFVJRW9WSFRfT2JhSEkxLVoxYnI3b19sNGoyVlJEbmN0Mm1CYUtodjVDRnVmajlTVEgxZTVyT0JRVGJfbjNkZHlxMDRZcF9CQXczWGVnY2FPQVBJa2lfMXhtd1BLQjVqYi0zZGNiNUt4YnZpQ0ZFWU9HN3dfcmw3ZGxaSmZTNVQ5WnNXdVQ2U2hJUkRlSmhhVDFn?oc=5",
-      "published_at": "2026-12-27T06:27:38Z",
-      "source_published_date": "2026-12-27",
-      "source": {
-        "id": "rss",
-        "name": "CEO Economy",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "市场与产能",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "zh",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-27T18:15:37Z",
-      "last_seen": "2026-12-31T23:55:00Z",
-      "source_excerpt": "特朗普面临1月1日大限：对加拿大汽车、零部件及钢铁加征50%关税 CEO Economy",
-      "review_disposition": "blocked",
-      "review_note_zh": "未查到元旦另加50%的执行文件，暂不调整加拿大钢材报价。",
-      "review_note_en": "",
-      "review_attempted_at": "2026-12-31T08:04:37.000Z",
-      "retry_after": "2027-01-01T08:04:37.000Z",
-      "retry_policy": "scheduled",
-      "review_evidence_url": "https://www.help.cbp.gov/s/article/Article-1134?language=en_US",
-      "review_coverage": "检索白宫公告及CBP通告，区分既有232措施。"
-    },
-    {
       "id": "4d629eed55c6334ffdbc",
       "title_zh": "欧盟1A热卷配额调整，越南季度额度增加11503.01吨",
       "title_en": "EU raises Vietnamese quarterly 1A quota by 11,503.01 tonnes",
@@ -2268,6 +2229,57 @@
       "coverage": "据PTI直接采访，口径为产能目标。",
       "review_method": "source_checked",
       "reviewed_at": "2026-12-30T20:31:16Z"
+    },
+    {
+      "id": "1df46d9857be55da1ff3-2026-12-22",
+      "title_zh": "钢材贸易商质疑欧盟CBAM申报纠错窗口过窄",
+      "title_en": "Steel trader questions proposed EU CBAM correction window",
+      "title_original": "Steel Trading: EU has double standards in correcting CBAM",
+      "summary_zh": "据EUROMETAL报道，Gerber Group认为草案将自主更正限制在9月30日截止且尚未交回证书的阶段。其以500吨韩国冷轧不锈钢举例说明核查错误可能放大罚款，属于企业情景测算。",
+      "summary_en": "Gerber Group says the draft would allow voluntary corrections only up to 30 September and before surrender. Its example involving 500 tonnes of Korean cold-rolled stainless steel is hypothetical.",
+      "impact_zh": "输欧钢厂宜在进口商交回证书前逐批核对排放报告版本和核查数据，合同写明错误通知与费用分担。勿将示例罚款计入报价。",
+      "impact_en": "Reconcile verified mill data with importers before surrender and agree on error notices and cost sharing. Exclude illustrative penalties from quotes.",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZTk3MHZzTHc3blp2XzNjWXNqRmJpWi1TVE4wb0gzSnB1bGdqcGd3S2IzRHB2WXFwVEJjTUhtMUg5RnNFNWV2RHJZcjRKWXF6WGJwSElLYWFWUUtkeFgxQTlLazhMdWNkdkp5UUJwSUZlMHdvaEpOYlc2SmV2amZnRGV1aF9OZw?oc=5",
+      "published_at": "2026-12-24T00:00:00Z",
+      "source_published_date": "2026-12-22",
+      "source": {
+        "id": "rss",
+        "name": "EUROMETAL",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "碳与环保",
+      "status": "新闻",
+      "importance": "中",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-12-24T19:16:48Z",
+      "last_seen": "2026-12-31T14:56:12Z",
+      "source_excerpt": "Steel Trading: EU has double standards in correcting CBAM EUROMETAL",
+      "coverage": "核对EUROMETAL 12月24日全文，仅记录企业对草案的意见，未确认最终法规。",
+      "evidence_url": "https://eurometal.net/steel-trading-eu-has-double-standards-in-correcting-cbam/",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-24T20:37:56Z",
+      "related_sources": [
+        {
+          "name": "EUROMETAL",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZTk3MHZzTHc3blp2XzNjWXNqRmJpWi1TVE4wb0gzSnB1bGdqcGd3S2IzRHB2WXFwVEJjTUhtMUg5RnNFNWV2RHJZcjRKWXF6WGJwSElLYWFWUUtkeFgxQTlLazhMdWNkdkp5UUJwSUZlMHdvaEpOYlc2SmV2amZnRGV1aF9OZw?oc=5"
+        }
+      ],
+      "source_translation": {
+        "title_zh": "钢材贸易商质疑欧盟在CBAM纠错上采用双重标准",
+        "translated_at": "2026-12-24T20:37:56Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     }
   ]
 }
