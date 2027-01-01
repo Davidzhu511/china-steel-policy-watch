@@ -1,10 +1,179 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T23:55:00Z",
-  "pending_count": 31,
-  "actionable_count": 0,
+  "generated_at": "2027-01-01T15:25:22Z",
+  "pending_count": 38,
+  "actionable_count": 7,
   "blocked_count": 31,
-  "items": [],
+  "items": [
+    {
+      "id": "86e51863e16c50ee13aa",
+      "url": "https://gov.uk/guidance/uk-emissions-trading-scheme-for-maritime-how-to-comply",
+      "published_at": "2027-01-01T00:00:00Z",
+      "title_original": "UK Emissions Trading Scheme for maritime: how to comply",
+      "first_seen": "2027-01-01T15:25:22Z",
+      "last_seen": "2027-01-01T15:25:22Z",
+      "source": {
+        "id": "govuk",
+        "name": "GOV.UK / 英国政府",
+        "kind": "official-notice",
+        "official": true
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2027-01-01",
+      "source_excerpt": "Guidance to help maritime operators understand and meet their compliance obligations under the UK Emissions Trading Scheme (UK ETS). We use some essential cookies to make this website work. We’d like to set additional cookies to understand how you use GOV.UK, remember your settings and improve government services. We also use cookies set by other sites to help us deliver content from their services. You have accepted additional cookies. You can change your cookie settings at any time. You have rejected additional cookies. You can change your cookie settings at any time. Data, Freedom of Infor…",
+      "needs_translation": true,
+      "title_zh": "UK Emissions Trading Scheme for maritime: how to comply",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "a7656d43984e52db",
+      "related_reviews": []
+    },
+    {
+      "id": "9914cee01930c6233463",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa0tZeWZ6UlB5REVKUGZCcXJuQTlOZDhYMUxZYTNKbEtBYU5HZVczOWlEWjIxZ0xFN1FfOXZlbmNyU2FRd1lwTXdkc2k4cTI1TEtmYzlPM190UXF3S2V2SFRnX0M4blBhNU9VTmpqTm5pTUJnbjYxcXJkYzdlbWplT0tUaXFnZVNiV3Nn?oc=5",
+      "published_at": "2027-01-01T09:21:51Z",
+      "title_original": "BBVA lends HBIS $298 million for green steel shift",
+      "first_seen": "2027-01-01T15:25:22Z",
+      "last_seen": "2027-01-01T15:25:22Z",
+      "source": {
+        "id": "rss",
+        "name": "Dealroom",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2027-01-01",
+      "source_excerpt": "BBVA lends HBIS $298 million for green steel shift Dealroom",
+      "needs_translation": true,
+      "title_zh": "BBVA lends HBIS $298 million for green steel shift",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "ebc3b6ba0c13a98d",
+      "related_reviews": []
+    },
+    {
+      "id": "c2a54bd18a7c4c2f1a71",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZm9MSk1qTERWdXFJUFZNUVRfb3VMUGNFZl84YkxkblJTTklEZ0E4RUVIZWpRV29RdVRlc2NrNHdQY08zNTFLTTlHc2dWUmkwUmhoSXM1bmtGVHVZM1JYZVVUdXVRU0x3Sm1jMU5rNVJadFh3M0tPdlZvLTBtWFF0eHFrNFY1cU15RElMVUloT2RjdTRkR0JLU0dQNTZnZzNxckkwSmpISWNjUEI0SV9XYUREU1Y0UDV1ZGlGMFlka2RVNVFueF9QQnZpWkp4bkk?oc=5",
+      "published_at": "2026-12-31T22:20:00Z",
+      "title_original": "China revises trade measures against Canada following exemptions for aluminium and steel products",
+      "first_seen": "2027-01-01T15:25:22Z",
+      "last_seen": "2027-01-01T15:25:22Z",
+      "source": {
+        "id": "rss",
+        "name": "AL Circle",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-31",
+      "source_excerpt": "China revises trade measures against Canada following exemptions for aluminium and steel products AL Circle",
+      "needs_translation": true,
+      "title_zh": "China revises trade measures against Canada following exemptions for aluminium and steel products",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "e6088d25967e2e55",
+      "related_reviews": []
+    },
+    {
+      "id": "9ff24cda1de7801a876a",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOblp1NjZxMWtEMGRNSGdIRHp0b2Q0aUk3SHdHWGdOYnllcjk0S3ZpYnJZR19IWXhndUlHSExsMHp4UzdUOTBjcE1YMzFEMkZhWGNTU0hSaFBkWXU4Z0szZHVwUjltcUJnZ1kxT2NvU3RMOEs4NURLSDRRTEtmcGRRMktFclVSQ3RSWDdncUxRYmJlRmhkOXBPY0RFbWx2a1lMZ0NuRW9zczZOSFdESXltQU95SlZDZGk0V3ctM1RJek5hRUpFaDZCem5ITmkySWswODZYdFpBNms1U1U?oc=5",
+      "published_at": "2026-12-31T20:37:09Z",
+      "title_original": "Maanshan Iron & Steel Co. plans to invest RMB 61.6 million in purchasing 100,000 mt of steelmaking capacity from ...",
+      "first_seen": "2027-01-01T15:25:22Z",
+      "last_seen": "2027-01-01T15:25:22Z",
+      "source": {
+        "id": "rss",
+        "name": "https://megaproject.com/",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-31",
+      "source_excerpt": "Maanshan Iron & Steel Co. plans to invest RMB 61.6 million in purchasing 100,000 mt of steelmaking capacity from ... https://megaproject.com/",
+      "needs_translation": true,
+      "title_zh": "Maanshan Iron & Steel Co. plans to invest RMB 61.6 million in purchasing 100,000 mt of steelmaking capacity from ...",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "87d4bcd4f6f7c6ee",
+      "related_reviews": []
+    },
+    {
+      "id": "6145e24f546f7bc68c84",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5CdEplRVNZWjJLZk5GZkZ5VThhSjc1SEYxN3FqZU1MUkxhaVNrdGJzcTMzNC1ELU00S1hQQkhIVGVVamdWZDB1aktaSDV4elBmRWVISUVvSkFzdElJa0tEcS1Zbw?oc=5",
+      "published_at": "2026-12-31T06:55:23Z",
+      "title_original": "Ukraine to allocate 2027 scrap export quota through electronic auctions",
+      "first_seen": "2027-01-01T15:25:22Z",
+      "last_seen": "2027-01-01T15:25:22Z",
+      "source": {
+        "id": "rss",
+        "name": "Азовпромсталь",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-31",
+      "source_excerpt": "Ukraine to allocate 2027 scrap export quota through electronic auctions Азовпромсталь",
+      "needs_translation": true,
+      "title_zh": "Ukraine to allocate 2027 scrap export quota through electronic auctions",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "0d6a4766f2a91725",
+      "related_reviews": []
+    },
+    {
+      "id": "93a5a6238e9d18d53790",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSTNjNHZEVzJNcHhfZkdmbFFwMlNJRkg2R01GbFVjOTA5bVJ2ajBRdTBLSUl1SlF2bE1YeHNIN0JhRjhnUnZURGY4SGJwdlplLTg4VUFzTWkwVWtQTnlfZWh2SlVCV01FZl8yT3VhdTdqc0NIR3MxbENfS1V2RVVKbFBvRklOekV3UVBZcDdaTW9sTl9fTlRSb3hfZHBhM3dWTWdCT0liNzM0WjQzaHNibmdoWUhzVEhnY2x0TA?oc=5",
+      "published_at": "2026-12-29T12:18:39Z",
+      "title_original": "China leaves steel scrap export tariffs unchanged for 2027",
+      "first_seen": "2027-01-01T15:25:22Z",
+      "last_seen": "2027-01-01T15:25:22Z",
+      "source": {
+        "id": "rss",
+        "name": "SteelOrbis",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-29",
+      "source_excerpt": "China leaves steel scrap export tariffs unchanged for 2027 SteelOrbis",
+      "needs_translation": true,
+      "title_zh": "China leaves steel scrap export tariffs unchanged for 2027",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "9edececbab023860",
+      "related_reviews": []
+    },
+    {
+      "id": "0b74005fb9c8ff9fef20",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVSWswa0Z5czBlUlNJOTMxTjdMSFZDaEczdlprNUhSOE15QWYtcEUxRk9LQ3EwOTdwY0xNWkZLQ2JQcW9icmx1ZXFCMHJVV2l2M1VGcGsyZGctXzFKMGFBN2c1eC1EZHpl?oc=5",
+      "published_at": "2026-12-28T09:41:00Z",
+      "title_original": "2027年关税调整方案：锂电产品类",
+      "first_seen": "2027-01-01T15:25:22Z",
+      "last_seen": "2027-01-01T15:25:22Z",
+      "source": {
+        "id": "rss",
+        "name": "钢铁网",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-28",
+      "source_excerpt": "2027年关税调整方案：锂电产品类 钢铁网",
+      "needs_translation": false,
+      "title_zh": "2027年关税调整方案：锂电产品类",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "d681c918053230b2",
+      "related_reviews": []
+    }
+  ],
   "blocked_items": [
     {
       "id": "1fa6abde1afe4fd40625",
@@ -12,7 +181,7 @@
       "published_at": "2026-12-31T07:28:00Z",
       "title_original": "一周钢铁业要闻回顾（2026.12.31）",
       "first_seen": "2026-12-31T14:56:12Z",
-      "last_seen": "2026-12-31T23:55:00Z",
+      "last_seen": "2027-01-01T15:25:22Z",
       "source": {
         "id": "rss",
         "name": "中国煤炭资源网",
@@ -85,7 +254,7 @@
       "published_at": "2026-12-30T07:50:00Z",
       "title_original": "商务部：2027年下半年部分反倾销和反补贴措施即将到期",
       "first_seen": "2026-12-30T19:56:21Z",
-      "last_seen": "2026-12-31T23:55:00Z",
+      "last_seen": "2027-01-01T15:25:22Z",
       "source": {
         "id": "rss",
         "name": "钢铁网",
@@ -115,7 +284,7 @@
       "published_at": "2026-12-30T06:36:52Z",
       "title_original": "Egypt exempts steel billet imports from 120 developing nations under safeguard rules",
       "first_seen": "2026-12-30T14:44:16Z",
-      "last_seen": "2026-12-31T23:55:00Z",
+      "last_seen": "2027-01-01T15:25:22Z",
       "source": {
         "id": "rss",
         "name": "Yieh Corp.",
@@ -145,7 +314,7 @@
       "published_at": "2026-12-29T08:54:55Z",
       "title_original": "UK CBAM 2027: Over £100 M Cost for Steel Imports",
       "first_seen": "2026-12-29T15:28:38Z",
-      "last_seen": "2026-12-31T23:55:00Z",
+      "last_seen": "2027-01-01T15:25:22Z",
       "source": {
         "id": "rss",
         "name": "Commodity Inside",
@@ -972,5 +1141,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2027-01-01T20:35:32Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "work_fingerprint": "3d05b95210da7d1516a3"
 }
