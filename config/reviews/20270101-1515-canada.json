@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "created_at": "2027-01-01T15:15:04Z",
+  "triage": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTFVYakJheW1ySEdnOFVJRW9WSFRfT2JhSEkxLVoxYnI3b19sNGoyVlJEbmN0Mm1CYUtodjVDRnVmajlTVEgxZTVyT0JRVGJfbjNkZHlxMDRZcF9CQXczWGVnY2FPQVBJa2lfMXhtd1BLQjVqYi0zZGNiNUt4YnZpQ0ZFWU9HN3dfcmw3ZGxaSmZTNVQ5WnNXdVQ2U2hJUkRlSmhhVDFn?oc=5",
+      "published_date": "2026-12-27",
+      "attempted_at": "2027-01-01T15:15:04Z",
+      "decision": "duplicate",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMinwNBVV95cUxOZmRzS0hBQ1RydGJmSFJnckZCQTNodVNXNWlMR2FyMDVUVHpDTWZiSmtZN2FtVjFhTXFoR3psR2sxTFljWnV4Slh1NGd3Q0VIVVB5OEZyYjRyQTRIYWVSQzZVRVRtb2pTSHZEM2tqTThaUXFobXlKVmpWX1pzcXlKcTF2THRnbnBlbnhWNm1OcFpiZGFFU0dEcGg4T1MtN091OUFKbmJoRi1JQ0U1ajVyZmhZNmVaMmdRY1pydWJHUG1lU081RVJwc2tzTlFZN1M1amVGTm5IZGRseGtISFBkMlROVEhCTm12cF9NMnRmeG1TQVJBTV81el9nZXhfUThzaU9NVElRRlhrWDdPZkxBcm5jcVlPVHJNSUNpeHlZNzNYSThhVkdtNDBJaEVSNnBzQ1VzWkRQLTFCcXlfNGlOREdFZVRoYzVDYjQ1bnphZ1VsUDVfdG9MNE1fV0ZjX1BiOHpzTTZDZ1JUb2d6a3A4WmZJZ196aFNKX3dkUng3azZxT1FmdmpsdGduYThrUHZFQmhvZXlwV1k3cTdYWHQw?oc=5",
+      "evidence_url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/",
+      "reason_zh": "与已核主条涉及同一美加关税谈判。12月31日白宫说明涉及乘用车和核心零部件，未支持元旦对钢材统一加征50%的说法。",
+      "coverage": "复查白宫说明及美国海关公开信息。生效时间仍需核对商务部通知，执行进展由已有待核条目跟踪。"
+    }
+  ]
+}
