@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "created_at": "2027-01-01T08:01:24.000Z",
+  "translations": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWkN1MGJSTnZvZ1hWdnFlOG1qeFN0T3gwZS1OUk8zcENQeFBubU4tTFFJOThfTF9pWWdRUWM2bFdQTVk2bFBRZWZpcFA4cGVyLXRHTXFTMU9fYkU3QWlEUXZWN0hFaXZ6cUdwaG1KNWpud2U5Y3VEcHdZSWtlLTdzV3psdUpPZVZKWE04UlVLYTZFckR5R2UzN3pjZENpLS1m?oc=5",
+      "published_date": "2026-12-31",
+      "title_original": "Copper Is Next. Here’s What Tariffs Did to Steel and Aluminum Stocks",
+      "title_zh": "下一个是铜，关税如何影响钢铁和铝业股？",
+      "translated_at": "2027-01-01T08:01:24.000Z"
+    }
+  ],
+  "editorial": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxOZmRzS0hBQ1RydGJmSFJnckZCQTNodVNXNWlMR2FyMDVUVHpDTWZiSmtZN2FtVjFhTXFoR3psR2sxTFljWnV4Slh1NGd3Q0VIVVB5OEZyYjRyQTRIYWVSQzZVRVRtb2pTSHZEM2tqTThaUXFobXlKVmpWX1pzcXlKcTF2THRnbnBlbnhWNm1OcFpiZGFFU0dEcGg4T1MtN091OUFKbmJoRi1JQ0U1ajVyZmhZNmVaMmdRY1pydWJHUG1lU081RVJwc2tzTlFZN1M1amVGTm5IZGRseGtISFBkMlROVEhCTm12cF9NMnRmeG1TQVJBTV81el9nZXhfUThzaU9NVElRRlhrWDdPZkxBcm5jcVlPVHJNSUNpeHlZNzNYSThhVkdtNDBJaEVSNnBzQ1VzWkRQLTFCcXlfNGlOREdFZVRoYzVDYjQ1bnphZ1VsUDVfdG9MNE1fV0ZjX1BiOHpzTTZDZ1JUb2d6a3A4WmZJZ196aFNKX3dkUng3azZxT1FmdmpsdGduYThrUHZFQmhvZXlwV1k3cTdYWHQw?oc=5",
+      "published_date": "2026-12-31",
+      "reviewed_at": "2027-01-01T08:01:24.000Z",
+      "status": "source_checked",
+      "importance": "高",
+      "category": "配额与关税",
+      "title_zh": "白宫公布加拿大乘用车及核心零部件35%税率，附件未列钢材",
+      "title_en": "White House announces 35% on Canadian passenger vehicles and core parts, no steel listed in annex",
+      "summary_zh": "12月31日白宫说明称，加拿大乘用车税率拟由25%升至35%，核心零部件为35%，符合美墨加协定优惠条件的仅对非美国成分价值计征。说明称将在商务部联邦公报通知发布后一周内生效。附件列有8703项下乘用车、8708.50.51车桥等，未见钢材元旦统一加税50%的依据。",
+      "summary_en": "The White House describes a rise from 25% to 35% for Canadian passenger vehicles and a 35% rate for core parts, limited to non-US content for USMCA-qualifying goods. Effective within one week of Commerce notice publication per the fact sheet. No general steel increase appears in the annex.",
+      "impact_zh": "加拿大汽车板客户可能调整排产，先确认一季度提货量。单独出口的板卷沿用逐税号核价方式，不叠加传闻税率。车桥等请美国进口商核实生效通知、原产地及美国成分记录。",
+      "impact_en": "Check first-quarter call-offs with Canadian stampers. Do not add a rumoured surcharge to standalone coil. Confirm entry dates and US content with importers of covered parts.",
+      "evidence_url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/",
+      "coverage": "核实白宫说明和附件 https://www.whitehouse.gov/wp-content/uploads/2026/12/2026CanadianAutosEngines.prc_.ANNEX_.pdf 。公告网页第一款与附件交叉引用不符，未确认具体执行日或钢材新税。"
+    }
+  ],
+  "triage": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMnp4X2s0bFVUcUx3SldsWlBoNDgtdE4xeE5BVEQxc0syWFl1TE11N3VOanNyV1FmM2tCUUtib3ZYSmhzSi1YMG5BVWRCejl4Uk4xczJuMlZiUDcxS19MM1dKeG1heXhkRG9GTlowNEE1YjBpZFdOQ3FpTjlxZHRqLUFkQUY0bENuU3BqQ3N1UjBWMnhZREpGNmVwQW9uU0ZPeUNXRi1RbmpQX0ozQk91N2s4ZGQxM05XNnc?oc=5",
+      "published_date": "2026-12-31",
+      "attempted_at": "2027-01-01T08:01:24.000Z",
+      "decision": "duplicate",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMinwNBVV95cUxOZmRzS0hBQ1RydGJmSFJnckZCQTNodVNXNWlMR2FyMDVUVHpDTWZiSmtZN2FtVjFhTXFoR3psR2sxTFljWnV4Slh1NGd3Q0VIVVB5OEZyYjRyQTRIYWVSQzZVRVRtb2pTSHZEM2tqTThaUXFobXlKVmpWX1pzcXlKcTF2THRnbnBlbnhWNm1OcFpiZGFFU0dEcGg4T1MtN091OUFKbmJoRi1JQ0U1ajVyZmhZNmVaMmdRY1pydWJHUG1lU081RVJwc2tzTlFZN1M1amVGTm5IZGRseGtISFBkMlROVEhCTm12cF9NMnRmeG1TQVJBTV81el9nZXhfUThzaU9NVElRRlhrWDdPZkxBcm5jcVlPVHJNSUNpeHlZNzNYSThhVkdtNDBJaEVSNnBzQ1VzWkRQLTFCcXlfNGlOREdFZVRoYzVDYjQ1bnphZ1VsUDVfdG9MNE1fV0ZjX1BiOHpzTTZDZ1JUb2d6a3A4WmZJZ196aFNKX3dkUng3azZxT1FmdmpsdGduYThrUHZFQmhvZXlwV1k3cTdYWHQw?oc=5",
+      "reason_zh": "同一美加关税威胁，已由白宫说明主条区分汽车与钢材。",
+      "coverage": "对照标题与白宫12月31日说明。",
+      "evidence_url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxQbi04UTlsZFhnV3ZXZHF1NE1NN2NJS09iQXpkWWdvOG9RNG5hN3JNZFgycnVvbnl3Q1Q5a0Y5cF9YbDlFLWs2Z1hBOE1Jc3NhejNNVjFKcU9OMkZUcXcyMXhXeDRDUGpsZDRTYjRYYXIyVl9TU0NPNFdybExuMWt5bnpkU2cyUU4tNl9NSS0yS3ZzNm1lOXgzLWU2Z1lwY1JXZDJlUU1vT1VIMWI3aVp2bkt2Wmx2S05KVlJTR3dfQ0gwSVZGek5wa29vQVJCYWZORFY5QzUwSG9XT19yUWdGUUFVU0N0MlpzN1dzSmhhT1F1UkE0Rm9MVFJYZ3ZTejh2SjlpdXFqelM3NWVJa3BXRXNRV0cteVFjN2pRQ0pwa0dUR3pWTDNhRVhla0pTaUdlaWI4N2RXb3JlZlZaTERlcWpDS0FmWVRyRWIzLWg2Z3dfNXlKSi15OWxoaGdKN00zX1ZMcGdhb3c4bEtTUlZScGJEZW1ZWFBNMmJ1SGhhMERKVER5d0tEamVjMjBZOTM4X0twYWdxSmM4MDlFUWVn?oc=5",
+      "published_date": "2026-12-31",
+      "attempted_at": "2027-01-01T08:01:24.000Z",
+      "decision": "blocked",
+      "retry_after": "2027-01-02T08:01:24.000Z",
+      "retry_policy": "scheduled",
+      "reason_zh": "白宫说明已发布，待核商务部执行通知及钢材是否另有文件。",
+      "coverage": "白宫说明、公告附件和CBP检索。",
+      "evidence_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/2026CanadianAutosEngines.prc_.ANNEX_.pdf"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeUZZdkpBakdKT0lNSUdXRndoSTdCcmJxTG9TLWRsWDNnUXBHcTNCLU5qMVhKY0NzaWxFa2ZiQ3NBQTF2MThZeEZURGJaX2lWLWdiR05fd2NRLVlJUU9OSWc3VmxvZmtIZFIxZ0pEenBVVkNkVkZFQmhoa3NLMUliTUxtRWJlTVBaX2UtZ3Zrb3FwWG5Ia3lsZ1JpY0FDd1lqLUE?oc=5",
+      "published_date": "2026-12-27",
+      "attempted_at": "2027-01-01T08:01:24.000Z",
+      "decision": "duplicate",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMinwNBVV95cUxOZmRzS0hBQ1RydGJmSFJnckZCQTNodVNXNWlMR2FyMDVUVHpDTWZiSmtZN2FtVjFhTXFoR3psR2sxTFljWnV4Slh1NGd3Q0VIVVB5OEZyYjRyQTRIYWVSQzZVRVRtb2pTSHZEM2tqTThaUXFobXlKVmpWX1pzcXlKcTF2THRnbnBlbnhWNm1OcFpiZGFFU0dEcGg4T1MtN091OUFKbmJoRi1JQ0U1ajVyZmhZNmVaMmdRY1pydWJHUG1lU081RVJwc2tzTlFZN1M1amVGTm5IZGRseGtISFBkMlROVEhCTm12cF9NMnRmeG1TQVJBTV81el9nZXhfUThzaU9NVElRRlhrWDdPZkxBcm5jcVlPVHJNSUNpeHlZNzNYSThhVkdtNDBJaEVSNnBzQ1VzWkRQLTFCcXlfNGlOREdFZVRoYzVDYjQ1bnphZ1VsUDVfdG9MNE1fV0ZjX1BiOHpzTTZDZ1JUb2d6a3A4WmZJZ196aFNKX3dkUng3azZxT1FmdmpsdGduYThrUHZFQmhvZXlwV1k3cTdYWHQw?oc=5",
+      "reason_zh": "同一美加关税威胁，已由白宫说明主条区分汽车与钢材。",
+      "coverage": "对照标题与白宫12月31日说明。",
+      "evidence_url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWkN1MGJSTnZvZ1hWdnFlOG1qeFN0T3gwZS1OUk8zcENQeFBubU4tTFFJOThfTF9pWWdRUWM2bFdQTVk2bFBRZWZpcFA4cGVyLXRHTXFTMU9fYkU3QWlEUXZWN0hFaXZ6cUdwaG1KNWpud2U5Y3VEcHdZSWtlLTdzV3psdUpPZVZKWE04UlVLYTZFckR5R2UzN3pjZENpLS1m?oc=5",
+      "published_date": "2026-12-31",
+      "attempted_at": "2027-01-01T08:01:24.000Z",
+      "decision": "excluded",
+      "reason_zh": "讨论钢铝股票回报和铜股投资，未给出钢材新措施。",
+      "coverage": "核对24/7 Wall St同题摘要。",
+      "evidence_url": "https://247wallst.com/investing/2026/12/31/copper-is-next-heres-what-tariffs-did-to-steel-and-aluminum-stocks/"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qMTZmZnpzQllqVU5ibjZueUl5VVMtbDBuLW5FZzJWTU1WRWg5V2xsQW9LbHVXcGwtUlFxNlJrb3JLTVFEakJzZEF3dnJKaXM3ZjB4VHpuMVhaQ3c?oc=5",
+      "published_date": "2026-12-03",
+      "attempted_at": "2027-01-01T08:01:24.000Z",
+      "decision": "blocked",
+      "retry_after": "2027-01-08T08:01:24.000Z",
+      "retry_policy": "scheduled",
+      "reason_zh": "仍无法核实风闻原帖的扩围判断和依据。",
+      "coverage": "完整标题与观察者网风闻域名检索，未取得同版正文。",
+      "evidence_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qMTZmZnpzQllqVU5ibjZueUl5VVMtbDBuLW5FZzJWTU1WRWg5V2xsQW9LbHVXcGwtUlFxNlJrb3JLTVFEakJzZEF3dnJKaXM3ZjB4VHpuMVhaQ3c?oc=5"
+    }
+  ]
+}
