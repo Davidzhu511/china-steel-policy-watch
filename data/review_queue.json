@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T15:25:22Z",
-  "pending_count": 38,
-  "actionable_count": 7,
+  "generated_at": "2027-01-01T20:33:25Z",
+  "pending_count": 42,
+  "actionable_count": 11,
   "blocked_count": 31,
   "items": [
     {
@@ -11,7 +11,7 @@
       "published_at": "2027-01-01T00:00:00Z",
       "title_original": "UK Emissions Trading Scheme for maritime: how to comply",
       "first_seen": "2027-01-01T15:25:22Z",
-      "last_seen": "2027-01-01T15:25:22Z",
+      "last_seen": "2027-01-01T20:33:25Z",
       "source": {
         "id": "govuk",
         "name": "GOV.UK / 英国政府",
@@ -30,12 +30,84 @@
       "related_reviews": []
     },
     {
+      "id": "c7c297227f0fd36cabee",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNC1YcWpzeVBIcWlMTDhZalVLY1ZVRWNJd2VzUzlNOE1fQnM1OGpFTUpOWEE3TkdZVV85bUJXRm1jVUtRQnVPSlhDWHNzRXJGZ3JZQ09qVXdPTkdsVVh1Q3pUNXZfSU1FbUEzUFl0dWhqOVBKZUI0bUhsNjV3eGhVTmNkSDBUbzFhR1EtNXJtZDhqWk51eFl6MEhnRFN4b0YyQkRRbUE4MGJpaUVKM09UbE1VV0tfMFA0dzM2Y1RhenI?oc=5",
+      "published_at": "2027-01-01T16:38:15Z",
+      "title_original": "欧盟调整土耳其水泥和埃及钢铁产品的CBAM默认值",
+      "first_seen": "2027-01-01T20:33:25Z",
+      "last_seen": "2027-01-01T20:33:25Z",
+      "source": {
+        "id": "rss",
+        "name": "Informat.ro",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2027-01-01",
+      "source_excerpt": "欧盟调整土耳其水泥和埃及钢铁产品的CBAM默认值 Informat.ro",
+      "needs_translation": false,
+      "title_zh": "欧盟调整土耳其水泥和埃及钢铁产品的CBAM默认值",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "228919087f975730",
+      "related_reviews": []
+    },
+    {
+      "id": "367d2b3ff503b7d71b63",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYndia012dEd2MFRrX3BQVFg2OXVVelJ5eGpfcEU0cXFwdE1HWFhjbmlaX0FBUkVJSDVtQzRTVUUzUXJ6YlQ2T3puYUR3Q09TYkRNbTkzN3BmZVZPVU9qR0EybkNlNGxtc0dOTFRZbVN5LWpfOW5BdGJ5a0gySFJlLVFYSTBYbEluRWhGSXd3?oc=5",
+      "published_at": "2026-12-31T20:24:27Z",
+      "title_original": "Trump’s 50% tariffs on Canadian auto and steel goods set to take effect Jan. 1",
+      "first_seen": "2027-01-01T20:33:25Z",
+      "last_seen": "2027-01-01T20:33:25Z",
+      "source": {
+        "id": "rss",
+        "name": "dukagjini.com",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-31",
+      "source_excerpt": "Trump’s 50% tariffs on Canadian auto and steel goods set to take effect Jan. 1 dukagjini.com",
+      "needs_translation": true,
+      "title_zh": "Trump’s 50% tariffs on Canadian auto and steel goods set to take effect Jan. 1",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "1d2a0cc0c98b7b20",
+      "related_reviews": []
+    },
+    {
+      "id": "3a9b7451c9314920458c",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSk91WTVxSjUyN3lKeEY3WGJ2ejBtSGVlUWdHbmlXUHgtR21aUDY5dFc1aDltQTNUZEE2SVZMTkQ2MTJYdDNwSTdFWkx5MnpoeG9FQ21ObVZfSldZTDUzOHFac3VTWklJaXRvLW0zM2pGMjlDQzZzbjhMME14UTBqN19OQ2ZCSXhMTFFsdFVHb3JYVEFhVGlR0gGcAUFVX3lxTE5yZDhfMjF3cXdPU19Zazk3OFdaVHBESjZ4SGxXSGRHMkRmWkdBT2VfOUlUSnN0a0plX1VuYVFfaTEtOVlIWERJYkhOcEl4UUxhMUxGRGx4ODlxbEZYN1NpWV9sekppV2d2RzVaTThCdzczaEtucmQ2SF9rOWhObEFqTlRIZmVYanhCckVSclB0R195c1A4bmUzc2M1NA?oc=5",
+      "published_at": "2026-12-31T09:14:06Z",
+      "title_original": "Importers face major changes to CBAM certificate pricing in 2027",
+      "first_seen": "2027-01-01T20:33:25Z",
+      "last_seen": "2027-01-01T20:33:25Z",
+      "source": {
+        "id": "rss",
+        "name": "GMK Center",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-31",
+      "source_excerpt": "Importers face major changes to CBAM certificate pricing in 2027 GMK Center",
+      "needs_translation": true,
+      "title_zh": "Importers face major changes to CBAM certificate pricing in 2027",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "3a8c01aef735ae87",
+      "related_reviews": []
+    },
+    {
       "id": "9914cee01930c6233463",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa0tZeWZ6UlB5REVKUGZCcXJuQTlOZDhYMUxZYTNKbEtBYU5HZVczOWlEWjIxZ0xFN1FfOXZlbmNyU2FRd1lwTXdkc2k4cTI1TEtmYzlPM190UXF3S2V2SFRnX0M4blBhNU9VTmpqTm5pTUJnbjYxcXJkYzdlbWplT0tUaXFnZVNiV3Nn?oc=5",
       "published_at": "2027-01-01T09:21:51Z",
       "title_original": "BBVA lends HBIS $298 million for green steel shift",
       "first_seen": "2027-01-01T15:25:22Z",
-      "last_seen": "2027-01-01T15:25:22Z",
+      "last_seen": "2027-01-01T20:33:25Z",
       "source": {
         "id": "rss",
         "name": "Dealroom",
@@ -59,7 +131,7 @@
       "published_at": "2026-12-31T22:20:00Z",
       "title_original": "China revises trade measures against Canada following exemptions for aluminium and steel products",
       "first_seen": "2027-01-01T15:25:22Z",
-      "last_seen": "2027-01-01T15:25:22Z",
+      "last_seen": "2027-01-01T20:33:25Z",
       "source": {
         "id": "rss",
         "name": "AL Circle",
@@ -83,7 +155,7 @@
       "published_at": "2026-12-31T20:37:09Z",
       "title_original": "Maanshan Iron & Steel Co. plans to invest RMB 61.6 million in purchasing 100,000 mt of steelmaking capacity from ...",
       "first_seen": "2027-01-01T15:25:22Z",
-      "last_seen": "2027-01-01T15:25:22Z",
+      "last_seen": "2027-01-01T20:33:25Z",
       "source": {
         "id": "rss",
         "name": "https://megaproject.com/",
@@ -107,7 +179,7 @@
       "published_at": "2026-12-31T06:55:23Z",
       "title_original": "Ukraine to allocate 2027 scrap export quota through electronic auctions",
       "first_seen": "2027-01-01T15:25:22Z",
-      "last_seen": "2027-01-01T15:25:22Z",
+      "last_seen": "2027-01-01T20:33:25Z",
       "source": {
         "id": "rss",
         "name": "Азовпромсталь",
@@ -131,7 +203,7 @@
       "published_at": "2026-12-29T12:18:39Z",
       "title_original": "China leaves steel scrap export tariffs unchanged for 2027",
       "first_seen": "2027-01-01T15:25:22Z",
-      "last_seen": "2027-01-01T15:25:22Z",
+      "last_seen": "2027-01-01T20:33:25Z",
       "source": {
         "id": "rss",
         "name": "SteelOrbis",
@@ -172,6 +244,37 @@
       "review_attempted_at": "",
       "evidence_fingerprint": "d681c918053230b2",
       "related_reviews": []
+    },
+    {
+      "id": "78283eeb6f95ca6b7727",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb2dKc25zeWVJYWd4ekp5MDlSS0REVHJwZUFOSWpoZWhJUHNJT2dUb0tSSEw0LVBZcDViSTlDVVBlZ1oxNV8xanRPamdndFJuT2lfaENoaVdtOU5FMi1sWkVYelhNZlh5SDcyXzRhUU9JaHhUZmI0SFJ5NkZyZnF4Wk9uTTU4QmdRaGh6VVBqLVhpSzdUZUVPbEhnLUtzaWRpQTJBeTFCSQ?oc=5",
+      "published_at": "2026-12-30T16:58:00Z",
+      "title_original": "Fears for Welsh steel plant after India handed expanded import quota",
+      "first_seen": "2026-11-27T16:59:48Z",
+      "last_seen": "2027-01-01T20:33:25Z",
+      "source": {
+        "id": "rss",
+        "name": "Herald.Wales",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-30",
+      "source_excerpt": "Fears for Welsh steel plant after India handed expanded import quota Herald.Wales",
+      "needs_translation": true,
+      "title_zh": "Fears for Welsh steel plant after India handed expanded import quota",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "3d46e8d4603cd5a8",
+      "related_reviews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb2dKc25zeWVJYWd4ekp5MDlSS0REVHJwZUFOSWpoZWhJUHNJT2dUb0tSSEw0LVBZcDViSTlDVVBlZ1oxNV8xanRPamdndFJuT2lfaENoaVdtOU5FMi1sWkVYelhNZlh5SDcyXzRhUU9JaHhUZmI0SFJ5NkZyZnF4Wk9uTTU4QmdRaGh6VVBqLVhpSzdUZUVPbEhnLUtzaWRpQTJBeTFCSQ?oc=5",
+          "published_at": "2026-07-19T00:00:00Z",
+          "title_zh": "英国第4类金属涂镀钢配额旧文日期更正：印度年配额125,796吨",
+          "evidence_url": "https://www.gov.uk/government/publications/uks-steel-trade-measure-from-1-july-2026/uks-steel-trade-measure-from-1-july-2026"
+        }
+      ]
     }
   ],
   "blocked_items": [
@@ -181,7 +284,7 @@
       "published_at": "2026-12-31T07:28:00Z",
       "title_original": "一周钢铁业要闻回顾（2026.12.31）",
       "first_seen": "2026-12-31T14:56:12Z",
-      "last_seen": "2027-01-01T15:25:22Z",
+      "last_seen": "2027-01-01T20:33:25Z",
       "source": {
         "id": "rss",
         "name": "中国煤炭资源网",
@@ -254,7 +357,7 @@
       "published_at": "2026-12-30T07:50:00Z",
       "title_original": "商务部：2027年下半年部分反倾销和反补贴措施即将到期",
       "first_seen": "2026-12-30T19:56:21Z",
-      "last_seen": "2027-01-01T15:25:22Z",
+      "last_seen": "2027-01-01T20:33:25Z",
       "source": {
         "id": "rss",
         "name": "钢铁网",
@@ -284,7 +387,7 @@
       "published_at": "2026-12-30T06:36:52Z",
       "title_original": "Egypt exempts steel billet imports from 120 developing nations under safeguard rules",
       "first_seen": "2026-12-30T14:44:16Z",
-      "last_seen": "2027-01-01T15:25:22Z",
+      "last_seen": "2027-01-01T20:33:25Z",
       "source": {
         "id": "rss",
         "name": "Yieh Corp.",
@@ -314,7 +417,7 @@
       "published_at": "2026-12-29T08:54:55Z",
       "title_original": "UK CBAM 2027: Over £100 M Cost for Steel Imports",
       "first_seen": "2026-12-29T15:28:38Z",
-      "last_seen": "2027-01-01T15:25:22Z",
+      "last_seen": "2027-01-01T20:33:25Z",
       "source": {
         "id": "rss",
         "name": "Commodity Inside",
@@ -1141,5 +1244,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2027-01-01T20:35:32Z",
-  "work_fingerprint": "3d05b95210da7d1516a3"
+  "work_fingerprint": "68f45f4ffbcae02ce031"
 }
