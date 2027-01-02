@@ -21500,6 +21500,12 @@
       "coverage": "商务部2026年第74号及税委会第9号 https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261231_4007735.htm 。未核到加方新增钢材清单。",
       "review_method": "source_checked",
       "reviewed_at": "2027-01-02T08:03:44.000Z",
+      "related_sources": [
+        {
+          "name": "AASTOCKS.com",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxON2FTaE1BZVVjQklacjE4NkVvcnR5VzN3VFpxSXFIZVlqZmdiRGExWUlNcnU2ZkxkUi1HVi1qUU50VE9uV3hNazdpdE1ScVA2WjZuWldiUlBzV0trS0lWNjBoaS1HYXhQN0lLb0JCdnQzRGUtN3hMdUJZd2xMOEVLSV9BdEZMdw?oc=5"
+        }
+      ],
       "source_translation": {
         "title_zh": "加拿大扩大钢铝关税豁免后，中国调整对加反歧视措施，延长部分加拿大农水产品加征关税暂停期",
         "translated_at": "2027-01-02T08:03:44.000Z",
@@ -21583,7 +21589,18 @@
       "translation_state": "pending",
       "first_seen": "2027-01-02T18:46:00Z",
       "last_seen": "2027-01-02T18:46:00Z",
-      "source_excerpt": "CN MOC: Canada Extends and Expands Tariff Exemptions on CN Steel and Aluminum; CN Correspondingly Adjusts Anti-discrimination Measures AASTOCKS.com"
+      "source_excerpt": "CN MOC: Canada Extends and Expands Tariff Exemptions on CN Steel and Aluminum; CN Correspondingly Adjusts Anti-discrimination Measures AASTOCKS.com",
+      "review_disposition": "duplicate",
+      "review_note_zh": "同一轮中加钢铝附加税豁免与反歧视措施调整。",
+      "review_note_en": "",
+      "review_attempted_at": "2027-01-02T20:34:24Z",
+      "duplicate_of": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1TlFkazZNZVBRMENpVzZzUkNZdWtlVWFkNmVSdVNNWXo3OFR5TktzYUFHRGVZZnB5bEJXTzRRRWE4RkFjbllBeTNDNHhIS25nT1g0bEhYVDhuUU5ydlBJVC1B?oc=5",
+      "source_translation": {
+        "title_zh": "中国商务部表示，加拿大延长并扩大对中国钢铝产品的附加税豁免，中方相应调整反歧视措施",
+        "translated_at": "2027-01-02T20:34:24Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "78283eeb6f95ca6b7727",
@@ -24112,13 +24129,13 @@
       "last_seen": "2026-12-29T15:28:38Z",
       "source_excerpt": "CBAM: From reporting system to financial obligation Fastener + Fixing Magazine",
       "review_disposition": "blocked",
-      "review_note_zh": "杂志网站限制访问，尚无法核对研讨会所述碳成本管理方法及适用条件。",
+      "review_note_zh": "尚未取得研讨会全文，无法核对碳成本管理建议的适用条件。",
       "review_note_en": "",
-      "review_attempted_at": "2026-12-26T15:19:55Z",
-      "retry_after": "2027-01-02T15:19:55Z",
+      "review_attempted_at": "2027-01-02T20:34:24Z",
+      "retry_after": "2027-01-09T20:34:24Z",
       "retry_policy": "scheduled",
       "review_evidence_url": "https://muckrack.com/claire-aldridge/articles",
-      "review_coverage": "仅见作者索引中10月1日Aither研讨会简介，未确认任何法规变化。",
+      "review_coverage": "按完整题名复查，仅取得作者索引中10月1日Aither研讨会简介。",
       "source_translation": {
         "title_zh": "碳边境调节机制（CBAM）从申报制度转向缴费义务",
         "translated_at": "2026-12-26T15:19:55Z",
@@ -24342,13 +24359,13 @@
       "last_seen": "2026-12-30T14:44:16Z",
       "source_excerpt": "China's Steel Export Competition Reshapes Regional Flat and Long Product Markets kalkine.ca",
       "review_disposition": "blocked",
-      "review_note_zh": "原文页面无法读取，区域、品种及价格比较依据待核。",
+      "review_note_zh": "原文仍不可读，无法确认各市场板材和长材报价比较基准。",
       "review_note_en": "",
-      "review_attempted_at": "2026-12-26T15:19:55Z",
-      "retry_after": "2027-01-02T15:19:55Z",
+      "review_attempted_at": "2027-01-02T20:34:24Z",
+      "retry_after": "2027-01-09T20:34:24Z",
       "retry_policy": "scheduled",
       "review_evidence_url": "https://kalkine.ca/news/general-news/chinas-steel-export-competition-reshapes-regional-flat-and-long-product-markets",
-      "review_coverage": "仅核对Kalkine题名和作者简介，未取得分析正文。",
+      "review_coverage": "按完整题名检索并打开出版方页面，仅检得题名及作者介绍。",
       "source_translation": {
         "title_zh": "中国钢材出口竞争重塑区域板材和长材市场",
         "translated_at": "2026-12-26T15:19:55Z",

@@ -722,6 +722,12 @@
       "coverage": "商务部2026年第74号及税委会第9号 https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261231_4007735.htm 。未核到加方新增钢材清单。",
       "review_method": "source_checked",
       "reviewed_at": "2027-01-02T08:03:44.000Z",
+      "related_sources": [
+        {
+          "name": "AASTOCKS.com",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxON2FTaE1BZVVjQklacjE4NkVvcnR5VzN3VFpxSXFIZVlqZmdiRGExWUlNcnU2ZkxkUi1HVi1qUU50VE9uV3hNazdpdE1ScVA2WjZuWldiUlBzV0trS0lWNjBoaS1HYXhQN0lLb0JCdnQzRGUtN3hMdUJZd2xMOEVLSV9BdEZMdw?oc=5"
+        }
+      ],
       "source_translation": {
         "title_zh": "加拿大扩大钢铝关税豁免后，中国调整对加反歧视措施，延长部分加拿大农水产品加征关税暂停期",
         "translated_at": "2027-01-02T08:03:44.000Z",
@@ -771,41 +777,6 @@
       "retry_policy": "scheduled",
       "review_evidence_url": "https://news.mysteel.com/a/26122909/E79151A150C27A56.html",
       "review_coverage": "仅见国际商报同题转载摘录中南钢对欧洲碳足迹要求的看法，未确认新增法规。"
-    },
-    {
-      "id": "5a39d1b805ef1f8ec61f",
-      "title_zh": "CN MOC: Canada Extends and Expands Tariff Exemptions on CN Steel and Aluminum; CN Correspondingly Adjusts Anti-discrimination Measures",
-      "title_en": "CN MOC: Canada Extends and Expands Tariff Exemptions on CN Steel and Aluminum; CN Correspondingly Adjusts Anti-discrimination Measures",
-      "title_original": "CN MOC: Canada Extends and Expands Tariff Exemptions on CN Steel and Aluminum; CN Correspondingly Adjusts Anti-discrimination Measures",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxON2FTaE1BZVVjQklacjE4NkVvcnR5VzN3VFpxSXFIZVlqZmdiRGExWUlNcnU2ZkxkUi1HVi1qUU50VE9uV3hNazdpdE1ScVA2WjZuWldiUlBzV0trS0lWNjBoaS1HYXhQN0lLb0JCdnQzRGUtN3hMdUJZd2xMOEVLSV9BdEZMdw?oc=5",
-      "published_at": "2026-12-31T03:27:00Z",
-      "source_published_date": "2026-12-31",
-      "source": {
-        "id": "rss",
-        "name": "AASTOCKS.com",
-        "kind": "news",
-        "official": false
-      },
-      "country": "全球",
-      "region": "全球",
-      "category": "配额与关税",
-      "status": "新闻",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2027-01-02T18:46:00Z",
-      "last_seen": "2027-01-02T18:46:00Z",
-      "source_excerpt": "CN MOC: Canada Extends and Expands Tariff Exemptions on CN Steel and Aluminum; CN Correspondingly Adjusts Anti-discrimination Measures AASTOCKS.com"
     },
     {
       "id": "4898df67adaaf1a897d4",
@@ -2287,6 +2258,51 @@
       "source_translation": {
         "title_zh": "美国钢价创四年新高，特朗普关税背景下同比上涨52%",
         "translated_at": "2026-12-28T20:32:34Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
+      "id": "9320567f3c6af3408a13",
+      "title_zh": "中钢协称制造业用钢占比升至52%",
+      "title_en": "Manufacturing accounts for 52% of Chinese steel use",
+      "title_original": "China's steel industry advances high-end, smart, green shift",
+      "summary_zh": "据报道，中钢协称制造业用钢占比升至52%。前11个月全国粗钢产量8.64亿吨，同比下降3.1%。",
+      "summary_en": "CISA reported a 52% manufacturing share. January–November crude steel output fell 3.1% to 864 Mt.",
+      "impact_zh": "汽车板出口排产前向钢厂确认镀锌线可用档期，行业占比无法直接推算交期。",
+      "impact_en": "Confirm galvanizing slots before promising automotive deliveries.",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM1c2OXZlRXpJdTFLd1FmSHlzWkJ4QTNTZGpNXzhzdmx6ZjM1aFRaSExUN2k3QV9CelZyVFhsbzVNbVVnMkdhS2lHQVBRX2NJNkNIeWRSRjBJc0psX21fcUxyWU1fdkdmRjdYMXFXZTlGUE41VFZYcllBVUJRVnR5a2RTWEVaUTdPaGlvOXdFcEJWZWYxLVliTFRkXzZ0YUl6OHFKZzFnZm9LMF83NVE?oc=5",
+      "published_at": "2026-12-27T09:04:00Z",
+      "source_published_date": "2026-12-27",
+      "source": {
+        "id": "rss",
+        "name": "巴士的報",
+        "kind": "news",
+        "official": false
+      },
+      "country": "全球",
+      "region": "全球",
+      "category": "市场与产能",
+      "status": "新闻",
+      "importance": "中",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-12-31T14:56:12Z",
+      "last_seen": "2026-12-31T20:15:50Z",
+      "source_excerpt": "China's steel industry advances high-end, smart, green shift 巴士的報",
+      "evidence_url": "https://www.bastillepost.com/global/article/6488640-chinas-steel-industry-advances-high-end-smart-green-shift",
+      "coverage": "已核巴士的報英文正文，数据按报道归因。",
+      "review_method": "source_checked",
+      "reviewed_at": "2026-12-31T15:20:27Z",
+      "source_translation": {
+        "title_zh": "中国钢铁业加快高端化、智能化和绿色化转型",
+        "translated_at": "2026-12-31T15:20:27Z",
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
       }
