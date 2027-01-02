@@ -20706,7 +20706,21 @@
       "translation_state": "pending",
       "first_seen": "2027-01-02T14:05:31Z",
       "last_seen": "2027-01-02T14:05:31Z",
-      "source_excerpt": "Indonesia: Tsingshan raises 316L stainless steel alloy surcharge by $50/t amid higher molybdenum costs BigMint"
+      "source_excerpt": "Indonesia: Tsingshan raises 316L stainless steel alloy surcharge by $50/t amid higher molybdenum costs BigMint",
+      "review_disposition": "blocked",
+      "review_note_zh": "印尼厂商上调附加费获行业报道印证，青山具体执行批次和生效日期仍待核。比较316L实盘时分列基价与附加费，避免重复加价。",
+      "review_note_en": "",
+      "review_attempted_at": "2027-01-02T15:14:27Z",
+      "retry_after": "2027-01-09T15:14:27Z",
+      "retry_policy": "scheduled",
+      "review_evidence_url": "https://www.yieh.com/en/News/molybdenum-prices-hit-21-year-high-pushing-up-316l-stainless-steel-prices/164140",
+      "review_coverage": "BigMint仅见标题。已读Yieh正文，确认其报道印尼厂商上调50美元/吨，未点名青山。",
+      "source_translation": {
+        "title_zh": "钼成本上升，印尼青山将316L不锈钢合金附加费上调50美元/吨",
+        "translated_at": "2027-01-02T15:14:27Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "c7c297227f0fd36cabee",
@@ -21526,7 +21540,15 @@
       "translation_state": "pending",
       "first_seen": "2027-01-02T14:05:31Z",
       "last_seen": "2027-01-02T14:05:31Z",
-      "source_excerpt": "碳成本显性化 钢铁贸易换“算法” 中国产业经济信息网"
+      "source_excerpt": "碳成本显性化 钢铁贸易换“算法” 中国产业经济信息网",
+      "review_disposition": "blocked",
+      "review_note_zh": "未取得转载全文，无法核对成本案例及适用条件。",
+      "review_note_en": "",
+      "review_attempted_at": "2027-01-02T15:14:27Z",
+      "retry_after": "2027-01-09T15:14:27Z",
+      "retry_policy": "scheduled",
+      "review_evidence_url": "https://news.mysteel.com/a/26122909/E79151A150C27A56.html",
+      "review_coverage": "仅见国际商报同题转载摘录中南钢对欧洲碳足迹要求的看法，未确认新增法规。"
     },
     {
       "id": "78283eeb6f95ca6b7727",
@@ -22581,7 +22603,17 @@
       "translation_state": "pending",
       "first_seen": "2027-01-02T14:05:31Z",
       "last_seen": "2027-01-02T14:05:31Z",
-      "source_excerpt": "[Brokerage Focus] Everbright Securities maintains an \"Overweight\" rating on the steel, non-ferrous metals, and coal sectors, recommending Baosteel and Shenhua, among others. Moomoo"
+      "source_excerpt": "[Brokerage Focus] Everbright Securities maintains an \"Overweight\" rating on the steel, non-ferrous metals, and coal sectors, recommending Baosteel and Shenhua, among others. Moomoo",
+      "review_disposition": "excluded",
+      "review_note_zh": "证券评级与个股推荐，未见具体钢材订单或产能变化。",
+      "review_note_en": "",
+      "review_attempted_at": "2027-01-02T15:14:27Z",
+      "source_translation": {
+        "title_zh": "光大证券维持钢铁、有色金属和煤炭行业“增持”评级，推荐宝钢股份、中国神华等",
+        "translated_at": "2027-01-02T15:14:27Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "e1766b340d160f80ebbf",

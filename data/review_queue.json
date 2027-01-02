@@ -1,10 +1,11 @@
 {
   "schema_version": 2,
   "generated_at": "2027-01-02T14:05:31Z",
-  "pending_count": 34,
-  "actionable_count": 3,
-  "blocked_count": 31,
-  "items": [
+  "pending_count": 33,
+  "actionable_count": 0,
+  "blocked_count": 33,
+  "items": [],
+  "blocked_items": [
     {
       "id": "a5a9d0849713df4408d4",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOejZxUGx5aTA3RWVhamxhYXRrOURzaVAtQVdpRzFDa3g2RUE0S09RcjVXaU1MM1BDRzhuQjhXNWZmVlU1eW9yR2RlRUJFZ2ZIX3JzZDVPZDI1RThkcUs1VUhheVc3eWgzTFNXa0VoQkg5VGxLWlJKaWd2ZktBYXhpV2VIUWFFTW9aWGQwdnBIdDBaTGNuNGxTcWRoT0RQczA0dF9BMG91Wl95VDU4MjllM2FwMzlwaThjLXlHeVIzc1hqcllMNDBpeGtTM3F6YVUwb0haZ0lBa1pGY1ZiMklJ?oc=5",
@@ -21,13 +22,19 @@
       "category": "市场与产能",
       "importance": "中",
       "translation_state": "pending",
+      "review_disposition": "blocked",
+      "review_note_zh": "印尼厂商上调附加费获行业报道印证，青山具体执行批次和生效日期仍待核。比较316L实盘时分列基价与附加费，避免重复加价。",
+      "review_evidence_url": "https://www.yieh.com/en/News/molybdenum-prices-hit-21-year-high-pushing-up-316l-stainless-steel-prices/164140",
+      "review_coverage": "BigMint仅见标题。已读Yieh正文，确认其报道印尼厂商上调50美元/吨，未点名青山。",
       "published_date": "2027-01-02",
       "source_excerpt": "Indonesia: Tsingshan raises 316L stainless steel alloy surcharge by $50/t amid higher molybdenum costs BigMint",
-      "needs_translation": true,
-      "title_zh": "Indonesia: Tsingshan raises 316L stainless steel alloy surcharge by $50/t amid higher molybdenum costs",
-      "review_attempted_at": "",
+      "needs_translation": false,
+      "title_zh": "钼成本上升，印尼青山将316L不锈钢合金附加费上调50美元/吨",
+      "review_attempted_at": "2027-01-02T15:14:27Z",
       "evidence_fingerprint": "9f8ab327fbb23506",
-      "related_reviews": []
+      "related_reviews": [],
+      "retry_after": "2027-01-09T15:14:27Z",
+      "retry_policy": "scheduled"
     },
     {
       "id": "c280f66d5f806632dcdf",
@@ -45,40 +52,20 @@
       "category": "市场与产能",
       "importance": "中",
       "translation_state": "pending",
+      "review_disposition": "blocked",
+      "review_note_zh": "未取得转载全文，无法核对成本案例及适用条件。",
+      "review_evidence_url": "https://news.mysteel.com/a/26122909/E79151A150C27A56.html",
+      "review_coverage": "仅见国际商报同题转载摘录中南钢对欧洲碳足迹要求的看法，未确认新增法规。",
       "published_date": "2026-12-31",
       "source_excerpt": "碳成本显性化 钢铁贸易换“算法” 中国产业经济信息网",
       "needs_translation": false,
       "title_zh": "碳成本显性化 钢铁贸易换“算法”",
-      "review_attempted_at": "",
+      "review_attempted_at": "2027-01-02T15:14:27Z",
       "evidence_fingerprint": "6662aa382238954a",
-      "related_reviews": []
+      "related_reviews": [],
+      "retry_after": "2027-01-09T15:14:27Z",
+      "retry_policy": "scheduled"
     },
-    {
-      "id": "11f5cb0b4d48e98fd1f6",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUE1rajlsNE1qRDNDanVfM3RIcVhSVnBWTU5Yc0VqS0puMndfdDEtbHZzVUZubFVRc1R2aUFER21yMGI3cmVHUFRWQ0FjdkJsVEtPOFFLYmJBUTVyaE1mZUhOSzkwTF9jRDNILTEyZHZvNzJ1RXh6c2FzXzlTbFVjN3piR3J2LU5YZ1JnQV9EUXQ0ZFBDNGt1M3ZpVzBjeGx0TVlJZmh2YXdxc2tfWnpuTnlRQzNCRkwzbThn?oc=5",
-      "published_at": "2026-12-29T07:31:44Z",
-      "title_original": "[Brokerage Focus] Everbright Securities maintains an \"Overweight\" rating on the steel, non-ferrous metals, and coal sectors, recommending Baosteel and Shenhua, among others.",
-      "first_seen": "2027-01-02T14:05:31Z",
-      "last_seen": "2027-01-02T14:05:31Z",
-      "source": {
-        "id": "rss",
-        "name": "Moomoo",
-        "kind": "news",
-        "official": false
-      },
-      "category": "市场与产能",
-      "importance": "中",
-      "translation_state": "pending",
-      "published_date": "2026-12-29",
-      "source_excerpt": "[Brokerage Focus] Everbright Securities maintains an \"Overweight\" rating on the steel, non-ferrous metals, and coal sectors, recommending Baosteel and Shenhua, among others. Moomoo",
-      "needs_translation": true,
-      "title_zh": "[Brokerage Focus] Everbright Securities maintains an \"Overweight\" rating on the steel, non-ferrous metals, and coal sectors, recommending Baosteel and Shenhua, among others.",
-      "review_attempted_at": "",
-      "evidence_fingerprint": "e69828afdde2d017",
-      "related_reviews": []
-    }
-  ],
-  "blocked_items": [
     {
       "id": "1fa6abde1afe4fd40625",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xTWZTdy1zZ2FkaENxZTA0RzZpX2ZmRnp4cnlSbTZ4Mi1QVXZkTFEzNFR0dk1hbGEyR0I2TXlxMzVEVzgtT2RwNkUzWU9sTWJyQmJqel9zVEw2aExrT2x0bHhPWVo?oc=5",
@@ -1045,5 +1032,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2027-01-02T15:19:55Z",
-  "work_fingerprint": "cec2fd4f1978b8616019"
+  "work_fingerprint": "4f53cda18c2baa0c0354"
 }
