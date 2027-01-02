@@ -1,10 +1,83 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-02T00:15:15Z",
-  "pending_count": 31,
-  "actionable_count": 0,
+  "generated_at": "2027-01-02T14:05:31Z",
+  "pending_count": 34,
+  "actionable_count": 3,
   "blocked_count": 31,
-  "items": [],
+  "items": [
+    {
+      "id": "a5a9d0849713df4408d4",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOejZxUGx5aTA3RWVhamxhYXRrOURzaVAtQVdpRzFDa3g2RUE0S09RcjVXaU1MM1BDRzhuQjhXNWZmVlU1eW9yR2RlRUJFZ2ZIX3JzZDVPZDI1RThkcUs1VUhheVc3eWgzTFNXa0VoQkg5VGxLWlJKaWd2ZktBYXhpV2VIUWFFTW9aWGQwdnBIdDBaTGNuNGxTcWRoT0RQczA0dF9BMG91Wl95VDU4MjllM2FwMzlwaThjLXlHeVIzc1hqcllMNDBpeGtTM3F6YVUwb0haZ0lBa1pGY1ZiMklJ?oc=5",
+      "published_at": "2027-01-02T07:24:10Z",
+      "title_original": "Indonesia: Tsingshan raises 316L stainless steel alloy surcharge by $50/t amid higher molybdenum costs",
+      "first_seen": "2027-01-02T14:05:31Z",
+      "last_seen": "2027-01-02T14:05:31Z",
+      "source": {
+        "id": "rss",
+        "name": "BigMint",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2027-01-02",
+      "source_excerpt": "Indonesia: Tsingshan raises 316L stainless steel alloy surcharge by $50/t amid higher molybdenum costs BigMint",
+      "needs_translation": true,
+      "title_zh": "Indonesia: Tsingshan raises 316L stainless steel alloy surcharge by $50/t amid higher molybdenum costs",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "9f8ab327fbb23506",
+      "related_reviews": []
+    },
+    {
+      "id": "c280f66d5f806632dcdf",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wZTZYS3hUM0lhQTNwOTdGYlZRbkJxamg5NWJPXzNkNVZJdzFHaDRVeGhIMWJNREpmUFE0UGY5TndRLVRuNlVwTmhYZkd1azh0NEZuMHBn?oc=5",
+      "published_at": "2026-12-31T03:32:36Z",
+      "title_original": "碳成本显性化 钢铁贸易换“算法”",
+      "first_seen": "2027-01-02T14:05:31Z",
+      "last_seen": "2027-01-02T14:05:31Z",
+      "source": {
+        "id": "rss",
+        "name": "中国产业经济信息网",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-31",
+      "source_excerpt": "碳成本显性化 钢铁贸易换“算法” 中国产业经济信息网",
+      "needs_translation": false,
+      "title_zh": "碳成本显性化 钢铁贸易换“算法”",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "6662aa382238954a",
+      "related_reviews": []
+    },
+    {
+      "id": "11f5cb0b4d48e98fd1f6",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUE1rajlsNE1qRDNDanVfM3RIcVhSVnBWTU5Yc0VqS0puMndfdDEtbHZzVUZubFVRc1R2aUFER21yMGI3cmVHUFRWQ0FjdkJsVEtPOFFLYmJBUTVyaE1mZUhOSzkwTF9jRDNILTEyZHZvNzJ1RXh6c2FzXzlTbFVjN3piR3J2LU5YZ1JnQV9EUXQ0ZFBDNGt1M3ZpVzBjeGx0TVlJZmh2YXdxc2tfWnpuTnlRQzNCRkwzbThn?oc=5",
+      "published_at": "2026-12-29T07:31:44Z",
+      "title_original": "[Brokerage Focus] Everbright Securities maintains an \"Overweight\" rating on the steel, non-ferrous metals, and coal sectors, recommending Baosteel and Shenhua, among others.",
+      "first_seen": "2027-01-02T14:05:31Z",
+      "last_seen": "2027-01-02T14:05:31Z",
+      "source": {
+        "id": "rss",
+        "name": "Moomoo",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-29",
+      "source_excerpt": "[Brokerage Focus] Everbright Securities maintains an \"Overweight\" rating on the steel, non-ferrous metals, and coal sectors, recommending Baosteel and Shenhua, among others. Moomoo",
+      "needs_translation": true,
+      "title_zh": "[Brokerage Focus] Everbright Securities maintains an \"Overweight\" rating on the steel, non-ferrous metals, and coal sectors, recommending Baosteel and Shenhua, among others.",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "e69828afdde2d017",
+      "related_reviews": []
+    }
+  ],
   "blocked_items": [
     {
       "id": "1fa6abde1afe4fd40625",
@@ -12,7 +85,7 @@
       "published_at": "2026-12-31T07:28:00Z",
       "title_original": "一周钢铁业要闻回顾（2026.12.31）",
       "first_seen": "2026-12-31T14:56:12Z",
-      "last_seen": "2027-01-02T00:15:15Z",
+      "last_seen": "2027-01-02T14:05:31Z",
       "source": {
         "id": "rss",
         "name": "中国煤炭资源网",
@@ -115,7 +188,7 @@
       "published_at": "2026-12-30T06:36:52Z",
       "title_original": "Egypt exempts steel billet imports from 120 developing nations under safeguard rules",
       "first_seen": "2026-12-30T14:44:16Z",
-      "last_seen": "2027-01-02T00:15:15Z",
+      "last_seen": "2027-01-02T14:05:31Z",
       "source": {
         "id": "rss",
         "name": "Yieh Corp.",
@@ -145,7 +218,7 @@
       "published_at": "2026-12-29T08:54:55Z",
       "title_original": "UK CBAM 2027: Over £100 M Cost for Steel Imports",
       "first_seen": "2026-12-29T15:28:38Z",
-      "last_seen": "2027-01-02T00:15:15Z",
+      "last_seen": "2027-01-02T14:05:31Z",
       "source": {
         "id": "rss",
         "name": "Commodity Inside",
@@ -972,5 +1045,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2027-01-02T15:19:55Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "work_fingerprint": "cec2fd4f1978b8616019"
 }
