@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "created_at": "2027-01-02T15:14:27Z",
+  "translations": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOejZxUGx5aTA3RWVhamxhYXRrOURzaVAtQVdpRzFDa3g2RUE0S09RcjVXaU1MM1BDRzhuQjhXNWZmVlU1eW9yR2RlRUJFZ2ZIX3JzZDVPZDI1RThkcUs1VUhheVc3eWgzTFNXa0VoQkg5VGxLWlJKaWd2ZktBYXhpV2VIUWFFTW9aWGQwdnBIdDBaTGNuNGxTcWRoT0RQczA0dF9BMG91Wl95VDU4MjllM2FwMzlwaThjLXlHeVIzc1hqcllMNDBpeGtTM3F6YVUwb0haZ0lBa1pGY1ZiMklJ?oc=5",
+      "published_date": "2027-01-02",
+      "title_original": "Indonesia: Tsingshan raises 316L stainless steel alloy surcharge by $50/t amid higher molybdenum costs",
+      "title_zh": "钼成本上升，印尼青山将316L不锈钢合金附加费上调50美元/吨",
+      "translated_at": "2027-01-02T15:14:27Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUE1rajlsNE1qRDNDanVfM3RIcVhSVnBWTU5Yc0VqS0puMndfdDEtbHZzVUZubFVRc1R2aUFER21yMGI3cmVHUFRWQ0FjdkJsVEtPOFFLYmJBUTVyaE1mZUhOSzkwTF9jRDNILTEyZHZvNzJ1RXh6c2FzXzlTbFVjN3piR3J2LU5YZ1JnQV9EUXQ0ZFBDNGt1M3ZpVzBjeGx0TVlJZmh2YXdxc2tfWnpuTnlRQzNCRkwzbThn?oc=5",
+      "published_date": "2026-12-29",
+      "title_original": "[Brokerage Focus] Everbright Securities maintains an \"Overweight\" rating on the steel, non-ferrous metals, and coal sectors, recommending Baosteel and Shenhua, among others.",
+      "title_zh": "光大证券维持钢铁、有色金属和煤炭行业“增持”评级，推荐宝钢股份、中国神华等",
+      "translated_at": "2027-01-02T15:14:27Z"
+    }
+  ],
+  "editorial": [],
+  "triage": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOejZxUGx5aTA3RWVhamxhYXRrOURzaVAtQVdpRzFDa3g2RUE0S09RcjVXaU1MM1BDRzhuQjhXNWZmVlU1eW9yR2RlRUJFZ2ZIX3JzZDVPZDI1RThkcUs1VUhheVc3eWgzTFNXa0VoQkg5VGxLWlJKaWd2ZktBYXhpV2VIUWFFTW9aWGQwdnBIdDBaTGNuNGxTcWRoT0RQczA0dF9BMG91Wl95VDU4MjllM2FwMzlwaThjLXlHeVIzc1hqcllMNDBpeGtTM3F6YVUwb0haZ0lBa1pGY1ZiMklJ?oc=5",
+      "published_date": "2027-01-02",
+      "attempted_at": "2027-01-02T15:14:27Z",
+      "decision": "blocked",
+      "retry_policy": "scheduled",
+      "retry_after": "2027-01-09T15:14:27Z",
+      "evidence_url": "https://www.yieh.com/en/News/molybdenum-prices-hit-21-year-high-pushing-up-316l-stainless-steel-prices/164140",
+      "reason_zh": "印尼厂商上调附加费获行业报道印证，青山具体执行批次和生效日期仍待核。比较316L实盘时分列基价与附加费，避免重复加价。",
+      "coverage": "BigMint仅见标题。已读Yieh正文，确认其报道印尼厂商上调50美元/吨，未点名青山。"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wZTZYS3hUM0lhQTNwOTdGYlZRbkJxamg5NWJPXzNkNVZJdzFHaDRVeGhIMWJNREpmUFE0UGY5TndRLVRuNlVwTmhYZkd1azh0NEZuMHBn?oc=5",
+      "published_date": "2026-12-31",
+      "attempted_at": "2027-01-02T15:14:27Z",
+      "decision": "blocked",
+      "retry_policy": "scheduled",
+      "retry_after": "2027-01-09T15:14:27Z",
+      "evidence_url": "https://news.mysteel.com/a/26122909/E79151A150C27A56.html",
+      "reason_zh": "未取得转载全文，无法核对成本案例及适用条件。",
+      "coverage": "仅见国际商报同题转载摘录中南钢对欧洲碳足迹要求的看法，未确认新增法规。"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUE1rajlsNE1qRDNDanVfM3RIcVhSVnBWTU5Yc0VqS0puMndfdDEtbHZzVUZubFVRc1R2aUFER21yMGI3cmVHUFRWQ0FjdkJsVEtPOFFLYmJBUTVyaE1mZUhOSzkwTF9jRDNILTEyZHZvNzJ1RXh6c2FzXzlTbFVjN3piR3J2LU5YZ1JnQV9EUXQ0ZFBDNGt1M3ZpVzBjeGx0TVlJZmh2YXdxc2tfWnpuTnlRQzNCRkwzbThn?oc=5",
+      "published_date": "2026-12-29",
+      "attempted_at": "2027-01-02T15:14:27Z",
+      "decision": "excluded",
+      "reason_zh": "证券评级与个股推荐，未见具体钢材订单或产能变化。",
+      "coverage": "原题及来源摘要。"
+    }
+  ]
+}
