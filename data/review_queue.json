@@ -1,10 +1,42 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-02T14:05:31Z",
-  "pending_count": 33,
-  "actionable_count": 0,
+  "generated_at": "2027-01-02T18:46:00Z",
+  "pending_count": 34,
+  "actionable_count": 1,
   "blocked_count": 33,
-  "items": [],
+  "items": [
+    {
+      "id": "5a39d1b805ef1f8ec61f",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxON2FTaE1BZVVjQklacjE4NkVvcnR5VzN3VFpxSXFIZVlqZmdiRGExWUlNcnU2ZkxkUi1HVi1qUU50VE9uV3hNazdpdE1ScVA2WjZuWldiUlBzV0trS0lWNjBoaS1HYXhQN0lLb0JCdnQzRGUtN3hMdUJZd2xMOEVLSV9BdEZMdw?oc=5",
+      "published_at": "2026-12-31T03:27:00Z",
+      "title_original": "CN MOC: Canada Extends and Expands Tariff Exemptions on CN Steel and Aluminum; CN Correspondingly Adjusts Anti-discrimination Measures",
+      "first_seen": "2027-01-02T18:46:00Z",
+      "last_seen": "2027-01-02T18:46:00Z",
+      "source": {
+        "id": "rss",
+        "name": "AASTOCKS.com",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-31",
+      "source_excerpt": "CN MOC: Canada Extends and Expands Tariff Exemptions on CN Steel and Aluminum; CN Correspondingly Adjusts Anti-discrimination Measures AASTOCKS.com",
+      "needs_translation": true,
+      "title_zh": "CN MOC: Canada Extends and Expands Tariff Exemptions on CN Steel and Aluminum; CN Correspondingly Adjusts Anti-discrimination Measures",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "89d1ea56d7773047",
+      "related_reviews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1TlFkazZNZVBRMENpVzZzUkNZdWtlVWFkNmVSdVNNWXo3OFR5TktzYUFHRGVZZnB5bEJXTzRRRWE4RkFjbllBeTNDNHhIS25nT1g0bEhYVDhuUU5ydlBJVC1B?oc=5",
+          "published_at": "2026-12-31T04:21:00Z",
+          "title_zh": "加拿大延长并扩大部分中国钢铝产品附加税豁免，具体税号待核",
+          "evidence_url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_6ef0dbd9d6d74446bf580df58275fd4a.html"
+        }
+      ]
+    }
+  ],
   "blocked_items": [
     {
       "id": "a5a9d0849713df4408d4",
@@ -12,7 +44,7 @@
       "published_at": "2027-01-02T07:24:10Z",
       "title_original": "Indonesia: Tsingshan raises 316L stainless steel alloy surcharge by $50/t amid higher molybdenum costs",
       "first_seen": "2027-01-02T14:05:31Z",
-      "last_seen": "2027-01-02T14:05:31Z",
+      "last_seen": "2027-01-02T18:46:00Z",
       "source": {
         "id": "rss",
         "name": "BigMint",
@@ -42,7 +74,7 @@
       "published_at": "2026-12-31T03:32:36Z",
       "title_original": "碳成本显性化 钢铁贸易换“算法”",
       "first_seen": "2027-01-02T14:05:31Z",
-      "last_seen": "2027-01-02T14:05:31Z",
+      "last_seen": "2027-01-02T18:46:00Z",
       "source": {
         "id": "rss",
         "name": "中国产业经济信息网",
@@ -72,7 +104,7 @@
       "published_at": "2026-12-31T07:28:00Z",
       "title_original": "一周钢铁业要闻回顾（2026.12.31）",
       "first_seen": "2026-12-31T14:56:12Z",
-      "last_seen": "2027-01-02T14:05:31Z",
+      "last_seen": "2027-01-02T18:46:00Z",
       "source": {
         "id": "rss",
         "name": "中国煤炭资源网",
@@ -175,7 +207,7 @@
       "published_at": "2026-12-30T06:36:52Z",
       "title_original": "Egypt exempts steel billet imports from 120 developing nations under safeguard rules",
       "first_seen": "2026-12-30T14:44:16Z",
-      "last_seen": "2027-01-02T14:05:31Z",
+      "last_seen": "2027-01-02T18:46:00Z",
       "source": {
         "id": "rss",
         "name": "Yieh Corp.",
@@ -205,7 +237,7 @@
       "published_at": "2026-12-29T08:54:55Z",
       "title_original": "UK CBAM 2027: Over £100 M Cost for Steel Imports",
       "first_seen": "2026-12-29T15:28:38Z",
-      "last_seen": "2027-01-02T14:05:31Z",
+      "last_seen": "2027-01-02T18:46:00Z",
       "source": {
         "id": "rss",
         "name": "Commodity Inside",
@@ -1029,8 +1061,69 @@
       "retry_policy": "manual"
     }
   ],
-  "retry_items": [],
-  "retry_due_count": 0,
-  "next_retry_at": "2027-01-02T15:19:55Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "retry_items": [
+    {
+      "id": "2475781996be149c5060",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdEZYRXVtTU5SV1R2N0VwSjQ3MzVyYmlnX2pGVTNmSXZFNnA3WTkyT2lHd3o0TnUwWU9yaHZ3UFg1eFhWQVBRdS1Wc1M1U1FYR2laT0xYa1Ayak9yTUtNM0ZEUWhYVF9NZ1pIaTBhZnZQcXRtSW1YdTJrMUphSlk3MjVrY2pRWTdFeVlQWWpibF9WUlk?oc=5",
+      "published_at": "2026-12-24T09:04:47Z",
+      "title_original": "CBAM: From reporting system to financial obligation",
+      "first_seen": "2026-12-26T13:46:18Z",
+      "last_seen": "2026-12-29T15:28:38Z",
+      "source": {
+        "id": "rss",
+        "name": "Fastener + Fixing Magazine",
+        "kind": "news",
+        "official": false
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "review_disposition": "blocked",
+      "review_note_zh": "杂志网站限制访问，尚无法核对研讨会所述碳成本管理方法及适用条件。",
+      "review_evidence_url": "https://muckrack.com/claire-aldridge/articles",
+      "review_coverage": "仅见作者索引中10月1日Aither研讨会简介，未确认任何法规变化。",
+      "published_date": "2026-12-24",
+      "source_excerpt": "CBAM: From reporting system to financial obligation Fastener + Fixing Magazine",
+      "needs_translation": false,
+      "title_zh": "碳边境调节机制（CBAM）从申报制度转向缴费义务",
+      "review_attempted_at": "2026-12-26T15:19:55Z",
+      "evidence_fingerprint": "d7caecf680b3889c",
+      "related_reviews": [],
+      "retry_after": "2027-01-02T15:19:55Z",
+      "retry_policy": "scheduled"
+    },
+    {
+      "id": "0c987a7be269bbb8fa2a",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV2gzYkpySGlteENPdWFldlNBSVF3TGFQVDhILWIxVTRJTDVfRzlsb1ZldC1BYkt1UUVKd3VtTXJ6aDdtZVJxQ0RRQ0ZxMFNVemt3eUFHVHhrTW90TXFGS3RKZXlKaXNnNWhaUWxRLWh5LXF5UTdMaDlzcGRTdWVQVl8tWDJWVkV2eEVRdnMtVVRTY19PNzluaU93X3YxX2hIaXh3QzBCOVFQN0d4ZkowZTJQNUdaY00?oc=5",
+      "published_at": "2026-12-23T15:00:00Z",
+      "title_original": "China's Steel Export Competition Reshapes Regional Flat and Long Product Markets",
+      "first_seen": "2026-12-26T13:46:18Z",
+      "last_seen": "2026-12-30T14:44:16Z",
+      "source": {
+        "id": "rss",
+        "name": "kalkine.ca",
+        "kind": "news",
+        "official": false
+      },
+      "category": "市场与产能",
+      "importance": "中",
+      "translation_state": "pending",
+      "review_disposition": "blocked",
+      "review_note_zh": "原文页面无法读取，区域、品种及价格比较依据待核。",
+      "review_evidence_url": "https://kalkine.ca/news/general-news/chinas-steel-export-competition-reshapes-regional-flat-and-long-product-markets",
+      "review_coverage": "仅核对Kalkine题名和作者简介，未取得分析正文。",
+      "published_date": "2026-12-23",
+      "source_excerpt": "China's Steel Export Competition Reshapes Regional Flat and Long Product Markets kalkine.ca",
+      "needs_translation": false,
+      "title_zh": "中国钢材出口竞争重塑区域板材和长材市场",
+      "review_attempted_at": "2026-12-26T15:19:55Z",
+      "evidence_fingerprint": "1db5902d5fc4a583",
+      "related_reviews": [],
+      "retry_after": "2027-01-02T15:19:55Z",
+      "retry_policy": "scheduled"
+    }
+  ],
+  "retry_due_count": 2,
+  "next_retry_at": "2027-01-03T20:33:14Z",
+  "work_fingerprint": "4cb632887dcdbca780c4"
 }
