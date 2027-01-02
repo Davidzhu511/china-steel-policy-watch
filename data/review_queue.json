@@ -1,10 +1,110 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T20:33:25Z",
-  "pending_count": 31,
-  "actionable_count": 0,
+  "generated_at": "2027-01-02T00:15:15Z",
+  "pending_count": 34,
+  "actionable_count": 3,
   "blocked_count": 31,
-  "items": [],
+  "items": [
+    {
+      "id": "f0e64ceb0a997cd17404",
+      "url": "https://gov.uk/government/publications/uks-steel-trade-measure-from-1-july-2026/uks-steel-trade-measure-from-1-july-2026",
+      "published_at": "2026-12-08T00:00:00Z",
+      "title_original": "UK's steel trade measure from 1 July 2026",
+      "first_seen": "2027-01-02T00:15:15Z",
+      "last_seen": "2027-01-02T00:15:15Z",
+      "source": {
+        "id": "ec_watch_pages",
+        "name": "GOV.UK · Steel trade measure",
+        "kind": "official-notice",
+        "official": true
+      },
+      "category": "法规与正式文件",
+      "importance": "中",
+      "translation_state": "pending",
+      "source_revision": "49efd159fe6e47db",
+      "published_date": "2026-12-08",
+      "source_excerpt": "UK's steel trade measure from 1 July 2026 - GOV.UK Cookies on GOV.UK We use some essential cookies to make this website work. We’d like to set additional cookies to understand how you use GOV.UK, remember your settings and improve government services. We also use cookies set by other sites to help us deliver content from their services. You have accepted additional cookies. You can change your cookie settings at any time. You have rejected additional cookies. You can change your cookie settings at any time. Accept additional cookies Reject additional cookies View cookies Hide cookie message S…",
+      "needs_translation": true,
+      "title_zh": "UK's steel trade measure from 1 July 2026",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "d712ebe2286886b0",
+      "related_reviews": [
+        {
+          "url": "https://gov.uk/government/publications/uks-steel-trade-measure-from-1-july-2026/uks-steel-trade-measure-from-1-july-2026",
+          "published_at": "2026-11-03T00:00:00Z",
+          "title_zh": "英国钢材贸易措施官方说明11月3日更新：20类配额、超额50%税及10月税号调整仍适用",
+          "evidence_url": "https://www.gov.uk/government/publications/uks-steel-trade-measure-from-1-july-2026/uks-steel-trade-measure-from-1-july-2026"
+        },
+        {
+          "url": "https://gov.uk/government/publications/uks-steel-trade-measure-from-1-july-2026",
+          "published_at": "2026-10-01T00:00:00Z",
+          "title_zh": "英国钢铁措施缩小范围：两项非合金钢丝编码税率降为 0%",
+          "evidence_url": "https://www.gov.uk/government/publications/uks-steel-trade-measure-from-1-july-2026/uks-steel-trade-measure-from-1-july-2026"
+        }
+      ]
+    },
+    {
+      "id": "abbdbdf109875122fd81",
+      "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
+      "published_at": "2027-01-03T00:00:00Z",
+      "title_original": "Price of CBAM certificates",
+      "first_seen": "2026-12-18T17:54:39Z",
+      "last_seen": "2027-01-02T00:15:15Z",
+      "source": {
+        "id": "ec_watch_pages",
+        "name": "DG TAXUD · CBAM Certificate Price",
+        "kind": "official-notice",
+        "official": true
+      },
+      "category": "碳与环保",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2027-01-03",
+      "source_excerpt": "Price of CBAM certificates - Taxation and Customs Union Skip to main content en Select your language Close bg български es español cs čeština da dansk de Deutsch et eesti el ελληνικά en English fr français ga Gaeilge hr hrvatski it italiano lv latviešu lt lietuvių hu magyar mt Malti nl Nederlands pl polski pt português ro română sk slovenčina sl slovenščina fi suomi sv svenska Search Search Taxation and Customs Union Menu Close Menu Back Previous items Next items Home About us Directorate-General for Taxation and Customs Union Application of EU Law EU funding for customs and tax Transparency…",
+      "needs_translation": true,
+      "title_zh": "Price of CBAM certificates",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "38c89fa71b15687f",
+      "related_reviews": [
+        {
+          "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
+          "published_at": "2026-10-05T00:00:00Z",
+          "title_zh": "欧盟2026年三季度CBAM证书价82.32欧元，四季度价格待明年1月4日公布",
+          "evidence_url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en"
+        },
+        {
+          "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14132-Sale-and-repurchase-of-CBAM-certificates_en",
+          "published_at": "2026-11-25T11:51:00Z",
+          "title_zh": "欧委会通过CBAM证书购售和回购细则，平台每张收取0.05欧元",
+          "evidence_url": "https://data.consilium.europa.eu/doc/document/ST-16474-2026-INIT/en/pdf"
+        }
+      ]
+    },
+    {
+      "id": "724ccb09ec83fae33a97",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1TlFkazZNZVBRMENpVzZzUkNZdWtlVWFkNmVSdVNNWXo3OFR5TktzYUFHRGVZZnB5bEJXTzRRRWE4RkFjbllBeTNDNHhIS25nT1g0bEhYVDhuUU5ydlBJVC1B?oc=5",
+      "published_at": "2026-12-31T04:21:00Z",
+      "title_original": "China adjusts anti-discrimination measures against Canada after Ottawa expands steel, aluminum tariff exemptions; tariff suspensions on Canadian farm, seafood goods extended",
+      "first_seen": "2027-01-02T00:15:15Z",
+      "last_seen": "2027-01-02T00:15:15Z",
+      "source": {
+        "id": "rss",
+        "name": "Global Times",
+        "kind": "news",
+        "official": false
+      },
+      "category": "配额与关税",
+      "importance": "中",
+      "translation_state": "pending",
+      "published_date": "2026-12-31",
+      "source_excerpt": "China adjusts anti-discrimination measures against Canada after Ottawa expands steel, aluminum tariff exemptions; tariff suspensions on Canadian farm, seafood goods extended Global Times",
+      "needs_translation": true,
+      "title_zh": "China adjusts anti-discrimination measures against Canada after Ottawa expands steel, aluminum tariff exemptions; tariff suspensions on Canadian farm, seafood goods extended",
+      "review_attempted_at": "",
+      "evidence_fingerprint": "5c3ad00170a4b63a",
+      "related_reviews": []
+    }
+  ],
   "blocked_items": [
     {
       "id": "1fa6abde1afe4fd40625",
@@ -12,7 +112,7 @@
       "published_at": "2026-12-31T07:28:00Z",
       "title_original": "一周钢铁业要闻回顾（2026.12.31）",
       "first_seen": "2026-12-31T14:56:12Z",
-      "last_seen": "2027-01-01T20:33:25Z",
+      "last_seen": "2027-01-02T00:15:15Z",
       "source": {
         "id": "rss",
         "name": "中国煤炭资源网",
@@ -85,7 +185,7 @@
       "published_at": "2026-12-30T07:50:00Z",
       "title_original": "商务部：2027年下半年部分反倾销和反补贴措施即将到期",
       "first_seen": "2026-12-30T19:56:21Z",
-      "last_seen": "2027-01-01T20:33:25Z",
+      "last_seen": "2027-01-02T00:15:15Z",
       "source": {
         "id": "rss",
         "name": "钢铁网",
@@ -115,7 +215,7 @@
       "published_at": "2026-12-30T06:36:52Z",
       "title_original": "Egypt exempts steel billet imports from 120 developing nations under safeguard rules",
       "first_seen": "2026-12-30T14:44:16Z",
-      "last_seen": "2027-01-01T20:33:25Z",
+      "last_seen": "2027-01-02T00:15:15Z",
       "source": {
         "id": "rss",
         "name": "Yieh Corp.",
@@ -145,7 +245,7 @@
       "published_at": "2026-12-29T08:54:55Z",
       "title_original": "UK CBAM 2027: Over £100 M Cost for Steel Imports",
       "first_seen": "2026-12-29T15:28:38Z",
-      "last_seen": "2027-01-01T20:33:25Z",
+      "last_seen": "2027-01-02T00:15:15Z",
       "source": {
         "id": "rss",
         "name": "Commodity Inside",
@@ -972,5 +1072,5 @@
   "retry_items": [],
   "retry_due_count": 0,
   "next_retry_at": "2027-01-02T08:01:24Z",
-  "work_fingerprint": "4f53cda18c2baa0c0354"
+  "work_fingerprint": "25d04ccf12f47c8462a2"
 }
