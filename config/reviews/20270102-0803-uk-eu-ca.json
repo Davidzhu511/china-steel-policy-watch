@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "created_at": "2027-01-02T08:03:44.000Z",
+  "translations": [
+    {
+      "url": "https://gov.uk/government/publications/uks-steel-trade-measure-from-1-july-2026/uks-steel-trade-measure-from-1-july-2026",
+      "published_date": "2026-12-08",
+      "source_revision": "49efd159fe6e47db",
+      "title_original": "UK's steel trade measure from 1 July 2026",
+      "title_zh": "英国自2026年7月1日起实施的钢铁贸易措施",
+      "translated_at": "2027-01-02T08:03:44.000Z"
+    },
+    {
+      "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
+      "published_date": "2027-01-03",
+      "title_original": "Price of CBAM certificates",
+      "title_zh": "CBAM证书价格",
+      "translated_at": "2027-01-02T08:03:44.000Z"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1TlFkazZNZVBRMENpVzZzUkNZdWtlVWFkNmVSdVNNWXo3OFR5TktzYUFHRGVZZnB5bEJXTzRRRWE4RkFjbllBeTNDNHhIS25nT1g0bEhYVDhuUU5ydlBJVC1B?oc=5",
+      "published_date": "2026-12-31",
+      "title_original": "China adjusts anti-discrimination measures against Canada after Ottawa expands steel, aluminum tariff exemptions; tariff suspensions on Canadian farm, seafood goods extended",
+      "title_zh": "加拿大扩大钢铝关税豁免后，中国调整对加反歧视措施，延长部分加拿大农水产品加征关税暂停期",
+      "translated_at": "2027-01-02T08:03:44.000Z"
+    }
+  ],
+  "editorial": [
+    {
+      "url": "https://gov.uk/government/publications/uks-steel-trade-measure-from-1-july-2026/uks-steel-trade-measure-from-1-july-2026",
+      "published_date": "2026-12-08",
+      "source_revision": "49efd159fe6e47db",
+      "reviewed_at": "2027-01-02T08:03:44.000Z",
+      "title_zh": "英国第1类授权用途配额1至3月单一来源上限为233,197吨",
+      "title_en": "UK Category 1 authorised use cap at 233,197 tonnes per origin for January–March",
+      "summary_zh": "2027年1至3月全球额度由上季595,950吨降至582,993吨，单一来源上限由238,380吨降至233,197吨。延续40%上限及超额50%税率。",
+      "summary_en": "The quarterly pool falls from 595,950 to 582,993 tonnes and the origin cap from 238,380 to 233,197 tonnes. The 50% out-of-quota duty remains.",
+      "impact_zh": "请英国进口商核对第1类进料加工授权及两项余额。72091690、72091790等是表2加工产出，不能据此认定直接进口冷轧卷可用该额度。",
+      "impact_en": "Check authorisation and both balances. Codes 72091690 and 72091790 are processing outputs, not proof that imported cold coil qualifies.",
+      "evidence_url": "https://www.gov.uk/government/publications/uks-steel-trade-measure-from-1-july-2026/uks-steel-trade-measure-from-1-july-2026",
+      "coverage": "12月8日版官方说明表1、表2及授权用途条款，非实时余额。",
+      "status": "source_checked",
+      "category": "配额与关税",
+      "importance": "中"
+    },
+    {
+      "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
+      "published_date": "2026-12-22",
+      "match_published_date": "2027-01-03",
+      "reviewed_at": "2027-01-02T08:03:44.000Z",
+      "title_zh": "欧盟CBAM过渡期门户1月4日关闭，建议1月3日前保存季报",
+      "title_en": "EU CBAM transitional portal closes on 4 January 2027",
+      "summary_zh": "欧委会建议申报人最迟1月3日下载季度报告，关闭后历史数据归档，需向成员国主管机关申请调取。四季度证书价预定1月4日公布，核验时尚未列值。",
+      "summary_en": "Save quarterly reports by 3 January. Archived data will be accessible through national authorities. The Q4 price due on 4 January is still blank.",
+      "impact_zh": "请欧盟申报人保存历史报告并按钢厂和批次核对。暂勿用三季度证书价结算四季度成本。",
+      "impact_en": "Ask declarants to archive reports by mill and shipment. Avoid settling Q4 costs at Q3 prices.",
+      "evidence_url": "https://taxation-customs.ec.europa.eu/news/cbam-transitional-declarant-portal-closes-4-january-2027-2026-12-22_en",
+      "coverage": "按欧委会门户公告日展示。价格表 https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en 的1月3日是备份建议期限。",
+      "status": "source_checked",
+      "category": "CBAM/ETS",
+      "importance": "中"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1TlFkazZNZVBRMENpVzZzUkNZdWtlVWFkNmVSdVNNWXo3OFR5TktzYUFHRGVZZnB5bEJXTzRRRWE4RkFjbllBeTNDNHhIS25nT1g0bEhYVDhuUU5ydlBJVC1B?oc=5",
+      "published_date": "2026-12-31",
+      "reviewed_at": "2027-01-02T08:03:44.000Z",
+      "title_zh": "加拿大延长并扩大部分中国钢铝产品附加税豁免，具体税号待核",
+      "title_en": "Canada extends and expands selected Chinese steel and aluminium surtax relief",
+      "summary_zh": "中国商务部确认加方延长并扩大部分钢铝豁免。中方2027至2028年调整针对加拿大部分农水产品的加征关税，该期限不能直接套用于加拿大进口钢材。",
+      "summary_en": "China confirmed expanded Canadian relief. China’s 2027–28 agricultural and seafood measures do not establish Canadian steel relief dates.",
+      "impact_zh": "请加拿大进口商逐项核对减免令附表、产品描述、进口商和有效期，另查配额税，确认前保留含税报价。",
+      "impact_en": "Check schedules, specifications, importer eligibility, dates and separate quota duties before revising landed prices.",
+      "evidence_url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_6ef0dbd9d6d74446bf580df58275fd4a.html",
+      "coverage": "商务部2026年第74号及税委会第9号 https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261231_4007735.htm 。未核到加方新增钢材清单。",
+      "status": "source_checked",
+      "category": "配额与关税",
+      "importance": "中"
+    }
+  ],
+  "triage": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1TlFkazZNZVBRMENpVzZzUkNZdWtlVWFkNmVSdVNNWXo3OFR5TktzYUFHRGVZZnB5bEJXTzRRRWE4RkFjbllBeTNDNHhIS25nT1g0bEhYVDhuUU5ydlBJVC1B?oc=5",
+      "published_date": "2026-12-31",
+      "attempted_at": "2027-01-02T08:03:44.000Z",
+      "decision": "blocked",
+      "retry_after": "2027-01-05T08:03:44.000Z",
+      "retry_policy": "scheduled",
+      "coverage": "查加拿大财政部、海关25-05及减免令附表。",
+      "reason_zh": "待核新增豁免产品清单及进口期间。",
+      "evidence_url": "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn25-05-eng.html"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxQbi04UTlsZFhnV3ZXZHF1NE1NN2NJS09iQXpkWWdvOG9RNG5hN3JNZFgycnVvbnl3Q1Q5a0Y5cF9YbDlFLWs2Z1hBOE1Jc3NhejNNVjFKcU9OMkZUcXcyMXhXeDRDUGpsZDRTYjRYYXIyVl9TU0NPNFdybExuMWt5bnpkU2cyUU4tNl9NSS0yS3ZzNm1lOXgzLWU2Z1lwY1JXZDJlUU1vT1VIMWI3aVp2bkt2Wmx2S05KVlJTR3dfQ0gwSVZGek5wa29vQVJCYWZORFY5QzUwSG9XT19yUWdGUUFVU0N0MlpzN1dzSmhhT1F1UkE0Rm9MVFJYZ3ZTejh2SjlpdXFqelM3NWVJa3BXRXNRV0cteVFjN2pRQ0pwa0dUR3pWTDNhRVhla0pTaUdlaWI4N2RXb3JlZlZaTERlcWpDS0FmWVRyRWIzLWg2Z3dfNXlKSi15OWxoaGdKN00zX1ZMcGdhb3c4bEtTUlZScGJEZW1ZWFBNMmJ1SGhhMERKVER5d0tEamVjMjBZOTM4X0twYWdxSmM4MDlFUWVn?oc=5",
+      "published_date": "2026-12-31",
+      "attempted_at": "2027-01-02T08:03:44.000Z",
+      "decision": "blocked",
+      "retry_after": "2027-01-04T08:03:44.000Z",
+      "retry_policy": "scheduled",
+      "coverage": "检索美国联邦公报及CBP通告，核对既有附件范围。",
+      "reason_zh": "未找到对应商务部生效通知或加拿大钢材另行加税文件。",
+      "evidence_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/2026CanadianAutosEngines.prc_.ANNEX_.pdf"
+    }
+  ]
+}
