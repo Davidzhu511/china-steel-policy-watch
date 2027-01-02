@@ -12703,47 +12703,6 @@
       "source_published_date": "2026-08-02"
     },
     {
-      "id": "abbdbdf109875122fd81",
-      "title_zh": "Price of CBAM certificates",
-      "title_en": "Price of CBAM certificates",
-      "title_original": "Price of CBAM certificates",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
-      "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
-      "published_at": "2027-01-03T00:00:00Z",
-      "source_published_date": "2027-01-03",
-      "source": {
-        "id": "ec_watch_pages",
-        "name": "DG TAXUD · CBAM Certificate Price",
-        "kind": "official-notice",
-        "official": true
-      },
-      "country": "欧盟",
-      "region": "欧洲",
-      "category": "碳与环保",
-      "status": "待核对",
-      "importance": "中",
-      "products": [],
-      "products_en": [],
-      "tags": [],
-      "tags_en": [],
-      "language": "en",
-      "image_url": "",
-      "confidence": 0.2,
-      "translation_state": "pending",
-      "first_seen": "2026-12-18T17:54:39Z",
-      "last_seen": "2027-01-02T00:15:15Z",
-      "source_excerpt": "Price of CBAM certificates - Taxation and Customs Union Skip to main content en Select your language Close bg български es español cs čeština da dansk de Deutsch et eesti el ελληνικά en English fr français ga Gaeilge hr hrvatski it italiano lv latviešu lt lietuvių hu magyar mt Malti nl Nederlands pl polski pt português ro română sk slovenčina sl slovenščina fi suomi sv svenska Search Search Taxation and Customs Union Menu Close Menu Back Previous items Next items Home About us Directorate-General for Taxation and Customs Union Application of EU Law EU funding for customs and tax Transparency Portal Events Tenders and Grants Glossary Contact us See all Taxation Value Added Tax (VAT) Excise Duties Business Taxation Personal Taxation Other taxes Outermost regions Tax Transparency and Cooperation Economic Analysis National Tax Administrations EU Training See all Customs National customs administrations Rules of origin for goods Customs Controls EU Training EU Customs Reform Authorised Eco…",
-      "source_observation": {
-        "document": "f92d81c8f9bf014dbb476d05c556b2f8b7b202b73816cdf390f5a15fd742cd4b",
-        "ec_watch_pages:title": "33b8e9efb45cd3881500d670f2f60793f16e70c235dba530b45ad0c1b3f4d04b",
-        "ec_watch_pages:excerpt": "8329318aa5bf7c5629f746c524a482538de1b923d09c97354778fb26c285d266"
-      },
-      "source_revision_checked_at": "2027-01-02T00:15:15Z"
-    },
-    {
       "id": "86e51863e16c50ee13aa",
       "title_zh": "英国海运ETS纳入指定海工作业船，钢材海运费应分段核对",
       "title_en": "UK maritime ETS adds specified offshore ships",
@@ -13089,6 +13048,87 @@
       "source_translation": {
         "title_zh": "美国公布土耳其混凝土用钢筋2024年度反补贴行政复审初裁并拟部分终止复审",
         "translated_at": "2026-12-23T20:30:18Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
+    },
+    {
+      "id": "abbdbdf109875122fd81",
+      "title_zh": "欧盟CBAM过渡期门户1月4日关闭，建议1月3日前保存季报",
+      "title_en": "EU CBAM transitional portal closes on 4 January 2027",
+      "title_original": "Price of CBAM certificates",
+      "summary_zh": "欧委会建议申报人最迟1月3日下载季度报告，关闭后历史数据归档，需向成员国主管机关申请调取。四季度证书价预定1月4日公布，核验时尚未列值。",
+      "summary_en": "Save quarterly reports by 3 January. Archived data will be accessible through national authorities. The Q4 price due on 4 January is still blank.",
+      "impact_zh": "请欧盟申报人保存历史报告并按钢厂和批次核对。暂勿用三季度证书价结算四季度成本。",
+      "impact_en": "Ask declarants to archive reports by mill and shipment. Avoid settling Q4 costs at Q3 prices.",
+      "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
+      "published_at": "2026-12-22T00:00:00Z",
+      "source_published_date": "2027-01-03",
+      "source": {
+        "id": "ec_watch_pages",
+        "name": "DG TAXUD · CBAM Certificate Price",
+        "kind": "official-notice",
+        "official": true
+      },
+      "country": "欧盟",
+      "region": "欧洲",
+      "category": "CBAM/ETS",
+      "status": "source_checked",
+      "importance": "中",
+      "products": [],
+      "products_en": [],
+      "tags": [],
+      "tags_en": [],
+      "language": "en",
+      "image_url": "",
+      "confidence": 0.2,
+      "translation_state": "complete",
+      "first_seen": "2026-12-18T17:54:39Z",
+      "last_seen": "2027-01-02T00:15:15Z",
+      "source_excerpt": "Price of CBAM certificates - Taxation and Customs Union Skip to main content en Select your language Close bg български es español cs čeština da dansk de Deutsch et eesti el ελληνικά en English fr français ga Gaeilge hr hrvatski it italiano lv latviešu lt lietuvių hu magyar mt Malti nl Nederlands pl polski pt português ro română sk slovenčina sl slovenščina fi suomi sv svenska Search Search Taxation and Customs Union Menu Close Menu Back Previous items Next items Home About us Directorate-General for Taxation and Customs Union Application of EU Law EU funding for customs and tax Transparency Portal Events Tenders and Grants Glossary Contact us See all Taxation Value Added Tax (VAT) Excise Duties Business Taxation Personal Taxation Other taxes Outermost regions Tax Transparency and Cooperation Economic Analysis National Tax Administrations EU Training See all Customs National customs administrations Rules of origin for goods Customs Controls EU Training EU Customs Reform Authorised Eco…",
+      "source_observation": {
+        "document": "f92d81c8f9bf014dbb476d05c556b2f8b7b202b73816cdf390f5a15fd742cd4b",
+        "ec_watch_pages:title": "33b8e9efb45cd3881500d670f2f60793f16e70c235dba530b45ad0c1b3f4d04b",
+        "ec_watch_pages:excerpt": "8329318aa5bf7c5629f746c524a482538de1b923d09c97354778fb26c285d266"
+      },
+      "source_revision_checked_at": "2027-01-02T00:15:15Z",
+      "evidence_url": "https://taxation-customs.ec.europa.eu/news/cbam-transitional-declarant-portal-closes-4-january-2027-2026-12-22_en",
+      "coverage": "按欧委会门户公告日展示。价格表 https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en 的1月3日是备份建议期限。",
+      "review_method": "source_checked",
+      "reviewed_at": "2027-01-02T08:03:44.000Z",
+      "related_sources": [
+        {
+          "name": "煤炭资源网",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BY3RiTjdPM2FidC1CRXhRMjlnUWQxX084SlV0UGlGMmxhdlg0aWlpSl9HUksyN3g5akZLZjRBdkVDQUN2Q21JcVhMRUJmenlaSC1Sa1VJaG5IOUd3Qk9HM2FpRmg?oc=5"
+        },
+        {
+          "name": "Balkan Green Energy News",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1JSUdCdzdtWUhuZnFnNEl4dUlRQjQxeEtjQmhVc3RZYTF5SE4xYzBtX1FxdHVoMHFpRTVmM2IyTkpjaUQ1eDJtR2xmNW9jYnlfekxNOEZyUjJsVWYyYTRtYlk0Rm1ZVzR0TzZ5UEdtVjloUC16RDhqSlNB?oc=5"
+        },
+        {
+          "name": "EUROMETAL",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rTlBPZnVCRXBtT01ROEJDbHp2c0Z5dTVSbUdqNUNtekxJNzkyTFgyd1UyVDcyRjRGNjAtai1reHo1ODdadFozQlR6YVhiN1ZxaWRJUG5lMURoVWl3UmdfQlVaWThIV1k1?oc=5"
+        },
+        {
+          "name": "SteelRadar",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX1dubzJFUFlpLUlXTHotU25WX3M1LXE1NjNGcEJtN3N5d19fVEF6WmtZcUZiaDBIVFhQaHpxTC1MOFdBdnZxcGN6akxOTFllTG1oQ0wzVW40Z2JxaTdyMzVIbWhCWjUzbkJ3cVJLbzhhMmg0bkVveG1ic3hqMk5sUWVQNXBaY0ZMQmlVS05vQ2JJRVZ5MGt6TlBadWFqZXZwallFbVVIR1ZLSUgtRS1oeXpXaw?oc=5"
+        },
+        {
+          "name": "SteelOrbis",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbXg1bG12N3YwMjBZT3JFVE4yTy1BZXFubXlCdF8tckQ5WEY1Mm9EYnA4SFZDZjZQeUZRSy1wcmxwSV9RWU9mUXJrenFfMDA2VVhSbXZYTm8zakJwdHl5Z1dNT1p3emdIcGc4dFM3ZXlaNngteTVyZ3luWEZWVTRUbHdNdWx4ZDJwV19XdWlCNXVEUnZkVFRDTHBsUk91Sk83LS1YS0NXWXZKNGEzSl9QeTllUQ?oc=5"
+        },
+        {
+          "name": "IndexBox",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdVVMTnhBeTZwYVBRUGJiUmQxRmVocnNLZkNac3dacGlVN0s3eHhGeVB3Y2xaZGFHcmdKU3FPRzJVM185MkhZTXNRS0FqZmx6X202dDM4anhuSEFYdURVT0RRajRrOW5LQnFXdjV2N3dQWGlzTXh5RksxdnhySmt1SWJwR1JDd1QxOXVWX3FuSUpHM1JDRU0wWWNSVWY0MDYtWm9kNU1nMA?oc=5"
+        },
+        {
+          "name": "GMK Center",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSC10WTgwa2VfME9MNHBERTRqckl1VXY0WTJBTmpXcTkxYmc4clI5VHB6Rk9MVFc2d01ZMWlrV3RvQmhsRlprajd3WEx4QnB2LW85NzZRcjZlVVhOWmtfZ0pNdHk0T0tCY2tNaDYzNU14Y2tWY0FkX0dfejRDY1NhLTNhdVlWTml6bVZ1MGd2d2VKUG9LX3ZDQ3FCaXVyRU1yWUhaMkwxZDJvQUxF0gGyAUFVX3lxTFB6Z0xvTmRCcE5MZVJxVkIyM3NHMVZud0JtZUFORG14RF9Za2lFRzBUUnN6UVBOSlBRWWMzVnhtQklPRUlBcGdTV1Z0cXh6MDZKTTlVNzR2bWNpWFlkUi01dnhfeGN3WXdGa1RBY2pDc3BtSk50R3JMUXIwdWxiRFJoUHBNX1UzV1hRQWE0bzI4VENTS21fd3p6V1ptdmQxZ2J2WHB0U1hodlBoS29oaW1Ld0E?oc=5"
+        }
+      ],
+      "source_translation": {
+        "title_zh": "CBAM证书价格",
+        "translated_at": "2027-01-02T08:03:44.000Z",
         "method": "editor_translation",
         "coverage": "标题翻译，不代表全文核验"
       }
@@ -15404,13 +15444,13 @@
     },
     {
       "id": "f0e64ceb0a997cd17404",
-      "title_zh": "UK's steel trade measure from 1 July 2026",
-      "title_en": "UK's steel trade measure from 1 July 2026",
+      "title_zh": "英国第1类授权用途配额1至3月单一来源上限为233,197吨",
+      "title_en": "UK Category 1 authorised use cap at 233,197 tonnes per origin for January–March",
       "title_original": "UK's steel trade measure from 1 July 2026",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "2027年1至3月全球额度由上季595,950吨降至582,993吨，单一来源上限由238,380吨降至233,197吨。延续40%上限及超额50%税率。",
+      "summary_en": "The quarterly pool falls from 595,950 to 582,993 tonnes and the origin cap from 238,380 to 233,197 tonnes. The 50% out-of-quota duty remains.",
+      "impact_zh": "请英国进口商核对第1类进料加工授权及两项余额。72091690、72091790等是表2加工产出，不能据此认定直接进口冷轧卷可用该额度。",
+      "impact_en": "Check authorisation and both balances. Codes 72091690 and 72091790 are processing outputs, not proof that imported cold coil qualifies.",
       "url": "https://gov.uk/government/publications/uks-steel-trade-measure-from-1-july-2026/uks-steel-trade-measure-from-1-july-2026",
       "published_at": "2026-12-08T00:00:00Z",
       "source_published_date": "2026-12-08",
@@ -15422,8 +15462,8 @@
       },
       "country": "英国",
       "region": "欧洲",
-      "category": "法规与正式文件",
-      "status": "待核对",
+      "category": "配额与关税",
+      "status": "source_checked",
       "importance": "中",
       "products": [],
       "products_en": [],
@@ -15432,7 +15472,7 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2027-01-02T00:15:15Z",
       "last_seen": "2027-01-02T00:15:15Z",
       "source_excerpt": "UK's steel trade measure from 1 July 2026 - GOV.UK Cookies on GOV.UK We use some essential cookies to make this website work. We’d like to set additional cookies to understand how you use GOV.UK, remember your settings and improve government services. We also use cookies set by other sites to help us deliver content from their services. You have accepted additional cookies. You can change your cookie settings at any time. You have rejected additional cookies. You can change your cookie settings at any time. Accept additional cookies Reject additional cookies View cookies Hide cookie message Skip to main content GOV.UK Navigation menu Menu Menu Services and information Benefits Births, death, marriages and care Business and self-employed Childcare and parenting Citizenship and living in the UK Crime, justice and the law Disabled people Driving and transport Education and learning Employing people Environment and countryside Housing and local services Money and tax Passports, travel and…",
@@ -15442,7 +15482,23 @@
         "document": "cbe802d157d8131f1c8432f98489daf98a1be13a77b65b5f3b70d1d0328ca2d3"
       },
       "source_revision_checked_at": "2027-01-02T00:15:15Z",
-      "source_revision": "49efd159fe6e47db"
+      "source_revision": "49efd159fe6e47db",
+      "evidence_url": "https://www.gov.uk/government/publications/uks-steel-trade-measure-from-1-july-2026/uks-steel-trade-measure-from-1-july-2026",
+      "coverage": "12月8日版官方说明表1、表2及授权用途条款，非实时余额。",
+      "review_method": "source_checked",
+      "reviewed_at": "2027-01-02T08:03:44.000Z",
+      "related_sources": [
+        {
+          "name": "SteelRadar",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcTVpOWt1OHFadE5YeDdDT2dHTDNGckhRdXBSMTNFbDVhRnZFWlQwRjhwd1p3bWREcGNRWkl1eEcxWnJrSm9GRUgtc0lFZm1OWE1PTUFWb0JsdVVpRVA5UklXRkxWSi1xMnhuSnhWN2xjWVpMSVRVODN1bHF3SGZSNjh0cE1uRFJUanMxdXdPTlJ5TFJUMDdPNUpzWjAzNVg2YkVWUzQ3R1Jzb21jWUpONk9HVDlxbHh0MmFQbmsxNA?oc=5"
+        }
+      ],
+      "source_translation": {
+        "title_zh": "英国自2026年7月1日起实施的钢铁贸易措施",
+        "translated_at": "2027-01-02T08:03:44.000Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "4acf5a533b3ed5758d2d",
@@ -21349,23 +21405,23 @@
       "last_seen": "2026-12-31T20:15:50Z",
       "source_excerpt": "特朗普新年起将对加拿大钢铁及汽车加征50%关税倒数计时 加拿大都市网",
       "review_disposition": "blocked",
-      "review_note_zh": "白宫说明已发布，待核商务部执行通知及钢材是否另有文件。",
+      "review_note_zh": "未找到对应商务部生效通知或加拿大钢材另行加税文件。",
       "review_note_en": "",
-      "review_attempted_at": "2027-01-01T08:01:24.000Z",
-      "retry_after": "2027-01-02T08:01:24.000Z",
+      "review_attempted_at": "2027-01-02T08:03:44.000Z",
+      "retry_after": "2027-01-04T08:03:44.000Z",
       "retry_policy": "scheduled",
       "review_evidence_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/2026CanadianAutosEngines.prc_.ANNEX_.pdf",
-      "review_coverage": "白宫说明、公告附件和CBP检索。"
+      "review_coverage": "检索美国联邦公报及CBP通告，核对既有附件范围。"
     },
     {
       "id": "724ccb09ec83fae33a97",
-      "title_zh": "China adjusts anti-discrimination measures against Canada after Ottawa expands steel, aluminum tariff exemptions; tariff suspensions on Canadian farm, seafood goods extended",
-      "title_en": "China adjusts anti-discrimination measures against Canada after Ottawa expands steel, aluminum tariff exemptions; tariff suspensions on Canadian farm, seafood goods extended",
+      "title_zh": "加拿大延长并扩大部分中国钢铝产品附加税豁免，具体税号待核",
+      "title_en": "Canada extends and expands selected Chinese steel and aluminium surtax relief",
       "title_original": "China adjusts anti-discrimination measures against Canada after Ottawa expands steel, aluminum tariff exemptions; tariff suspensions on Canadian farm, seafood goods extended",
-      "summary_zh": "中文摘要暂未生成，请以原文为准。",
-      "summary_en": "The English brief is not available yet. Please review the original source.",
-      "impact_zh": "待自动分析；请先核对原文内容。",
-      "impact_en": "Automated impact analysis is pending; please verify the original source.",
+      "summary_zh": "中国商务部确认加方延长并扩大部分钢铝豁免。中方2027至2028年调整针对加拿大部分农水产品的加征关税，该期限不能直接套用于加拿大进口钢材。",
+      "summary_en": "China confirmed expanded Canadian relief. China’s 2027–28 agricultural and seafood measures do not establish Canadian steel relief dates.",
+      "impact_zh": "请加拿大进口商逐项核对减免令附表、产品描述、进口商和有效期，另查配额税，确认前保留含税报价。",
+      "impact_en": "Check schedules, specifications, importer eligibility, dates and separate quota duties before revising landed prices.",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1TlFkazZNZVBRMENpVzZzUkNZdWtlVWFkNmVSdVNNWXo3OFR5TktzYUFHRGVZZnB5bEJXTzRRRWE4RkFjbllBeTNDNHhIS25nT1g0bEhYVDhuUU5ydlBJVC1B?oc=5",
       "published_at": "2026-12-31T04:21:00Z",
       "source_published_date": "2026-12-31",
@@ -21378,7 +21434,7 @@
       "country": "全球",
       "region": "全球",
       "category": "配额与关税",
-      "status": "新闻",
+      "status": "source_checked",
       "importance": "中",
       "products": [],
       "products_en": [],
@@ -21387,10 +21443,20 @@
       "language": "en",
       "image_url": "",
       "confidence": 0.2,
-      "translation_state": "pending",
+      "translation_state": "complete",
       "first_seen": "2027-01-02T00:15:15Z",
       "last_seen": "2027-01-02T00:15:15Z",
-      "source_excerpt": "China adjusts anti-discrimination measures against Canada after Ottawa expands steel, aluminum tariff exemptions; tariff suspensions on Canadian farm, seafood goods extended Global Times"
+      "source_excerpt": "China adjusts anti-discrimination measures against Canada after Ottawa expands steel, aluminum tariff exemptions; tariff suspensions on Canadian farm, seafood goods extended Global Times",
+      "evidence_url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_6ef0dbd9d6d74446bf580df58275fd4a.html",
+      "coverage": "商务部2026年第74号及税委会第9号 https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261231_4007735.htm 。未核到加方新增钢材清单。",
+      "review_method": "source_checked",
+      "reviewed_at": "2027-01-02T08:03:44.000Z",
+      "source_translation": {
+        "title_zh": "加拿大扩大钢铝关税豁免后，中国调整对加反歧视措施，延长部分加拿大农水产品加征关税暂停期",
+        "translated_at": "2027-01-02T08:03:44.000Z",
+        "method": "editor_translation",
+        "coverage": "标题翻译，不代表全文核验"
+      }
     },
     {
       "id": "78283eeb6f95ca6b7727",
